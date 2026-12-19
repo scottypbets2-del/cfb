@@ -201,6 +201,9 @@ def main():
             for ev in d.get("events") or []:
                 g = game_row(ev, tid)
                 if g:
+                    opp = index.get(str(g["opp"]["id"]))
+                    g["conf_game"] = bool(g["season_type"] == "reg" and opp and opp["conf"] == info["conf"]
+                                          and info["conf"] not in ("FBS Independents", "FCS Independents"))
                     games[g["id"]] = g
             time.sleep(0.25)
         team = {
