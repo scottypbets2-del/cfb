@@ -1,0 +1,192 @@
+{
+ "finished": [
+  {
+   "by_book": {
+    "bet365": "request failed (see round2_log.json)",
+    "betmgm": "request failed (see round2_log.json)",
+    "betonline.ag": "request failed (see round2_log.json)",
+    "bovada.lv": "request failed (see round2_log.json)",
+    "caesars": "request failed (see round2_log.json)",
+    "circasports": "request failed (see round2_log.json)",
+    "draftkings": "request failed (see round2_log.json)",
+    "espnbet": "request failed (see round2_log.json)",
+    "fanatics": "request failed (see round2_log.json)",
+    "fanduel": "request failed (see round2_log.json)",
+    "hardrockbet": "request failed (see round2_log.json)",
+    "pinnacle": "request failed (see round2_log.json)",
+    "pinnacle+30": {
+     "pinnacle+30": {
+      "moneyline|p1": 1,
+      "moneyline|p1+p2": 1,
+      "moneyline|p3+p4": 1,
+      "moneyline|result": 1,
+      "spreads|p1": 1,
+      "spreads|p1+p2": 23,
+      "spreads|p3+p4+overtime": 7,
+      "spreads|result": 58,
+      "teamtotals-team1|p1": 1,
+      "teamtotals-team1|p1+p2": 12,
+      "teamtotals-team1|p3+p4+overtime": 1,
+      "teamtotals-team1|result": 17,
+      "teamtotals-team2|p1": 1,
+      "teamtotals-team2|p1+p2": 7,
+      "teamtotals-team2|p3+p4+overtime": 1,
+      "teamtotals-team2|result": 11,
+      "totals|p1": 1,
+      "totals|p1+p2": 14,
+      "totals|p3+p4+overtime": 7,
+      "totals|result": 66
+     }
+    },
+    "pinnacle+5": "request failed (see round2_log.json)"
+   },
+   "game": "Florida Atlantic Owls v UTSA Roadrunners",
+   "no_book_param": {
+    "pinnacle+30": {
+     "moneyline|p1": 1,
+     "moneyline|p1+p2": 1,
+     "moneyline|p3+p4": 1,
+     "moneyline|result": 1,
+     "spreads|p1": 1,
+     "spreads|p1+p2": 23,
+     "spreads|p3+p4+overtime": 7,
+     "spreads|result": 58,
+     "teamtotals-team1|p1": 1,
+     "teamtotals-team1|p1+p2": 12,
+     "teamtotals-team1|p3+p4+overtime": 1,
+     "teamtotals-team1|result": 17,
+     "teamtotals-team2|p1": 1,
+     "teamtotals-team2|p1+p2": 7,
+     "teamtotals-team2|p3+p4+overtime": 1,
+     "teamtotals-team2|result": 11,
+     "totals|p1": 1,
+     "totals|p1+p2": 14,
+     "totals|p3+p4+overtime": 7,
+     "totals|result": 66
+    }
+   },
+   "start": "2026-11-06T00:30:00.000Z"
+  },
+  {
+   "by_book": {
+    "bet365": "request failed (see round2_log.json)",
+    "betmgm": "request failed (see round2_log.json)",
+    "betonline.ag": "request failed (see round2_log.json)",
+    "bovada.lv": "request failed (see round2_log.json)",
+    "caesars": "request failed (see round2_log.json)",
+    "circasports": "request failed (see round2_log.json)",
+    "draftkings": "request failed (see round2_log.json)",
+    "espnbet": "request failed (see round2_log.json)",
+    "fanatics": "request failed (see round2_log.json)",
+    "fanduel": "request failed (see round2_log.json)",
+    "hardrockbet": "request failed (see round2_log.json)",
+    "pinnacle": "request failed (see round2_log.json)",
+    "pinnacle+30": {
+     "pinnacle+30": {
+      "moneyline|p1": 1,
+      "moneyline|p1+p2": 1,
+      "moneyline|p3+p4": 1,
+      "moneyline|result": 1,
+      "spreads|p1": 1,
+      "spreads|p1+p2": 14,
+      "spreads|p3+p4+overtime": 6,
+      "spreads|result": 24,
+      "teamtotals-team1|p1": 1,
+      "teamtotals-team1|p1+p2": 7,
+      "teamtotals-team1|p3+p4+overtime": 1,
+      "teamtotals-team1|result": 6,
+      "teamtotals-team2|p1": 1,
+      "teamtotals-team2|p1+p2": 5,
+      "teamtotals-team2|p3+p4+overtime": 1,
+      "teamtotals-team2|result": 5,
+      "totals|p1": 1,
+      "totals|p1+p2": 15,
+      "totals|p3+p4+overtime": 7,
+      "totals|result": 40
+     }
+    },
+    "pinnacle+5": "request failed (see round2_log.json)"
+   },
+   "game": "Missouri Tigers v Texas Longhorns",
+   "no_book_param": {
+    "pinnacle+30": {
+     "moneyline|p1": 1,
+     "moneyline|p1+p2": 1,
+     "moneyline|p3+p4": 1,
+     "moneyline|result": 1,
+     "spreads|p1": 1,
+     "spreads|p1+p2": 14,
+     "spreads|p3+p4+overtime": 6,
+     "spreads|result": 24,
+     "teamtotals-team1|p1": 1,
+     "teamtotals-team1|p1+p2": 7,
+     "teamtotals-team1|p3+p4+overtime": 1,
+     "teamtotals-team1|result": 6,
+     "teamtotals-team2|p1": 1,
+     "teamtotals-team2|p1+p2": 5,
+     "teamtotals-team2|p3+p4+overtime": 1,
+     "teamtotals-team2|result": 5,
+     "totals|p1": 1,
+     "totals|p1+p2": 15,
+     "totals|p3+p4+overtime": 7,
+     "totals|result": 40
+    }
+   },
+   "start": "2026-11-07T17:00:00.000Z"
+  },
+  {
+   "by_book": {
+    "bet365": "request failed (see round2_log.json)",
+    "betmgm": "request failed (see round2_log.json)",
+    "betonline.ag": "request failed (see round2_log.json)",
+    "bovada.lv": "request failed (see round2_log.json)",
+    "caesars": "request failed (see round2_log.json)",
+    "circasports": "request failed (see round2_log.json)",
+    "draftkings": "request failed (see round2_log.json)",
+    "espnbet": "request failed (see round2_log.json)",
+    "fanatics": "request failed (see round2_log.json)",
+    "fanduel": "request failed (see round2_log.json)",
+    "hardrockbet": "request failed (see round2_log.json)",
+    "pinnacle": "request failed (see round2_log.json)",
+    "pinnacle+30": {
+     "pinnacle+30": {
+      "spreads|result": 1,
+      "totals|result": 1
+     }
+    },
+    "pinnacle+5": "request failed (see round2_log.json)"
+   },
+   "game": "Montana Grizzlies v Portland State Vikings",
+   "no_book_param": {
+    "pinnacle+30": {
+     "spreads|result": 1,
+     "totals|result": 1
+    }
+   },
+   "start": "2026-11-07T20:00:00.000Z"
+  }
+ ],
+ "upcoming": [
+  {
+   "all_books": "no bookmakers in answer; top-level keys: ['fixtureId', 'participant1Id', 'participant2Id', 'sportId', 'tournamentId', 'seasonId', 'statusId', 'hasOdds', 'startTime', 'trueStartTime']",
+   "game": "Texas Longhorns v Boise State Broncos",
+   "hasOdds": true,
+   "pinnacle_only": "request failed (see round2_log.json)",
+   "start": "2026-12-19T20:30:00.000Z"
+  },
+  {
+   "all_books": "no bookmakers in answer; top-level keys: ['fixtureId', 'participant1Id', 'participant2Id', 'sportId', 'tournamentId', 'seasonId', 'statusId', 'hasOdds', 'startTime', 'trueStartTime']",
+   "game": "Miami Hurricanes v Texas Tech Red Raiders",
+   "hasOdds": true,
+   "pinnacle_only": "request failed (see round2_log.json)",
+   "start": "2026-12-20T00:30:00.000Z"
+  },
+  {
+   "all_books": "no bookmakers in answer; top-level keys: ['fixtureId', 'participant1Id', 'participant2Id', 'sportId', 'tournamentId', 'seasonId', 'statusId', 'hasOdds', 'startTime', 'trueStartTime']",
+   "game": "Middle Tennessee State Blue Raiders v Appalachian State Mountaineers",
+   "hasOdds": true,
+   "pinnacle_only": "request failed (see round2_log.json)",
+   "start": "2026-12-21T16:00:00.000Z"
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+[
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "bookmakers": {
+    "pinnacle+30": {
+     "markets": {
+      "141": "dict",
+      "141009": "dict",
+      "141017": "dict",
+      "141029": "dict",
+      "141041": "dict",
+      "141045": "dict",
+      "141053": "dict",
+      "141057": "dict",
+      "141069": "dict",
+      "141073": "dict",
+      "141081": "dict",
+      "141177": "dict",
+      "...": "232 keys"
+     }
+    }
+   }
+  }
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "pinnacle"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "pinnacle+30"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "bookmakers": {
+    "pinnacle+30": {
+     "markets": {
+      "141": "dict",
+      "141009": "dict",
+      "141017": "dict",
+      "141029": "dict",
+      "141041": "dict",
+      "141045": "dict",
+      "141053": "dict",
+      "141057": "dict",
+      "141069": "dict",
+      "141073": "dict",
+      "141081": "dict",
+      "141177": "dict",
+      "...": "232 keys"
+     }
+    }
+   }
+  }
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "pinnacle+5"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle+5. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "draftkings"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: draftkings. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "fanduel"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: fanduel. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "betmgm"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: betmgm. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "caesars"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: caesars. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "bet365"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: bet365. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "circasports"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: circasports. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "espnbet"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: espnbet. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "fanatics"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: fanatics. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "hardrockbet"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: hardrockbet. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "bovada.lv"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: bovada.lv. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370898990",
+   "bookmakers": "betonline.ag"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: betonline.ag. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "bookmakers": {
+    "pinnacle+30": {
+     "markets": {
+      "141": "dict",
+      "14100": "dict",
+      "141001": "dict",
+      "14102": "dict",
+      "14104": "dict",
+      "14106": "dict",
+      "14108": "dict",
+      "14110": "dict",
+      "14112": "dict",
+      "14114": "dict",
+      "141145": "dict",
+      "141149": "dict",
+      "...": "139 keys"
+     }
+    }
+   }
+  }
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "pinnacle"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "pinnacle+30"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "bookmakers": {
+    "pinnacle+30": {
+     "markets": {
+      "141": "dict",
+      "14100": "dict",
+      "141001": "dict",
+      "14102": "dict",
+      "14104": "dict",
+      "14106": "dict",
+      "14108": "dict",
+      "14110": "dict",
+      "14112": "dict",
+      "14114": "dict",
+      "141145": "dict",
+      "141149": "dict",
+      "...": "139 keys"
+     }
+    }
+   }
+  }
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "pinnacle+5"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle+5. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "draftkings"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: draftkings. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "fanduel"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: fanduel. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "betmgm"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: betmgm. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "caesars"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: caesars. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "bet365"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: bet365. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "circasports"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: circasports. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "espnbet"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: espnbet. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "fanatics"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: fanatics. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "hardrockbet"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: hardrockbet. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "bovada.lv"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: bovada.lv. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370971276",
+   "bookmakers": "betonline.ag"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: betonline.ag. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "bookmakers": {
+    "pinnacle+30": {
+     "markets": {
+      "14146": "dict",
+      "149337": "dict"
+     }
+    }
+   }
+  }
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "pinnacle"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "pinnacle+30"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "bookmakers": {
+    "pinnacle+30": {
+     "markets": {
+      "14146": "dict",
+      "149337": "dict"
+     }
+    }
+   }
+  }
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "pinnacle+5"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle+5. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "draftkings"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: draftkings. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "fanduel"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: fanduel. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "betmgm"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: betmgm. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "caesars"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: caesars. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "bet365"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: bet365. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "circasports"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: circasports. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "espnbet"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: espnbet. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "fanatics"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: fanatics. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "hardrockbet"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: hardrockbet. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "bovada.lv"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: bovada.lv. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "historical-odds",
+  "params": {
+   "fixtureId": "id1402765370924404",
+   "bookmakers": "betonline.ag"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: betonline.ag. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "fixtures",
+  "params": {
+   "sportId": 14,
+   "tournamentId": 27625,
+   "from": "2026-12-19",
+   "to": "2026-12-29"
+  },
+  "status": 200,
+  "shape": [
+   "list of 22",
+   {
+    "fixtureId": "str",
+    "participant1Id": "int",
+    "participant2Id": "int",
+    "sportId": "int",
+    "tournamentId": "int",
+    "seasonId": "int",
+    "statusId": "int",
+    "hasOdds": "bool",
+    "startTime": "str",
+    "trueStartTime": "str",
+    "trueEndTime": "str",
+    "updatedAt": "str",
+    "...": "25 keys"
+   }
+  ]
+ },
+ {
+  "path": "odds",
+  "params": {
+   "fixtureId": "id1402762577568482"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "participant1Id": "int",
+   "participant2Id": "int",
+   "sportId": "int",
+   "tournamentId": "int",
+   "seasonId": "int",
+   "statusId": "int",
+   "hasOdds": "bool",
+   "startTime": "str",
+   "trueStartTime": "NoneType",
+   "trueEndTime": "NoneType",
+   "updatedAt": "str",
+   "...": "13 keys"
+  }
+ },
+ {
+  "path": "odds",
+  "params": {
+   "fixtureId": "id1402762577568482",
+   "bookmakers": "pinnacle"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "odds",
+  "params": {
+   "fixtureId": "id1402762577568484"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "participant1Id": "int",
+   "participant2Id": "int",
+   "sportId": "int",
+   "tournamentId": "int",
+   "seasonId": "int",
+   "statusId": "int",
+   "hasOdds": "bool",
+   "startTime": "str",
+   "trueStartTime": "NoneType",
+   "trueEndTime": "NoneType",
+   "updatedAt": "str",
+   "...": "13 keys"
+  }
+ },
+ {
+  "path": "odds",
+  "params": {
+   "fixtureId": "id1402762577568484",
+   "bookmakers": "pinnacle"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle. You do not have access to these bookmakers.\"}}"
+ },
+ {
+  "path": "odds",
+  "params": {
+   "fixtureId": "id1402762576881340"
+  },
+  "status": 200,
+  "shape": {
+   "fixtureId": "str",
+   "participant1Id": "int",
+   "participant2Id": "int",
+   "sportId": "int",
+   "tournamentId": "int",
+   "seasonId": "int",
+   "statusId": "int",
+   "hasOdds": "bool",
+   "startTime": "str",
+   "trueStartTime": "NoneType",
+   "trueEndTime": "NoneType",
+   "updatedAt": "str",
+   "...": "13 keys"
+  }
+ },
+ {
+  "path": "odds",
+  "params": {
+   "fixtureId": "id1402762576881340",
+   "bookmakers": "pinnacle"
+  },
+  "status": 403,
+  "error": "{\"error\":{\"message\":\"Restricted bookmaker(s).\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted bookmakers: pinnacle. You do not have access to these bookmakers.\"}}"
+ }
+]
