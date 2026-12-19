@@ -1,109 +1,75 @@
-"""One-off check, round 2: why historical odds came back empty, and what this key can see.
-Tries each bookmaker alone on a few finished college games and on upcoming bowl games,
-and records the HTTP status and the shape of each answer (never the key). Writes probe/round2.json."""
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+"""One-off check, round 3: how often Pinnacle (pinnacle+30, the book this key can use) posts each line
+for FBS games versus FCS games. Uses finished November games. Writes probe/round3.json."""
+import json, os, random, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import Counter
-from datetime import date, timedelta
 from pathlib import Path
 
 BASE = "https://api.oddspapi.io/v4"
 KEY = (os.environ.get("ODDSPAPI_KEY") or "").strip()
-OUT = Path(__file__).resolve().parent.parent / "probe"
-OUT.mkdir(exist_ok=True)
-SPORT = 14
-BOOKS = ["pinnacle", "pinnacle+30", "pinnacle+5", "draftkings", "fanduel", "betmgm", "caesars", "bet365",
-         "circasports", "espnbet", "fanatics", "hardrockbet", "bovada.lv", "betonline.ag"]
-log = []
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "probe"
+BOOK = "pinnacle+30"
+LINES = {"Full spread": ("spreads", "result"), "Full total": ("totals", "result"), "Moneyline": ("moneyline", "result"),
+         "1H spread": ("spreads", "p1+p2"), "1H total": ("totals", "p1+p2"), "1H moneyline": ("moneyline", "p1+p2"),
+         "2H spread": ("spreads", "p3+p4+overtime"), "2H total": ("totals", "p3+p4+overtime")}
 
 
-def get(path, gap=3.2, **params):
-    shown = {k: v for k, v in params.items()}
+def get(path, **params):
     params["apiKey"] = KEY
     url = f"{BASE}/{path}?" + urllib.parse.urlencode(params)
     for _ in range(3):
-        time.sleep(gap)
+        time.sleep(3.2)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "cfb-probe", "Accept-Encoding": "identity"}), timeout=60) as r:
-                body = json.load(r)
-                log.append({"path": path, "params": shown, "status": r.status, "shape": shape(body)})
-                return body
+                return json.load(r)
         except urllib.error.HTTPError as e:
-            text = e.read().decode("utf-8", "replace")[:400]
-            log.append({"path": path, "params": shown, "status": e.code, "error": text})
+            text = e.read().decode("utf-8", "replace")[:300]
+            print("HTTP", e.code, text)
             if e.code == 429:
-                try:
-                    time.sleep(json.loads(text).get("error", {}).get("retryMs", 5000) / 1000 + 0.5)
-                except ValueError:
-                    time.sleep(5)
-                continue
+                time.sleep(6); continue
             return None
         except (urllib.error.URLError, TimeoutError) as e:
-            log.append({"path": path, "params": shown, "error": str(e)})
-            time.sleep(3)
+            print("network", e); time.sleep(3)
     return None
-
-
-def shape(x, depth=0):
-    """A short description of a JSON answer: keys and sizes, not the data."""
-    if depth > 3:
-        return type(x).__name__
-    if isinstance(x, dict):
-        return {k: shape(v, depth + 1) for k, v in list(x.items())[:12]} | ({"...": f"{len(x)} keys"} if len(x) > 12 else {})
-    if isinstance(x, list):
-        return [f"list of {len(x)}"] + ([shape(x[0], depth + 1)] if x else [])
-    return type(x).__name__
-
-
-def market_kinds(bk, mk):
-    kinds = Counter()
-    for mid, m in (bk.get("markets") or {}).items():
-        info = mk.get(str(mid)) or {}
-        kinds[f"{info.get('marketType')}|{info.get('period')}"] += 1
-    return dict(kinds)
 
 
 def main():
     if not KEY:
         sys.exit("ODDSPAPI_KEY is missing")
     mk = json.loads((OUT / "markets.json").read_text())
+    teams = json.loads((ROOT / "docs" / "data" / "teams.json").read_text())["teams"]
+    level = {t["name"]: t["level"] for t in teams.values()}
     fx = json.loads((OUT / "fixtures_nov.json").read_text())
-    picks = [f for f in fx if f["participant1Name"].startswith(("Missouri Tigers", "Florida Atlantic"))][:2]
-    picks += [f for f in fx if "Montana" in f["participant1Name"] + f["participant2Name"]][:1]
-    res = {"finished": [], "upcoming": []}
+    fbs, fcs = [], []
+    for f in fx:
+        if f.get("statusId") != 2:
+            continue
+        l1, l2 = level.get(f["participant1Name"]), level.get(f["participant2Name"])
+        if l1 == "FBS" and l2 == "FBS":
+            fbs.append(f)
+        elif l1 == "FCS" and l2 == "FCS":
+            fcs.append(f)
+    random.seed(7)
+    sample = [("FBS", f) for f in random.sample(fbs, min(30, len(fbs)))] + [("FCS", f) for f in random.sample(fcs, min(50, len(fcs)))]
+    print(f"matched {len(fbs)} FBS-vs-FBS and {len(fcs)} FCS-vs-FCS finished games; sampling {len(sample)}")
 
-    for f in picks:
-        row = {"game": f"{f['participant1Name']} v {f['participant2Name']}", "start": f["startTime"], "by_book": {}}
-        h = get("historical-odds", fixtureId=f["fixtureId"])                    # no book named
-        row["no_book_param"] = market_kinds_all(h, mk)
-        for b in BOOKS:
-            h = get("historical-odds", fixtureId=f["fixtureId"], bookmakers=b)
-            row["by_book"][b] = market_kinds_all(h, mk)
-        res["finished"].append(row)
-
-    # upcoming bowl games: current odds for every book in one call
-    today = date.today()
-    up = get("fixtures", gap=1.2, sportId=SPORT, tournamentId=27625,
-             **{"from": today.isoformat(), "to": (today + timedelta(days=10)).isoformat()}) or []
-    for f in [u for u in up if u.get("statusId") == 0][:3]:
-        row = {"game": f"{f.get('participant1Name')} v {f.get('participant2Name')}", "start": f.get("startTime"), "hasOdds": f.get("hasOdds")}
-        o = get("odds", gap=1.2, fixtureId=f["fixtureId"])
-        row["all_books"] = market_kinds_all(o, mk)
-        o = get("odds", gap=1.2, fixtureId=f["fixtureId"], bookmakers="pinnacle")
-        row["pinnacle_only"] = market_kinds_all(o, mk)
-        res["upcoming"].append(row)
-
-    (OUT / "round2.json").write_text(json.dumps(res, indent=1, sort_keys=True))
-    (OUT / "round2_log.json").write_text(json.dumps(log, indent=1))
-    print(json.dumps(res, indent=1)[:6000])
-
-
-def market_kinds_all(h, mk):
-    if h is None:
-        return "request failed (see round2_log.json)"
-    books = (h or {}).get("bookmakers") or {}
-    if not books:
-        return f"no bookmakers in answer; top-level keys: {list(h)[:10] if isinstance(h, dict) else type(h).__name__}"
-    return {slug: market_kinds(bk, mk) for slug, bk in books.items()}
+    have = {"FBS": Counter(), "FCS": Counter()}
+    n = Counter()
+    rows = []
+    for lvl, f in sample:
+        h = get("historical-odds", fixtureId=f["fixtureId"], bookmakers=BOOK)
+        if h is None:
+            continue
+        n[lvl] += 1
+        mkts = ((h.get("bookmakers") or {}).get(BOOK) or {}).get("markets") or {}
+        kinds = {((mk.get(str(mid)) or {}).get("marketType"), (mk.get(str(mid)) or {}).get("period")) for mid in mkts}
+        got = [name for name, key in LINES.items() if key in kinds]
+        for g in got:
+            have[lvl][g] += 1
+        rows.append({"level": lvl, "game": f"{f['participant1Name']} v {f['participant2Name']}", "lines": got})
+    pct = {lvl: {name: f"{have[lvl][name]}/{n[lvl]} ({round(100 * have[lvl][name] / n[lvl]) if n[lvl] else 0}%)" for name in LINES} for lvl in have}
+    (OUT / "round3.json").write_text(json.dumps({"book": BOOK, "games_checked": dict(n), "coverage": pct, "games": rows}, indent=1))
+    print(json.dumps(pct, indent=1))
 
 
 if __name__ == "__main__":
