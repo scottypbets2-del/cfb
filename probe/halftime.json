@@ -1,0 +1,36 @@
+{
+ "started": "2026-12-19T23:34:47+00:00",
+ "books": [
+  "pinnacle+30",
+  "betonline.ag",
+  "betus"
+ ],
+ "games": {
+  "id1402762577568482": {
+   "game": "Texas Longhorns v Boise State Broncos",
+   "kickoff": "2026-12-19T20:30:00.000Z",
+   "checks": [
+    {
+     "at": "23:34 UTC",
+     "error": "{\"error\":{\"message\":\"No bookmakers with live access found.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Fixture you have requested is live. Please check your account settings and ensure you have access to a"
+    }
+   ]
+  },
+  "id1402762777765544": {
+   "game": "South Dakota State Jackrabbits v South Dakota Coyotes",
+   "kickoff": "2026-12-19T21:00:00.000Z",
+   "checks": [
+    {
+     "at": "23:34 UTC",
+     "error": "{\"error\":{\"message\":\"No bookmakers with live access found.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Fixture you have requested is live. Please check your account settings and ensure you have access to a"
+    }
+   ]
+  }
+ },
+ "calls": {
+  "ok": 2,
+  "refused": 2,
+  "rate_limited": 0
+ },
+ "finished": false
+}
