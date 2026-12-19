@@ -21,8 +21,8 @@ def get(path, **params):
     shown = dict(params)
     params["apiKey"] = KEY
     url = f"{BASE}/{path}?" + urllib.parse.urlencode(params)
-    for _ in range(6):
-        time.sleep(3.5)
+    for attempt in range(8):
+        time.sleep(3.5 + attempt * attempt * 2)     # back off harder each retry (the tennis jobs share this key)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "cfb-probe", "Accept-Encoding": "identity"}), timeout=60) as r:
                 return json.load(r)
@@ -53,15 +53,7 @@ def main():
     level = {t["name"]: t["level"] for t in teams.values()}
     fx = [f for f in json.loads((OUT / "fixtures_nov.json").read_text()) if f.get("statusId") == 2]
 
-    time.sleep(5)
-    # which name of each book does this key accept? (test on one FBS game)
-    probe_fx = next(f for f in fx if level.get(f["participant1Name"]) == "FBS" and level.get(f["participant2Name"]) == "FBS")
-    books = []
-    for names in CANDIDATES:
-        for b in names:
-            if get("historical-odds", fixtureId=probe_fx["fixtureId"], bookmakers=b) is not None:
-                books.append(b); break
-    print("books this key can use:", books)
+    books = ["pinnacle+30", "betonline.ag", "betus"]     # confirmed in the earlier runs
 
     fbs = [f for f in fx if level.get(f["participant1Name"]) == "FBS" and level.get(f["participant2Name"]) == "FBS"]
     fcs = [f for f in fx if level.get(f["participant1Name"]) == "FCS" and level.get(f["participant2Name"]) == "FCS"]
