@@ -66,7 +66,7 @@ def main():
     fbs = [f for f in fx if level.get(f["participant1Name"]) == "FBS" and level.get(f["participant2Name"]) == "FBS"]
     fcs = [f for f in fx if level.get(f["participant1Name"]) == "FCS" and level.get(f["participant2Name"]) == "FCS"]
     random.seed(11)
-    sample = [("FBS", f) for f in random.sample(fbs, min(30, len(fbs)))] + [("FCS", f) for f in random.sample(fcs, min(50, len(fcs)))]
+    sample = [("FBS", f) for f in random.sample(fbs, min(20, len(fbs)))] + [("FCS", f) for f in random.sample(fcs, min(25, len(fcs)))]
 
     n, have, halves_from, games = Counter(), {l: {b: Counter() for b in books} for l in ("FBS", "FCS")}, {"FBS": Counter(), "FCS": Counter()}, []
     for lvl, f in sample:
@@ -85,12 +85,17 @@ def main():
         halves_from[lvl][src or "none"] += 1
         games.append({"level": lvl, "game": f"{f['participant1Name']} v {f['participant2Name']}", "start": f["startTime"],
                       "halves_from": src, "lines": got})
+        write(books, n, have, halves_from, games)
 
+    write(books, n, have, halves_from, games, final=True)
+
+
+def write(books, n, have, halves_from, games, final=False):
     pct = {lvl: {b: {name: f"{have[lvl][b][name]}/{n[lvl]}" for name in LINES} for b in books} for lvl in have}
-    (OUT / "round4.json").write_text(json.dumps({"books": books, "games_checked": dict(n), "coverage": pct,
+    (OUT / "round4.json").write_text(json.dumps({"finished": final, "books": books, "games_checked": dict(n), "coverage": pct,
                                                  "half_lines_taken_from": {k: dict(v) for k, v in halves_from.items()},
-                                                 "games": games, "errors": errors[:20]}, indent=1))
-    print(json.dumps({"coverage": pct, "halves_from": halves_from}, indent=1))
+                                                 "games": games, "errors": errors[-20:]}, indent=1))
+    print(len(games), "games done", flush=True)
 
 
 if __name__ == "__main__":
