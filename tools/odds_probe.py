@@ -12,7 +12,7 @@ OUT = ROOT / "probe"
 CANDIDATES = [["pinnacle+30", "pinnacle"], ["betonline.ag", "betonline.ag+30"], ["betus", "betus+30"]]
 LINES = {"Full spread": ("spreads", "result"), "Full total": ("totals", "result"), "Moneyline": ("moneyline", "result"),
          "1H spread": ("spreads", "p1+p2"), "1H total": ("totals", "p1+p2"), "1H moneyline": ("moneyline", "p1+p2"),
-         "2H spread": ("spreads", "p3+p4+overtime"), "2H total": ("totals", "p3+p4+overtime")}
+         "2H spread": ("spreads", "p3+p4+overtime", "p3+p4"), "2H total": ("totals", "p3+p4+overtime", "p3+p4")}
 HALVES = ["1H spread", "1H total", "2H spread", "2H total"]
 errors = []
 
@@ -21,8 +21,8 @@ def get(path, **params):
     shown = dict(params)
     params["apiKey"] = KEY
     url = f"{BASE}/{path}?" + urllib.parse.urlencode(params)
-    for _ in range(3):
-        time.sleep(3.2)
+    for _ in range(6):
+        time.sleep(3.5)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "cfb-probe", "Accept-Encoding": "identity"}), timeout=60) as r:
                 return json.load(r)
@@ -30,7 +30,11 @@ def get(path, **params):
             text = e.read().decode("utf-8", "replace")[:300]
             errors.append({"params": shown, "status": e.code, "error": text})
             if e.code == 429:
-                time.sleep(6); continue
+                try:
+                    time.sleep(json.loads(text)["error"]["retryMs"] / 1000 + 1)
+                except (ValueError, KeyError, TypeError):
+                    time.sleep(6)
+                continue
             return None
         except (urllib.error.URLError, TimeoutError) as e:
             errors.append({"params": shown, "error": str(e)}); time.sleep(3)
@@ -49,6 +53,7 @@ def main():
     level = {t["name"]: t["level"] for t in teams.values()}
     fx = [f for f in json.loads((OUT / "fixtures_nov.json").read_text()) if f.get("statusId") == 2]
 
+    time.sleep(5)
     # which name of each book does this key accept? (test on one FBS game)
     probe_fx = next(f for f in fx if level.get(f["participant1Name"]) == "FBS" and level.get(f["participant2Name"]) == "FBS")
     books = []
@@ -72,7 +77,7 @@ def main():
         got = {}
         for b in books:
             ks = kinds_of(((h.get("bookmakers") or {}).get(b) or {}), mk)
-            got[b] = [name for name, key in LINES.items() if key in ks]
+            got[b] = [name for name, key in LINES.items() if any((key[0], per) in ks for per in key[1:])]
             for name in got[b]:
                 have[lvl][b][name] += 1
         # the half-line rule: first book (in priority order) with all four half lines
