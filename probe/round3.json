@@ -1,0 +1,709 @@
+{
+ "book": "pinnacle+30",
+ "games_checked": {
+  "FBS": 27,
+  "FCS": 38
+ },
+ "coverage": {
+  "FBS": {
+   "Full spread": "27/27 (100%)",
+   "Full total": "27/27 (100%)",
+   "Moneyline": "27/27 (100%)",
+   "1H spread": "27/27 (100%)",
+   "1H total": "27/27 (100%)",
+   "1H moneyline": "27/27 (100%)",
+   "2H spread": "25/27 (93%)",
+   "2H total": "25/27 (93%)"
+  },
+  "FCS": {
+   "Full spread": "38/38 (100%)",
+   "Full total": "38/38 (100%)",
+   "Moneyline": "0/38 (0%)",
+   "1H spread": "0/38 (0%)",
+   "1H total": "0/38 (0%)",
+   "1H moneyline": "0/38 (0%)",
+   "2H spread": "0/38 (0%)",
+   "2H total": "0/38 (0%)"
+  }
+ },
+ "games": [
+  {
+   "level": "FBS",
+   "game": "Western Michigan Broncos v Eastern Michigan Eagles",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Wisconsin Badgers v Minnesota Golden Gophers",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Minnesota Golden Gophers v UCLA Bruins",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Coastal Carolina Chanticleers v Old Dominion Monarchs",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Troy Trojans v Georgia Southern Eagles",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "LSU Tigers v Alabama Crimson Tide",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Arkansas Razorbacks v South Carolina Gamecocks",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Fresno State Bulldogs v Colorado State Rams",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "NC State Wolfpack v Duke Blue Devils",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Michigan Wolverines v UCLA Bruins",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Iowa State Cyclones v Cincinnati Bearcats",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Tulane Green Wave v Tulsa Golden Hurricane",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Houston Cougars v Cincinnati Bearcats",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Tulane Green Wave v North Texas Mean Green",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Michigan State Spartans v Oregon Ducks",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Kansas State Wildcats v Oklahoma State Cowboys",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Temple Owls v UAB Blazers",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Ohio State Buckeyes v Oregon Ducks",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Louisiana Tech Bulldogs v Arkansas State Red Wolves",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Purdue Boilermakers v Maryland Terrapins",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "California Golden Bears v Stanford Cardinal",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Colorado State Rams v Boise State Broncos",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Miami Hurricanes v Duke Blue Devils",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Iowa Hawkeyes v Nebraska Cornhuskers",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "UTSA Roadrunners v Tulsa Golden Hurricane",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Vanderbilt Commodores v Tennessee Volunteers",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FBS",
+   "game": "Wake Forest Demon Deacons v Duke Blue Devils",
+   "lines": [
+    "Full spread",
+    "Full total",
+    "Moneyline",
+    "1H spread",
+    "1H total",
+    "1H moneyline",
+    "2H spread",
+    "2H total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Lindenwood Lions v Western Illinois Leathernecks",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Bethune-Cookman Wildcats v Florida A&M Rattlers",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Youngstown State Penguins v Illinois State Redbirds",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Campbell Fighting Camels v Stony Brook Seawolves",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Brown Bears v Columbia Lions",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Georgetown Hoyas v Holy Cross Crusaders",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Weber State Wildcats v Utah Tech Trailblazers",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Eastern Illinois Panthers v Western Illinois Leathernecks",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Colgate Raiders v Lafayette Leopards",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Montana Grizzlies v Idaho State Bengals",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Jackson State Tigers v Mississippi Valley State Delta Devils",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Abilene Christian Wildcats v Eastern Kentucky Colonels",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "North Dakota Fighting Hawks v Illinois State Redbirds",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "South Dakota State Jackrabbits v Indiana State Sycamores",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Wofford Terriers v East Tennessee State Buccaneers",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Alabama State Hornets v Prairie View A&M Panthers",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Idaho Vandals v Eastern Washington Eagles",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Elon Phoenix v Hampton Pirates",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Texas Southern Tigers v Arkansas-Pine Bluff Golden Lions",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "UC Davis Aggies v Cal Poly Mustangs",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Idaho State Bengals v Montana State Bobcats",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "West Florida Argonauts v Tarleton State Texans",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Western Carolina Catamounts v Wofford Terriers",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Montana State Bobcats v Montana Grizzlies",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Stonehill Skyhawks v Central Connecticut Blue Devils",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Delaware State Hornets v Morgan State Bears",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "North Alabama Lions v West Florida Argonauts",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Bucknell Bison v Colgate Raiders",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "North Carolina Central Eagles v Morgan State Bears",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Campbell Fighting Camels v Monmouth Hawks",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Elon Phoenix v Campbell Fighting Camels",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Central Connecticut Blue Devils v Duquesne Dukes",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Southern Jaguars v Alcorn State Braves",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Morgan State Bears v Norfolk State Spartans",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Houston Christian Huskies v UT Rio Grande Valley Vaqueros",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "South Carolina State Bulldogs v North Carolina Central Eagles",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "Mercyhurst Lakers v Wagner Seahawks",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  },
+  {
+   "level": "FCS",
+   "game": "North Dakota Fighting Hawks v Southern Illinois Salukis",
+   "lines": [
+    "Full spread",
+    "Full total"
+   ]
+  }
+ ]
+}
