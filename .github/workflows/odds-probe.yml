@@ -1,0 +1,31 @@
+name: Odds probe (test)
+
+# One-off check of which sportsbooks post college football lines (incl. half lines) on OddsPapi.
+# Saves its findings under probe/. Runs when the probe script changes, or by hand.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/odds_probe.py", ".github/workflows/odds-probe.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python tools/odds_probe.py
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+      - name: Save findings
+        if: always()
+        run: |
+          git config user.name "cfb-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add probe || true
+          git diff --cached --quiet || (git commit -m "Odds probe results" && git pull --rebase -q && git push)
