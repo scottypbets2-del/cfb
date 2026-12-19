@@ -1,0 +1,27 @@
+name: Halftime test
+
+# Watches tonight's bowl/playoff games and records whether BetOnline, BetUS and Pinnacle post
+# 2nd-half lines during the game. Results go to probe/halftime.json as it runs.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/halftime_test.py", ".github/workflows/halftime-test.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          git config user.name "cfb-updater"
+          git config user.email "actions@users.noreply.github.com"
+          python tools/halftime_test.py
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
