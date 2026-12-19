@@ -1,0 +1,39 @@
+name: Update standings
+
+# Pulls FBS and FCS standings plus every team's schedule and results from ESPN,
+# saves them under docs/data/, and commits the changes. GitHub Pages serves docs/,
+# and scottypbets.com reads the files from there.
+on:
+  schedule:
+    - cron: "17 */3 * * *"     # every 3 hours
+  workflow_dispatch:            # Actions -> Update standings -> Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect standings and schedules
+        run: python scraper/espn.py
+      - name: Save changes
+        run: |
+          git config user.name "cfb-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update standings $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
