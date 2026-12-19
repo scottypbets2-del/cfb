@@ -1,0 +1,2278 @@
+[
+ [
+  "playertotals-passyards | result | Over Under Player Pass Yards (incl. overtime)",
+  600
+ ],
+ [
+  "spreads | result | Handicap (incl. overtime)",
+  501
+ ],
+ [
+  "totals | result | Total (incl. overtime)",
+  401
+ ],
+ [
+  "playertotals-receivingyards | result | Over Under Player Receiving Yards (incl. overtime)",
+  400
+ ],
+ [
+  "playertotals-passyards | p1+p2 | Over Under Player Pass Yards",
+  400
+ ],
+ [
+  "playertotals-passyards | p3+p4 | Over Under Player Pass Yards",
+  400
+ ],
+ [
+  "spreads | p1+p2 | Handicap First Half",
+  361
+ ],
+ [
+  "spreads | p3+p4 | Handicap Second Half",
+  361
+ ],
+ [
+  "spreads | p3+p4+overtime | Handicap Second Half (incl. overtime)",
+  361
+ ],
+ [
+  "spreads | p4+overtime | Handicap Fourth Quarter (incl. overtime)",
+  301
+ ],
+ [
+  "playertotals-rushyards | result | Over Under Player Rush Yards (incl. overtime)",
+  300
+ ],
+ [
+  "playertotals-rushrec | result | Over Under Player Rush + Receiving Yards (incl. overtime)",
+  300
+ ],
+ [
+  "playertotals-receivingyards | p1+p2 | Over Under Player Receiving Yards",
+  267
+ ],
+ [
+  "playertotals-receivingyards | p3+p4 | Over Under Player Receiving Yards",
+  267
+ ],
+ [
+  "totals | p1+p2 | Over Under First Half",
+  250
+ ],
+ [
+  "totals | p3+p4 | Over Under Second Half",
+  250
+ ],
+ [
+  "teamtotals-team1 | result | Over Under Team 1 (incl. overtime)",
+  250
+ ],
+ [
+  "teamtotals-team2 | result | Over Under Team 2 (incl. overtime)",
+  250
+ ],
+ [
+  "totals | p3+p4+overtime | Over Under Second Half (incl. overtime)",
+  250
+ ],
+ [
+  "spreads | p1 | Handicap First Quarter",
+  241
+ ],
+ [
+  "spreads | p2 | Handicap Second Quarter",
+  241
+ ],
+ [
+  "spreads | p3 | Handicap Third Quarter",
+  241
+ ],
+ [
+  "spreads | p4 | Handicap Fourth Quarter",
+  241
+ ],
+ [
+  "spreads | overtime | Handicap",
+  241
+ ],
+ [
+  "totals | p4+overtime | Over Under Fourth Quarter (incl. overtime)",
+  200
+ ],
+ [
+  "playertotals-passyards | p1 | Over Under Player Pass Yards",
+  200
+ ],
+ [
+  "playertotals-passyards | p2 | Over Under Player Pass Yards",
+  200
+ ],
+ [
+  "playertotals-passyards | p3 | Over Under Player Pass Yards",
+  200
+ ],
+ [
+  "playertotals-passyards | p4 | Over Under Player Pass Yards",
+  200
+ ],
+ [
+  "playertotals-rushyards | p1+p2 | Over Under Player Rush Yards",
+  200
+ ],
+ [
+  "playertotals-rushyards | p3+p4 | Over Under Player Rush Yards",
+  200
+ ],
+ [
+  "totals-totalyards | result | Over Under Total Yards (incl. overtime)",
+  200
+ ],
+ [
+  "teamtotals-team1 | p1+p2 | Over Under Team 1 First Half",
+  180
+ ],
+ [
+  "teamtotals-team2 | p1+p2 | Over Under Team 2 First Half",
+  180
+ ],
+ [
+  "teamtotals-team1 | p3+p4 | Over Under Team 1 Second Half",
+  180
+ ],
+ [
+  "teamtotals-team2 | p3+p4 | Over Under Team 2 Second Half",
+  180
+ ],
+ [
+  "teamtotals-team1 | p3+p4+overtime | Over Under Team 1 Second Half (incl. overtime)",
+  180
+ ],
+ [
+  "teamtotals-team2 | p3+p4+overtime | Over Under Team 2 Second Half (incl. overtime)",
+  180
+ ],
+ [
+  "spreads-european | fulltime | European Handicap",
+  180
+ ],
+ [
+  "totals | p1 | Over Under First Quarter",
+  150
+ ],
+ [
+  "totals | p2 | Over Under Second Quarter",
+  150
+ ],
+ [
+  "totals | p3 | Over Under Third Quarter",
+  150
+ ],
+ [
+  "totals | p4 | Over Under Fourth Quarter",
+  150
+ ],
+ [
+  "teamtotals-team1 | p4+overtime | Over Under Team 1 Fourth Quarter (incl. overtime)",
+  150
+ ],
+ [
+  "teamtotals-team2 | p4+overtime | Over Under Team 2 Fourth Quarter (incl. overtime)",
+  150
+ ],
+ [
+  "totals | overtime | Over Under",
+  150
+ ],
+ [
+  "spreads-european | p1+p2 | European Handicap",
+  150
+ ],
+ [
+  "spreads-european | p3+p4 | European Handicap",
+  150
+ ],
+ [
+  "spreads-european | p3+p4+overtime | European Handicap",
+  150
+ ],
+ [
+  "playertotals-receivingyards | p1 | Over Under Player Receiving Yards",
+  134
+ ],
+ [
+  "playertotals-receivingyards | p2 | Over Under Player Receiving Yards",
+  134
+ ],
+ [
+  "playertotals-receivingyards | p3 | Over Under Player Receiving Yards",
+  134
+ ],
+ [
+  "playertotals-receivingyards | p4 | Over Under Player Receiving Yards",
+  134
+ ],
+ [
+  "teamtotals-team1 | p1 | Over Under Team 1 First Quarter",
+  120
+ ],
+ [
+  "teamtotals-team2 | p1 | Over Under Team 2 First Quarter",
+  120
+ ],
+ [
+  "teamtotals-team1 | p2 | Over Under Team 1 Second Quarter",
+  120
+ ],
+ [
+  "teamtotals-team2 | p2 | Over Under Team 2 Second Quarter",
+  120
+ ],
+ [
+  "teamtotals-team1 | p3 | Over Under Team 1 Third Quarter",
+  120
+ ],
+ [
+  "teamtotals-team2 | p3 | Over Under Team 2 Third Quarter",
+  120
+ ],
+ [
+  "teamtotals-team1 | p4 | Over Under Team 1 Fourth Quarter",
+  120
+ ],
+ [
+  "teamtotals-team2 | p4 | Over Under Team 2 Fourth Quarter",
+  120
+ ],
+ [
+  "teamtotals-team1 | overtime | Over Under Team 1",
+  120
+ ],
+ [
+  "teamtotals-team2 | overtime | Over Under Team 2",
+  120
+ ],
+ [
+  "totals-puntyards | result | Over Under Punt Yards (incl. overtime)",
+  120
+ ],
+ [
+  "teamtotals-totalyards-team1 | result | Over Under Total Yards Team 1 (incl. overtime)",
+  120
+ ],
+ [
+  "teamtotals-totalyards-team2 | result | Over Under Total Yards Team 2 (incl. overtime)",
+  120
+ ],
+ [
+  "totals-firstdowns | result | Over Under First Downs (incl. overtime)",
+  110
+ ],
+ [
+  "playertotals-longestpasscomp | result | Over Under Player Longest Pass Completion (incl. overtime)",
+  100
+ ],
+ [
+  "playertotals-longestrushyards | result | Over Under Player Longest Rush Yards (incl. overtime)",
+  100
+ ],
+ [
+  "playertotals-rushyards | p1 | Over Under Player Rush Yards",
+  100
+ ],
+ [
+  "playertotals-rushyards | p2 | Over Under Player Rush Yards",
+  100
+ ],
+ [
+  "playertotals-rushyards | p3 | Over Under Player Rush Yards",
+  100
+ ],
+ [
+  "playertotals-rushyards | p4 | Over Under Player Rush Yards",
+  100
+ ],
+ [
+  "playertotals-longestreception | result | Over Under Player Longest Reception (incl. overtime)",
+  100
+ ],
+ [
+  "playertotals-passattempts | result | Over Under Player Pass Attempts (incl. overtime)",
+  80
+ ],
+ [
+  "playertotals-passcompletions | result | Over Under Player Pass Completions (incl. overtime)",
+  80
+ ],
+ [
+  "teamtotals-puntyards-team1 | result | Over Under Punt Yards Team 1 (incl. overtime)",
+  80
+ ],
+ [
+  "teamtotals-puntyards-team2 | result | Over Under Punt Yards Team 2 (incl. overtime)",
+  80
+ ],
+ [
+  "bothteamsscore | result | Both Teams To Score (incl. overtime)",
+  71
+ ],
+ [
+  "teamtotals-firstdowns-team1 | result | Over Under First Downs Team 1 (incl. overtime)",
+  70
+ ],
+ [
+  "teamtotals-firstdowns-team2 | result | Over Under First Downs Team 2 (incl. overtime)",
+  70
+ ],
+ [
+  "playertotals-rushattempts | result | Over Under Player Rush Attempts (incl. overtime)",
+  60
+ ],
+ [
+  "racetopoints | result | Race To Points (incl. overtime)",
+  58
+ ],
+ [
+  "playertotals-passattempts | p1+p2 | Over Under Player Pass Attempts",
+  54
+ ],
+ [
+  "playertotals-passattempts | p3+p4 | Over Under Player Pass Attempts",
+  54
+ ],
+ [
+  "playertotals-passcompletions | p1+p2 | Over Under Player Pass Completions",
+  54
+ ],
+ [
+  "playertotals-passcompletions | p3+p4 | Over Under Player Pass Completions",
+  54
+ ],
+ [
+  "totals-touchdowns | result | Over Under TD (incl. overtime)",
+  50
+ ],
+ [
+  "totals-touchdowns | fulltime | Over Under TD",
+  50
+ ],
+ [
+  "totals-penalties | result | Over Under Penalties (incl. overtime)",
+  50
+ ],
+ [
+  "bothteamsscore | p1+p2 | Both Teams To Score",
+  46
+ ],
+ [
+  "bothteamsscore | p3+p4 | Both Teams To Score",
+  46
+ ],
+ [
+  "racetopoints | p1+p2 | Race To Points",
+  43
+ ],
+ [
+  "racetopoints | p3+p4 | Race To Points",
+  43
+ ],
+ [
+  "racetopoints | p3+p4+overtime | Race To Points",
+  43
+ ],
+ [
+  "totals-fieldgoals | result | Over Under Field Goals Made (incl. overtime)",
+  40
+ ],
+ [
+  "playertotals-rushattempts | p1+p2 | Over Under Player Rush Attempts",
+  40
+ ],
+ [
+  "playertotals-rushattempts | p3+p4 | Over Under Player Rush Attempts",
+  40
+ ],
+ [
+  "totals-fieldgoals | fulltime | Over Under Field Goals Made",
+  40
+ ],
+ [
+  "totals-thirddownconversions | result | Over Under Third Down Conversions (incl. overtime)",
+  40
+ ],
+ [
+  "totals-penaltyyards | result | Over Under Penalty Yards (incl. overtime)",
+  40
+ ],
+ [
+  "teamtotals-touchdowns-team1 | result | Over Under TD Team 1 (incl. overtime)",
+  36
+ ],
+ [
+  "teamtotals-touchdowns-team2 | result | Over Under TD Team 2 (incl. overtime)",
+  36
+ ],
+ [
+  "totals-punts | result | Over Under Punts (incl. overtime)",
+  36
+ ],
+ [
+  "bothteamsscore | p1 | Both Teams To Score",
+  31
+ ],
+ [
+  "bothteamsscore | p2 | Both Teams To Score",
+  31
+ ],
+ [
+  "bothteamsscore | p3 | Both Teams To Score",
+  31
+ ],
+ [
+  "bothteamsscore | p4 | Both Teams To Score",
+  31
+ ],
+ [
+  "playertotals-tacass | result | Over Under Player Tackles + Assists (incl. overtime)",
+  30
+ ],
+ [
+  "playertotals-kickingpoints | result | Over Under Player Kicking Points (incl. overtime)",
+  30
+ ],
+ [
+  "totals-touchdowns | p1+p2 | Over Under TD",
+  30
+ ],
+ [
+  "totals-touchdowns | p3+p4 | Over Under TD",
+  30
+ ],
+ [
+  "totals-touchdowns | p3+p4+overtime | Over Under TD",
+  30
+ ],
+ [
+  "teamtotals-penalties-team1 | result | Over Under Penalties Team 1 (incl. overtime)",
+  30
+ ],
+ [
+  "teamtotals-penalties-team2 | result | Over Under Penalties Team 2 (incl. overtime)",
+  30
+ ],
+ [
+  "racetopoints | p1 | Race To Points",
+  28
+ ],
+ [
+  "racetopoints | p2 | Race To Points",
+  28
+ ],
+ [
+  "racetopoints | p3 | Race To Points",
+  28
+ ],
+ [
+  "racetopoints | p4 | Race To Points",
+  28
+ ],
+ [
+  "totals-sacks | result | Over Under Sacks (incl. overtime)",
+  28
+ ],
+ [
+  "playertotals-passattempts | p1 | Over Under Player Pass Attempts",
+  27
+ ],
+ [
+  "playertotals-passattempts | p2 | Over Under Player Pass Attempts",
+  27
+ ],
+ [
+  "playertotals-passattempts | p3 | Over Under Player Pass Attempts",
+  27
+ ],
+ [
+  "playertotals-passattempts | p4 | Over Under Player Pass Attempts",
+  27
+ ],
+ [
+  "playertotals-passcompletions | p1 | Over Under Player Pass Completions",
+  27
+ ],
+ [
+  "playertotals-passcompletions | p2 | Over Under Player Pass Completions",
+  27
+ ],
+ [
+  "playertotals-passcompletions | p3 | Over Under Player Pass Completions",
+  27
+ ],
+ [
+  "playertotals-passcompletions | p4 | Over Under Player Pass Completions",
+  27
+ ],
+ [
+  "playertotals-receptions | result | Over Under Player Receptions (incl. overtime)",
+  25
+ ],
+ [
+  "teamtotals-touchdowns-team1 | p1+p2 | Over Under TD Team 1",
+  24
+ ],
+ [
+  "teamtotals-touchdowns-team1 | p3+p4 | Over Under TD Team 1",
+  24
+ ],
+ [
+  "teamtotals-touchdowns-team2 | p1+p2 | Over Under TD Team 2",
+  24
+ ],
+ [
+  "teamtotals-touchdowns-team2 | p3+p4 | Over Under TD Team 2",
+  24
+ ],
+ [
+  "teamtotals-fieldgoals-team1 | result | Over Under Field Goals Made Team 1 (incl. overtime)",
+  24
+ ],
+ [
+  "teamtotals-fieldgoals-team2 | result | Over Under Field Goals Made Team 2 (incl. overtime)",
+  24
+ ],
+ [
+  "totals-extrapoints | result | Over Under Extra Points (incl. overtime)",
+  24
+ ],
+ [
+  "teamtotals-thirddownconversions-team1 | result | Over Under Third Down Conversions Team 1 (incl. overtime)",
+  24
+ ],
+ [
+  "teamtotals-thirddownconversions-team2 | result | Over Under Third Down Conversions Team 2 (incl. overtime)",
+  24
+ ],
+ [
+  "teamtotals-penaltyyards-team1 | result | Over Under Penalty Yards Team 1 (incl. overtime)",
+  24
+ ],
+ [
+  "teamtotals-penaltyyards-team2 | result | Over Under Penalty Yards Team 2 (incl. overtime)",
+  24
+ ],
+ [
+  "teamtotals-punts-team1 | result | Over Under Punts Team 1 (incl. overtime)",
+  22
+ ],
+ [
+  "teamtotals-punts-team2 | result | Over Under Punts Team 2 (incl. overtime)",
+  22
+ ],
+ [
+  "totals-touchdowns | p1 | Over Under TD",
+  20
+ ],
+ [
+  "totals-touchdowns | p2 | Over Under TD",
+  20
+ ],
+ [
+  "totals-touchdowns | p3 | Over Under TD",
+  20
+ ],
+ [
+  "totals-touchdowns | p4 | Over Under TD",
+  20
+ ],
+ [
+  "totals-touchdowns | p4+overtime | Over Under TD",
+  20
+ ],
+ [
+  "playertotals-rushattempts | p1 | Over Under Player Rush Attempts",
+  20
+ ],
+ [
+  "playertotals-rushattempts | p2 | Over Under Player Rush Attempts",
+  20
+ ],
+ [
+  "playertotals-rushattempts | p3 | Over Under Player Rush Attempts",
+  20
+ ],
+ [
+  "playertotals-rushattempts | p4 | Over Under Player Rush Attempts",
+  20
+ ],
+ [
+  "playertotals-tacass | p1+p2 | Over Under Player Tackles + Assists",
+  20
+ ],
+ [
+  "playertotals-tacass | p3+p4 | Over Under Player Tackles + Assists",
+  20
+ ],
+ [
+  "playertotals-kickingpoints | p1+p2 | Over Under Player Kicking Points",
+  20
+ ],
+ [
+  "playertotals-kickingpoints | p3+p4 | Over Under Player Kicking Points",
+  20
+ ],
+ [
+  "totals-turnovers | result | Over Under Turnovers (incl. overtime)",
+  20
+ ],
+ [
+  "totals-redzonetd | result | Over Under Red Zone TD (incl. overtime)",
+  20
+ ],
+ [
+  "firstdriverunyards-team1 | result | Over Under Team 1 First Drive Run Yards (incl. overtime)",
+  20
+ ],
+ [
+  "firstdriverunyards-team2 | result | Over Under Team 2 First Drive Run Yards (incl. overtime)",
+  20
+ ],
+ [
+  "firstdrivepassyards-team1 | result | Over Under Team 1 First Drive Pass Yards (incl. overtime)",
+  20
+ ],
+ [
+  "firstdrivepassyards-team2 | result | Over Under Team 2 First Drive Pass Yards (incl. overtime)",
+  20
+ ],
+ [
+  "firstdriveplayyards-team1 | result | Over Under Team 1 First Drive Play Yards (incl. overtime)",
+  20
+ ],
+ [
+  "firstdriveplayyards-team2 | result | Over Under Team 2 First Drive Play Yards (incl. overtime)",
+  20
+ ],
+ [
+  "teamtotals-sacks-team1 | result | Over Under Sacks Team 1 (incl. overtime)",
+  18
+ ],
+ [
+  "teamtotals-sacks-team2 | result | Over Under Sacks Team 2 (incl. overtime)",
+  18
+ ],
+ [
+  "playertotals-receptions | p1+p2 | Over Under Player Receptions",
+  17
+ ],
+ [
+  "playertotals-receptions | p3+p4 | Over Under Player Receptions",
+  17
+ ],
+ [
+  "totals-fieldgoals | p1+p2 | Over Under Field Goals Made",
+  16
+ ],
+ [
+  "totals-fieldgoals | p3+p4 | Over Under Field Goals Made",
+  16
+ ],
+ [
+  "totals-fieldgoals | p3+p4+overtime | Over Under Field Goals Made",
+  16
+ ],
+ [
+  "totals-fumbles | result | Over Under Fumbles (incl. overtime)",
+  16
+ ],
+ [
+  "teamtotals-extrapoints-team1 | result | Over Under Extra Points Team 1 (incl. overtime)",
+  16
+ ],
+ [
+  "teamtotals-extrapoints-team2 | result | Over Under Extra Points Team 2 (incl. overtime)",
+  16
+ ],
+ [
+  "playertotals-assists | result | Over Under Player Assists (incl. overtime)",
+  15
+ ],
+ [
+  "teamtotals-touchdowns-team1 | p1 | Over Under TD Team 1",
+  14
+ ],
+ [
+  "teamtotals-touchdowns-team1 | p2 | Over Under TD Team 1",
+  14
+ ],
+ [
+  "teamtotals-touchdowns-team1 | p3 | Over Under TD Team 1",
+  14
+ ],
+ [
+  "teamtotals-touchdowns-team1 | p4 | Over Under TD Team 1",
+  14
+ ],
+ [
+  "teamtotals-touchdowns-team2 | p1 | Over Under TD Team 2",
+  14
+ ],
+ [
+  "teamtotals-touchdowns-team2 | p2 | Over Under TD Team 2",
+  14
+ ],
+ [
+  "teamtotals-touchdowns-team2 | p3 | Over Under TD Team 2",
+  14
+ ],
+ [
+  "teamtotals-touchdowns-team2 | p4 | Over Under TD Team 2",
+  14
+ ],
+ [
+  "totals-interceptions | result | Over Under Interceptions (incl. overtime)",
+  14
+ ],
+ [
+  "playertotals-fieldgoals | result | Over Under Player Field Goals (incl. overtime)",
+  13
+ ],
+ [
+  "totals-touchdowns | overtime | Over Under TD",
+  12
+ ],
+ [
+  "teamtotals-fieldgoals-team1 | p1+p2 | Over Under Field Goals Made Team 1",
+  12
+ ],
+ [
+  "teamtotals-fieldgoals-team1 | p3+p4 | Over Under Field Goals Made Team 1",
+  12
+ ],
+ [
+  "teamtotals-fieldgoals-team2 | p1+p2 | Over Under Field Goals Made Team 2",
+  12
+ ],
+ [
+  "teamtotals-fieldgoals-team2 | p3+p4 | Over Under Field Goals Made Team 2",
+  12
+ ],
+ [
+  "teamtotals-turnovers-team1 | result | Over Under Turnovers Team 1 (incl. overtime)",
+  12
+ ],
+ [
+  "teamtotals-turnovers-team2 | result | Over Under Turnovers Team 2 (incl. overtime)",
+  12
+ ],
+ [
+  "teamtotals-redzonetd-team1 | result | Over Under Red Zone TD Team 1 (incl. overtime)",
+  12
+ ],
+ [
+  "teamtotals-redzonetd-team2 | result | Over Under Red Zone TD Team 2 (incl. overtime)",
+  12
+ ],
+ [
+  "totals-fieldgoals | p1 | Over Under Field Goals Made",
+  10
+ ],
+ [
+  "totals-fieldgoals | p2 | Over Under Field Goals Made",
+  10
+ ],
+ [
+  "totals-fieldgoals | p3 | Over Under Field Goals Made",
+  10
+ ],
+ [
+  "totals-fieldgoals | p4 | Over Under Field Goals Made",
+  10
+ ],
+ [
+  "totals-fieldgoals | p4+overtime | Over Under Field Goals Made",
+  10
+ ],
+ [
+  "playertotals-tacass | p1 | Over Under Player Tackles + Assists",
+  10
+ ],
+ [
+  "playertotals-tacass | p2 | Over Under Player Tackles + Assists",
+  10
+ ],
+ [
+  "playertotals-tacass | p3 | Over Under Player Tackles + Assists",
+  10
+ ],
+ [
+  "playertotals-tacass | p4 | Over Under Player Tackles + Assists",
+  10
+ ],
+ [
+  "playertotals-kickingpoints | p1 | Over Under Player Kicking Points",
+  10
+ ],
+ [
+  "playertotals-kickingpoints | p2 | Over Under Player Kicking Points",
+  10
+ ],
+ [
+  "playertotals-kickingpoints | p3 | Over Under Player Kicking Points",
+  10
+ ],
+ [
+  "playertotals-kickingpoints | p4 | Over Under Player Kicking Points",
+  10
+ ],
+ [
+  "teamtotals-fumbles-team1 | result | Over Under Fumbles Team 1 (incl. overtime)",
+  10
+ ],
+ [
+  "teamtotals-fumbles-team2 | result | Over Under Fumbles Team 2 (incl. overtime)",
+  10
+ ],
+ [
+  "playertotals-receptions | p1 | Over Under Player Receptions",
+  9
+ ],
+ [
+  "playertotals-receptions | p2 | Over Under Player Receptions",
+  9
+ ],
+ [
+  "playertotals-receptions | p3 | Over Under Player Receptions",
+  9
+ ],
+ [
+  "playertotals-receptions | p4 | Over Under Player Receptions",
+  9
+ ],
+ [
+  "playertotals-fieldgoals | p1+p2 | Over Under Player Field Goals",
+  9
+ ],
+ [
+  "playertotals-fieldgoals | p3+p4 | Over Under Player Field Goals",
+  9
+ ],
+ [
+  "playertotals-extrapoints | result | Over Under Player Extra Points (incl. overtime)",
+  9
+ ],
+ [
+  "playertotals-tdpasses | result | Over Under Player TD Passes (incl. overtime)",
+  8
+ ],
+ [
+  "playertotals-interceptions | result | Over Under Player Interceptions (incl. overtime)",
+  8
+ ],
+ [
+  "playertotals-sacks | result | Over Under Player Sacks (incl. overtime)",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team1 | p1 | Over Under Field Goals Made Team 1",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team1 | p2 | Over Under Field Goals Made Team 1",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team1 | p3 | Over Under Field Goals Made Team 1",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team1 | p4 | Over Under Field Goals Made Team 1",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team2 | p1 | Over Under Field Goals Made Team 2",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team2 | p2 | Over Under Field Goals Made Team 2",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team2 | p3 | Over Under Field Goals Made Team 2",
+  8
+ ],
+ [
+  "teamtotals-fieldgoals-team2 | p4 | Over Under Field Goals Made Team 2",
+  8
+ ],
+ [
+  "totals-defensivetd | result | Over Under Defensive TD (incl. overtime)",
+  8
+ ],
+ [
+  "teamtotals-interceptions-team1 | result | Over Under Interceptions Team 1 (incl. overtime)",
+  8
+ ],
+ [
+  "teamtotals-interceptions-team2 | result | Over Under Interceptions Team 2 (incl. overtime)",
+  8
+ ],
+ [
+  "playertotals-rushtd | result | Over Under Player Rush TD (incl. overtime)",
+  7
+ ],
+ [
+  "playertotals-td | result | Over Under Player TD (incl. overtime)",
+  7
+ ],
+ [
+  "totals-fieldgoals | overtime | Over Under Field Goals Made",
+  6
+ ],
+ [
+  "playertotals-tdpasses | p1+p2 | Over Under Player TD Passes",
+  6
+ ],
+ [
+  "playertotals-tdpasses | p3+p4 | Over Under Player TD Passes",
+  6
+ ],
+ [
+  "playertotals-interceptions | p1+p2 | Over Under Player Interceptions",
+  6
+ ],
+ [
+  "playertotals-interceptions | p3+p4 | Over Under Player Interceptions",
+  6
+ ],
+ [
+  "playertotals-sacks | p1+p2 | Over Under Player Sacks",
+  6
+ ],
+ [
+  "playertotals-sacks | p3+p4 | Over Under Player Sacks",
+  6
+ ],
+ [
+  "teamtotals-defensivetd-team1 | result | Over Under Defensive TD Team 1 (incl. overtime)",
+  6
+ ],
+ [
+  "teamtotals-defensivetd-team2 | result | Over Under Defensive TD Team 2 (incl. overtime)",
+  6
+ ],
+ [
+  "playertotals-interceptionsthrown | result | Over Under Player Interceptions Thrown (incl. overtime)",
+  6
+ ],
+ [
+  "playertotals-fieldgoals | p1 | Over Under Player Field Goals",
+  5
+ ],
+ [
+  "playertotals-fieldgoals | p2 | Over Under Player Field Goals",
+  5
+ ],
+ [
+  "playertotals-fieldgoals | p3 | Over Under Player Field Goals",
+  5
+ ],
+ [
+  "playertotals-fieldgoals | p4 | Over Under Player Field Goals",
+  5
+ ],
+ [
+  "playertotals-rushtd | p1+p2 | Over Under Player Rush TD",
+  5
+ ],
+ [
+  "playertotals-rushtd | p3+p4 | Over Under Player Rush TD",
+  5
+ ],
+ [
+  "playertotals-td | p1+p2 | Over Under Player TD",
+  5
+ ],
+ [
+  "playertotals-td | p3+p4 | Over Under Player TD",
+  5
+ ],
+ [
+  "playertotals-tdpasses | p1 | Over Under Player TD Passes",
+  3
+ ],
+ [
+  "playertotals-tdpasses | p2 | Over Under Player TD Passes",
+  3
+ ],
+ [
+  "playertotals-tdpasses | p3 | Over Under Player TD Passes",
+  3
+ ],
+ [
+  "playertotals-tdpasses | p4 | Over Under Player TD Passes",
+  3
+ ],
+ [
+  "playertotals-interceptions | p1 | Over Under Player Interceptions",
+  3
+ ],
+ [
+  "playertotals-interceptions | p2 | Over Under Player Interceptions",
+  3
+ ],
+ [
+  "playertotals-interceptions | p3 | Over Under Player Interceptions",
+  3
+ ],
+ [
+  "playertotals-interceptions | p4 | Over Under Player Interceptions",
+  3
+ ],
+ [
+  "playertotals-rushtd | p1 | Over Under Player Rush TD",
+  3
+ ],
+ [
+  "playertotals-rushtd | p2 | Over Under Player Rush TD",
+  3
+ ],
+ [
+  "playertotals-rushtd | p3 | Over Under Player Rush TD",
+  3
+ ],
+ [
+  "playertotals-rushtd | p4 | Over Under Player Rush TD",
+  3
+ ],
+ [
+  "playertotals-sacks | p1 | Over Under Player Sacks",
+  3
+ ],
+ [
+  "playertotals-sacks | p2 | Over Under Player Sacks",
+  3
+ ],
+ [
+  "playertotals-sacks | p3 | Over Under Player Sacks",
+  3
+ ],
+ [
+  "playertotals-sacks | p4 | Over Under Player Sacks",
+  3
+ ],
+ [
+  "playertotals-td | p1 | Over Under Player TD",
+  3
+ ],
+ [
+  "playertotals-td | p2 | Over Under Player TD",
+  3
+ ],
+ [
+  "playertotals-td | p3 | Over Under Player TD",
+  3
+ ],
+ [
+  "playertotals-td | p4 | Over Under Player TD",
+  3
+ ],
+ [
+  "players-td | result | Player To Score TD (incl. overtime)",
+  2
+ ],
+ [
+  "moneyline | result | Winner (incl. overtime)",
+  1
+ ],
+ [
+  "1x2 | fulltime | Regular Time Result",
+  1
+ ],
+ [
+  "players-firsttd | result | Player To Score First TD (incl. overtime)",
+  1
+ ],
+ [
+  "players-secondtd | result | Player To Score Second TD (incl. overtime)",
+  1
+ ],
+ [
+  "players-thirdtd | result | Player To Score Third TD (incl. overtime)",
+  1
+ ],
+ [
+  "oddeven | result | Odd Even (incl. overtime)",
+  1
+ ],
+ [
+  "oddeven | p1+p2 | Odd Even First Half",
+  1
+ ],
+ [
+  "oddeven | p3+p4 | Odd Even Second Half (incl. overtime)",
+  1
+ ],
+ [
+  "oddeven-team1 | result | Team 1 Odd Even (incl. overtime)",
+  1
+ ],
+ [
+  "oddeven-team2 | result | Team 2 Odd Even (incl. overtime)",
+  1
+ ],
+ [
+  "oddeven-team1 | p1+p2 | Team 1 Odd Even First Half",
+  1
+ ],
+ [
+  "oddeven-team2 | p1+p2 | Team 2 Odd Even First Half",
+  1
+ ],
+ [
+  "oddeven-team1 | p3+p4 | Team 1 Odd Even Second Half (incl. overtime)",
+  1
+ ],
+ [
+  "oddeven-team2 | p3+p4 | Team 2 Odd Even Second Half (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline | p1+p2 | First Half Winner",
+  1
+ ],
+ [
+  "1x2 | p1+p2 | First Half Result",
+  1
+ ],
+ [
+  "moneyline | p3+p4 | Second Half Winner",
+  1
+ ],
+ [
+  "1x2 | p3+p4 | Second Half Result",
+  1
+ ],
+ [
+  "moneyline | p1 | First Quarter Winner",
+  1
+ ],
+ [
+  "1x2 | p1 | First Quarter Result",
+  1
+ ],
+ [
+  "moneyline | p2 | Second Quarter Winner",
+  1
+ ],
+ [
+  "1x2 | p2 | Second Quarter Result",
+  1
+ ],
+ [
+  "moneyline | p3 | Third Quarter Winner",
+  1
+ ],
+ [
+  "1x2 | p3 | Third Quarter Result",
+  1
+ ],
+ [
+  "moneyline | p4 | Fourth Quarter Winner",
+  1
+ ],
+ [
+  "1x2 | p4 | Fourth Quarter Result",
+  1
+ ],
+ [
+  "overtime | fulltime | Will There Be Overtime",
+  1
+ ],
+ [
+  "exacttd | result | Exact TD (incl. overtime)",
+  1
+ ],
+ [
+  "exactfieldgoals | result | Exact Field Goals Made (incl. overtime)",
+  1
+ ],
+ [
+  "players-td-other | result | Player To Score TD (incl. overtime)",
+  1
+ ],
+ [
+  "players-td-other | p1 | Player To Score TD First Quarter (incl. overtime)",
+  1
+ ],
+ [
+  "players-td | p1 | Player To Score TD First Quarter (incl. overtime)",
+  1
+ ],
+ [
+  "players-td-other | p1+p2 | Player To Score TD First Half (incl. overtime)",
+  1
+ ],
+ [
+  "players-td | p1+p2 | Player To Score TD First Half (incl. overtime)",
+  1
+ ],
+ [
+  "players-td-other | p3+p4+overtime | Player To Score TD Second Half (incl. overtime)",
+  1
+ ],
+ [
+  "players-td | p3+p4+overtime | Player To Score TD Second Half (incl. overtime)",
+  1
+ ],
+ [
+  "players-passyards | result | Player Pass Yards (incl. overtime)",
+  1
+ ],
+ [
+  "players-rushyards | result | Player Rush Yards (incl. overtime)",
+  1
+ ],
+ [
+  "players-rushattempts | result | Player Rush Attempts (incl. overtime)",
+  1
+ ],
+ [
+  "players-rushtd | result | Player Rush TD (incl. overtime)",
+  1
+ ],
+ [
+  "players-sacks | result | Player Sacks (incl. overtime)",
+  1
+ ],
+ [
+  "players-assists | result | Player Assists (incl. overtime)",
+  1
+ ],
+ [
+  "players-tacass | result | Player Tackles + Assists (incl. overtime)",
+  1
+ ],
+ [
+  "players-fieldgoals | result | Player Field Goals (incl. overtime)",
+  1
+ ],
+ [
+  "players-kickingpoints | result | Player Kicking Points (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline | p3+p4+overtime | Second Half Winner (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline | p4+overtime | Fourth Quarter Winner (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline | overtime | Winner",
+  1
+ ],
+ [
+  "1x2 | overtime | Result",
+  1
+ ],
+ [
+  "oddeven | overtime | Odd Even",
+  1
+ ],
+ [
+  "oddeven | p1 | Odd Even",
+  1
+ ],
+ [
+  "oddeven | p2 | Odd Even",
+  1
+ ],
+ [
+  "oddeven | p3 | Odd Even",
+  1
+ ],
+ [
+  "oddeven | p4 | Odd Even",
+  1
+ ],
+ [
+  "oddeven-team1 | p1 | Team 1 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team1 | p2 | Team 1 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team1 | p3 | Team 1 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team1 | p4 | Team 1 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team2 | p1 | Team 2 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team2 | p2 | Team 2 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team2 | p3 | Team 2 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team2 | p4 | Team 2 Odd Even",
+  1
+ ],
+ [
+  "halftime-fulltime | fulltime | Half Time / Full Time",
+  1
+ ],
+ [
+  "doublechance | fulltime | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p1 | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p2 | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p3 | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p4 | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p1+p2 | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p3+p4 | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p4+overtime | Double Chance",
+  1
+ ],
+ [
+  "doublechance | p3+p4+overtime | Double Chance",
+  1
+ ],
+ [
+  "doublechance | overtime | Double Chance",
+  1
+ ],
+ [
+  "drawnobet | fulltime | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p1 | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p2 | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p3 | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p4 | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p1+p2 | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p3+p4 | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p4+overtime | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | p3+p4+overtime | Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet | overtime | Draw No Bet",
+  1
+ ],
+ [
+  "highestscoringh | fulltime | Highest Scoring Half",
+  1
+ ],
+ [
+  "highestscoringh-team1 | fulltime | Team 1 Highest Scoring Half",
+  1
+ ],
+ [
+  "highestscoringh-team2 | fulltime | Team 2 Highest Scoring Half",
+  1
+ ],
+ [
+  "highestscoringperiod | fulltime | Highest Scoring Quarter",
+  1
+ ],
+ [
+  "highestscoringperiod-team1 | fulltime | Team 1 Highest Scoring Quarter",
+  1
+ ],
+ [
+  "highestscoringperiod-team2 | fulltime | Team 2 Highest Scoring Quarter",
+  1
+ ],
+ [
+  "coin-toss | result | To Win the Coin Toss",
+  1
+ ],
+ [
+  "winningmargin | fulltime | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p1+p2 | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p3+p4 | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p3+p4+overtime | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p1 | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p2 | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p3 | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p4 | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | p4+overtime | Winning Margin",
+  1
+ ],
+ [
+  "winningmargin | overtime | Winning Margin",
+  1
+ ],
+ [
+  "1x2 | result | Result (incl. overtime)",
+  1
+ ],
+ [
+  "1x2 | p4+overtime | Result",
+  1
+ ],
+ [
+  "1x2 | p3+p4+overtime | Result",
+  1
+ ],
+ [
+  "oddeven | p4+overtime | Odd Even",
+  1
+ ],
+ [
+  "oddeven | p3+p4+overtime | Odd Even",
+  1
+ ],
+ [
+  "oddeven-team1 | p4+overtime | Team 1 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team1 | p3+p4+overtime | Team 1 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team1 | overtime | Team 1 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team2 | p4+overtime | Team 2 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team2 | p3+p4+overtime | Team 2 Odd Even",
+  1
+ ],
+ [
+  "oddeven-team2 | overtime | Team 2 Odd Even",
+  1
+ ],
+ [
+  "exacttd | p1+p2 | Exact TD",
+  1
+ ],
+ [
+  "exacttd | p3+p4 | Exact TD",
+  1
+ ],
+ [
+  "exactfieldgoals | p1+p2 | Exact Field Goals Made",
+  1
+ ],
+ [
+  "exactfieldgoals | p3+p4 | Exact Field Goals Made",
+  1
+ ],
+ [
+  "players-td | p2 | Player To Score TD",
+  1
+ ],
+ [
+  "players-td | p3 | Player To Score TD",
+  1
+ ],
+ [
+  "players-td | p4 | Player To Score TD",
+  1
+ ],
+ [
+  "players-td | p3+p4 | Player To Score TD",
+  1
+ ],
+ [
+  "players-td | p4+overtime | Player To Score TD",
+  1
+ ],
+ [
+  "toscore-team1 | p1 | Team 1 To Score",
+  1
+ ],
+ [
+  "toscore-team1 | p2 | Team 1 To Score",
+  1
+ ],
+ [
+  "toscore-team1 | p3 | Team 1 To Score",
+  1
+ ],
+ [
+  "toscore-team1 | p4 | Team 1 To Score",
+  1
+ ],
+ [
+  "toscore-team1 | p1+p2 | Team 1 To Score",
+  1
+ ],
+ [
+  "toscore-team1 | p3+p4 | Team 1 To Score",
+  1
+ ],
+ [
+  "toscore-team2 | p1 | Team 2 To Score",
+  1
+ ],
+ [
+  "toscore-team2 | p2 | Team 2 To Score",
+  1
+ ],
+ [
+  "toscore-team2 | p3 | Team 2 To Score",
+  1
+ ],
+ [
+  "toscore-team2 | p4 | Team 2 To Score",
+  1
+ ],
+ [
+  "toscore-team2 | p1+p2 | Team 2 To Score",
+  1
+ ],
+ [
+  "toscore-team2 | p3+p4 | Team 2 To Score",
+  1
+ ],
+ [
+  "cleansheet-team1 | p1 | Team 1 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team1 | p2 | Team 1 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team1 | p3 | Team 1 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team1 | p4 | Team 1 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team1 | p1+p2 | Team 1 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team1 | p3+p4 | Team 1 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team2 | p1 | Team 2 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team2 | p2 | Team 2 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team2 | p3 | Team 2 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team2 | p4 | Team 2 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team2 | p1+p2 | Team 2 Shutout",
+  1
+ ],
+ [
+  "cleansheet-team2 | p3+p4 | Team 2 Shutout",
+  1
+ ],
+ [
+  "wintonil-team1 | p1 | Team 1 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team1 | p2 | Team 1 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team1 | p3 | Team 1 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team1 | p4 | Team 1 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team1 | p1+p2 | Team 1 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team1 | p3+p4 | Team 1 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team2 | p1 | Team 2 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team2 | p2 | Team 2 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team2 | p3 | Team 2 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team2 | p4 | Team 2 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team2 | p1+p2 | Team 2 Win To Nil",
+  1
+ ],
+ [
+  "wintonil-team2 | p3+p4 | Team 2 Win To Nil",
+  1
+ ],
+ [
+  "cleansheet-team1 | result | Team 1 Shutout (incl. overtime)",
+  1
+ ],
+ [
+  "cleansheet-team2 | result | Team 2 Shutout (incl. overtime)",
+  1
+ ],
+ [
+  "wintonil-team1 | result | Team 1 Win To Nil (incl. overtime)",
+  1
+ ],
+ [
+  "wintonil-team2 | result | Team 2 Win To Nil (incl. overtime)",
+  1
+ ],
+ [
+  "exactscore | result | Exact Score (incl. overtime)",
+  1
+ ],
+ [
+  "exactscore-team1 | result | Exact Score Team 1 (incl. overtime)",
+  1
+ ],
+ [
+  "exactscore-team2 | result | Exact Score Team 2 (incl. overtime)",
+  1
+ ],
+ [
+  "exactscore | p1+p2 | Exact Score",
+  1
+ ],
+ [
+  "exactscore-team1 | p1+p2 | Exact Score Team 1",
+  1
+ ],
+ [
+  "exactscore-team2 | p1+p2 | Exact Score Team 2",
+  1
+ ],
+ [
+  "exactscore | p3+p4 | Exact Score",
+  1
+ ],
+ [
+  "exactscore-team1 | p3+p4 | Exact Score Team 1",
+  1
+ ],
+ [
+  "exactscore-team2 | p3+p4 | Exact Score Team 2",
+  1
+ ],
+ [
+  "wineitherh-team1 | fulltime | Team 1 To Win Either Halves",
+  1
+ ],
+ [
+  "wineitherh-team2 | fulltime | Team 2 To Win Either Halves",
+  1
+ ],
+ [
+  "winbothh-team1 | fulltime | Team 1 To Win Both Halves",
+  1
+ ],
+ [
+  "winbothh-team2 | fulltime | Team 2 To Win Both Halves",
+  1
+ ],
+ [
+  "toscoreinbh-team1 | fulltime | Team 1 To Score in Both Halves",
+  1
+ ],
+ [
+  "toscoreinbh-team2 | fulltime | Team 2 To Score in Both Halves",
+  1
+ ],
+ [
+  "oddeven-touchdowns | result | Odd Even TD (incl. overtime)",
+  1
+ ],
+ [
+  "oddeven-touchdowns | p1 | Odd Even TD",
+  1
+ ],
+ [
+  "oddeven-touchdowns | p2 | Odd Even TD",
+  1
+ ],
+ [
+  "oddeven-touchdowns | p3 | Odd Even TD",
+  1
+ ],
+ [
+  "oddeven-touchdowns | p4 | Odd Even TD",
+  1
+ ],
+ [
+  "oddeven-touchdowns | p1+p2 | Odd Even TD",
+  1
+ ],
+ [
+  "oddeven-touchdowns | p3+p4 | Odd Even TD",
+  1
+ ],
+ [
+  "exacttd-team1 | result | Exact TD Team 1 (incl. overtime)",
+  1
+ ],
+ [
+  "exacttd-team2 | result | Exact TD Team 2 (incl. overtime)",
+  1
+ ],
+ [
+  "exacttd-team1 | p1+p2 | Exact TD Team 1",
+  1
+ ],
+ [
+  "exacttd-team1 | p3+p4 | Exact TD Team 1",
+  1
+ ],
+ [
+  "exacttd-team2 | p1+p2 | Exact TD Team 2",
+  1
+ ],
+ [
+  "exacttd-team2 | p3+p4 | Exact TD Team 2",
+  1
+ ],
+ [
+  "1x2-touchdowns | fulltime | TD - 1X2",
+  1
+ ],
+ [
+  "1x2-fieldgoals | fulltime | Field Goals Made - 1X2",
+  1
+ ],
+ [
+  "drawnobet-touchdowns | result | TD - Draw No Bet (incl. overtime)",
+  1
+ ],
+ [
+  "drawnobet-touchdowns | p1+p2 | TD - Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet-touchdowns | p3+p4 | TD - Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet-fieldgoals | result | Field Goals Made - Draw No Bet (incl. overtime)",
+  1
+ ],
+ [
+  "drawnobet-fieldgoals | p1+p2 | Field Goals Made - Draw No Bet",
+  1
+ ],
+ [
+  "drawnobet-fieldgoals | p3+p4 | Field Goals Made - Draw No Bet",
+  1
+ ],
+ [
+  "players-receptions | result | Player Receptions (incl. overtime)",
+  1
+ ],
+ [
+  "players-passattempts | result | Player Pass Attempts (incl. overtime)",
+  1
+ ],
+ [
+  "players-passcompletions | result | Player Pass Completions (incl. overtime)",
+  1
+ ],
+ [
+  "players-tdpasses | result | Player TD Passes (incl. overtime)",
+  1
+ ],
+ [
+  "players-interceptions | result | Player Interceptions (incl. overtime)",
+  1
+ ],
+ [
+  "players-receivingyards | result | Player Receiving Yards (incl. overtime)",
+  1
+ ],
+ [
+  "players-longestpasscomp | result | Player Longest Pass Completion (incl. overtime)",
+  1
+ ],
+ [
+  "players-longestrushyards | result | Player Longest Rush Yards (incl. overtime)",
+  1
+ ],
+ [
+  "firstscore | result | First Team To Score (incl. overtime)",
+  1
+ ],
+ [
+  "firstscore | p1 | First Team To Score",
+  1
+ ],
+ [
+  "firstscore | p2 | First Team To Score",
+  1
+ ],
+ [
+  "firstscore | p3 | First Team To Score",
+  1
+ ],
+ [
+  "firstscore | p4 | First Team To Score",
+  1
+ ],
+ [
+  "firstscore | p1+p2 | First Team To Score",
+  1
+ ],
+ [
+  "firstscore | p3+p4 | First Team To Score",
+  1
+ ],
+ [
+  "firstscore | p3+p4+overtime | First Team To Score",
+  1
+ ],
+ [
+  "lastscore | result | Last Team To Score (incl. overtime)",
+  1
+ ],
+ [
+  "lastscore | p1 | Last Team To Score",
+  1
+ ],
+ [
+  "lastscore | p2 | Last Team To Score",
+  1
+ ],
+ [
+  "lastscore | p3 | Last Team To Score",
+  1
+ ],
+ [
+  "lastscore | p4 | Last Team To Score",
+  1
+ ],
+ [
+  "lastscore | p1+p2 | Last Team To Score",
+  1
+ ],
+ [
+  "lastscore | p3+p4 | Last Team To Score",
+  1
+ ],
+ [
+  "lastscore | p3+p4+overtime | Last Team To Score",
+  1
+ ],
+ [
+  "firsttd | result | First Team To Score TD (incl. overtime)",
+  1
+ ],
+ [
+  "firsttd | p1 | First Team To Score TD",
+  1
+ ],
+ [
+  "firsttd | p2 | First Team To Score TD",
+  1
+ ],
+ [
+  "firsttd | p3 | First Team To Score TD",
+  1
+ ],
+ [
+  "firsttd | p4 | First Team To Score TD",
+  1
+ ],
+ [
+  "firsttd | p1+p2 | First Team To Score TD",
+  1
+ ],
+ [
+  "firsttd | p3+p4 | First Team To Score TD",
+  1
+ ],
+ [
+  "firstfieldgoal | result | First Team To Score Field Goal (incl. overtime)",
+  1
+ ],
+ [
+  "firstfieldgoal | p1 | First Team To Score Field Goal",
+  1
+ ],
+ [
+  "firstfieldgoal | p2 | First Team To Score Field Goal",
+  1
+ ],
+ [
+  "firstfieldgoal | p3 | First Team To Score Field Goal",
+  1
+ ],
+ [
+  "firstfieldgoal | p4 | First Team To Score Field Goal",
+  1
+ ],
+ [
+  "firstfieldgoal | p1+p2 | First Team To Score Field Goal",
+  1
+ ],
+ [
+  "firstfieldgoal | p3+p4 | First Team To Score Field Goal",
+  1
+ ],
+ [
+  "touchdown | p1 | TD Scored",
+  1
+ ],
+ [
+  "touchdown | p2 | TD Scored",
+  1
+ ],
+ [
+  "touchdown | p3 | TD Scored",
+  1
+ ],
+ [
+  "touchdown | p4 | TD Scored",
+  1
+ ],
+ [
+  "touchdown | p1+p2 | TD Scored",
+  1
+ ],
+ [
+  "touchdown | p3+p4 | TD Scored",
+  1
+ ],
+ [
+  "twopointconversion | result | Two Point Conversion (incl. overtime)",
+  1
+ ],
+ [
+  "twopointconversion | p1+p2 | Two Point Conversion",
+  1
+ ],
+ [
+  "twopointconversion | p3+p4 | Two Point Conversion",
+  1
+ ],
+ [
+  "scorelessquarter | fulltime | Scoreless Quarter",
+  1
+ ],
+ [
+  "firstteamtoscorewins | result | First Team To Score Wins (incl. overtime)",
+  1
+ ],
+ [
+  "players-lasttd | result | Player To Score Last TD (incl. overtime)",
+  1
+ ],
+ [
+  "safety | result | Safety (incl. overtime)",
+  1
+ ],
+ [
+  "safety | p1+p2 | Safety",
+  1
+ ],
+ [
+  "safety | p3+p4 | Safety",
+  1
+ ],
+ [
+  "safety-team1 | result | Team 1 Safety (incl. overtime)",
+  1
+ ],
+ [
+  "safety-team1 | p1+p2 | Team 1 Safety",
+  1
+ ],
+ [
+  "safety-team1 | p3+p4 | Team 1 Safety",
+  1
+ ],
+ [
+  "safety-team2 | result | Team 2 Safety (incl. overtime)",
+  1
+ ],
+ [
+  "safety-team2 | p1+p2 | Team 2 Safety",
+  1
+ ],
+ [
+  "safety-team2 | p3+p4 | Team 2 Safety",
+  1
+ ],
+ [
+  "firstdrivescore-team1 | result | Team 1 To Score On First Drive (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivescore-team2 | result | Team 2 To Score On First Drive (incl. overtime)",
+  1
+ ],
+ [
+  "winanyperiod-team1 | p1+p2+p3+p4 | Team 1 To Win Any Quarter",
+  1
+ ],
+ [
+  "winanyperiod-team2 | p1+p2+p3+p4 | Team 2 To Win Any Quarter",
+  1
+ ],
+ [
+  "winallperiods-team1 | p1+p2+p3+p4 | Team 1 To Win All Quarters",
+  1
+ ],
+ [
+  "winallperiods-team2 | p1+p2+p3+p4 | Team 2 To Win All Quarters",
+  1
+ ],
+ [
+  "scoreinallperiods-team1 | p1+p2+p3+p4 | Team 1 To Score in All Quarters",
+  1
+ ],
+ [
+  "scoreinallperiods-team2 | p1+p2+p3+p4 | Team 2 To Score in All Quarters",
+  1
+ ],
+ [
+  "bothwinperiod | p1+p2+p3+p4 | Both Teams To Win A Quarter",
+  1
+ ],
+ [
+  "anyperiodtonil | p1+p2+p3+p4 | Any Quarter To Nil",
+  1
+ ],
+ [
+  "bothscoreinallperiods | p1+p2+p3+p4 | Both Teams To Score in All Quarters",
+  1
+ ],
+ [
+  "moneyline-turnovers | result | Most Turnovers (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline-sacks | result | Most Sacks (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline-totalyards | result | Most Total Yards (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline-firstdowns | result | Most First Downs (incl. overtime)",
+  1
+ ],
+ [
+  "moneyline-penalties | result | Most Penalties (incl. overtime)",
+  1
+ ],
+ [
+  "players-longestreception | result | Player Longest Reception (incl. overtime)",
+  1
+ ],
+ [
+  "players-extrapoints | result | Player Extra Points (incl. overtime)",
+  1
+ ],
+ [
+  "players-interceptionsthrown | result | Player Interceptions Thrown (incl. overtime)",
+  1
+ ],
+ [
+  "players-rushrec | result | Player Rush + Receiving Yards (incl. overtime)",
+  1
+ ],
+ [
+  "players-top-passer | result | Top Passer (incl. overtime)",
+  1
+ ],
+ [
+  "players-top-rusher | result | Top Rusher (incl. overtime)",
+  1
+ ],
+ [
+  "players-top-receiver | result | Top Receiver (incl. overtime)",
+  1
+ ],
+ [
+  "players-passyardsinbh | fulltime | Player Pass Yards in Both Halves",
+  1
+ ],
+ [
+  "players-rushyardsinbh | fulltime | Player Rush Yards in Both Halves",
+  1
+ ],
+ [
+  "players-receivingyardsinbh | fulltime | Player Receiving Yards in Both Halves",
+  1
+ ],
+ [
+  "firstdrivefirstdown-team1 | result | Team 1 First Drive First Down (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivefirstdown-team2 | result | Team 2 First Drive First Down (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivesack-team1 | result | Team 1 First Drive Sack (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivesack-team2 | result | Team 2 First Drive Sack (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivefourthdown-team1 | result | Team 1 First Drive Fourth Down (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivefourthdown-team2 | result | Team 2 First Drive Fourth Down (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivecross-team1 | result | Team 1 First Drive Crosses Midfield (incl. overtime)",
+  1
+ ],
+ [
+  "firstdrivecross-team2 | result | Team 2 First Drive Crosses Midfield (incl. overtime)",
+  1
+ ],
+ [
+  "firstscoringplay | result | First Scoring Play (incl. overtime)",
+  1
+ ],
+ [
+  "firstscoringplay | p1+p2 | First Scoring Play",
+  1
+ ],
+ [
+  "firstscoringplay | p3+p4 | First Scoring Play",
+  1
+ ],
+ [
+  "winfrombehind | fulltime | To Win From Behind",
+  1
+ ],
+ [
+  "tied-match | result | Tied Match (incl. overtime)",
+  1
+ ],
+ [
+  "players-firstpoint | result | Player First Point (incl. overtime)",
+  1
+ ],
+ [
+  "nobet-team1 | fulltime | Team 1 No Bet",
+  1
+ ],
+ [
+  "nobet-team2 | fulltime | Team 2 No Bet",
+  1
+ ],
+ [
+  "firsttd-team1 | result | Team 1 To Score First TD (incl. overtime)",
+  1
+ ],
+ [
+  "firsttd-team2 | result | Team 2 To Score First TD (incl. overtime)",
+  1
+ ]
+]

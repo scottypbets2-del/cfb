@@ -1,0 +1,62 @@
+[
+ {
+  "categoryName": "USA",
+  "categorySlug": "usa",
+  "futureFixtures": 0,
+  "liveFixtures": 0,
+  "tournamentId": 850,
+  "tournamentName": "NCAA",
+  "tournamentSlug": "ncaa",
+  "upcomingFixtures": 0
+ },
+ {
+  "categoryName": "USA",
+  "categorySlug": "usa",
+  "futureFixtures": 41,
+  "liveFixtures": 0,
+  "tournamentId": 27625,
+  "tournamentName": "NCAA Division I, FBS Post Season",
+  "tournamentSlug": "ncaa-division-i-fbs-post-season",
+  "upcomingFixtures": 3
+ },
+ {
+  "categoryName": "USA",
+  "categorySlug": "usa",
+  "futureFixtures": 2,
+  "liveFixtures": 0,
+  "tournamentId": 27627,
+  "tournamentName": "NCAA Division I, FCS National Championship",
+  "tournamentSlug": "ncaa-division-i-fcs-national-championship",
+  "upcomingFixtures": 0
+ },
+ {
+  "categoryName": "USA",
+  "categorySlug": "usa",
+  "futureFixtures": 1,
+  "liveFixtures": 0,
+  "tournamentId": 27629,
+  "tournamentName": "NCAA Division II National Championship",
+  "tournamentSlug": "ncaa-division-ii-national-championship",
+  "upcomingFixtures": 0
+ },
+ {
+  "categoryName": "USA",
+  "categorySlug": "usa",
+  "futureFixtures": 2,
+  "liveFixtures": 0,
+  "tournamentId": 27631,
+  "tournamentName": "NCAA Division III National Championship",
+  "tournamentSlug": "ncaa-division-iii-national-championship",
+  "upcomingFixtures": 0
+ },
+ {
+  "categoryName": "USA",
+  "categorySlug": "usa",
+  "futureFixtures": 0,
+  "liveFixtures": 0,
+  "tournamentId": 27653,
+  "tournamentName": "NCAA, Regular Season",
+  "tournamentSlug": "ncaa-regular-season",
+  "upcomingFixtures": 0
+ }
+]

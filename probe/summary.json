@@ -1,0 +1,30 @@
+{
+ "api_calls": {
+  "account": 1,
+  "bookmakers": 1,
+  "fixtures": 24,
+  "historical-odds": 240,
+  "markets": 1,
+  "tournaments": 1
+ },
+ "books_tested": [
+  "pinnacle",
+  "draftkings",
+  "fanduel",
+  "betmgm",
+  "caesars",
+  "bet365",
+  "betrivers",
+  "espnbet",
+  "fanatics",
+  "hardrockbet",
+  "circasports",
+  "betcris",
+  "betmgm.co.uk",
+  "draftkings-predictions",
+  "pinnacle+30",
+  "pinnacle+5"
+ ],
+ "games_with_market_per_book": {},
+ "sampled_games": 40
+}
