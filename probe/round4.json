@@ -1,0 +1,852 @@
+{
+ "finished": false,
+ "books": [
+  "pinnacle+30",
+  "betonline.ag",
+  "betus"
+ ],
+ "games_checked": {
+  "FBS": 13,
+  "FCS": 10
+ },
+ "coverage": {
+  "FBS": {
+   "pinnacle+30": {
+    "Full spread": "13/13",
+    "Full total": "13/13",
+    "Moneyline": "13/13",
+    "1H spread": "13/13",
+    "1H total": "13/13",
+    "1H moneyline": "13/13",
+    "2H spread": "13/13",
+    "2H total": "13/13"
+   },
+   "betonline.ag": {
+    "Full spread": "13/13",
+    "Full total": "13/13",
+    "Moneyline": "13/13",
+    "1H spread": "9/13",
+    "1H total": "10/13",
+    "1H moneyline": "13/13",
+    "2H spread": "0/13",
+    "2H total": "0/13"
+   },
+   "betus": {
+    "Full spread": "13/13",
+    "Full total": "13/13",
+    "Moneyline": "13/13",
+    "1H spread": "13/13",
+    "1H total": "13/13",
+    "1H moneyline": "12/13",
+    "2H spread": "0/13",
+    "2H total": "0/13"
+   }
+  },
+  "FCS": {
+   "pinnacle+30": {
+    "Full spread": "10/10",
+    "Full total": "10/10",
+    "Moneyline": "0/10",
+    "1H spread": "0/10",
+    "1H total": "0/10",
+    "1H moneyline": "0/10",
+    "2H spread": "0/10",
+    "2H total": "0/10"
+   },
+   "betonline.ag": {
+    "Full spread": "9/10",
+    "Full total": "9/10",
+    "Moneyline": "1/10",
+    "1H spread": "0/10",
+    "1H total": "0/10",
+    "1H moneyline": "0/10",
+    "2H spread": "0/10",
+    "2H total": "0/10"
+   },
+   "betus": {
+    "Full spread": "0/10",
+    "Full total": "0/10",
+    "Moneyline": "0/10",
+    "1H spread": "0/10",
+    "1H total": "0/10",
+    "1H moneyline": "0/10",
+    "2H spread": "0/10",
+    "2H total": "0/10"
+   }
+  }
+ },
+ "half_lines_taken_from": {
+  "FBS": {
+   "pinnacle+30": 13
+  },
+  "FCS": {
+   "none": 10
+  }
+ },
+ "games": [
+  {
+   "level": "FBS",
+   "game": "Akron Zips v Western Michigan Broncos",
+   "start": "2026-11-11T00:00:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "California Golden Bears v Pittsburgh Panthers",
+   "start": "2026-11-29T00:30:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Tennessee Volunteers v LSU Tigers",
+   "start": "2026-11-21T20:30:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Virginia Cavaliers v North Carolina Tar Heels",
+   "start": "2026-11-21T17:30:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Iowa Hawkeyes v Nebraska Cornhuskers",
+   "start": "2026-11-27T17:00:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Ohio Bobcats v Toledo Rockets",
+   "start": "2026-11-27T17:00:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Vanderbilt Commodores v Tennessee Volunteers",
+   "start": "2026-11-29T00:00:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "LSU Tigers v Alabama Crimson Tide",
+   "start": "2026-11-07T20:30:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Minnesota Golden Gophers v Northwestern Wildcats",
+   "start": "2026-11-21T17:00:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Mississippi State Bulldogs v Auburn Tigers",
+   "start": "2026-11-14T21:15:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Ole Miss Rebels v Georgia Bulldogs",
+   "start": "2026-11-08T00:30:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Ohio State Buckeyes v Oregon Ducks",
+   "start": "2026-11-07T20:30:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FBS",
+   "game": "Troy Trojans v Georgia Southern Eagles",
+   "start": "2026-11-21T21:00:00.000Z",
+   "halves_from": "pinnacle+30",
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline",
+     "2H spread",
+     "2H total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H moneyline"
+    ],
+    "betus": [
+     "Full spread",
+     "Full total",
+     "Moneyline",
+     "1H spread",
+     "1H total",
+     "1H moneyline"
+    ]
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "North Dakota Fighting Hawks v Idaho State Bengals",
+   "start": "2026-11-28T18:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total",
+     "Moneyline"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Sacred Heart Pioneers v Towson Tigers",
+   "start": "2026-11-07T17:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Northern Arizona Lumberjacks v Northern Colorado Bears",
+   "start": "2026-11-21T21:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Youngstown State Penguins v Illinois State Redbirds",
+   "start": "2026-11-14T21:30:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "VMI Keydets v Furman Paladins",
+   "start": "2026-11-21T17:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Central Arkansas Bears v Austin Peay Governors",
+   "start": "2026-11-21T22:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Texas Southern Tigers v Alabama State Hornets",
+   "start": "2026-11-07T20:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Idaho State Bengals v Idaho Vandals",
+   "start": "2026-11-21T23:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Duquesne Dukes v Robert Morris Colonials",
+   "start": "2026-11-07T17:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  },
+  {
+   "level": "FCS",
+   "game": "Southeast Missouri State Redhawks v UT Martin Skyhawks",
+   "start": "2026-11-21T19:00:00.000Z",
+   "halves_from": null,
+   "lines": {
+    "pinnacle+30": [
+     "Full spread",
+     "Full total"
+    ],
+    "betonline.ag": [
+     "Full spread",
+     "Full total"
+    ],
+    "betus": []
+   }
+  }
+ ],
+ "errors": [
+  {
+   "params": {
+    "fixtureId": "id1402765370899138",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.95 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.95 seconds\",\"retryMs\":2949}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899138",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 0.38 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"0.38 seconds\",\"retryMs\":377}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899138",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.77 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.77 seconds\",\"retryMs\":2770}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899138",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 1.77 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"1.77 seconds\",\"retryMs\":1773}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899138",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.97 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.97 seconds\",\"retryMs\":2970}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899138",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 0.17 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"0.17 seconds\",\"retryMs\":169}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899138",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.87 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.87 seconds\",\"retryMs\":2866}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 1.74 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"1.74 seconds\",\"retryMs\":1739}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.96 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.96 seconds\",\"retryMs\":2963}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 0.17 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"0.17 seconds\",\"retryMs\":169}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.98 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.98 seconds\",\"retryMs\":2978}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 1.77 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"1.77 seconds\",\"retryMs\":1774}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.97 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.97 seconds\",\"retryMs\":2970}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 0.14 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"0.14 seconds\",\"retryMs\":137}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899060",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.87 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.87 seconds\",\"retryMs\":2868}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899054",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 1.76 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"1.76 seconds\",\"retryMs\":1758}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899054",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 2.96 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"2.96 seconds\",\"retryMs\":2957}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899054",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 0.16 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"0.16 seconds\",\"retryMs\":163}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899054",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 3.00 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"3.00 seconds\",\"retryMs\":2995}}"
+  },
+  {
+   "params": {
+    "fixtureId": "id1402765370899054",
+    "bookmakers": "pinnacle+30,betonline.ag,betus"
+   },
+   "status": 429,
+   "error": "{\"error\":{\"message\":\"You are being rate limited. Please wait before making more requests to this endpoint.\",\"code\":\"RATE_LIMITED\",\"details\":\"Please wait 1.74 seconds before making another request to /v4/historical-odds.\",\"retryAfter\":\"1.74 seconds\",\"retryMs\":1736}}"
+  }
+ ]
+}
