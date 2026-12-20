@@ -23,6 +23,7 @@ jobs:
         env:
           THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
           LIMIT: ${{ inputs.limit || '0' }}
+          SPORTSDATAIO_KEY: ${{ secrets.SPORTSDATAIO_KEY }}
       - name: Save findings
         if: always()
         run: |
