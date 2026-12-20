@@ -12,5 +12,29 @@
   "away": "Harvard",
   "home": "Brown",
   "close_total": 60.5
+ },
+ {
+  "season": 2026,
+  "date": "2026-12-19",
+  "away": "Texas Tech",
+  "home": "Miami",
+  "h1_spread": 5.5,
+  "h1_total": 31.5
+ },
+ {
+  "season": 2026,
+  "date": "2026-12-19",
+  "away": "Stephen F. Austin",
+  "home": "Montana State",
+  "h1_spread": 5.5,
+  "h1_total": 30.5
+ },
+ {
+  "season": 2026,
+  "date": "2026-12-19",
+  "away": "South Dakota",
+  "home": "South Dakota State",
+  "h1_spread": 7.5,
+  "h1_total": 28.5
  }
 ]
