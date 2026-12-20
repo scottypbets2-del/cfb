@@ -25,8 +25,9 @@ ALIAS = {
     "louisiana lafayette": "louisiana", "ul lafayette": "louisiana", "louisiana monroe": "ul monroe",
     "ulm": "ul monroe", "florida international": "fiu", "fla international": "fiu", "florida atlantic": "fau",
     "middle tennessee state": "middle tennessee", "mtsu": "middle tennessee", "ole miss": "ole miss",
-    "mississippi": "ole miss", "north carolina state": "nc state", "pittsburgh": "pitt", "app state": "appalachian st",
-    "appalachian state": "appalachian st", "hawaii": "hawai i", "san jose state": "san jose st",
+    "mississippi": "ole miss", "north carolina state": "nc state", "pittsburgh": "pitt", "appalachian state": "app st", "appalachian st": "app st",
+    "tennessee martin": "ut martin", "texas a&m commerce": "east texas a and m", "texas a and m commerce": "east texas a and m",
+    "houston baptist": "houston christian", "hawaii": "hawai i", "san jose state": "san jose st",
     "southern miss": "southern mississippi", "kent": "kent st", "sam houston state": "sam houston",
     "army west point": "army", "east tennessee state": "east tennessee st", "etsu": "east tennessee st",
 }
@@ -48,14 +49,22 @@ def aliases(c):
     return {a for a in out if a}
 
 
+_cache = {}
+
+
 def sim(excel_name, c):
-    n = norm(excel_name)
-    n = norm(ALIAS.get(n, ALIAS.get(excel_name.lower().strip(), n)))
+    key = (excel_name, c["id"], c.get("name"))
+    if key in _cache:
+        return _cache[key]
+    n0 = norm(excel_name)
+    names = {n0, norm(ALIAS.get(n0, ALIAS.get(excel_name.lower().strip(), n0)))}
     best = 0.0
     for a in aliases(c):
-        if n == a:
-            return 1.0
-        best = max(best, difflib.SequenceMatcher(None, n, a).ratio())
+        for n in names:
+            best = 1.0 if n == a else max(best, difflib.SequenceMatcher(None, n, a).ratio())
+            if best == 1.0: break
+        if best == 1.0: break
+    _cache[key] = best
     return best
 
 
@@ -76,6 +85,8 @@ def match(excel, events):
         if g["date"]:
             d = dt.date.fromisoformat(g["date"])
             pool = [(e, 0.0) for e in by_day[d]] + [(e, 0.08) for k in (-1, 1) for e in by_day[d + dt.timedelta(days=k)]]
+            # bowl tabs are sometimes dated before the games on them
+            pool += [(e, 0.15) for e in post if 2 <= (et_date(e["date"]) - d).days <= 16]
         else:                      # undated tab (2022 "Bowls"): any postseason game
             pool = [(e, 0.0) for e in post]
         for e, pen in pool:
@@ -97,6 +108,20 @@ def match(excel, events):
         out[eid] = (excel[i], flip)
     unmatched = [g for i, g in enumerate(excel) if i not in used_g]
     return out, unmatched
+
+
+def score_mismatches(matched, events):
+    ev = {e["id"]: e for e in events}
+    bad = []
+    for eid, (g, flip) in matched.items():
+        e = ev[eid]
+        if not e["completed"] or not g.get("score_f") or None in g["score_f"]:
+            continue
+        a, h = (e["comps"][1], e["comps"][0]) if flip else (e["comps"][0], e["comps"][1])
+        if [a["score"], h["score"]] != [int(x) for x in g["score_f"]] and sum(g["score_f"]) > 0:
+            bad.append({"date": g["date"], "excel": f'{g["away"]} {g["score_f"][0]:.0f} @ {g["home"]} {g["score_f"][1]:.0f}',
+                        "espn": f'{a["name"]} {a["score"]} vs {h["name"]} {h["score"]}'})
+    return bad
 
 
 def lines_for(g, side):
@@ -149,9 +174,10 @@ def main():
         xl_path = os.path.join(LINES, f"excel_cfb_{season}.json")
         excel = json.load(open(xl_path)) if os.path.exists(xl_path) else []
         matched, unmatched = match(excel, events) if excel else ({}, [])
+        bad = score_mismatches(matched, events)
         json.dump({"season": season, "excel_games": len(excel), "matched": len(matched),
-                   "unmatched": unmatched}, open(os.path.join(LINES, f"match_report_{season}.json"), "w"), indent=1)
-        summary.append(f"{season}: {len(events)} ESPN games, Excel {len(excel)}, matched {len(matched)}, unmatched {len(unmatched)}")
+                   "score_mismatches": bad, "unmatched": unmatched}, open(os.path.join(LINES, f"match_report_{season}.json"), "w"), indent=1)
+        summary.append(f"{season}: {len(events)} ESPN games, Excel {len(excel)}, matched {len(matched)}, unmatched {len(unmatched)}, score mismatches {len(bad)}")
 
         cur_games = {}
         if season == cur:   # current season: keep espn.py's rows (future games, TV) and add to them
