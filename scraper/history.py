@@ -52,18 +52,20 @@ def compact(ev):
 
 def fetch(season):
     events = {}
-    day, end = dt.date(season, 8, 18), dt.date(season + 1, 1, 26)
-    while day <= end:
-        last = min(day + dt.timedelta(days=6), end)
-        rng = f"{day:%Y%m%d}-{last:%Y%m%d}"
+    weeks = [(2, w) for w in range(1, 18)] + [(3, 1)]      # regular season weeks, then all of the postseason
+    for stype, week in weeks:
         for gid in (80, 81):
-            d = get(f"{BASE}/site/v2/sports/football/college-football/scoreboard?dates={rng}&groups={gid}&limit=1000")
+            url = (f"{BASE}/site/v2/sports/football/college-football/scoreboard"
+                   f"?dates={season}&seasontype={stype}&week={week}&groups={gid}&limit=400")
+            try:
+                d = get(url, tries=2)
+            except Exception as ex:
+                print(f"  skipped {url}: {ex}", file=sys.stderr); continue
             for ev in d.get("events") or []:
                 e = compact(ev)
                 if e["season"] in (season, None):
                     events[e["id"]] = e
             time.sleep(0.3)
-        day = last + dt.timedelta(days=1)
     return sorted(events.values(), key=lambda e: e["date"] or "")
 
 
