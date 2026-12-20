@@ -4,6 +4,8 @@ name: The Odds API half-line test
 # captured at halftime. Run by hand from the Actions tab. Results go under probe/.
 on:
   workflow_dispatch:
+    inputs:
+      script: {description: "script in tools/", default: oddsapi_test.py}
 
 permissions:
   contents: write
@@ -16,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python tools/oddsapi_test.py
+      - run: python tools/${{ inputs.script || 'oddsapi_test.py' }}
         env:
           THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
       - name: Save findings
