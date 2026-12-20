@@ -1,0 +1,1308 @@
+{
+ "nba_2026-02-10": {
+  "status": 200,
+  "games": 4,
+  "with_odds": 4,
+  "game": "LAC @ HOU 67-72 2026-02-10T20:00:00",
+  "line_movement": [
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 7,
+    "n": 61,
+    "times": [
+     "2026-02-10T19:59:55",
+     "2026-02-09T18:35:09"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 8,
+    "n": 114,
+    "times": [
+     "2026-02-10T19:59:53",
+     "2026-02-09T18:29:18"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 9,
+    "n": 139,
+    "times": [
+     "2026-02-10T19:59:52",
+     "2026-02-09T20:09:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 10,
+    "n": 140,
+    "times": [
+     "2026-02-10T19:59:52",
+     "2026-02-09T20:09:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 12,
+    "n": 137,
+    "times": [
+     "2026-02-10T19:59:52",
+     "2026-02-09T20:09:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 14,
+    "n": 137,
+    "times": [
+     "2026-02-10T19:59:52",
+     "2026-02-09T20:09:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 19,
+    "n": 34,
+    "times": [
+     "2026-02-10T19:51:53",
+     "2026-02-09T19:12:10"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 22,
+    "n": 780,
+    "times": [
+     "2026-02-10T19:59:31",
+     "2026-02-09T19:05:43"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 24,
+    "n": 121,
+    "times": [
+     "2026-02-10T19:59:54",
+     "2026-02-09T20:02:18"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 40,
+    "n": 105,
+    "times": [
+     "2026-02-10T19:59:52",
+     "2026-02-09T20:16:07"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 7,
+    "n": 22,
+    "times": [
+     "2026-02-10T19:59:55",
+     "2026-02-10T09:02:43"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 7,
+    "n": 53,
+    "times": [
+     "2026-02-10T19:59:55",
+     "2026-02-10T09:02:43"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 7,
+    "n": 24,
+    "times": [
+     "2026-02-10T19:59:55",
+     "2026-02-10T09:02:43"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 7,
+    "n": 49,
+    "times": [
+     "2026-02-10T19:59:55",
+     "2026-02-10T09:02:43"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 7,
+    "n": 28,
+    "times": [
+     "2026-02-10T19:59:55",
+     "2026-02-10T09:02:43"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 7,
+    "n": 25,
+    "times": [
+     "2026-02-10T19:59:55",
+     "2026-02-10T09:02:43"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 8,
+    "n": 86,
+    "times": [
+     "2026-02-10T19:59:53",
+     "2026-02-09T22:46:29"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 8,
+    "n": 89,
+    "times": [
+     "2026-02-10T19:59:53",
+     "2026-02-09T22:46:30"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 8,
+    "n": 72,
+    "times": [
+     "2026-02-10T19:59:53",
+     "2026-02-09T22:46:30"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 8,
+    "n": 89,
+    "times": [
+     "2026-02-10T19:59:53",
+     "2026-02-09T22:46:30"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 8,
+    "n": 109,
+    "times": [
+     "2026-02-10T19:59:53",
+     "2026-02-09T22:46:30"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 8,
+    "n": 108,
+    "times": [
+     "2026-02-10T19:59:53",
+     "2026-02-09T22:46:30"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 19,
+    "n": 16,
+    "times": [
+     "2026-02-10T19:51:53",
+     "2026-02-10T09:33:14"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 19,
+    "n": 10,
+    "times": [
+     "2026-02-10T19:51:53",
+     "2026-02-10T09:33:14"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 19,
+    "n": 22,
+    "times": [
+     "2026-02-10T19:51:53",
+     "2026-02-10T09:33:14"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 19,
+    "n": 9,
+    "times": [
+     "2026-02-10T19:51:53",
+     "2026-02-10T09:33:14"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 19,
+    "n": 11,
+    "times": [
+     "2026-02-10T19:51:53",
+     "2026-02-10T09:33:14"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 19,
+    "n": 5,
+    "times": [
+     "2026-02-10T19:51:53",
+     "2026-02-10T09:33:14"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 24,
+    "n": 41,
+    "times": [
+     "2026-02-10T19:59:54",
+     "2026-02-10T09:41:03"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 24,
+    "n": 61,
+    "times": [
+     "2026-02-10T19:59:54",
+     "2026-02-10T09:41:03"
+    ]
+   }
+  ],
+  "markets_total": 664,
+  "half_markets": [],
+  "live_by_date": {
+   "games": 4,
+   "types": {
+    "live": 20
+   }
+  }
+ },
+ "nba_2026-12-08": {
+  "status": 200,
+  "games": 2,
+  "with_odds": 2,
+  "game": "BOS @ ATL 175-153 2026-12-08T19:00:00",
+  "line_movement": [
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 8,
+    "n": 88,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:35:57"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 9,
+    "n": 102,
+    "times": [
+     "2026-12-08T18:59:53",
+     "2026-12-05T22:36:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 10,
+    "n": 102,
+    "times": [
+     "2026-12-08T18:59:53",
+     "2026-12-05T22:36:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 12,
+    "n": 102,
+    "times": [
+     "2026-12-08T18:59:53",
+     "2026-12-05T22:36:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 14,
+    "n": 101,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:36:06"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 19,
+    "n": 23,
+    "times": [
+     "2026-12-08T18:56:53",
+     "2026-12-07T09:56:04"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 22,
+    "n": 796,
+    "times": [
+     "2026-12-08T18:59:55",
+     "2026-12-05T22:36:21"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 40,
+    "n": 110,
+    "times": [
+     "2026-12-08T18:59:53",
+     "2026-12-06T17:27:55"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 8,
+    "n": 67,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:36:57"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 8,
+    "n": 60,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:36:57"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 8,
+    "n": 64,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:36:57"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 8,
+    "n": 67,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:36:57"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 8,
+    "n": 74,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:36:58"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 8,
+    "n": 76,
+    "times": [
+     "2026-12-08T18:59:54",
+     "2026-12-05T22:36:58"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 19,
+    "n": 7,
+    "times": [
+     "2026-12-08T18:56:53",
+     "2026-12-07T13:35:53"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 19,
+    "n": 17,
+    "times": [
+     "2026-12-08T18:56:53",
+     "2026-12-07T13:35:53"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 19,
+    "n": 42,
+    "times": [
+     "2026-12-08T18:56:53",
+     "2026-12-08T07:21:59"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 19,
+    "n": 19,
+    "times": [
+     "2026-12-08T18:56:53",
+     "2026-12-08T09:14:28"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 19,
+    "n": 28,
+    "times": [
+     "2026-12-08T18:56:53",
+     "2026-12-08T09:14:28"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 19,
+    "n": 39,
+    "times": [
+     "2026-12-08T18:56:53",
+     "2026-12-08T10:26:31"
+    ]
+   }
+  ],
+  "markets_total": 837,
+  "half_markets": [],
+  "live_by_date": {
+   "games": 2,
+   "types": {
+    "live": 4
+   }
+  }
+ },
+ "nba_2025-12-09": {
+  "status": 200,
+  "games": 2,
+  "with_odds": 2,
+  "game": "MIA @ ORL 76-82 2025-12-09T18:00:00",
+  "line_movement": [
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 7,
+    "n": 194,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:03:50"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 8,
+    "n": 179,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:03:50"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 9,
+    "n": 161,
+    "times": [
+     "2025-12-09T17:59:58",
+     "2025-12-01T10:41:59"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 10,
+    "n": 162,
+    "times": [
+     "2025-12-09T17:59:57",
+     "2025-12-01T10:41:59"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 12,
+    "n": 159,
+    "times": [
+     "2025-12-09T17:59:58",
+     "2025-12-01T10:41:59"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 14,
+    "n": 159,
+    "times": [
+     "2025-12-09T17:59:58",
+     "2025-12-01T10:41:59"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 19,
+    "n": 63,
+    "times": [
+     "2025-12-09T17:56:38",
+     "2025-11-30T18:05:05"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 22,
+    "n": 937,
+    "times": [
+     "2025-12-09T17:59:42",
+     "2025-11-30T15:43:41"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 24,
+    "n": 134,
+    "times": [
+     "2025-12-09T17:59:59",
+     "2025-12-03T15:17:36"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 40,
+    "n": 134,
+    "times": [
+     "2025-12-09T17:59:39",
+     "2025-12-08T12:36:46"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 7,
+    "n": 28,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-12-09T09:45:04"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 7,
+    "n": 44,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-12-09T09:45:04"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 7,
+    "n": 63,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-12-09T09:32:34"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 7,
+    "n": 61,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-12-09T09:45:04"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 7,
+    "n": 61,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-12-09T09:45:04"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 7,
+    "n": 61,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-12-09T09:45:04"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 8,
+    "n": 136,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:07:50"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 8,
+    "n": 158,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:07:50"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 8,
+    "n": 134,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:07:50"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 8,
+    "n": 164,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:07:50"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 8,
+    "n": 173,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:07:50"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 8,
+    "n": 183,
+    "times": [
+     "2025-12-09T17:59:50",
+     "2025-11-29T03:07:50"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 19,
+    "n": 18,
+    "times": [
+     "2025-12-09T17:56:38",
+     "2025-12-09T09:38:45"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 19,
+    "n": 14,
+    "times": [
+     "2025-12-09T17:56:39",
+     "2025-12-09T09:38:45"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 19,
+    "n": 23,
+    "times": [
+     "2025-12-09T17:56:39",
+     "2025-12-09T09:38:45"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-qtr",
+    "book": 19,
+    "n": 20,
+    "times": [
+     "2025-12-09T17:56:39",
+     "2025-12-09T09:38:45"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "3rd-qtr",
+    "book": 19,
+    "n": 16,
+    "times": [
+     "2025-12-09T17:56:40",
+     "2025-12-09T09:38:45"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "4th-qtr",
+    "book": 19,
+    "n": 12,
+    "times": [
+     "2025-12-09T17:56:40",
+     "2025-12-09T09:38:46"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 24,
+    "n": 39,
+    "times": [
+     "2025-12-09T17:59:59",
+     "2025-12-09T09:52:23"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-qtr",
+    "book": 24,
+    "n": 45,
+    "times": [
+     "2025-12-09T17:59:59",
+     "2025-12-09T09:52:24"
+    ]
+   }
+  ],
+  "markets_total": 753,
+  "half_markets": [],
+  "live_by_date": {
+   "games": 2,
+   "types": {
+    "live": 10
+   }
+  }
+ },
+ "cbb_2026-02-10": {
+  "status": 200,
+  "games": 35,
+  "with_odds": 22,
+  "game": "Rhode Island Rams @ George Washington Revolutionaries 109-117 2026-02-10T19:00:00",
+  "line_movement": [
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 7,
+    "n": 33,
+    "times": [
+     "2026-02-10T18:59:59",
+     "2026-02-09T15:08:17"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 8,
+    "n": 24,
+    "times": [
+     "2026-02-10T18:59:57",
+     "2026-02-09T14:53:19"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 9,
+    "n": 12,
+    "times": [
+     "2026-02-10T18:59:43",
+     "2026-02-10T03:09:42"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 10,
+    "n": 12,
+    "times": [
+     "2026-02-10T18:59:43",
+     "2026-02-10T03:09:41"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 12,
+    "n": 13,
+    "times": [
+     "2026-02-10T18:59:43",
+     "2026-02-10T03:09:42"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 14,
+    "n": 12,
+    "times": [
+     "2026-02-10T18:59:43",
+     "2026-02-10T03:09:42"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 19,
+    "n": 21,
+    "times": [
+     "2026-02-10T18:50:27",
+     "2026-02-09T19:42:43"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 22,
+    "n": 122,
+    "times": [
+     "2026-02-10T18:59:40",
+     "2026-02-09T14:53:48"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 24,
+    "n": 43,
+    "times": [
+     "2026-02-10T18:59:55",
+     "2026-02-09T20:39:18"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 40,
+    "n": 42,
+    "times": [
+     "2026-02-10T18:59:52",
+     "2026-02-09T14:56:06"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 7,
+    "n": 22,
+    "times": [
+     "2026-02-10T18:59:40",
+     "2026-02-10T08:18:24"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 8,
+    "n": 17,
+    "times": [
+     "2026-02-10T18:59:58",
+     "2026-02-10T04:05:16"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 8,
+    "n": 17,
+    "times": [
+     "2026-02-10T18:59:58",
+     "2026-02-10T04:05:16"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 19,
+    "n": 14,
+    "times": [
+     "2026-02-10T18:50:27",
+     "2026-02-10T08:31:48"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 19,
+    "n": 10,
+    "times": [
+     "2026-02-10T18:50:27",
+     "2026-02-10T08:31:48"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 24,
+    "n": 22,
+    "times": [
+     "2026-02-10T18:59:55",
+     "2026-02-10T11:05:25"
+    ]
+   }
+  ],
+  "markets_total": 50,
+  "half_markets": [],
+  "live_by_date": {
+   "games": 35,
+   "types": {
+    "live": 88
+   }
+  }
+ },
+ "cbb_2026-12-08": {
+  "status": 200,
+  "games": 59,
+  "with_odds": 43,
+  "game": "Albany Great Danes @ Cornell Big Red 65-82 2026-12-08T19:00:00",
+  "line_movement": [
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 8,
+    "n": 13,
+    "times": [
+     "2026-12-08T18:57:15",
+     "2026-12-07T21:19:04"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 9,
+    "n": 18,
+    "times": [
+     "2026-12-08T18:59:38",
+     "2026-12-07T22:16:09"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 10,
+    "n": 19,
+    "times": [
+     "2026-12-08T18:59:38",
+     "2026-12-07T22:16:08"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 12,
+    "n": 19,
+    "times": [
+     "2026-12-08T18:59:38",
+     "2026-12-07T22:16:09"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 14,
+    "n": 19,
+    "times": [
+     "2026-12-08T18:59:38",
+     "2026-12-07T22:16:09"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 19,
+    "n": 27,
+    "times": [
+     "2026-12-08T18:57:06",
+     "2026-12-07T21:17:04"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 22,
+    "n": 94,
+    "times": [
+     "2026-12-08T18:59:48",
+     "2026-12-07T20:52:37"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 24,
+    "n": 46,
+    "times": [
+     "2026-12-08T18:59:55",
+     "2026-12-07T20:52:11"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 40,
+    "n": 35,
+    "times": [
+     "2026-12-08T18:59:30",
+     "2026-12-07T20:52:33"
+    ]
+   }
+  ],
+  "markets_total": 21,
+  "half_markets": [],
+  "live_by_date": {
+   "games": 59,
+   "types": {
+    "live": 125
+   }
+  }
+ },
+ "cbb_2025-12-09": {
+  "status": 200,
+  "games": 35,
+  "with_odds": 23,
+  "game": "Columbia Lions @ Stony Brook Seawolves 113-119 2025-12-09T19:00:00",
+  "line_movement": [
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 7,
+    "n": 39,
+    "times": [
+     "2025-12-09T18:59:58",
+     "2025-12-08T17:15:43"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 8,
+    "n": 21,
+    "times": [
+     "2025-12-09T18:59:57",
+     "2025-12-08T14:55:29"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 9,
+    "n": 16,
+    "times": [
+     "2025-12-09T18:59:53",
+     "2025-12-08T19:08:12"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 10,
+    "n": 17,
+    "times": [
+     "2025-12-09T18:59:53",
+     "2025-12-08T19:08:12"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 12,
+    "n": 16,
+    "times": [
+     "2025-12-09T18:59:53",
+     "2025-12-08T19:08:12"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 14,
+    "n": 16,
+    "times": [
+     "2025-12-09T18:59:53",
+     "2025-12-08T19:08:12"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 19,
+    "n": 18,
+    "times": [
+     "2025-12-09T18:58:18",
+     "2025-12-08T17:45:17"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 22,
+    "n": 116,
+    "times": [
+     "2025-12-09T18:59:41",
+     "2025-12-08T14:55:56"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 24,
+    "n": 42,
+    "times": [
+     "2025-12-09T18:59:56",
+     "2025-12-08T19:19:15"
+    ]
+   },
+   {
+    "feed": "PregameOdds",
+    "type": "pregame",
+    "book": 40,
+    "n": 36,
+    "times": [
+     "2025-12-09T18:59:45",
+     "2025-12-08T15:02:26"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 7,
+    "n": 20,
+    "times": [
+     "2025-12-09T18:59:59",
+     "2025-12-09T07:16:53"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 8,
+    "n": 12,
+    "times": [
+     "2025-12-09T18:59:58",
+     "2025-12-09T04:06:20"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 8,
+    "n": 13,
+    "times": [
+     "2025-12-09T18:59:58",
+     "2025-12-09T04:06:21"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 19,
+    "n": 12,
+    "times": [
+     "2025-12-09T18:58:19",
+     "2025-12-09T07:45:52"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "2nd-half",
+    "book": 19,
+    "n": 9,
+    "times": [
+     "2025-12-09T18:58:19",
+     "2025-12-09T07:45:54"
+    ]
+   },
+   {
+    "feed": "AlternateMarketPregameOdds",
+    "type": "1st-half",
+    "book": 24,
+    "n": 10,
+    "times": [
+     "2025-12-09T18:59:56",
+     "2025-12-09T12:48:27"
+    ]
+   }
+  ],
+  "markets_total": 59,
+  "half_markets": [],
+  "live_by_date": {
+   "games": 35,
+   "types": {
+    "live": 89
+   }
+  }
+ }
+}
