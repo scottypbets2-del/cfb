@@ -1,3 +1,16 @@
 [
- {"season": 2022, "date": "2022-09-17", "away": "California", "home": "Notre Dame", "close_total": 41.5}
+ {
+  "season": 2022,
+  "date": "2022-09-17",
+  "away": "California",
+  "home": "Notre Dame",
+  "close_total": 41.5
+ },
+ {
+  "season": 2022,
+  "date": "2022-09-24",
+  "away": "Harvard",
+  "home": "Brown",
+  "close_total": 60.5
+ }
 ]
