@@ -1,0 +1,390 @@
+{
+ "current_season": {
+  "status": 200,
+  "body": 2026
+ },
+ "sportsbooks": {
+  "status": 200,
+  "count": 17,
+  "sample": [
+   {
+    "SportsbookID": 7,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 8,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 9,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 10,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 12,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 14,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 19,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 22,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 24,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 25,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 30,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 39,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 40,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 41,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 42,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 43,
+    "Name": "Scrambled"
+   },
+   {
+    "SportsbookID": 46,
+    "Name": "Scrambled"
+   }
+  ]
+ },
+ "period_types": {
+  "status": 404,
+  "body": "{ \"statusCode\": 404, \"message\": \"Resource not found\" }"
+ },
+ "market_types": {
+  "status": 404,
+  "body": "{ \"statusCode\": 404, \"message\": \"Resource not found\" }"
+ },
+ "odds_2026_w13": {
+  "status": 200,
+  "count": 73,
+  "sample": [
+   {
+    "GameId": 17176,
+    "Day": "2026-11-28T00:00:00",
+    "HomeTeamName": "Florida International Panthers",
+    "AwayTeamName": "Missouri State Bears",
+    "HomeTeamScore": null,
+    "AwayTeamScore": null,
+    "books": [],
+    "odds_keys": [],
+    "first_odds": null
+   },
+   {
+    "GameId": 17180,
+    "Day": "2026-11-28T00:00:00",
+    "HomeTeamName": "Kennesaw State Owls",
+    "AwayTeamName": "Liberty Flames",
+    "HomeTeamScore": null,
+    "AwayTeamScore": null,
+    "books": [],
+    "odds_keys": [],
+    "first_odds": null
+   }
+  ]
+ },
+ "odds_2026_w1": {
+  "status": 200,
+  "count": 106,
+  "sample": [
+   {
+    "GameId": 17084,
+    "Day": "2026-09-05T00:00:00",
+    "HomeTeamName": "New Mexico State Aggies",
+    "AwayTeamName": "Mercyhurst Lakers",
+    "HomeTeamScore": null,
+    "AwayTeamScore": null,
+    "books": [],
+    "odds_keys": [],
+    "first_odds": null
+   },
+   {
+    "GameId": 16484,
+    "Day": "2026-08-29T00:00:00",
+    "HomeTeamName": "TCU Horned Frogs",
+    "AwayTeamName": "North Carolina Tar Heels",
+    "HomeTeamScore": 1,
+    "AwayTeamScore": 1,
+    "books": [
+     "Scrambled"
+    ],
+    "odds_keys": [
+     "AwayMoneyLine",
+     "AwayPointSpread",
+     "AwayPointSpreadPayout",
+     "Created",
+     "DrawMoneyLine",
+     "GameId",
+     "GameOddId",
+     "HomeMoneyLine",
+     "HomePointSpread",
+     "HomePointSpreadPayout",
+     "OddType",
+     "OverPayout",
+     "OverUnder",
+     "Sportsbook",
+     "SportsbookId",
+     "SportsbookUrl",
+     "UnderPayout",
+     "Unlisted",
+     "Updated"
+    ],
+    "first_odds": {
+     "GameOddId": 14775475,
+     "Sportsbook": "Scrambled",
+     "GameId": 16484,
+     "Created": "2026-04-16T18:55:02",
+     "Updated": "2026-04-16T19:01:35",
+     "HomeMoneyLine": -64,
+     "AwayMoneyLine": 51,
+     "DrawMoneyLine": null,
+     "HomePointSpread": -1.7,
+     "AwayPointSpread": 0.4,
+     "HomePointSpreadPayout": -28,
+     "AwayPointSpreadPayout": -30,
+     "OverUnder": 12.8,
+     "OverPayout": -30,
+     "UnderPayout": -28,
+     "SportsbookId": 7,
+     "OddType": "pregame",
+     "SportsbookUrl": null,
+     "Unlisted": "2026-04-16T19:03:31"
+    }
+   }
+  ]
+ },
+ "odds_2025_w13": {
+  "status": 200,
+  "count": 64,
+  "sample": [
+   {
+    "GameId": 16375,
+    "Day": "2025-11-18T00:00:00",
+    "HomeTeamName": "Bowling Green Falcons",
+    "AwayTeamName": "Akron Zips",
+    "HomeTeamScore": 25,
+    "AwayTeamScore": 30,
+    "books": [
+     "Scrambled"
+    ],
+    "odds_keys": [
+     "AwayMoneyLine",
+     "AwayPointSpread",
+     "AwayPointSpreadPayout",
+     "Created",
+     "DrawMoneyLine",
+     "GameId",
+     "GameOddId",
+     "HomeMoneyLine",
+     "HomePointSpread",
+     "HomePointSpreadPayout",
+     "OddType",
+     "OverPayout",
+     "OverUnder",
+     "Sportsbook",
+     "SportsbookId",
+     "SportsbookUrl",
+     "UnderPayout",
+     "Unlisted",
+     "Updated"
+    ],
+    "first_odds": {
+     "GameOddId": 13948945,
+     "Sportsbook": "Scrambled",
+     "GameId": 16375,
+     "Created": "2025-11-18T18:48:30",
+     "Updated": "2025-11-18T18:59:58",
+     "HomeMoneyLine": -214,
+     "AwayMoneyLine": 181,
+     "DrawMoneyLine": null,
+     "HomePointSpread": -4.0,
+     "AwayPointSpread": 6.3,
+     "HomePointSpreadPayout": -171,
+     "AwayPointSpreadPayout": -178,
+     "OverUnder": 75.3,
+     "OverPayout": -174,
+     "UnderPayout": -174,
+     "SportsbookId": 7,
+     "OddType": "pregame",
+     "SportsbookUrl": null,
+     "Unlisted": "2025-11-18T19:00:31"
+    }
+   },
+   {
+    "GameId": 16379,
+    "Day": "2025-11-18T00:00:00",
+    "HomeTeamName": "Northern Illinois Huskies",
+    "AwayTeamName": "Western Michigan Broncos",
+    "HomeTeamScore": 30,
+    "AwayTeamScore": 56,
+    "books": [
+     "Scrambled"
+    ],
+    "odds_keys": [
+     "AwayMoneyLine",
+     "AwayPointSpread",
+     "AwayPointSpreadPayout",
+     "Created",
+     "DrawMoneyLine",
+     "GameId",
+     "GameOddId",
+     "HomeMoneyLine",
+     "HomePointSpread",
+     "HomePointSpreadPayout",
+     "OddType",
+     "OverPayout",
+     "OverUnder",
+     "Sportsbook",
+     "SportsbookId",
+     "SportsbookUrl",
+     "UnderPayout",
+     "Unlisted",
+     "Updated"
+    ],
+    "first_odds": {
+     "GameOddId": 13949061,
+     "Sportsbook": "Scrambled",
+     "GameId": 16379,
+     "Created": "2025-11-18T18:54:41",
+     "Updated": "2025-11-18T18:59:58",
+     "HomeMoneyLine": 357,
+     "AwayMoneyLine": -441,
+     "DrawMoneyLine": null,
+     "HomePointSpread": 11.1,
+     "AwayPointSpread": -11.1,
+     "HomePointSpreadPayout": -167,
+     "AwayPointSpreadPayout": -182,
+     "OverUnder": 62.6,
+     "OverPayout": -174,
+     "UnderPayout": -174,
+     "SportsbookId": 7,
+     "OddType": "pregame",
+     "SportsbookUrl": null,
+     "Unlisted": "2025-11-18T19:00:31"
+    }
+   }
+  ]
+ },
+ "odds_2025_w1": {
+  "status": 200,
+  "count": 98,
+  "sample": [
+   {
+    "GameId": 16026,
+    "Day": "2025-08-30T00:00:00",
+    "HomeTeamName": "Louisiana Tech Bulldogs",
+    "AwayTeamName": "Lakeland Muskies",
+    "HomeTeamScore": null,
+    "AwayTeamScore": null,
+    "books": [],
+    "odds_keys": [],
+    "first_odds": null
+   },
+   {
+    "GameId": 16324,
+    "Day": "2025-08-28T00:00:00",
+    "HomeTeamName": "Wisconsin Badgers",
+    "AwayTeamName": "Miami Hurricanes",
+    "HomeTeamScore": null,
+    "AwayTeamScore": null,
+    "books": [],
+    "odds_keys": [],
+    "first_odds": null
+   }
+  ]
+ },
+ "odds_2024_w10": {
+  "status": 401,
+  "body": "{\"HttpStatusCode\":401,\"Code\":401,\"Description\":\"Unauthorized Season: You are not authorized to pull data for the requested season. To unlock this historical data, please contact sales@sportsdata.io.\",\"Help\":\"Please contact support@sportsdata.io for assistance\"}"
+ },
+ "odds_2023_w10": {
+  "status": 401,
+  "body": "{\"HttpStatusCode\":401,\"Code\":401,\"Description\":\"Unauthorized Season: You are not authorized to pull data for the requested season. To unlock this historical data, please contact sales@sportsdata.io.\",\"Help\":\"Please contact support@sportsdata.io for assistance\"}"
+ },
+ "odds_2022_w10": {
+  "status": 401,
+  "body": "{\"HttpStatusCode\":401,\"Code\":401,\"Description\":\"Unauthorized Season: You are not authorized to pull data for the requested season. To unlock this historical data, please contact sales@sportsdata.io.\",\"Help\":\"Please contact support@sportsdata.io for assistance\"}"
+ },
+ "odds_2020_w10": {
+  "status": 401,
+  "body": "{\"HttpStatusCode\":401,\"Code\":401,\"Description\":\"Unauthorized Season: You are not authorized to pull data for the requested season. To unlock this historical data, please contact sales@sportsdata.io.\",\"Help\":\"Please contact support@sportsdata.io for assistance\"}"
+ },
+ "odds_2018_w10": {
+  "status": 401,
+  "body": "{\"HttpStatusCode\":401,\"Code\":401,\"Description\":\"Unauthorized Season: You are not authorized to pull data for the requested season. To unlock this historical data, please contact sales@sportsdata.io.\",\"Help\":\"Please contact support@sportsdata.io for assistance\"}"
+ },
+ "odds_2015_w10": {
+  "status": 401,
+  "body": "{\"HttpStatusCode\":401,\"Code\":401,\"Description\":\"Unauthorized Season: You are not authorized to pull data for the requested season. To unlock this historical data, please contact sales@sportsdata.io.\",\"Help\":\"Please contact support@sportsdata.io for assistance\"}"
+ },
+ "markets_by_game": {
+  "status": 200,
+  "count": 0,
+  "sample": []
+ },
+ "markets_by_game_id": {
+  "status": 200,
+  "count": 0,
+  "sample": []
+ },
+ "line_movement": {
+  "status": 200,
+  "count": 1,
+  "sample": [
+   {
+    "GameId": 17176,
+    "Season": 2026,
+    "SeasonType": 1,
+    "Week": 13,
+    "Day": "2026-11-28T00:00:00",
+    "DateTime": null,
+    "Status": "Canceled",
+    "AwayTeamId": 208,
+    "HomeTeamId": 140,
+    "AwayTeamName": "Missouri State Bears",
+    "HomeTeamName": "Florida International Panthers",
+    "GlobalGameId": 50017176,
+    "GlobalAwayTeamId": 50000208,
+    "GlobalHomeTeamId": 50000140,
+    "HomeTeamScore": null,
+    "AwayTeamScore": null,
+    "TotalScore": null,
+    "HomeRotationNumber": null,
+    "AwayRotationNumber": null,
+    "PregameOdds": [],
+    "LiveOdds": [],
+    "AlternateMarketPregameOdds": []
+   }
+  ]
+ }
+}
