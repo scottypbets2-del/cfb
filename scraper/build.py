@@ -134,6 +134,29 @@ def apply_fixes(excel, season):
     return excel
 
 
+FIELDS = ("open_spread", "close_spread", "open_total", "close_total", "ml",
+          "h1_spread", "h1_total", "h2_spread", "h2_total")
+
+
+def apply_manual(excel, season):
+    """Lines typed in by hand (data/lines/manual_cfb.json). Spreads are the AWAY team's number;
+    ml is [away, home]. They fill or replace the Excel values for that game, or add the game."""
+    path = os.path.join(LINES, "manual_cfb.json")
+    rows = [m for m in (json.load(open(path)) if os.path.exists(path) else []) if m["season"] == season]
+    for m in rows:
+        g = next((x for x in excel if x["date"] == m["date"]
+                  and norm(x["away"]) == norm(m["away"]) and norm(x["home"]) == norm(m["home"])), None)
+        if g is None:
+            g = {"date": m["date"], "tab": "manual", "time": None, "away": m["away"], "home": m["home"],
+                 "site": None, "score_1h": None, "score_2h": None, "score_f": None, **{f: None for f in FIELDS}}
+            excel.append(g)
+        for f in FIELDS:
+            if f in m and m[f] is not None:
+                v = m[f]
+                g[f] = [v, -v] if f.endswith("_spread") else v
+    return excel
+
+
 def dedupe(excel):
     """The same game typed twice on one tab counts once."""
     seen, out = set(), []
@@ -194,7 +217,7 @@ def main():
         xl_path = os.path.join(LINES, f"excel_cfb_{season}.json")
         excel = json.load(open(xl_path)) if os.path.exists(xl_path) else []
         # hand fixes for rows whose team names were typed wrong (checked against ESPN's scores)
-        excel = dedupe(apply_fixes(excel, season))
+        excel = apply_manual(dedupe(apply_fixes(excel, season)), season)
         matched, unmatched = match(excel, events) if excel else ({}, [])
         bad = score_mismatches(matched, events)
         json.dump({"season": season, "excel_games": len(excel), "matched": len(matched),

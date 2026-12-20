@@ -9,7 +9,7 @@ on:
   workflow_dispatch:            # Actions -> Update standings -> Run workflow
   push:                         # also run right away when the collector itself changes
     branches: [main]
-    paths: ["scraper/**", "data/lines/excel_*.json", "data/lines/corrections_cfb.json", ".github/workflows/update.yml"]
+    paths: ["scraper/**", "data/lines/excel_*.json", "data/lines/corrections_cfb.json", "data/lines/manual_cfb.json", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
