@@ -1,0 +1,9 @@
+[
+ {"season": 2023, "tab": "9-2",   "away": "Ball State",   "home": "Kent State",          "new_home": "Kentucky"},
+ {"season": 2023, "tab": "10-14", "away": "Pennsylvania", "home": "Dayton",              "new_home": "Columbia"},
+ {"season": 2023, "tab": "10-14", "away": "Presbyterian", "home": "Columbia",            "new_home": "Dayton"},
+ {"season": 2023, "tab": "10-14", "away": "Fordham",      "home": "Stonehill",           "new_home": "Stony Brook"},
+ {"season": 2023, "tab": "11-18", "away": "Rice",         "home": "Charleston Southern", "new_home": "Charlotte"},
+ {"season": 2024, "tab": "11-30", "away": "Fresno State", "home": "UC Davis",            "new_home": "UCLA"},
+ {"season": 2025, "tab": "8-29",  "away": "New Hampshire", "home": "Marist",             "new_away": "New Haven"}
+]

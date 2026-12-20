@@ -124,6 +124,26 @@ def score_mismatches(matched, events):
     return bad
 
 
+def apply_fixes(excel, season):
+    path = os.path.join(LINES, "corrections_cfb.json")
+    fixes = [f for f in (json.load(open(path)) if os.path.exists(path) else []) if f["season"] == season]
+    for g in excel:
+        for f in fixes:
+            if g["tab"] == f["tab"] and g["away"] == f["away"] and g["home"] == f["home"]:
+                g["away"] = f.get("new_away", g["away"]); g["home"] = f.get("new_home", g["home"])
+    return excel
+
+
+def dedupe(excel):
+    """The same game typed twice on one tab counts once."""
+    seen, out = set(), []
+    for g in excel:
+        k = (g["tab"], g["away"], g["home"])
+        if k not in seen:
+            seen.add(k); out.append(g)
+    return out
+
+
 def lines_for(g, side):
     """Lines from one team's point of view. side 0 = Excel away row, 1 = home row."""
     pick = lambda p: p[side] if p else None
@@ -173,6 +193,8 @@ def main():
         events = json.load(open(p))
         xl_path = os.path.join(LINES, f"excel_cfb_{season}.json")
         excel = json.load(open(xl_path)) if os.path.exists(xl_path) else []
+        # hand fixes for rows whose team names were typed wrong (checked against ESPN's scores)
+        excel = dedupe(apply_fixes(excel, season))
         matched, unmatched = match(excel, events) if excel else ({}, [])
         bad = score_mismatches(matched, events)
         json.dump({"season": season, "excel_games": len(excel), "matched": len(matched),
