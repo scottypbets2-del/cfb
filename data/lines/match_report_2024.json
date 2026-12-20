@@ -1,7 +1,7 @@
 {
  "season": 2024,
  "excel_games": 1561,
- "matched": 1560,
+ "matched": 1561,
  "score_mismatches": [
   {
    "date": "2024-11-02",
@@ -39,53 +39,5 @@
    "espn": "Colgate Raiders 20 vs Akron Zips 31"
   }
  ],
- "unmatched": [
-  {
-   "date": "2024-11-30",
-   "tab": "11-30",
-   "time": null,
-   "away": "Fresno State",
-   "home": "UC Davis",
-   "site": [
-    "Away",
-    "Home"
-   ],
-   "score_1h": [
-    10.0,
-    6.0
-   ],
-   "score_2h": [
-    3.0,
-    14.0
-   ],
-   "score_f": [
-    13.0,
-    20.0
-   ],
-   "open_spread": [
-    9.5,
-    -9.5
-   ],
-   "open_total": 48.0,
-   "ml": [
-    240.0,
-    -285.0
-   ],
-   "close_spread": [
-    7.5,
-    -7.5
-   ],
-   "close_total": 46.5,
-   "h1_spread": [
-    4.5,
-    -4.5
-   ],
-   "h1_total": 23.5,
-   "h2_spread": [
-    4.5,
-    -4.5
-   ],
-   "h2_total": 23.0
-  }
- ]
+ "unmatched": []
 }

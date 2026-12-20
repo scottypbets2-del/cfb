@@ -1,7 +1,7 @@
 {
  "season": 2025,
- "excel_games": 1625,
- "matched": 1623,
+ "excel_games": 1624,
+ "matched": 1624,
  "score_mismatches": [
   {
    "date": "2025-11-22",
@@ -39,88 +39,5 @@
    "espn": "North Carolina A&T Aggies 12 vs Stony Brook Seawolves 38"
   }
  ],
- "unmatched": [
-  {
-   "date": "2025-08-29",
-   "tab": "8-29",
-   "time": null,
-   "away": "New Hampshire",
-   "home": "Marist",
-   "site": [
-    "Away",
-    "Home"
-   ],
-   "score_1h": [
-    7.0,
-    17.0
-   ],
-   "score_2h": [
-    7.0,
-    14.0
-   ],
-   "score_f": [
-    14.0,
-    31.0
-   ],
-   "open_spread": [
-    -5.5,
-    5.5
-   ],
-   "open_total": 48.5,
-   "ml": [
-    -170.0,
-    145.0
-   ],
-   "close_spread": [
-    -3.5,
-    3.5
-   ],
-   "close_total": 48.5,
-   "h1_spread": null,
-   "h1_total": null,
-   "h2_spread": null,
-   "h2_total": null
-  },
-  {
-   "date": "2025-11-22",
-   "tab": "11-22",
-   "time": null,
-   "away": "Norfolk State",
-   "home": "Howard",
-   "site": [
-    "Away",
-    "Home"
-   ],
-   "score_1h": [
-    9.0,
-    23.0
-   ],
-   "score_2h": [
-    6.0,
-    21.0
-   ],
-   "score_f": [
-    15.0,
-    44.0
-   ],
-   "open_spread": [
-    3.5,
-    -3.5
-   ],
-   "open_total": 48.5,
-   "ml": [
-    140.0,
-    -172.0
-   ],
-   "close_spread": [
-    3.5,
-    -3.5
-   ],
-   "close_total": 48.5,
-   "h1_spread": null,
-   "h1_total": null,
-   "h2_spread": null,
-   "h2_total": null
-  }
- ]
+ "unmatched": []
 }
