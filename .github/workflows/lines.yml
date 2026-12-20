@@ -1,0 +1,39 @@
+name: Update lines only
+
+# When only betting lines change (Excel exports, corrections, hand-entered lines),
+# rebuild the team pages from the saved games without downloading ESPN again (~1 minute).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/lines/excel_*.json", "data/lines/corrections_cfb.json", "data/lines/manual_cfb.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Add betting lines and build each team's seasons
+        run: python scraper/build.py
+      - name: Save changes
+        run: |
+          git config user.name "cfb-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data data
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update lines $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase -X theirs -q && git push
+          fi

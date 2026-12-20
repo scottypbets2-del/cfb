@@ -239,6 +239,12 @@ def main():
                 if tid not in teams:
                     continue
                 g = cur_games.pop((tid, e["id"]), None) or game_from_event(e, me, op)
+                if not e["completed"] and e["state"] == "post":
+                    # canceled / postponed: ESPN shows 0-0; keep it out of every record
+                    g.pop("score", None); g.pop("result", None); g.pop("lines", None)
+                    g["detail"] = e["detail"] or "Canceled"
+                    per_team[tid].setdefault(season, []).append(g)
+                    continue
                 if len(me["ls"]) >= 4 and len(op["ls"]) >= 4:
                     g["linescore"] = {"us": me["ls"], "them": op["ls"]}
                 if m:
