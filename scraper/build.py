@@ -1,0 +1,197 @@
+"""Combine ESPN games (all seasons) with the betting lines and write each team's seasons.
+
+Inputs:
+  docs/data/teams/<id>.json        current-season team files written by espn.py
+  data/history/cfb_<season>.json   every game of each season, with quarter scores (history.py)
+  data/lines/excel_cfb_<season>.json   lines typed into the daily Excel sheets
+Output:
+  docs/data/teams/<id>.json gets "seasons": [{season, games}, ...] (newest first)
+  data/lines/match_report_<season>.json  Excel games that could not be matched
+"""
+import json, os, re, glob, difflib, datetime as dt
+from collections import defaultdict
+
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+TEAMS = os.path.join(ROOT, "docs", "data", "teams")
+HIST = os.path.join(ROOT, "data", "history")
+LINES = os.path.join(ROOT, "data", "lines")
+
+# Excel spellings that are not close to any ESPN name
+ALIAS = {
+    "central florida": "ucf", "miami ohio": "miami oh", "miami fl": "miami", "miami florida": "miami",
+    "southern cal": "usc", "southern california": "usc", "louisiana state": "lsu", "brigham young": "byu",
+    "texas christian": "tcu", "southern methodist": "smu", "connecticut": "uconn", "massachusetts": "umass",
+    "nevada las vegas": "unlv", "texas el paso": "utep", "texas san antonio": "utsa", "alabama birmingham": "uab",
+    "louisiana lafayette": "louisiana", "ul lafayette": "louisiana", "louisiana monroe": "ul monroe",
+    "ulm": "ul monroe", "florida international": "fiu", "fla international": "fiu", "florida atlantic": "fau",
+    "middle tennessee state": "middle tennessee", "mtsu": "middle tennessee", "ole miss": "ole miss",
+    "mississippi": "ole miss", "north carolina state": "nc state", "pittsburgh": "pitt", "app state": "appalachian st",
+    "appalachian state": "appalachian st", "hawaii": "hawai i", "san jose state": "san jose st",
+    "southern miss": "southern mississippi", "kent": "kent st", "sam houston state": "sam houston",
+    "army west point": "army", "east tennessee state": "east tennessee st", "etsu": "east tennessee st",
+}
+
+
+def norm(s):
+    s = (s or "").lower().replace("&", " and ").replace("'", "").replace("’", "")
+    s = re.sub(r"[().,\-/]", " ", s)
+    s = re.sub(r"\bstate\b", "st", s)
+    s = re.sub(r"\bsaint\b", "st", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def aliases(c):
+    out = {norm(x) for x in (c.get("loc"), c.get("short"), c.get("abbr"), c.get("name")) if x}
+    if c.get("name") and c.get("nick"):
+        out.add(norm(c["name"].replace(c["nick"], "")))
+    return {a for a in out if a}
+
+
+def sim(excel_name, c):
+    n = norm(excel_name)
+    n = norm(ALIAS.get(n, ALIAS.get(excel_name.lower().strip(), n)))
+    best = 0.0
+    for a in aliases(c):
+        if n == a:
+            return 1.0
+        best = max(best, difflib.SequenceMatcher(None, n, a).ratio())
+    return best
+
+
+def et_date(iso):
+    t = dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    return (t - dt.timedelta(hours=5)).date()
+
+
+def match(excel, events):
+    """Return {(event_id): (excel_game, flipped)} and the list of unmatched Excel games."""
+    by_day = defaultdict(list)
+    for e in events:
+        if e.get("date") and len(e["comps"]) == 2:
+            by_day[et_date(e["date"])].append(e)
+    post = [e for e in events if e.get("stype") == 3 and len(e["comps"]) == 2]
+    cands = []
+    for i, g in enumerate(excel):
+        if g["date"]:
+            d = dt.date.fromisoformat(g["date"])
+            pool = [(e, 0.0) for e in by_day[d]] + [(e, 0.08) for k in (-1, 1) for e in by_day[d + dt.timedelta(days=k)]]
+        else:                      # undated tab (2022 "Bowls"): any postseason game
+            pool = [(e, 0.0) for e in post]
+        for e, pen in pool:
+            c0, c1 = e["comps"]
+            a0, h1 = sim(g["away"], c0), sim(g["home"], c1)
+            a1, h0 = sim(g["away"], c1), sim(g["home"], c0)
+            if min(a0, h1) >= min(a1, h0):
+                lo, sc, flip = min(a0, h1), a0 + h1, False
+            else:
+                lo, sc, flip = min(a1, h0), a1 + h0, True
+            if lo >= 0.72:
+                cands.append((sc - pen, i, e["id"], flip))
+    cands.sort(reverse=True)
+    used_g, used_e, out = set(), set(), {}
+    for sc, i, eid, flip in cands:
+        if i in used_g or eid in used_e:
+            continue
+        used_g.add(i); used_e.add(eid)
+        out[eid] = (excel[i], flip)
+    unmatched = [g for i, g in enumerate(excel) if i not in used_g]
+    return out, unmatched
+
+
+def lines_for(g, side):
+    """Lines from one team's point of view. side 0 = Excel away row, 1 = home row."""
+    pick = lambda p: p[side] if p else None
+    L = {}
+    sp = {"open": pick(g["open_spread"]), "close": pick(g["close_spread"])}
+    tt = {"open": g["open_total"], "close": g["close_total"]}
+    if any(v is not None for v in sp.values()): L["spread"] = sp
+    if any(v is not None for v in tt.values()): L["total"] = tt
+    if g["ml"] and pick(g["ml"]) is not None: L["ml"] = {"close": pick(g["ml"])}
+    for k in ("h1", "h2"):
+        s, t = pick(g[f"{k}_spread"]), g[f"{k}_total"]
+        if s is not None or t is not None:
+            L[k] = {"spread": s, "total": t}
+    return L or None
+
+
+def game_from_event(e, me, op):
+    ha = "neutral" if e["neutral"] else me["ha"]
+    g = {
+        "id": e["id"], "date": e["date"], "timed": True, "week": e.get("week"),
+        "season_type": "post" if e.get("stype") == 3 else "reg", "ha": ha,
+        "opp": {"id": op["id"], "name": op["name"], "short": op["short"] or op["loc"], "abbr": op["abbr"],
+                "logo": op["logo"], "rank": op.get("rank")},
+        "state": e["state"], "detail": e["detail"], "note": e["note"], "tv": e.get("tv"),
+        "venue": e["venue"], "conf_game": e["conf_game"],
+    }
+    if e["state"] in ("in", "post"):
+        g["score"] = [me["score"], op["score"]]
+    if e["completed"] and g.get("score") and None not in g["score"]:
+        a, b = g["score"]
+        g["result"] = "W" if a > b else "L" if b > a else "T"
+    return g
+
+
+def main():
+    team_files = {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(TEAMS, "*.json"))}
+    teams = {tid: json.load(open(p)) for tid, p in team_files.items()}
+    hist_files = sorted(glob.glob(os.path.join(HIST, "cfb_*.json")))
+    if not hist_files:
+        print("No history yet; nothing to build."); return
+    cur = max(int(re.search(r"cfb_(\d{4})", p)[1]) for p in hist_files)
+
+    per_team = defaultdict(dict)       # tid -> season -> [games]
+    summary = []
+    for p in hist_files:
+        season = int(re.search(r"cfb_(\d{4})", p)[1])
+        events = json.load(open(p))
+        xl_path = os.path.join(LINES, f"excel_cfb_{season}.json")
+        excel = json.load(open(xl_path)) if os.path.exists(xl_path) else []
+        matched, unmatched = match(excel, events) if excel else ({}, [])
+        json.dump({"season": season, "excel_games": len(excel), "matched": len(matched),
+                   "unmatched": unmatched}, open(os.path.join(LINES, f"match_report_{season}.json"), "w"), indent=1)
+        summary.append(f"{season}: {len(events)} ESPN games, Excel {len(excel)}, matched {len(matched)}, unmatched {len(unmatched)}")
+
+        cur_games = {}
+        if season == cur:   # current season: keep espn.py's rows (future games, TV) and add to them
+            for tid, T in teams.items():
+                for g in T.get("games") or []:
+                    cur_games[(tid, g["id"])] = g
+        for e in events:
+            if len(e["comps"]) != 2:
+                continue
+            m = matched.get(e["id"])
+            for k in (0, 1):
+                me, op = e["comps"][k], e["comps"][1 - k]
+                tid = me["id"]
+                if tid not in teams:
+                    continue
+                g = cur_games.pop((tid, e["id"]), None) or game_from_event(e, me, op)
+                if len(me["ls"]) >= 4 and len(op["ls"]) >= 4:
+                    g["linescore"] = {"us": me["ls"], "them": op["ls"]}
+                if m:
+                    xg, flip = m
+                    # not flipped: Excel away row = comps[0], home row = comps[1]
+                    side = (1 - k) if flip else k
+                    L = lines_for(xg, side)
+                    if L: g["lines"] = L
+                per_team[tid].setdefault(season, []).append(g)
+        if season == cur:   # anything espn.py had that the scoreboard did not (e.g. far-future games)
+            for (tid, gid), g in cur_games.items():
+                per_team[tid].setdefault(season, []).append(g)
+
+    for tid, T in teams.items():
+        seasons = per_team.get(tid, {})
+        if cur not in seasons:
+            seasons[cur] = T.get("games") or []
+        T["seasons"] = [{"season": s, "games": sorted(gs, key=lambda g: g.get("date") or "")}
+                        for s, gs in sorted(seasons.items(), reverse=True)]
+        T.pop("games", None)
+        with open(team_files[tid], "w") as f:
+            json.dump(T, f, separators=(",", ":"))
+    print("\n".join(summary))
+
+
+if __name__ == "__main__":
+    main()

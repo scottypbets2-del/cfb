@@ -9,7 +9,7 @@ on:
   workflow_dispatch:            # Actions -> Update standings -> Run workflow
   push:                         # also run right away when the collector itself changes
     branches: [main]
-    paths: ["scraper/**", ".github/workflows/update.yml"]
+    paths: ["scraper/**", "data/lines/excel_*.json", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
@@ -29,11 +29,15 @@ jobs:
           python-version: "3.12"
       - name: Collect standings and schedules
         run: python scraper/espn.py
+      - name: Collect every game with quarter scores (past seasons are kept once saved)
+        run: python scraper/history.py
+      - name: Add betting lines and build each team's seasons
+        run: python scraper/build.py
       - name: Save changes
         run: |
           git config user.name "cfb-updater"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/data
+          git add docs/data data
           if git diff --cached --quiet; then
             echo "No changes."
           else
