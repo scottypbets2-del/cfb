@@ -184,6 +184,8 @@ def fill_gaps(L, f, tid):
     put("ml", "close", me.get("ml"))
     put("h1", "spread", me.get("h1_spread"))
     put("h1", "total", f.get("h1_total"))
+    put("h2", "spread", me.get("h2_spread"))
+    put("h2", "total", f.get("h2_total"))
     return L or None
 
 
@@ -232,6 +234,8 @@ def main():
     per_team = defaultdict(dict)       # tid -> season -> [games]
     fp = os.path.join(LINES, "oddsapi_cfb.json")
     FILL = json.load(open(fp)) if os.path.exists(fp) else {}
+    dp = os.path.join(LINES, "donbest_cfb.json")          # DonBest Line History (BetOnline, BetUS)
+    FILL_DB = json.load(open(dp)) if os.path.exists(dp) else {}
     summary = []
     for p in hist_files:
         season = int(re.search(r"cfb_(\d{4})", p)[1])
@@ -275,9 +279,10 @@ def main():
                     side = (1 - k) if flip else k
                     L = lines_for(xg, side)
                     if L: g["lines"] = L
-                if e["id"] in FILL:
-                    L = fill_gaps(g.get("lines"), FILL[e["id"]], tid)
-                    if L: g["lines"] = L
+                for src in (FILL_DB, FILL):
+                    if e["id"] in src:
+                        L = fill_gaps(g.get("lines"), src[e["id"]], tid)
+                        if L: g["lines"] = L
                 per_team[tid].setdefault(season, []).append(g)
         if season == cur:   # anything espn.py had that the scoreboard did not (e.g. far-future games)
             for (tid, gid), g in cur_games.items():
