@@ -167,6 +167,26 @@ def dedupe(excel):
     return out
 
 
+def fill_gaps(L, f, tid):
+    """Fill blanks in one team's lines from data/lines/oddsapi_cfb.json (never replaces a line)."""
+    if not f or f.get("status") != "ok":
+        return L
+    L = L or {}
+    me = (f.get("teams") or {}).get(tid, {})
+    def put(group, key, val):
+        if val is None:
+            return
+        d = L.setdefault(group, {})
+        if d.get(key) is None:
+            d[key] = val
+    put("spread", "close", me.get("spread"))
+    put("total", "close", f.get("total"))
+    put("ml", "close", me.get("ml"))
+    put("h1", "spread", me.get("h1_spread"))
+    put("h1", "total", f.get("h1_total"))
+    return L or None
+
+
 def lines_for(g, side):
     """Lines from one team's point of view. side 0 = Excel away row, 1 = home row."""
     pick = lambda p: p[side] if p else None
@@ -210,6 +230,8 @@ def main():
     cur = max(int(re.search(r"cfb_(\d{4})", p)[1]) for p in hist_files)
 
     per_team = defaultdict(dict)       # tid -> season -> [games]
+    fp = os.path.join(LINES, "oddsapi_cfb.json")
+    FILL = json.load(open(fp)) if os.path.exists(fp) else {}
     summary = []
     for p in hist_files:
         season = int(re.search(r"cfb_(\d{4})", p)[1])
@@ -252,6 +274,9 @@ def main():
                     # not flipped: Excel away row = comps[0], home row = comps[1]
                     side = (1 - k) if flip else k
                     L = lines_for(xg, side)
+                    if L: g["lines"] = L
+                if e["id"] in FILL:
+                    L = fill_gaps(g.get("lines"), FILL[e["id"]], tid)
                     if L: g["lines"] = L
                 per_team[tid].setdefault(season, []).append(g)
         if season == cur:   # anything espn.py had that the scoreboard did not (e.g. far-future games)
