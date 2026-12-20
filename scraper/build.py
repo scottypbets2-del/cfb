@@ -143,7 +143,7 @@ def lines_for(g, side):
 def game_from_event(e, me, op):
     ha = "neutral" if e["neutral"] else me["ha"]
     g = {
-        "id": e["id"], "date": e["date"], "timed": True, "week": e.get("week"),
+        "id": e["id"], "date": e["date"], "timed": True, "week": None if e.get("stype") == 3 else e.get("week"),
         "season_type": "post" if e.get("stype") == 3 else "reg", "ha": ha,
         "opp": {"id": op["id"], "name": op["name"], "short": op["short"] or op["loc"], "abbr": op["abbr"],
                 "logo": op["logo"], "rank": op.get("rank")},
