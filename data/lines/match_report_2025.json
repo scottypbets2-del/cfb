@@ -1,0 +1,2831 @@
+{
+ "season": 2025,
+ "excel_games": 1625,
+ "matched": 1563,
+ "unmatched": [
+  {
+   "date": "2025-08-28",
+   "tab": "8-28",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Oklahoma State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    17.0
+   ],
+   "score_2h": [
+    0.0,
+    10.0
+   ],
+   "score_f": [
+    7.0,
+    27.0
+   ],
+   "open_spread": [
+    20.5,
+    -20.5
+   ],
+   "open_total": 55.5,
+   "ml": [
+    1300.0,
+    -2800.0
+   ],
+   "close_spread": [
+    26.0,
+    -26.0
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    16.5,
+    -16.5
+   ],
+   "h1_total": 31.0,
+   "h2_spread": [
+    12.5,
+    -12.5
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2025-08-29",
+   "tab": "8-29",
+   "time": "19:00:00",
+   "away": "Appalachian State",
+   "home": "Charlotte",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    17.0,
+    3.0
+   ],
+   "score_2h": [
+    17.0,
+    8.0
+   ],
+   "score_f": [
+    34.0,
+    11.0
+   ],
+   "open_spread": [
+    -8.5,
+    8.5
+   ],
+   "open_total": 53.5,
+   "ml": [
+    -156.0,
+    136.0
+   ],
+   "close_spread": [
+    -3.0,
+    3.0
+   ],
+   "close_total": 48.5,
+   "h1_spread": [
+    -1.5,
+    1.5
+   ],
+   "h1_total": 23.5,
+   "h2_spread": [
+    -2.5,
+    2.5
+   ],
+   "h2_total": 23.5
+  },
+  {
+   "date": "2025-08-29",
+   "tab": "8-29",
+   "time": null,
+   "away": "New Hampshire",
+   "home": "Marist",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    17.0
+   ],
+   "score_2h": [
+    7.0,
+    14.0
+   ],
+   "score_f": [
+    14.0,
+    31.0
+   ],
+   "open_spread": [
+    -5.5,
+    5.5
+   ],
+   "open_total": 48.5,
+   "ml": [
+    -170.0,
+    145.0
+   ],
+   "close_spread": [
+    -3.5,
+    3.5
+   ],
+   "close_total": 48.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-09-06",
+   "tab": "9-6",
+   "time": null,
+   "away": "Lindenwood",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    6.0,
+    14.0
+   ],
+   "score_2h": [
+    7.0,
+    6.0
+   ],
+   "score_f": [
+    13.0,
+    20.0
+   ],
+   "open_spread": [
+    31.5,
+    -31.5
+   ],
+   "open_total": 52.5,
+   "ml": [
+    2800.0,
+    -20000.0
+   ],
+   "close_spread": [
+    30.5,
+    -30.5
+   ],
+   "close_total": 56.5,
+   "h1_spread": [
+    19.5,
+    -19.5
+   ],
+   "h1_total": 31.0,
+   "h2_spread": [
+    13.0,
+    -13.0
+   ],
+   "h2_total": 26.0
+  },
+  {
+   "date": "2025-09-06",
+   "tab": "9-6",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "UTEP",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    28.0
+   ],
+   "score_2h": [
+    10.0,
+    14.0
+   ],
+   "score_f": [
+    17.0,
+    42.0
+   ],
+   "open_spread": [
+    5.5,
+    -5.5
+   ],
+   "open_total": 51.5,
+   "ml": [
+    240.0,
+    -280.0
+   ],
+   "close_spread": [
+    7.5,
+    -7.5
+   ],
+   "close_total": 49.0,
+   "h1_spread": [
+    4.5,
+    -4.5
+   ],
+   "h1_total": 25.0,
+   "h2_spread": [
+    3.5,
+    -3.5
+   ],
+   "h2_total": 23.5
+  },
+  {
+   "date": "2025-09-13",
+   "tab": "9-13",
+   "time": "19:00:00",
+   "away": "Appalachian State",
+   "home": "Southern Miss",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    17.0
+   ],
+   "score_2h": [
+    15.0,
+    21.0
+   ],
+   "score_f": [
+    22.0,
+    38.0
+   ],
+   "open_spread": [
+    -1.0,
+    1.0
+   ],
+   "open_total": 52.5,
+   "ml": [
+    -155.0,
+    135.0
+   ],
+   "close_spread": [
+    -3.0,
+    3.0
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    -1.5,
+    1.5
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    -3.0,
+    3.0
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2025-09-13",
+   "tab": "9-13",
+   "time": null,
+   "away": "Southern Illinois",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    7.0
+   ],
+   "score_2h": [
+    20.0,
+    3.0
+   ],
+   "score_f": [
+    37.0,
+    10.0
+   ],
+   "open_spread": [
+    -1.5,
+    1.5
+   ],
+   "open_total": 53.5,
+   "ml": [
+    -165.0,
+    140.0
+   ],
+   "close_spread": [
+    -2.5,
+    2.5
+   ],
+   "close_total": 53.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-09-20",
+   "tab": "9-20",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Missouri State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    35.0
+   ],
+   "score_2h": [
+    10.0,
+    7.0
+   ],
+   "score_f": [
+    10.0,
+    42.0
+   ],
+   "open_spread": [
+    13.5,
+    -13.5
+   ],
+   "open_total": 52.5,
+   "ml": [
+    500.0,
+    -700.0
+   ],
+   "close_spread": [
+    14.5,
+    -14.5
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    8.0,
+    -8.0
+   ],
+   "h1_total": 28.0,
+   "h2_spread": [
+    4.5,
+    -4.5
+   ],
+   "h2_total": 23.0
+  },
+  {
+   "date": "2025-09-27",
+   "tab": "9-27",
+   "time": null,
+   "away": "SE Missouri State",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    21.0
+   ],
+   "score_2h": [
+    3.0,
+    13.0
+   ],
+   "score_f": [
+    10.0,
+    34.0
+   ],
+   "open_spread": [
+    -3.0,
+    3.0
+   ],
+   "open_total": 57.5,
+   "ml": [
+    -155.0,
+    130.0
+   ],
+   "close_spread": [
+    -3.5,
+    3.5
+   ],
+   "close_total": 56.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-09-27",
+   "tab": "9-27",
+   "time": "19:30:00",
+   "away": "Appalachian State",
+   "home": "Boise State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    24.0
+   ],
+   "score_2h": [
+    7.0,
+    23.0
+   ],
+   "score_f": [
+    14.0,
+    47.0
+   ],
+   "open_spread": [
+    14.5,
+    -14.5
+   ],
+   "open_total": 59.0,
+   "ml": [
+    637.0,
+    -950.0
+   ],
+   "close_spread": [
+    17.0,
+    -17.0
+   ],
+   "close_total": 59.5,
+   "h1_spread": [
+    10.0,
+    -10.0
+   ],
+   "h1_total": 30.5,
+   "h2_spread": [
+    7.5,
+    -7.5
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2025-10-04",
+   "tab": "10-4",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Lindenwood",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    7.0
+   ],
+   "score_2h": [
+    7.0,
+    23.0
+   ],
+   "score_f": [
+    14.0,
+    30.0
+   ],
+   "open_spread": [
+    -3.0,
+    3.0
+   ],
+   "open_total": 52.5,
+   "ml": [
+    -135.0,
+    115.0
+   ],
+   "close_spread": [
+    -2.5,
+    2.5
+   ],
+   "close_total": 52.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-10-04",
+   "tab": "10-4",
+   "time": "15:30:00",
+   "away": "Oregon State",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    17.0
+   ],
+   "score_2h": [
+    9.0,
+    10.0
+   ],
+   "score_f": [
+    23.0,
+    27.0
+   ],
+   "open_spread": [
+    1.0,
+    -1.0
+   ],
+   "open_total": 52.5,
+   "ml": [
+    100.0,
+    -120.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 53.5,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 26.5,
+   "h2_spread": [
+    -0.5,
+    0.5
+   ],
+   "h2_total": 26.5
+  },
+  {
+   "date": "2025-10-11",
+   "tab": "10-11",
+   "time": null,
+   "away": "Western Illinois",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    21.0,
+    20.0
+   ],
+   "score_2h": [
+    10.0,
+    12.0
+   ],
+   "score_f": [
+    31.0,
+    32.0
+   ],
+   "open_spread": [
+    14.5,
+    -14.5
+   ],
+   "open_total": 64.5,
+   "ml": [
+    425.0,
+    -575.0
+   ],
+   "close_spread": [
+    14.5,
+    -14.5
+   ],
+   "close_total": 62.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-10-11",
+   "tab": "10-11",
+   "time": null,
+   "away": "Appalachian State",
+   "home": "Georgia State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    0.0
+   ],
+   "score_2h": [
+    24.0,
+    20.0
+   ],
+   "score_f": [
+    41.0,
+    20.0
+   ],
+   "open_spread": [
+    -3.5,
+    3.5
+   ],
+   "open_total": 55.0,
+   "ml": [
+    -150.0,
+    130.0
+   ],
+   "close_spread": [
+    -2.5,
+    2.5
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    -1.5,
+    1.5
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    0.5,
+    -0.5
+   ],
+   "h2_total": 26.5
+  },
+  {
+   "date": "2025-10-18",
+   "tab": "10-18",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Gardner Webb",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    20.0,
+    0.0
+   ],
+   "score_2h": [
+    17.0,
+    7.0
+   ],
+   "score_f": [
+    37.0,
+    7.0
+   ],
+   "open_spread": [
+    7.5,
+    -7.5
+   ],
+   "open_total": 54.5,
+   "ml": [
+    260.0,
+    -320.0
+   ],
+   "close_spread": [
+    7.5,
+    -7.5
+   ],
+   "close_total": 54.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-10-18",
+   "tab": "10-18",
+   "time": "15:30:00",
+   "away": "Coastal Carolina",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    24.0
+   ],
+   "score_2h": [
+    28.0,
+    13.0
+   ],
+   "score_f": [
+    45.0,
+    37.0
+   ],
+   "open_spread": [
+    10.5,
+    -10.5
+   ],
+   "open_total": 49.0,
+   "ml": [
+    327.0,
+    -415.0
+   ],
+   "close_spread": [
+    10.5,
+    -10.5
+   ],
+   "close_total": 47.5,
+   "h1_spread": [
+    6.5,
+    -6.5
+   ],
+   "h1_total": 24.0,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2025-10-25",
+   "tab": "10-25",
+   "time": null,
+   "away": "Appalachian State",
+   "home": "Old Dominion",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    10.0
+   ],
+   "score_2h": [
+    14.0,
+    14.0
+   ],
+   "score_f": [
+    21.0,
+    24.0
+   ],
+   "open_spread": [
+    13.0,
+    -13.0
+   ],
+   "open_total": 62.5,
+   "ml": [
+    374.0,
+    -485.0
+   ],
+   "close_spread": [
+    13.5,
+    -13.5
+   ],
+   "close_total": 62.5,
+   "h1_spread": [
+    7.0,
+    -7.0
+   ],
+   "h1_total": 31.0,
+   "h2_spread": [
+    6.0,
+    -6.0
+   ],
+   "h2_total": 28.5
+  },
+  {
+   "date": "2025-11-01",
+   "tab": "11-1",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Eastern Illinois",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    6.0,
+    6.0
+   ],
+   "score_2h": [
+    21.0,
+    14.0
+   ],
+   "score_f": [
+    27.0,
+    20.0
+   ],
+   "open_spread": [
+    -5.5,
+    5.5
+   ],
+   "open_total": 49.5,
+   "ml": [
+    -185.0,
+    155.0
+   ],
+   "close_spread": [
+    -5.5,
+    5.5
+   ],
+   "close_total": 48.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-11-06",
+   "tab": "11-6",
+   "time": null,
+   "away": "Georgia Southern",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    19.0,
+    3.0
+   ],
+   "score_2h": [
+    6.0,
+    20.0
+   ],
+   "score_f": [
+    25.0,
+    23.0
+   ],
+   "open_spread": [
+    6.5,
+    -6.5
+   ],
+   "open_total": 62.5,
+   "ml": [
+    165.0,
+    -190.0
+   ],
+   "close_spread": [
+    5.0,
+    -5.0
+   ],
+   "close_total": 61.5,
+   "h1_spread": [
+    3.0,
+    -3.0
+   ],
+   "h1_total": 30.5,
+   "h2_spread": [
+    5.5,
+    -5.5
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2025-11-08",
+   "tab": "11-8",
+   "time": null,
+   "away": "Tennessee State",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    14.0
+   ],
+   "score_2h": [
+    7.0,
+    12.0
+   ],
+   "score_f": [
+    7.0,
+    26.0
+   ],
+   "open_spread": [
+    14.5,
+    -14.5
+   ],
+   "open_total": 49.5,
+   "ml": [
+    450.0,
+    -600.0
+   ],
+   "close_spread": [
+    14.5,
+    -14.5
+   ],
+   "close_total": 46.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-11-15",
+   "tab": "11-15",
+   "time": null,
+   "away": "Charleston Southern",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    0.0
+   ],
+   "score_2h": [
+    14.0,
+    17.0
+   ],
+   "score_f": [
+    14.0,
+    17.0
+   ],
+   "open_spread": [
+    10.5,
+    -10.5
+   ],
+   "open_total": 49.5,
+   "ml": [
+    350.0,
+    -450.0
+   ],
+   "close_spread": [
+    9.5,
+    -9.5
+   ],
+   "close_total": 43.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-11-15",
+   "tab": "11-15",
+   "time": "15:30:00",
+   "away": "Appalachian State",
+   "home": "James Madison",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    27.0
+   ],
+   "score_2h": [
+    10.0,
+    31.0
+   ],
+   "score_f": [
+    10.0,
+    58.0
+   ],
+   "open_spread": [
+    20.0,
+    -20.0
+   ],
+   "open_total": 54.5,
+   "ml": [
+    874.0,
+    -1500.0
+   ],
+   "close_spread": [
+    21.0,
+    -21.0
+   ],
+   "close_total": 53.0,
+   "h1_spread": [
+    11.5,
+    -11.5
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    9.0,
+    -9.0
+   ],
+   "h2_total": 24.0
+  },
+  {
+   "date": "2025-11-22",
+   "tab": "11-22",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Tennessee Tech",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    3.0
+   ],
+   "score_2h": [
+    7.0,
+    17.0
+   ],
+   "score_f": [
+    17.0,
+    20.0
+   ],
+   "open_spread": [
+    17.5,
+    -17.5
+   ],
+   "open_total": 55.5,
+   "ml": [
+    507.0,
+    -755.0
+   ],
+   "close_spread": [
+    16.5,
+    -16.5
+   ],
+   "close_total": 55.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-11-22",
+   "tab": "11-22",
+   "time": "14:30:00",
+   "away": "Marshall",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    21.0,
+    16.0
+   ],
+   "score_2h": [
+    3.0,
+    10.0
+   ],
+   "score_f": [
+    24.0,
+    26.0
+   ],
+   "open_spread": [
+    -3.0,
+    3.0
+   ],
+   "open_total": 54.0,
+   "ml": [
+    -185.0,
+    161.0
+   ],
+   "close_spread": [
+    -3.5,
+    3.5
+   ],
+   "close_total": 56.5,
+   "h1_spread": [
+    -2.5,
+    2.5
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    -0.5,
+    0.5
+   ],
+   "h2_total": 28.5
+  },
+  {
+   "date": "2025-11-22",
+   "tab": "11-22",
+   "time": null,
+   "away": "Norfolk State",
+   "home": "Howard",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    9.0,
+    23.0
+   ],
+   "score_2h": [
+    6.0,
+    21.0
+   ],
+   "score_f": [
+    15.0,
+    44.0
+   ],
+   "open_spread": [
+    3.5,
+    -3.5
+   ],
+   "open_total": 48.5,
+   "ml": [
+    140.0,
+    -172.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 48.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2025-11-29",
+   "tab": "11-29",
+   "time": "14:30:00",
+   "away": "Arkansas State",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    16.0,
+    16.0
+   ],
+   "score_2h": [
+    14.0,
+    13.0
+   ],
+   "score_f": [
+    30.0,
+    29.0
+   ],
+   "open_spread": [
+    2.0,
+    -2.0
+   ],
+   "open_total": 55.5,
+   "ml": [
+    -110.0,
+    -110.0
+   ],
+   "close_spread": [
+    0.0,
+    0.0
+   ],
+   "close_total": 55.0,
+   "h1_spread": [
+    0.0,
+    0.0
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": "2025-12-18 00:00:00",
+   "away": "Missouri State",
+   "home": "Arkansas State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    7.0,
+    24.0
+   ],
+   "score_2h": [
+    21.0,
+    10.0
+   ],
+   "score_f": [
+    28.0,
+    34.0
+   ],
+   "open_spread": [
+    2.5,
+    -2.5
+   ],
+   "open_total": 56.5,
+   "ml": [
+    103.0,
+    -123.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    0.0,
+    0.0
+   ],
+   "h1_total": 27.0,
+   "h2_spread": [
+    1.0,
+    -1.0
+   ],
+   "h2_total": 26.5
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": "2025-12-19 00:00:00",
+   "away": "Kennesaw State",
+   "home": "Western Michigan",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    0.0,
+    34.0
+   ],
+   "score_2h": [
+    6.0,
+    7.0
+   ],
+   "score_f": [
+    6.0,
+    41.0
+   ],
+   "open_spread": [
+    4.0,
+    -4.0
+   ],
+   "open_total": 47.5,
+   "ml": [
+    124.0,
+    -144.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 47.5,
+   "h1_spread": [
+    1.5,
+    -1.5
+   ],
+   "h1_total": 23.0,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 21.0
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": null,
+   "away": "Memphis",
+   "home": "NC State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    7.0,
+    31.0
+   ],
+   "score_2h": [
+    0.0,
+    0.0
+   ],
+   "score_f": [
+    7.0,
+    31.0
+   ],
+   "open_spread": [
+    5.5,
+    -5.5
+   ],
+   "open_total": 58.5,
+   "ml": [
+    142.0,
+    -162.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 56.0,
+   "h1_spread": [
+    2.5,
+    -2.5
+   ],
+   "h1_total": 28.0,
+   "h2_spread": [
+    -0.5,
+    0.5
+   ],
+   "h2_total": 26.5
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": null,
+   "away": "Alabama",
+   "home": "Oklahoma",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    17.0
+   ],
+   "score_2h": [
+    17.0,
+    7.0
+   ],
+   "score_f": [
+    34.0,
+    24.0
+   ],
+   "open_spread": [
+    -2.0,
+    2.0
+   ],
+   "open_total": 40.5,
+   "ml": [
+    118.0,
+    -138.0
+   ],
+   "close_spread": [
+    2.0,
+    -2.0
+   ],
+   "close_total": 42.5,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 20.5,
+   "h2_spread": [
+    1.0,
+    -1.0
+   ],
+   "h2_total": 22.5
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": "2025-12-20 00:00:00",
+   "away": "Miami Florida",
+   "home": "Texas A&M",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    0.0
+   ],
+   "score_2h": [
+    10.0,
+    3.0
+   ],
+   "score_f": [
+    10.0,
+    3.0
+   ],
+   "open_spread": [
+    3.5,
+    -3.5
+   ],
+   "open_total": 51.5,
+   "ml": [
+    135.0,
+    -155.0
+   ],
+   "close_spread": [
+    3.0,
+    -3.0
+   ],
+   "close_total": 48.5,
+   "h1_spread": [
+    2.0,
+    -2.0
+   ],
+   "h1_total": 23.5,
+   "h2_spread": [
+    3.0,
+    -3.0
+   ],
+   "h2_total": 21.0
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": null,
+   "away": "Tulane",
+   "home": "Mississippi",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    3.0,
+    17.0
+   ],
+   "score_2h": [
+    7.0,
+    24.0
+   ],
+   "score_f": [
+    10.0,
+    41.0
+   ],
+   "open_spread": [
+    17.5,
+    -17.5
+   ],
+   "open_total": 56.5,
+   "ml": [
+    616.0,
+    -905.0
+   ],
+   "close_spread": [
+    16.5,
+    -16.5
+   ],
+   "close_total": 57.5,
+   "h1_spread": [
+    10.0,
+    -10.0
+   ],
+   "h1_total": 29.5,
+   "h2_spread": [
+    6.0,
+    -6.0
+   ],
+   "h2_total": 25.5
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": null,
+   "away": "Montana",
+   "home": "Montana State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    16.0,
+    20.0
+   ],
+   "score_2h": [
+    7.0,
+    28.0
+   ],
+   "score_f": [
+    23.0,
+    48.0
+   ],
+   "open_spread": [
+    4.5,
+    -4.5
+   ],
+   "open_total": 59.0,
+   "ml": [
+    200.0,
+    -240.0
+   ],
+   "close_spread": [
+    6.5,
+    -6.5
+   ],
+   "close_total": 56.5,
+   "h1_spread": [
+    3.5,
+    -3.5
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    3.0,
+    -3.0
+   ],
+   "h2_total": 28.0
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": null,
+   "away": "Illinois State",
+   "home": "Villanova",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    21.0,
+    6.0
+   ],
+   "score_2h": [
+    9.0,
+    8.0
+   ],
+   "score_f": [
+    30.0,
+    14.0
+   ],
+   "open_spread": [
+    2.5,
+    -2.5
+   ],
+   "open_total": 53.0,
+   "ml": [
+    -113.0,
+    -107.0
+   ],
+   "close_spread": [
+    -1.0,
+    1.0
+   ],
+   "close_total": 50.5,
+   "h1_spread": [
+    -0.5,
+    0.5
+   ],
+   "h1_total": 24.5,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 23.5
+  },
+  {
+   "date": "2025-12-16",
+   "tab": "12-16",
+   "time": null,
+   "away": "James Madison",
+   "home": "Oregon",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    6.0,
+    34.0
+   ],
+   "score_2h": [
+    28.0,
+    17.0
+   ],
+   "score_f": [
+    34.0,
+    51.0
+   ],
+   "open_spread": [
+    21.0,
+    -21.0
+   ],
+   "open_total": 50.0,
+   "ml": [
+    979.0,
+    -1800.0
+   ],
+   "close_spread": [
+    20.5,
+    -20.5
+   ],
+   "close_total": 48.0,
+   "h1_spread": [
+    12.5,
+    -12.5
+   ],
+   "h1_total": 24.0,
+   "h2_spread": [
+    10.0,
+    -10.0
+   ],
+   "h2_total": 21.5
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": "2025-12-24 00:00:00",
+   "away": "California",
+   "home": "Hawaii",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    21.0,
+    10.0
+   ],
+   "score_2h": [
+    10.0,
+    25.0
+   ],
+   "score_f": [
+    31.0,
+    35.0
+   ],
+   "open_spread": [
+    -2.5,
+    2.5
+   ],
+   "open_total": 55.5,
+   "ml": [
+    110.0,
+    -130.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 50.5,
+   "h1_spread": [
+    0.0,
+    0.0
+   ],
+   "h1_total": 24.5,
+   "h2_spread": [
+    0.5,
+    -0.5
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": "2025-12-26 00:00:00",
+   "away": "Central Michigan",
+   "home": "Northwestern",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    0.0,
+    21.0
+   ],
+   "score_2h": [
+    7.0,
+    13.0
+   ],
+   "score_f": [
+    7.0,
+    34.0
+   ],
+   "open_spread": [
+    12.5,
+    -12.5
+   ],
+   "open_total": 44.5,
+   "ml": [
+    400.0,
+    -525.0
+   ],
+   "close_spread": [
+    13.5,
+    -13.5
+   ],
+   "close_total": 43.5,
+   "h1_spread": [
+    7.0,
+    -7.0
+   ],
+   "h1_total": 21.5,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 20.0
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "New Mexico",
+   "home": "Minnesota",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    6.0,
+    7.0
+   ],
+   "score_2h": [
+    11.0,
+    13.0
+   ],
+   "score_f": [
+    17.0,
+    20.0
+   ],
+   "open_spread": [
+    3.0,
+    -3.0
+   ],
+   "open_total": 49.5,
+   "ml": [
+    105.0,
+    -125.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 45.5,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 21.5,
+   "h2_spread": [
+    1.5,
+    -1.5
+   ],
+   "h2_total": 21.0
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "Florida International",
+   "home": "Texas San Antonio",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    14.0,
+    31.0
+   ],
+   "score_2h": [
+    6.0,
+    26.0
+   ],
+   "score_f": [
+    20.0,
+    57.0
+   ],
+   "open_spread": [
+    8.5,
+    -8.5
+   ],
+   "open_total": 57.5,
+   "ml": [
+    237.0,
+    -290.0
+   ],
+   "close_spread": [
+    7.5,
+    -7.5
+   ],
+   "close_total": 63.0,
+   "h1_spread": [
+    4.0,
+    -4.0
+   ],
+   "h1_total": 31.5,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 30.0
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": "2025-12-27 00:00:00",
+   "away": "Pittsburgh",
+   "home": "East Carolina",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    7.0,
+    3.0
+   ],
+   "score_2h": [
+    10.0,
+    20.0
+   ],
+   "score_f": [
+    17.0,
+    23.0
+   ],
+   "open_spread": [
+    -6.0,
+    6.0
+   ],
+   "open_total": 59.5,
+   "ml": [
+    -455.0,
+    354.0
+   ],
+   "close_spread": [
+    -12.0,
+    12.0
+   ],
+   "close_total": 51.5,
+   "h1_spread": [
+    -7.5,
+    7.5
+   ],
+   "h1_total": 26.5,
+   "h2_spread": [
+    -7.0,
+    7.0
+   ],
+   "h2_total": 22.5
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "Penn State",
+   "home": "Clemson",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    6.0,
+    3.0
+   ],
+   "score_2h": [
+    16.0,
+    7.0
+   ],
+   "score_f": [
+    22.0,
+    10.0
+   ],
+   "open_spread": [
+    -1.0,
+    1.0
+   ],
+   "open_total": 48.5,
+   "ml": [
+    103.0,
+    -123.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 48.0,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 23.5,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 20.5
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "Connecticut",
+   "home": "Army",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    10.0,
+    14.0
+   ],
+   "score_2h": [
+    6.0,
+    27.0
+   ],
+   "score_f": [
+    16.0,
+    41.0
+   ],
+   "open_spread": [
+    -3.5,
+    3.5
+   ],
+   "open_total": 48.5,
+   "ml": [
+    260.0,
+    -320.0
+   ],
+   "close_spread": [
+    8.0,
+    -8.0
+   ],
+   "close_total": 40.5,
+   "h1_spread": [
+    5.0,
+    -5.0
+   ],
+   "h1_total": 20.5,
+   "h2_spread": [
+    3.5,
+    -3.5
+   ],
+   "h2_total": 20.5
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "Georgia Tech",
+   "home": "BYU",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    21.0,
+    10.0
+   ],
+   "score_2h": [
+    0.0,
+    15.0
+   ],
+   "score_f": [
+    21.0,
+    25.0
+   ],
+   "open_spread": [
+    2.5,
+    -2.5
+   ],
+   "open_total": 55.5,
+   "ml": [
+    161.0,
+    -185.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 55.0,
+   "h1_spread": [
+    2.5,
+    -2.5
+   ],
+   "h1_total": 27.0,
+   "h2_spread": [
+    3.5,
+    -3.5
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "Miami Ohio",
+   "home": "Fresno State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    3.0,
+    9.0
+   ],
+   "score_2h": [
+    0.0,
+    9.0
+   ],
+   "score_f": [
+    3.0,
+    18.0
+   ],
+   "open_spread": [
+    3.5,
+    -3.5
+   ],
+   "open_total": 46.5,
+   "ml": [
+    174.0,
+    -200.0
+   ],
+   "close_spread": [
+    5.5,
+    -5.5
+   ],
+   "close_total": 40.5,
+   "h1_spread": [
+    3.0,
+    -3.0
+   ],
+   "h1_total": 20.5,
+   "h2_spread": [
+    0.5,
+    -0.5
+   ],
+   "h2_total": 20.0
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "North Texas",
+   "home": "San Diego State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    28.0,
+    20.0
+   ],
+   "score_2h": [
+    21.0,
+    27.0
+   ],
+   "score_f": [
+    49.0,
+    47.0
+   ],
+   "open_spread": [
+    -6.0,
+    6.0
+   ],
+   "open_total": 56.5,
+   "ml": [
+    -275.0,
+    226.0
+   ],
+   "close_spread": [
+    -7.0,
+    7.0
+   ],
+   "close_total": 55.0,
+   "h1_spread": [
+    -4.0,
+    4.0
+   ],
+   "h1_total": 27.0,
+   "h2_spread": [
+    -6.0,
+    6.0
+   ],
+   "h2_total": 28.0
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "Virginia",
+   "home": "Missouri",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    3.0,
+    7.0
+   ],
+   "score_2h": [
+    10.0,
+    0.0
+   ],
+   "score_f": [
+    13.0,
+    7.0
+   ],
+   "open_spread": [
+    7.0,
+    -7.0
+   ],
+   "open_total": 50.5,
+   "ml": [
+    156.0,
+    -178.0
+   ],
+   "close_spread": [
+    4.0,
+    -4.0
+   ],
+   "close_total": 43.0,
+   "h1_spread": [
+    3.0,
+    -3.0
+   ],
+   "h1_total": 21.0,
+   "h2_spread": [
+    0.5,
+    -0.5
+   ],
+   "h2_total": 20.5
+  },
+  {
+   "date": "2025-12-22",
+   "tab": "12-22",
+   "time": null,
+   "away": "LSU",
+   "home": "Houston",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    14.0,
+    21.0
+   ],
+   "score_2h": [
+    21.0,
+    17.0
+   ],
+   "score_f": [
+    35.0,
+    38.0
+   ],
+   "open_spread": [
+    3.0,
+    -3.0
+   ],
+   "open_total": 43.5,
+   "ml": [
+    -102.0,
+    -118.0
+   ],
+   "close_spread": [
+    1.0,
+    -1.0
+   ],
+   "close_total": 43.5,
+   "h1_spread": [
+    0.0,
+    0.0
+   ],
+   "h1_total": 21.0,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 21.5
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": "2025-12-29 00:00:00",
+   "away": "Georgia Southern",
+   "home": "Appalachian State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    13.0,
+    7.0
+   ],
+   "score_2h": [
+    16.0,
+    3.0
+   ],
+   "score_f": [
+    29.0,
+    10.0
+   ],
+   "open_spread": [
+    -2.0,
+    2.0
+   ],
+   "open_total": 59.5,
+   "ml": [
+    -360.0,
+    289.0
+   ],
+   "close_spread": [
+    -10.0,
+    10.0
+   ],
+   "close_total": 59.0,
+   "h1_spread": [
+    -6.5,
+    6.5
+   ],
+   "h1_total": 29.0,
+   "h2_spread": [
+    -4.0,
+    4.0
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": "2025-12-31 00:00:00",
+   "away": "Iowa",
+   "home": "Vanderbilt",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    14.0,
+    3.0
+   ],
+   "score_2h": [
+    20.0,
+    24.0
+   ],
+   "score_f": [
+    34.0,
+    27.0
+   ],
+   "open_spread": [
+    4.0,
+    -4.0
+   ],
+   "open_total": 49.5,
+   "ml": [
+    140.0,
+    -160.0
+   ],
+   "close_spread": [
+    3.0,
+    -3.0
+   ],
+   "close_total": 47.0,
+   "h1_spread": [
+    2.0,
+    -2.0
+   ],
+   "h1_total": 23.0,
+   "h2_spread": [
+    4.5,
+    -4.5
+   ],
+   "h2_total": 23.5
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Arizona State",
+   "home": "Duke",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    24.0,
+    28.0
+   ],
+   "score_2h": [
+    15.0,
+    14.0
+   ],
+   "score_f": [
+    39.0,
+    42.0
+   ],
+   "open_spread": [
+    1.5,
+    -1.5
+   ],
+   "open_total": 51.5,
+   "ml": [
+    161.0,
+    -185.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 49.5,
+   "h1_spread": [
+    2.5,
+    -2.5
+   ],
+   "h1_total": 24.0,
+   "h2_spread": [
+    -0.5,
+    0.5
+   ],
+   "h2_total": 28.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Michigan",
+   "home": "Texas",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    17.0,
+    17.0
+   ],
+   "score_2h": [
+    10.0,
+    24.0
+   ],
+   "score_f": [
+    27.0,
+    41.0
+   ],
+   "open_spread": [
+    4.5,
+    -4.5
+   ],
+   "open_total": 46.5,
+   "ml": [
+    149.0,
+    -170.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 50.5,
+   "h1_spread": [
+    3.0,
+    -3.0
+   ],
+   "h1_total": 24.0,
+   "h2_spread": [
+    3.0,
+    -3.0
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Nebraska",
+   "home": "Utah",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    14.0,
+    24.0
+   ],
+   "score_2h": [
+    8.0,
+    20.0
+   ],
+   "score_f": [
+    22.0,
+    44.0
+   ],
+   "open_spread": [
+    14.0,
+    -14.0
+   ],
+   "open_total": 49.5,
+   "ml": [
+    383.0,
+    -500.0
+   ],
+   "close_spread": [
+    13.0,
+    -13.0
+   ],
+   "close_total": 51.5,
+   "h1_spread": [
+    7.0,
+    -7.0
+   ],
+   "h1_total": 26.5,
+   "h2_spread": [
+    7.0,
+    -7.0
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Miami Florida",
+   "home": "Ohio State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    14.0,
+    0.0
+   ],
+   "score_2h": [
+    10.0,
+    14.0
+   ],
+   "score_f": [
+    24.0,
+    14.0
+   ],
+   "open_spread": [
+    6.0,
+    -6.0
+   ],
+   "open_total": 40.0,
+   "ml": [
+    263.0,
+    -325.0
+   ],
+   "close_spread": [
+    8.0,
+    -8.0
+   ],
+   "close_total": 40.0,
+   "h1_spread": [
+    4.5,
+    -4.5
+   ],
+   "h1_total": 20.0,
+   "h2_spread": [
+    7.5,
+    -7.5
+   ],
+   "h2_total": 21.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": "2026-01-01 00:00:00",
+   "away": "Oregon",
+   "home": "Texas Tech",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    6.0,
+    0.0
+   ],
+   "score_2h": [
+    17.0,
+    0.0
+   ],
+   "score_f": [
+    23.0,
+    0.0
+   ],
+   "open_spread": [
+    -3.0,
+    3.0
+   ],
+   "open_total": 52.5,
+   "ml": [
+    107.0,
+    -127.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 51.0,
+   "h1_spread": [
+    0.0,
+    0.0
+   ],
+   "h1_total": 24.0,
+   "h2_spread": [
+    0.5,
+    -0.5
+   ],
+   "h2_total": 23.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Alabama",
+   "home": "Indiana",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    0.0,
+    17.0
+   ],
+   "score_2h": [
+    3.0,
+    21.0
+   ],
+   "score_f": [
+    3.0,
+    38.0
+   ],
+   "open_spread": [
+    6.5,
+    -6.5
+   ],
+   "open_total": 48.5,
+   "ml": [
+    211.0,
+    -255.0
+   ],
+   "close_spread": [
+    7.0,
+    -7.0
+   ],
+   "close_total": 47.0,
+   "h1_spread": [
+    3.5,
+    -3.5
+   ],
+   "h1_total": 23.0,
+   "h2_spread": [
+    3.0,
+    -3.0
+   ],
+   "h2_total": 21.5
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Mississippi",
+   "home": "Georgia",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    12.0,
+    21.0
+   ],
+   "score_2h": [
+    27.0,
+    13.0
+   ],
+   "score_f": [
+    39.0,
+    34.0
+   ],
+   "open_spread": [
+    6.5,
+    -6.5
+   ],
+   "open_total": 55.5,
+   "ml": [
+    183.0,
+    -215.0
+   ],
+   "close_spread": [
+    6.0,
+    -6.0
+   ],
+   "close_total": 54.0,
+   "h1_spread": [
+    3.5,
+    -3.5
+   ],
+   "h1_total": 26.5,
+   "h2_spread": [
+    1.5,
+    -1.5
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": "2026-01-02 00:00:00",
+   "away": "Rice",
+   "home": "Texas State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    7.0,
+    10.0
+   ],
+   "score_2h": [
+    3.0,
+    31.0
+   ],
+   "score_f": [
+    10.0,
+    41.0
+   ],
+   "open_spread": [
+    10.5,
+    -10.5
+   ],
+   "open_total": 59.5,
+   "ml": [
+    709.0,
+    -1100.0
+   ],
+   "close_spread": [
+    19.5,
+    -19.5
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    11.0,
+    -11.0
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    10.0,
+    -10.0
+   ],
+   "h2_total": 24.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Navy",
+   "home": "Cincinnati",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    14.0,
+    7.0
+   ],
+   "score_2h": [
+    21.0,
+    6.0
+   ],
+   "score_f": [
+    35.0,
+    13.0
+   ],
+   "open_spread": [
+    6.5,
+    -6.5
+   ],
+   "open_total": 57.5,
+   "ml": [
+    -300.0,
+    245.0
+   ],
+   "close_spread": [
+    -7.5,
+    7.5
+   ],
+   "close_total": 58.0,
+   "h1_spread": [
+    -4.5,
+    4.5
+   ],
+   "h1_total": 29.5,
+   "h2_spread": [
+    -3.5,
+    3.5
+   ],
+   "h2_total": 24.0
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Wake Forest",
+   "home": "Mississippi State",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    15.0,
+    9.0
+   ],
+   "score_2h": [
+    28.0,
+    20.0
+   ],
+   "score_f": [
+    43.0,
+    29.0
+   ],
+   "open_spread": [
+    3.0,
+    -3.0
+   ],
+   "open_total": 56.5,
+   "ml": [
+    127.0,
+    -147.0
+   ],
+   "close_spread": [
+    3.0,
+    -3.0
+   ],
+   "close_total": 52.0,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 24.5,
+   "h2_spread": [
+    2.0,
+    -2.0
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2025-12-29",
+   "tab": "12-29",
+   "time": null,
+   "away": "Arizona",
+   "home": "SMU",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    0.0,
+    24.0
+   ],
+   "score_2h": [
+    19.0,
+    0.0
+   ],
+   "score_f": [
+    19.0,
+    24.0
+   ],
+   "open_spread": [
+    -1.5,
+    1.5
+   ],
+   "open_total": 52.5,
+   "ml": [
+    120.0,
+    -140.0
+   ],
+   "close_spread": [
+    2.5,
+    -2.5
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 26.5,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2026-01-05",
+   "tab": "1-5",
+   "time": null,
+   "away": "Miami Florida",
+   "home": "Mississippi",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    null,
+    null
+   ],
+   "score_2h": [
+    null,
+    null
+   ],
+   "score_f": [
+    0.0,
+    0.0
+   ],
+   "open_spread": [
+    -3.0,
+    3.0
+   ],
+   "open_total": 51.5,
+   "ml": null,
+   "close_spread": null,
+   "close_total": null,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-01-05",
+   "tab": "1-5",
+   "time": null,
+   "away": "Oregon",
+   "home": "Indiana",
+   "site": [
+    "Neutral",
+    "Neutral"
+   ],
+   "score_1h": [
+    null,
+    null
+   ],
+   "score_2h": [
+    null,
+    null
+   ],
+   "score_f": [
+    0.0,
+    0.0
+   ],
+   "open_spread": [
+    4.5,
+    -4.5
+   ],
+   "open_total": 47.5,
+   "ml": null,
+   "close_spread": null,
+   "close_total": null,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  }
+ ]
+}

@@ -1,0 +1,934 @@
+{
+ "season": 2026,
+ "excel_games": 1356,
+ "matched": 1335,
+ "unmatched": [
+  {
+   "date": "2026-08-27",
+   "tab": "8-27",
+   "time": null,
+   "away": "Central Arkansas",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    19.0,
+    17.0
+   ],
+   "score_2h": [
+    17.0,
+    7.0
+   ],
+   "score_f": [
+    36.0,
+    24.0
+   ],
+   "open_spread": [
+    3.0,
+    -3.0
+   ],
+   "open_total": 52.5,
+   "ml": [
+    110.0,
+    -130.0
+   ],
+   "close_spread": [
+    2.0,
+    -2.0
+   ],
+   "close_total": 50.5,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 26.5,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-09-05",
+   "tab": "9-5",
+   "time": null,
+   "away": "Maine",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    31.0
+   ],
+   "score_2h": [
+    3.0,
+    24.0
+   ],
+   "score_f": [
+    3.0,
+    55.0
+   ],
+   "open_spread": [
+    18.5,
+    -18.5
+   ],
+   "open_total": 53.5,
+   "ml": [
+    850.0,
+    -1400.0
+   ],
+   "close_spread": [
+    21.0,
+    -21.0
+   ],
+   "close_total": 53.5,
+   "h1_spread": [
+    13.5,
+    -13.5
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    10.5,
+    -10.5
+   ],
+   "h2_total": 23.0
+  },
+  {
+   "date": "2026-09-05",
+   "tab": "9-5",
+   "time": null,
+   "away": "Chicago State",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    21.0
+   ],
+   "score_2h": [
+    0.0,
+    21.0
+   ],
+   "score_f": [
+    7.0,
+    42.0
+   ],
+   "open_spread": [
+    43.0,
+    -43.0
+   ],
+   "open_total": 61.5,
+   "ml": null,
+   "close_spread": [
+    44.5,
+    -44.5
+   ],
+   "close_total": 62.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-09-12",
+   "tab": "9-12",
+   "time": "12:00:00",
+   "away": "Appalachian State",
+   "home": "East Carolina",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    10.0
+   ],
+   "score_2h": [
+    10.0,
+    14.0
+   ],
+   "score_f": [
+    27.0,
+    24.0
+   ],
+   "open_spread": [
+    9.5,
+    -9.5
+   ],
+   "open_total": 56.0,
+   "ml": [
+    195.0,
+    -235.0
+   ],
+   "close_spread": [
+    6.5,
+    -6.5
+   ],
+   "close_total": 55.5,
+   "h1_spread": [
+    4.0,
+    -4.0
+   ],
+   "h1_total": 28.0,
+   "h2_spread": [
+    2.5,
+    -2.5
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2026-09-12",
+   "tab": "9-12",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "West Virginia",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    21.0
+   ],
+   "score_2h": [
+    7.0,
+    31.0
+   ],
+   "score_f": [
+    7.0,
+    52.0
+   ],
+   "open_spread": [
+    41.5,
+    -41.5
+   ],
+   "open_total": 55.5,
+   "ml": null,
+   "close_spread": [
+    41.0,
+    -41.0
+   ],
+   "close_total": 57.0,
+   "h1_spread": [
+    24.5,
+    -24.5
+   ],
+   "h1_total": 31.5,
+   "h2_spread": [
+    15.5,
+    -15.5
+   ],
+   "h2_total": 23.5
+  },
+  {
+   "date": "2026-09-19",
+   "tab": "9-19",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Memphis",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    24.0
+   ],
+   "score_2h": [
+    14.0,
+    21.0
+   ],
+   "score_f": [
+    21.0,
+    45.0
+   ],
+   "open_spread": [
+    34.5,
+    -34.5
+   ],
+   "open_total": 57.5,
+   "ml": null,
+   "close_spread": [
+    33.5,
+    -33.5
+   ],
+   "close_total": 59.0,
+   "h1_spread": [
+    19.5,
+    -19.5
+   ],
+   "h1_total": 31.5,
+   "h2_spread": [
+    14.5,
+    -14.5
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2026-09-19",
+   "tab": "9-19",
+   "time": "21:30:00",
+   "away": "Charlotte",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    13.0
+   ],
+   "score_2h": [
+    4.0,
+    13.0
+   ],
+   "score_f": [
+    11.0,
+    26.0
+   ],
+   "open_spread": [
+    20.5,
+    -20.5
+   ],
+   "open_total": 50.0,
+   "ml": [
+    637.0,
+    -950.0
+   ],
+   "close_spread": [
+    15.5,
+    -15.5
+   ],
+   "close_total": 53.0,
+   "h1_spread": [
+    9.5,
+    -9.5
+   ],
+   "h1_total": 27.0,
+   "h2_spread": [
+    7.0,
+    -7.0
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2026-09-26",
+   "tab": "9-26",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Austin Peay",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    12.0,
+    7.0
+   ],
+   "score_2h": [
+    0.0,
+    28.0
+   ],
+   "score_f": [
+    12.0,
+    35.0
+   ],
+   "open_spread": [
+    15.5,
+    -15.5
+   ],
+   "open_total": 51.5,
+   "ml": [
+    550.0,
+    -900.0
+   ],
+   "close_spread": [
+    17.5,
+    -17.5
+   ],
+   "close_total": 54.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-09-26",
+   "tab": "9-26",
+   "time": "19:30:00",
+   "away": "Appalachian State",
+   "home": "NC State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    28.0
+   ],
+   "score_2h": [
+    21.0,
+    13.0
+   ],
+   "score_f": [
+    31.0,
+    41.0
+   ],
+   "open_spread": [
+    14.0,
+    -14.0
+   ],
+   "open_total": 55.0,
+   "ml": [
+    400.0,
+    -525.0
+   ],
+   "close_spread": [
+    13.0,
+    -13.0
+   ],
+   "close_total": 56.5,
+   "h1_spread": [
+    7.0,
+    -7.0
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    4.5,
+    -4.5
+   ],
+   "h2_total": 26.5
+  },
+  {
+   "date": "2026-10-10",
+   "tab": "10-10",
+   "time": "13:00:00",
+   "away": "Old Dominion",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    0.0
+   ],
+   "score_2h": [
+    10.0,
+    3.0
+   ],
+   "score_f": [
+    10.0,
+    3.0
+   ],
+   "open_spread": [
+    9.0,
+    -9.0
+   ],
+   "open_total": 51.5,
+   "ml": [
+    280.0,
+    -350.0
+   ],
+   "close_spread": [
+    9.0,
+    -9.0
+   ],
+   "close_total": 46.0,
+   "h1_spread": [
+    6.0,
+    -6.0
+   ],
+   "h1_total": 23.0,
+   "h2_spread": [
+    3.5,
+    -3.5
+   ],
+   "h2_total": 19.0
+  },
+  {
+   "date": "2026-10-10",
+   "tab": "10-10",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Tennessee State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    21.0
+   ],
+   "score_2h": [
+    28.0,
+    7.0
+   ],
+   "score_f": [
+    42.0,
+    28.0
+   ],
+   "open_spread": [
+    -8.5,
+    8.5
+   ],
+   "open_total": 45.5,
+   "ml": [
+    -370.0,
+    270.0
+   ],
+   "close_spread": [
+    -8.5,
+    8.5
+   ],
+   "close_total": 45.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-10-16",
+   "tab": "10-16",
+   "time": null,
+   "away": "Appalachian State",
+   "home": "Coastal Carolina",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    24.0
+   ],
+   "score_2h": [
+    21.0,
+    8.0
+   ],
+   "score_f": [
+    35.0,
+    32.0
+   ],
+   "open_spread": [
+    -1.5,
+    1.5
+   ],
+   "open_total": 52.0,
+   "ml": [
+    -112.0,
+    -108.0
+   ],
+   "close_spread": [
+    0.0,
+    0.0
+   ],
+   "close_total": 48.5,
+   "h1_spread": [
+    -0.5,
+    0.5
+   ],
+   "h1_total": 24.0,
+   "h2_spread": [
+    -3.0,
+    3.0
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2026-10-17",
+   "tab": "10-17",
+   "time": null,
+   "away": "Gardner Webb",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    7.0
+   ],
+   "score_2h": [
+    6.0,
+    10.0
+   ],
+   "score_f": [
+    6.0,
+    17.0
+   ],
+   "open_spread": [
+    -1.5,
+    1.5
+   ],
+   "open_total": 49.5,
+   "ml": [
+    -130.0,
+    100.0
+   ],
+   "close_spread": [
+    -1.5,
+    1.5
+   ],
+   "close_total": 51.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-10-22",
+   "tab": "10-22",
+   "time": null,
+   "away": "James Madison",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    10.0
+   ],
+   "score_2h": [
+    17.0,
+    24.0
+   ],
+   "score_f": [
+    31.0,
+    34.0
+   ],
+   "open_spread": [
+    -10.0,
+    10.0
+   ],
+   "open_total": 57.5,
+   "ml": [
+    -480.0,
+    370.0
+   ],
+   "close_spread": [
+    -11.5,
+    11.5
+   ],
+   "close_total": 57.0,
+   "h1_spread": [
+    -6.5,
+    6.5
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    -4.5,
+    4.5
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2026-10-24",
+   "tab": "10-24",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Western Illinois",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    21.0
+   ],
+   "score_2h": [
+    14.0,
+    34.0
+   ],
+   "score_f": [
+    24.0,
+    55.0
+   ],
+   "open_spread": [
+    2.5,
+    -2.5
+   ],
+   "open_total": 66.5,
+   "ml": [
+    105.0,
+    -135.0
+   ],
+   "close_spread": [
+    2.5,
+    -2.5
+   ],
+   "close_total": 51.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-10-31",
+   "tab": "10-31",
+   "time": null,
+   "away": "Eastern Illinois",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    24.0,
+    13.0
+   ],
+   "score_2h": [
+    21.0,
+    3.0
+   ],
+   "score_f": [
+    45.0,
+    16.0
+   ],
+   "open_spread": [
+    4.0,
+    -4.0
+   ],
+   "open_total": 48.0,
+   "ml": [
+    145.0,
+    -185.0
+   ],
+   "close_spread": [
+    5.5,
+    -5.5
+   ],
+   "close_total": 48.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-10-31",
+   "tab": "10-31",
+   "time": "18:30:00",
+   "away": "Appalachian State",
+   "home": "Georgia Southern",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    3.0,
+    10.0
+   ],
+   "score_2h": [
+    0.0,
+    9.0
+   ],
+   "score_f": [
+    3.0,
+    19.0
+   ],
+   "open_spread": [
+    3.0,
+    -3.0
+   ],
+   "open_total": 54.0,
+   "ml": [
+    186.0,
+    -220.0
+   ],
+   "close_spread": [
+    6.0,
+    -6.0
+   ],
+   "close_total": 55.0,
+   "h1_spread": [
+    3.5,
+    -3.5
+   ],
+   "h1_total": 28.0,
+   "h2_spread": [
+    2.5,
+    -2.5
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2026-11-07",
+   "tab": "11-7",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Charleston Southern",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    10.0
+   ],
+   "score_2h": [
+    6.0,
+    0.0
+   ],
+   "score_f": [
+    20.0,
+    10.0
+   ],
+   "open_spread": [
+    6.5,
+    -6.5
+   ],
+   "open_total": 46.5,
+   "ml": [
+    150.0,
+    -190.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 45.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-11-07",
+   "tab": "11-7",
+   "time": "14:30:00",
+   "away": "Georgia State",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    26.0,
+    14.0
+   ],
+   "score_2h": [
+    13.0,
+    9.0
+   ],
+   "score_f": [
+    39.0,
+    23.0
+   ],
+   "open_spread": [
+    3.5,
+    -3.5
+   ],
+   "open_total": 57.5,
+   "ml": [
+    195.0,
+    -235.0
+   ],
+   "close_spread": [
+    6.5,
+    -6.5
+   ],
+   "close_total": 54.5,
+   "h1_spread": [
+    3.5,
+    -3.5
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    6.0,
+    -6.0
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2026-11-14",
+   "tab": "11-14",
+   "time": null,
+   "away": "Lindenwood",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    21.0,
+    17.0
+   ],
+   "score_2h": [
+    10.0,
+    21.0
+   ],
+   "score_f": [
+    31.0,
+    38.0
+   ],
+   "open_spread": [
+    -2.5,
+    2.5
+   ],
+   "open_total": 49.5,
+   "ml": [
+    -130.0,
+    110.0
+   ],
+   "close_spread": [
+    -2.5,
+    2.5
+   ],
+   "close_total": 49.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2026-11-14",
+   "tab": "11-14",
+   "time": "18:00:00",
+   "away": "Appalachian State",
+   "home": "Marshall",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    6.0,
+    13.0
+   ],
+   "score_2h": [
+    14.0,
+    3.0
+   ],
+   "score_f": [
+    20.0,
+    16.0
+   ],
+   "open_spread": [
+    -2.5,
+    2.5
+   ],
+   "open_total": 53.5,
+   "ml": [
+    100.0,
+    -120.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 54.0,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    -0.5,
+    0.5
+   ],
+   "h2_total": 26.5
+  }
+ ]
+}

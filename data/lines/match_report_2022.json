@@ -1,0 +1,665 @@
+{
+ "season": 2022,
+ "excel_games": 1540,
+ "matched": 1526,
+ "unmatched": [
+  {
+   "date": "2022-09-01",
+   "tab": "9-1-22",
+   "time": null,
+   "away": "Western Illinois",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    21.0
+   ],
+   "score_2h": [
+    18.0,
+    21.0
+   ],
+   "score_f": [
+    25.0,
+    42.0
+   ],
+   "open_spread": [
+    5.0,
+    -5.0
+   ],
+   "open_total": 60.5,
+   "ml": [
+    600.0,
+    -900.0
+   ],
+   "close_spread": [
+    17.0,
+    -17.0
+   ],
+   "close_total": 61.5,
+   "h1_spread": [
+    10.0,
+    -10.0
+   ],
+   "h1_total": 32.0,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 28.5
+  },
+  {
+   "date": "2022-09-03",
+   "tab": "9-3-22",
+   "time": null,
+   "away": "Houston Baptist",
+   "home": "Northern Colorado",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    22.0,
+    14.0
+   ],
+   "score_2h": [
+    24.0,
+    20.0
+   ],
+   "score_f": [
+    46.0,
+    34.0
+   ],
+   "open_spread": [
+    13.0,
+    -13.0
+   ],
+   "open_total": 53.5,
+   "ml": [
+    550.0,
+    -800.0
+   ],
+   "close_spread": [
+    16.0,
+    -16.0
+   ],
+   "close_total": 53.5,
+   "h1_spread": [
+    9.0,
+    -9.0
+   ],
+   "h1_total": 27.5,
+   "h2_spread": [
+    9.0,
+    -9.0
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2022-09-08",
+   "tab": "9-8-22",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Missouri State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    21.0
+   ],
+   "score_2h": [
+    16.0,
+    14.0
+   ],
+   "score_f": [
+    30.0,
+    35.0
+   ],
+   "open_spread": [
+    -2.5,
+    2.5
+   ],
+   "open_total": 56.5,
+   "ml": [
+    438.0,
+    -575.0
+   ],
+   "close_spread": [
+    14.0,
+    -14.0
+   ],
+   "close_total": 58.5,
+   "h1_spread": [
+    7.0,
+    -7.0
+   ],
+   "h1_total": 29.5,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 29.5
+  },
+  {
+   "date": "2022-09-10",
+   "tab": "9-10-22",
+   "time": null,
+   "away": "Lindenwood",
+   "home": "Houston Baptist",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    6.0,
+    17.0
+   ],
+   "score_2h": [
+    15.0,
+    3.0
+   ],
+   "score_f": [
+    21.0,
+    20.0
+   ],
+   "open_spread": [
+    6.5,
+    -6.5
+   ],
+   "open_total": 64.0,
+   "ml": [
+    250.0,
+    -300.0
+   ],
+   "close_spread": [
+    -7.5,
+    7.5
+   ],
+   "close_total": 67.0,
+   "h1_spread": [
+    4.5,
+    -4.5
+   ],
+   "h1_total": 34.0,
+   "h2_spread": [
+    3.0,
+    -3.0
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2022-09-17",
+   "tab": "9-17-22",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Boise State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    20.0
+   ],
+   "score_2h": [
+    0.0,
+    10.0
+   ],
+   "score_f": [
+    7.0,
+    30.0
+   ],
+   "open_spread": [
+    28.5,
+    -28.5
+   ],
+   "open_total": 54.0,
+   "ml": [
+    1450.0,
+    -2750.0
+   ],
+   "close_spread": [
+    24.5,
+    -24.5
+   ],
+   "close_total": 53.5,
+   "h1_spread": [
+    14.5,
+    -14.5
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    10.0,
+    -10.0
+   ],
+   "h2_total": 24.5
+  },
+  {
+   "date": "2022-09-24",
+   "tab": "9-24-22",
+   "time": null,
+   "away": "Houston Baptist",
+   "home": "Texas State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    24.0
+   ],
+   "score_2h": [
+    0.0,
+    10.0
+   ],
+   "score_f": [
+    0.0,
+    34.0
+   ],
+   "open_spread": [
+    24.0,
+    -24.0
+   ],
+   "open_total": 59.5,
+   "ml": [
+    2750.0,
+    -6000.0
+   ],
+   "close_spread": [
+    27.5,
+    -27.5
+   ],
+   "close_total": 65.0,
+   "h1_spread": [
+    17.0,
+    -17.0
+   ],
+   "h1_total": 35.5,
+   "h2_spread": [
+    11.0,
+    -11.0
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2022-09-24",
+   "tab": "9-24-22",
+   "time": null,
+   "away": "Lindenwood",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    13.0,
+    21.0
+   ],
+   "score_2h": [
+    13.0,
+    35.0
+   ],
+   "score_f": [
+    26.0,
+    56.0
+   ],
+   "open_spread": [
+    22.5,
+    -22.5
+   ],
+   "open_total": 50.5,
+   "ml": [
+    2750.0,
+    -6000.0
+   ],
+   "close_spread": [
+    27.5,
+    -27.5
+   ],
+   "close_total": 52.0,
+   "h1_spread": [
+    17.0,
+    -17.0
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    10.5,
+    -10.5
+   ],
+   "h2_total": 24.0
+  },
+  {
+   "date": "2022-10-01",
+   "tab": "10-1-22",
+   "time": null,
+   "away": "Tennessee Tech",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    28.0
+   ],
+   "score_2h": [
+    14.0,
+    17.0
+   ],
+   "score_f": [
+    28.0,
+    45.0
+   ],
+   "open_spread": [
+    18.5,
+    -18.5
+   ],
+   "open_total": 53.5,
+   "ml": [
+    1050.0,
+    -1600.0
+   ],
+   "close_spread": [
+    21.5,
+    -21.5
+   ],
+   "close_total": 56.0,
+   "h1_spread": [
+    12.5,
+    -12.5
+   ],
+   "h1_total": 29.5,
+   "h2_spread": [
+    9.0,
+    -9.0
+   ],
+   "h2_total": 27.0
+  },
+  {
+   "date": "2022-10-08",
+   "tab": "10-8-22",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Murray State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    9.0
+   ],
+   "score_2h": [
+    31.0,
+    7.0
+   ],
+   "score_f": [
+    45.0,
+    16.0
+   ],
+   "open_spread": [
+    -14.5,
+    14.5
+   ],
+   "open_total": 55.0,
+   "ml": [
+    -800.0,
+    550.0
+   ],
+   "close_spread": [
+    -16.0,
+    16.0
+   ],
+   "close_total": 57.0,
+   "h1_spread": [
+    -9.0,
+    9.0
+   ],
+   "h1_total": 29.5,
+   "h2_spread": [
+    -7.0,
+    7.0
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2022-10-22",
+   "tab": "10-22-22",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Tennessee",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    52.0
+   ],
+   "score_2h": [
+    17.0,
+    13.0
+   ],
+   "score_f": [
+    24.0,
+    65.0
+   ],
+   "open_spread": [
+    37.5,
+    -37.5
+   ],
+   "open_total": 71.5,
+   "ml": [
+    15000.0,
+    -45000.0
+   ],
+   "close_spread": [
+    38.0,
+    -38.0
+   ],
+   "close_total": 71.5,
+   "h1_spread": [
+    24.0,
+    -24.0
+   ],
+   "h1_total": 40.5,
+   "h2_spread": [
+    14.0,
+    -14.0
+   ],
+   "h2_total": 29.5
+  },
+  {
+   "date": "2022-10-29",
+   "tab": "10-29-22",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Houston Christian",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    24.0,
+    14.0
+   ],
+   "score_2h": [
+    28.0,
+    14.0
+   ],
+   "score_f": [
+    52.0,
+    28.0
+   ],
+   "open_spread": [
+    -23.5,
+    23.5
+   ],
+   "open_total": 58.5,
+   "ml": [
+    -2500.0,
+    1400.0
+   ],
+   "close_spread": [
+    -24.0,
+    24.0
+   ],
+   "close_total": 58.0,
+   "h1_spread": [
+    -14.5,
+    14.5
+   ],
+   "h1_total": 31.0,
+   "h2_spread": [
+    -10.0,
+    10.0
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2022-11-05",
+   "tab": "11-5-22",
+   "time": null,
+   "away": "Kennesaw State",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    24.0
+   ],
+   "score_2h": [
+    27.0,
+    3.0
+   ],
+   "score_f": [
+    44.0,
+    27.0
+   ],
+   "open_spread": [
+    10.5,
+    -10.5
+   ],
+   "open_total": 64.0,
+   "ml": [
+    415.0,
+    -525.0
+   ],
+   "close_spread": [
+    13.5,
+    -13.5
+   ],
+   "close_total": 63.0,
+   "h1_spread": [
+    7.5,
+    -7.5
+   ],
+   "h1_total": 32.5,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 31.0
+  },
+  {
+   "date": "2022-11-12",
+   "tab": "11-12-22",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Tennessee State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    3.0
+   ],
+   "score_2h": [
+    6.0,
+    0.0
+   ],
+   "score_f": [
+    20.0,
+    3.0
+   ],
+   "open_spread": [
+    -13.0,
+    13.0
+   ],
+   "open_total": 54.5,
+   "ml": [
+    -525.0,
+    415.0
+   ],
+   "close_spread": [
+    -13.5,
+    13.5
+   ],
+   "close_total": 54.5,
+   "h1_spread": [
+    -7.5,
+    7.5
+   ],
+   "h1_total": 28.0,
+   "h2_spread": [
+    -6.0,
+    6.0
+   ],
+   "h2_total": 26.5
+  },
+  {
+   "date": "2022-11-19",
+   "tab": "11-19-22",
+   "time": null,
+   "away": "Eastern Illinois",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    21.0
+   ],
+   "score_2h": [
+    14.0,
+    13.0
+   ],
+   "score_f": [
+    31.0,
+    34.0
+   ],
+   "open_spread": [
+    20.5,
+    -20.5
+   ],
+   "open_total": 58.5,
+   "ml": [
+    1350.0,
+    -2300.0
+   ],
+   "close_spread": [
+    23.0,
+    -23.0
+   ],
+   "close_total": 58.5,
+   "h1_spread": [
+    13.5,
+    -13.5
+   ],
+   "h1_total": 31.5,
+   "h2_spread": [
+    10.0,
+    -10.0
+   ],
+   "h2_total": 28.0
+  }
+ ]
+}

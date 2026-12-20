@@ -1,0 +1,1664 @@
+{
+ "season": 2024,
+ "excel_games": 1561,
+ "matched": 1523,
+ "unmatched": [
+  {
+   "date": "2024-08-31",
+   "tab": "8-31",
+   "time": null,
+   "away": "East Tennessee State",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    7.0,
+    17.0
+   ],
+   "score_2h": [
+    3.0,
+    21.0
+   ],
+   "score_f": [
+    10.0,
+    38.0
+   ],
+   "open_spread": [
+    34.0,
+    -34.0
+   ],
+   "open_total": 55.5,
+   "ml": null,
+   "close_spread": [
+    33.0,
+    -33.0
+   ],
+   "close_total": null,
+   "h1_spread": [
+    20.5,
+    -20.5
+   ],
+   "h1_total": 31.5,
+   "h2_spread": [
+    14.5,
+    -14.5
+   ],
+   "h2_total": 27.5
+  },
+  {
+   "date": "2024-08-31",
+   "tab": "8-31",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Kansas State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    3.0,
+    17.0
+   ],
+   "score_2h": [
+    3.0,
+    24.0
+   ],
+   "score_f": [
+    6.0,
+    41.0
+   ],
+   "open_spread": [
+    36.0,
+    -36.0
+   ],
+   "open_total": 56.5,
+   "ml": null,
+   "close_spread": [
+    37.5,
+    -37.5
+   ],
+   "close_total": 57.5,
+   "h1_spread": [
+    23.0,
+    -23.0
+   ],
+   "h1_total": 31.0,
+   "h2_spread": [
+    14.0,
+    -14.0
+   ],
+   "h2_total": 24.0
+  },
+  {
+   "date": "2024-08-31",
+   "tab": "8-31",
+   "time": null,
+   "away": "Texas A&M Commerce",
+   "home": "San Diego State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    6.0,
+    3.0
+   ],
+   "score_2h": [
+    8.0,
+    42.0
+   ],
+   "score_f": [
+    14.0,
+    45.0
+   ],
+   "open_spread": [
+    32.5,
+    -32.5
+   ],
+   "open_total": 57.0,
+   "ml": null,
+   "close_spread": [
+    32.5,
+    -32.5
+   ],
+   "close_total": 57.0,
+   "h1_spread": [
+    20.5,
+    -20.5
+   ],
+   "h1_total": 31.0,
+   "h2_spread": [
+    14.5,
+    -14.5
+   ],
+   "h2_total": 28.0
+  },
+  {
+   "date": "2024-09-07",
+   "tab": "9-7",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "SE Missouri State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    14.0
+   ],
+   "score_2h": [
+    28.0,
+    31.0
+   ],
+   "score_f": [
+    42.0,
+    45.0
+   ],
+   "open_spread": [
+    1.5,
+    -1.5
+   ],
+   "open_total": 54.5,
+   "ml": [
+    125.0,
+    -150.0
+   ],
+   "close_spread": [
+    2.5,
+    -2.5
+   ],
+   "close_total": 54.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-09-07",
+   "tab": "9-7",
+   "time": "20:00:00",
+   "away": "Appalachian State",
+   "home": "Clemson",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    13.0,
+    56.0
+   ],
+   "score_2h": [
+    7.0,
+    10.0
+   ],
+   "score_f": [
+    20.0,
+    66.0
+   ],
+   "open_spread": [
+    17.0,
+    -17.0
+   ],
+   "open_total": 50.5,
+   "ml": [
+    605.0,
+    -25.0
+   ],
+   "close_spread": [
+    17.0,
+    -17.0
+   ],
+   "close_total": 52.0,
+   "h1_spread": [
+    9.5,
+    -9.5
+   ],
+   "h1_total": 27.0,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 21.5
+  },
+  {
+   "date": "2024-09-07",
+   "tab": "9-7",
+   "time": null,
+   "away": "Texas A&M Commerce",
+   "home": "UC Davis",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    9.0
+   ],
+   "score_2h": [
+    22.0,
+    27.0
+   ],
+   "score_f": [
+    22.0,
+    36.0
+   ],
+   "open_spread": [
+    23.5,
+    -23.5
+   ],
+   "open_total": 49.0,
+   "ml": [
+    1600.0,
+    -5000.0
+   ],
+   "close_spread": [
+    27.5,
+    -27.5
+   ],
+   "close_total": 49.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-09-14",
+   "tab": "9-14",
+   "time": "16:00:00",
+   "away": "Appalachian State",
+   "home": "East Carolina",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    16.0
+   ],
+   "score_2h": [
+    7.0,
+    3.0
+   ],
+   "score_f": [
+    21.0,
+    19.0
+   ],
+   "open_spread": [
+    -3.0,
+    3.0
+   ],
+   "open_total": 56.0,
+   "ml": [
+    -125.0,
+    105.0
+   ],
+   "close_spread": [
+    1.0,
+    -1.0
+   ],
+   "close_total": 57.5,
+   "h1_spread": [
+    0.0,
+    0.0
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 28.5
+  },
+  {
+   "date": "2024-09-14",
+   "tab": "9-14",
+   "time": null,
+   "away": "North Alabama",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    25.0,
+    20.0
+   ],
+   "score_2h": [
+    3.0,
+    23.0
+   ],
+   "score_f": [
+    28.0,
+    43.0
+   ],
+   "open_spread": [
+    11.5,
+    -11.5
+   ],
+   "open_total": 56.5,
+   "ml": [
+    368.0,
+    -595.0
+   ],
+   "close_spread": [
+    13.0,
+    -13.0
+   ],
+   "close_total": 56.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-09-14",
+   "tab": "9-14",
+   "time": null,
+   "away": "Grambling",
+   "home": "Texas A&M Commerce",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    21.0,
+    21.0
+   ],
+   "score_2h": [
+    14.0,
+    7.0
+   ],
+   "score_f": [
+    35.0,
+    28.0
+   ],
+   "open_spread": [
+    3.5,
+    -3.5
+   ],
+   "open_total": 53.5,
+   "ml": [
+    137.0,
+    -185.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 52.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-09-19",
+   "tab": "9-19",
+   "time": null,
+   "away": "South Alabama",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    28.0,
+    7.0
+   ],
+   "score_2h": [
+    20.0,
+    7.0
+   ],
+   "score_f": [
+    48.0,
+    14.0
+   ],
+   "open_spread": [
+    7.5,
+    -7.5
+   ],
+   "open_total": 64.0,
+   "ml": [
+    250.0,
+    -300.0
+   ],
+   "close_spread": [
+    8.0,
+    -8.0
+   ],
+   "close_total": 62.0,
+   "h1_spread": [
+    4.0,
+    -4.0
+   ],
+   "h1_total": 31.5,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 30.5
+  },
+  {
+   "date": "2024-09-21",
+   "tab": "9-21",
+   "time": null,
+   "away": "Sacramento State",
+   "home": "Texas A&M Commerce",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    20.0,
+    0.0
+   ],
+   "score_2h": [
+    14.0,
+    0.0
+   ],
+   "score_f": [
+    34.0,
+    0.0
+   ],
+   "open_spread": [
+    -19.5,
+    19.5
+   ],
+   "open_total": 60.0,
+   "ml": [
+    -1365.0,
+    623.0
+   ],
+   "close_spread": [
+    -19.5,
+    19.5
+   ],
+   "close_total": 58.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-09-21",
+   "tab": "9-21",
+   "time": null,
+   "away": "Missouri State",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    7.0
+   ],
+   "score_2h": [
+    21.0,
+    17.0
+   ],
+   "score_f": [
+    31.0,
+    24.0
+   ],
+   "open_spread": [
+    -2.0,
+    2.0
+   ],
+   "open_total": 56.5,
+   "ml": [
+    -160.0,
+    120.0
+   ],
+   "close_spread": [
+    -3.0,
+    3.0
+   ],
+   "close_total": 57.0,
+   "h1_spread": [
+    -2.5,
+    2.5
+   ],
+   "h1_total": 28.0,
+   "h2_spread": [
+    -1.0,
+    1.0
+   ],
+   "h2_total": 24.0
+  },
+  {
+   "date": "2024-09-28",
+   "tab": "9-28",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Kennesaw State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    10.0
+   ],
+   "score_2h": [
+    14.0,
+    3.0
+   ],
+   "score_f": [
+    24.0,
+    13.0
+   ],
+   "open_spread": [
+    1.5,
+    -1.5
+   ],
+   "open_total": 45.5,
+   "ml": [
+    -120.0,
+    100.0
+   ],
+   "close_spread": [
+    -1.0,
+    1.0
+   ],
+   "close_total": 45.5,
+   "h1_spread": [
+    -0.5,
+    0.5
+   ],
+   "h1_total": 22.0,
+   "h2_spread": [
+    -1.0,
+    1.0
+   ],
+   "h2_total": 523.0
+  },
+  {
+   "date": "2024-10-05",
+   "tab": "10-5",
+   "time": null,
+   "away": "Gardner Webb",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    3.0,
+    21.0
+   ],
+   "score_2h": [
+    14.0,
+    14.0
+   ],
+   "score_f": [
+    17.0,
+    35.0
+   ],
+   "open_spread": [
+    11.5,
+    -11.5
+   ],
+   "open_total": 53.5,
+   "ml": [
+    475.0,
+    -650.0
+   ],
+   "close_spread": [
+    13.0,
+    -13.0
+   ],
+   "close_total": 53.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-10-05",
+   "tab": "10-5",
+   "time": null,
+   "away": "Appalachian State",
+   "home": "Marshall",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    28.0
+   ],
+   "score_2h": [
+    20.0,
+    24.0
+   ],
+   "score_f": [
+    37.0,
+    52.0
+   ],
+   "open_spread": [
+    2.0,
+    -2.0
+   ],
+   "open_total": 57.5,
+   "ml": [
+    138.0,
+    -158.0
+   ],
+   "close_spread": [
+    3.0,
+    -3.0
+   ],
+   "close_total": 57.0,
+   "h1_spread": [
+    2.5,
+    -2.5
+   ],
+   "h1_total": 28.0,
+   "h2_spread": [
+    0.5,
+    -0.5
+   ],
+   "h2_total": 28.5
+  },
+  {
+   "date": "2024-10-05",
+   "tab": "10-5",
+   "time": null,
+   "away": "Texas A&M Commerce",
+   "home": "SE Louisiana",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    0.0,
+    7.0
+   ],
+   "score_2h": [
+    9.0,
+    14.0
+   ],
+   "score_f": [
+    9.0,
+    21.0
+   ],
+   "open_spread": [
+    10.5,
+    -10.5
+   ],
+   "open_total": 53.0,
+   "ml": [
+    350.0,
+    -450.0
+   ],
+   "close_spread": [
+    10.5,
+    -10.5
+   ],
+   "close_total": 53.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-10-12",
+   "tab": "10-12",
+   "time": null,
+   "away": "Texas A&M Commerce",
+   "home": "Northwestern State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    21.0,
+    7.0
+   ],
+   "score_2h": [
+    21.0,
+    14.0
+   ],
+   "score_f": [
+    42.0,
+    21.0
+   ],
+   "open_spread": [
+    -8.5,
+    8.5
+   ],
+   "open_total": 52.0,
+   "ml": [
+    -500.0,
+    375.0
+   ],
+   "close_spread": [
+    -10.0,
+    10.0
+   ],
+   "close_total": 49.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-10-12",
+   "tab": "10-12",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Western Illinois",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    28.0,
+    3.0
+   ],
+   "score_2h": [
+    17.0,
+    14.0
+   ],
+   "score_f": [
+    45.0,
+    17.0
+   ],
+   "open_spread": [
+    -21.0,
+    21.0
+   ],
+   "open_total": 60.5,
+   "ml": [
+    -1600.0,
+    900.0
+   ],
+   "close_spread": [
+    -22.0,
+    22.0
+   ],
+   "close_total": 59.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-10-12",
+   "tab": "10-12",
+   "time": null,
+   "away": "Appalachian State",
+   "home": "UL Lafayette",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    17.0
+   ],
+   "score_2h": [
+    10.0,
+    17.0
+   ],
+   "score_f": [
+    24.0,
+    34.0
+   ],
+   "open_spread": [
+    9.5,
+    -9.5
+   ],
+   "open_total": 63.5,
+   "ml": [
+    315.0,
+    -385.0
+   ],
+   "close_spread": [
+    10.5,
+    -10.5
+   ],
+   "close_total": 64.0,
+   "h1_spread": [
+    6.5,
+    -6.5
+   ],
+   "h1_total": 32.5,
+   "h2_spread": [
+    6.5,
+    -6.5
+   ],
+   "h2_total": 31.0
+  },
+  {
+   "date": "2024-10-19",
+   "tab": "10-19",
+   "time": "16:30:00",
+   "away": "Lamar",
+   "home": "Texas A&M Commerce",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    10.0
+   ],
+   "score_2h": [
+    12.0,
+    10.0
+   ],
+   "score_f": [
+    29.0,
+    20.0
+   ],
+   "open_spread": [
+    -3.5,
+    3.5
+   ],
+   "open_total": 47.5,
+   "ml": [
+    -205.0,
+    170.0
+   ],
+   "close_spread": [
+    -6.5,
+    6.5
+   ],
+   "close_total": 46.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-10-26",
+   "tab": "10-26",
+   "time": "13:00:00",
+   "away": "Georgia State",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    16.0,
+    18.0
+   ],
+   "score_2h": [
+    10.0,
+    15.0
+   ],
+   "score_f": [
+    26.0,
+    33.0
+   ],
+   "open_spread": [
+    8.5,
+    -8.5
+   ],
+   "open_total": 62.5,
+   "ml": [
+    235.0,
+    -280.0
+   ],
+   "close_spread": [
+    7.0,
+    -7.0
+   ],
+   "close_total": 59.0,
+   "h1_spread": [
+    4.0,
+    -4.0
+   ],
+   "h1_total": 30.5,
+   "h2_spread": [
+    3.5,
+    -3.5
+   ],
+   "h2_total": 31.5
+  },
+  {
+   "date": "2024-10-26",
+   "tab": "10-26",
+   "time": null,
+   "away": "Texas A&M Commerce",
+   "home": "Prairie View A&M",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    3.0,
+    21.0
+   ],
+   "score_2h": [
+    24.0,
+    13.0
+   ],
+   "score_f": [
+    27.0,
+    34.0
+   ],
+   "open_spread": [
+    -3.0,
+    3.0
+   ],
+   "open_total": 50.5,
+   "ml": [
+    -135.0,
+    115.0
+   ],
+   "close_spread": [
+    -3.0,
+    3.0
+   ],
+   "close_total": 50.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-10-26",
+   "tab": "10-26",
+   "time": null,
+   "away": "Eastern Illinois",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    21.0
+   ],
+   "score_2h": [
+    7.0,
+    31.0
+   ],
+   "score_f": [
+    17.0,
+    52.0
+   ],
+   "open_spread": [
+    16.5,
+    -16.5
+   ],
+   "open_total": 55.5,
+   "ml": [
+    575.0,
+    -850.0
+   ],
+   "close_spread": [
+    16.5,
+    -16.5
+   ],
+   "close_total": 54.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-02",
+   "tab": "11-2",
+   "time": "14:30:00",
+   "away": "Old Dominion",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    14.0
+   ],
+   "score_2h": [
+    3.0,
+    14.0
+   ],
+   "score_f": [
+    20.0,
+    28.0
+   ],
+   "open_spread": [
+    2.0,
+    -2.0
+   ],
+   "open_total": 59.5,
+   "ml": [
+    -145.0,
+    125.0
+   ],
+   "close_spread": [
+    -3.0,
+    3.0
+   ],
+   "close_total": 58.0,
+   "h1_spread": [
+    -1.0,
+    1.0
+   ],
+   "h1_total": 29.0,
+   "h2_spread": [
+    -0.5,
+    0.5
+   ],
+   "h2_total": 28.5
+  },
+  {
+   "date": "2024-11-02",
+   "tab": "11-2",
+   "time": "18:00:00",
+   "away": "Tennessee Martin",
+   "home": "Tennessee State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    28.0,
+    14.0
+   ],
+   "score_2h": [
+    0.0,
+    7.0
+   ],
+   "score_f": [
+    28.0,
+    21.0
+   ],
+   "open_spread": [
+    -14.5,
+    14.5
+   ],
+   "open_total": 52.0,
+   "ml": [
+    -600.0,
+    450.0
+   ],
+   "close_spread": [
+    -14.0,
+    14.0
+   ],
+   "close_total": 52.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-02",
+   "tab": "11-2",
+   "time": null,
+   "away": "Texas A&M Commerce",
+   "home": "McNeese State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    3.0,
+    24.0
+   ],
+   "score_2h": [
+    0.0,
+    7.0
+   ],
+   "score_f": [
+    3.0,
+    31.0
+   ],
+   "open_spread": [
+    12.0,
+    -12.0
+   ],
+   "open_total": 50.5,
+   "ml": [
+    320.0,
+    -400.0
+   ],
+   "close_spread": [
+    12.0,
+    -12.0
+   ],
+   "close_total": 50.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-07",
+   "tab": "11-7",
+   "time": null,
+   "away": "Appalachian State",
+   "home": "Coastal Carolina",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    17.0
+   ],
+   "score_2h": [
+    14.0,
+    21.0
+   ],
+   "score_f": [
+    24.0,
+    38.0
+   ],
+   "open_spread": [
+    1.0,
+    -1.0
+   ],
+   "open_total": 63.0,
+   "ml": [
+    -130.0,
+    110.0
+   ],
+   "close_spread": [
+    -2.0,
+    2.0
+   ],
+   "close_total": 63.0,
+   "h1_spread": [
+    -0.5,
+    0.5
+   ],
+   "h1_total": 31.0,
+   "h2_spread": [
+    -3.5,
+    3.5
+   ],
+   "h2_total": 31.0
+  },
+  {
+   "date": "2024-11-09",
+   "tab": "11-9",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Charleston Southern",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    16.0,
+    7.0
+   ],
+   "score_2h": [
+    24.0,
+    7.0
+   ],
+   "score_f": [
+    40.0,
+    14.0
+   ],
+   "open_spread": [
+    -16.5,
+    16.5
+   ],
+   "open_total": 45.5,
+   "ml": [
+    -875.0,
+    551.0
+   ],
+   "close_spread": [
+    -17.0,
+    17.0
+   ],
+   "close_total": 46.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-09",
+   "tab": "11-9",
+   "time": null,
+   "away": "Stephen F. Austin",
+   "home": "Texas A&M Commerce",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    10.0
+   ],
+   "score_2h": [
+    0.0,
+    9.0
+   ],
+   "score_f": [
+    14.0,
+    19.0
+   ],
+   "open_spread": [
+    -17.0,
+    17.0
+   ],
+   "open_total": 52.0,
+   "ml": [
+    -900.0,
+    600.0
+   ],
+   "close_spread": [
+    -17.0,
+    17.0
+   ],
+   "close_total": 52.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-16",
+   "tab": "11-16",
+   "time": null,
+   "away": "Houston Christian",
+   "home": "Texas A&M Commerce",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    14.0,
+    21.0
+   ],
+   "score_2h": [
+    26.0,
+    20.0
+   ],
+   "score_f": [
+    40.0,
+    41.0
+   ],
+   "open_spread": [
+    2.0,
+    -2.0
+   ],
+   "open_total": 52.5,
+   "ml": [
+    135.0,
+    -160.0
+   ],
+   "close_spread": [
+    3.0,
+    -3.0
+   ],
+   "close_total": 47.5,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-16",
+   "tab": "11-16",
+   "time": null,
+   "away": "Tennessee Tech",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    0.0
+   ],
+   "score_2h": [
+    0.0,
+    9.0
+   ],
+   "score_f": [
+    10.0,
+    9.0
+   ],
+   "open_spread": [
+    12.5,
+    -12.5
+   ],
+   "open_total": 52.0,
+   "ml": [
+    390.0,
+    -525.0
+   ],
+   "close_spread": [
+    13.0,
+    -13.0
+   ],
+   "close_total": 51.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-23",
+   "tab": "11-23",
+   "time": null,
+   "away": "Incarnate Word",
+   "home": "Texas A&M Commerce",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    17.0
+   ],
+   "score_2h": [
+    21.0,
+    7.0
+   ],
+   "score_f": [
+    38.0,
+    24.0
+   ],
+   "open_spread": [
+    -20.0,
+    20.0
+   ],
+   "open_total": 56.0,
+   "ml": [
+    -1200.0,
+    750.0
+   ],
+   "close_spread": [
+    -20.0,
+    20.0
+   ],
+   "close_total": 56.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-23",
+   "tab": "11-23",
+   "time": "14:30:00",
+   "away": "James Madison",
+   "home": "Appalachian State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    17.0,
+    24.0
+   ],
+   "score_2h": [
+    3.0,
+    10.0
+   ],
+   "score_f": [
+    20.0,
+    34.0
+   ],
+   "open_spread": [
+    -7.0,
+    7.0
+   ],
+   "open_total": 60.5,
+   "ml": [
+    -275.0,
+    230.0
+   ],
+   "close_spread": [
+    -7.5,
+    7.5
+   ],
+   "close_total": 57.0,
+   "h1_spread": [
+    -4.0,
+    4.0
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    -4.0,
+    4.0
+   ],
+   "h2_total": 30.0
+  },
+  {
+   "date": "2024-11-23",
+   "tab": "11-23",
+   "time": null,
+   "away": "Lindenwood",
+   "home": "Tennessee Martin",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    13.0,
+    7.0
+   ],
+   "score_2h": [
+    13.0,
+    26.0
+   ],
+   "score_f": [
+    26.0,
+    33.0
+   ],
+   "open_spread": [
+    17.5,
+    -17.5
+   ],
+   "open_total": 55.0,
+   "ml": [
+    549.0,
+    -1095.0
+   ],
+   "close_spread": [
+    18.5,
+    -18.5
+   ],
+   "close_total": 55.0,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  },
+  {
+   "date": "2024-11-30",
+   "tab": "11-30",
+   "time": "13:00:00",
+   "away": "Tennessee Martin",
+   "home": "New Hampshire",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    27.0,
+    7.0
+   ],
+   "score_2h": [
+    14.0,
+    3.0
+   ],
+   "score_f": [
+    41.0,
+    10.0
+   ],
+   "open_spread": [
+    1.0,
+    -1.0
+   ],
+   "open_total": 46.5,
+   "ml": [
+    -115.0,
+    -105.0
+   ],
+   "close_spread": [
+    -1.5,
+    1.5
+   ],
+   "close_total": 47.0,
+   "h1_spread": [
+    -0.5,
+    0.5
+   ],
+   "h1_total": 23.5,
+   "h2_spread": [
+    0.0,
+    0.0
+   ],
+   "h2_total": 23.5
+  },
+  {
+   "date": "2024-11-30",
+   "tab": "11-30",
+   "time": null,
+   "away": "Fresno State",
+   "home": "UC Davis",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    6.0
+   ],
+   "score_2h": [
+    3.0,
+    14.0
+   ],
+   "score_f": [
+    13.0,
+    20.0
+   ],
+   "open_spread": [
+    9.5,
+    -9.5
+   ],
+   "open_total": 48.0,
+   "ml": [
+    240.0,
+    -285.0
+   ],
+   "close_spread": [
+    7.5,
+    -7.5
+   ],
+   "close_total": 46.5,
+   "h1_spread": [
+    4.5,
+    -4.5
+   ],
+   "h1_total": 23.5,
+   "h2_spread": [
+    4.5,
+    -4.5
+   ],
+   "h2_total": 23.0
+  },
+  {
+   "date": "2024-11-30",
+   "tab": "11-30",
+   "time": null,
+   "away": "Appalachian State",
+   "home": "Georgia Southern",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    6.0,
+    15.0
+   ],
+   "score_2h": [
+    14.0,
+    14.0
+   ],
+   "score_f": [
+    20.0,
+    29.0
+   ],
+   "open_spread": [
+    2.5,
+    -2.5
+   ],
+   "open_total": 64.0,
+   "ml": [
+    115.0,
+    -135.0
+   ],
+   "close_spread": [
+    2.5,
+    -2.5
+   ],
+   "close_total": 60.0,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 30.0,
+   "h2_spread": [
+    -1.5,
+    1.5
+   ],
+   "h2_total": 28.5
+  },
+  {
+   "date": "2024-12-07",
+   "tab": "12-7",
+   "time": null,
+   "away": "Tennessee Martin",
+   "home": "Montana State",
+   "site": [
+    "Away",
+    "Home"
+   ],
+   "score_1h": [
+    10.0,
+    28.0
+   ],
+   "score_2h": [
+    7.0,
+    21.0
+   ],
+   "score_f": [
+    17.0,
+    49.0
+   ],
+   "open_spread": [
+    17.5,
+    -17.5
+   ],
+   "open_total": 54.5,
+   "ml": [
+    825.0,
+    -1400.0
+   ],
+   "close_spread": [
+    20.0,
+    -20.0
+   ],
+   "close_total": 54.5,
+   "h1_spread": [
+    11.0,
+    -11.0
+   ],
+   "h1_total": 28.5,
+   "h2_spread": [
+    10.0,
+    -10.0
+   ],
+   "h2_total": 27.5
+  }
+ ]
+}
