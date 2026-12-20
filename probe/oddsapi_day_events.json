@@ -1,0 +1,291 @@
+{
+ "americanfootball_ncaaf": [
+  {
+   "id": "c62889a44c822eaf71b9cd24f4eee875",
+   "game": "Iowa State Cyclones at UCF Knights",
+   "kickoff": "2026-11-20T23:00:00Z"
+  },
+  {
+   "id": "a365d6d7dcd55eca42de4791543e3f80",
+   "game": "Bowling Green Falcons at Toledo Rockets",
+   "kickoff": "2026-11-21T00:30:00Z"
+  },
+  {
+   "id": "f247efd606eabe7d3d87504bc3af43b4",
+   "game": "Clemson Tigers at Duke Blue Devils",
+   "kickoff": "2026-11-21T00:30:00Z"
+  },
+  {
+   "id": "9cf7e21a18746ad426fd1d901bdd0a88",
+   "game": "UTEP Miners at Air Force Falcons",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "59cb6c9beeb879b864784348e3803ff8",
+   "game": "Oregon Ducks at Michigan State Spartans",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "e497245c3311ac853201a67404dc82ea",
+   "game": "New Mexico Lobos at Wyoming Cowboys",
+   "kickoff": "2026-11-21T02:00:00Z"
+  }
+ ],
+ "basketball_ncaab": [
+  {
+   "id": "d6615873be75fcb42a72a8f14c93dd53",
+   "game": "Green Bay Phoenix at Florida St Seminoles",
+   "kickoff": "2026-11-20T17:00:00Z"
+  },
+  {
+   "id": "79e05f83b74f5df0385955f0d3f3cdcb",
+   "game": "Temple Owls at Middle Tennessee Blue Raiders",
+   "kickoff": "2026-11-20T17:30:00Z"
+  },
+  {
+   "id": "2c61b23dd09630b92c98ca00c4e8dad1",
+   "game": "Oklahoma St Cowboys at Minnesota Golden Gophers",
+   "kickoff": "2026-11-20T17:30:00Z"
+  },
+  {
+   "id": "d6250787bbbfa6483fa5032b6f00a3ac",
+   "game": "UAB Blazers at GW Revolutionaries",
+   "kickoff": "2026-11-20T19:00:00Z"
+  },
+  {
+   "id": "b2f8a6556938a584b2d3ce16aad1aa8c",
+   "game": "Western Illinois Leathernecks at Albany Great Danes",
+   "kickoff": "2026-11-20T20:00:00Z"
+  },
+  {
+   "id": "c42a6f010c505da91cae91ba184692fa",
+   "game": "Indiana St Sycamores at Stephen F. Austin Lumberjacks",
+   "kickoff": "2026-11-20T20:00:00Z"
+  },
+  {
+   "id": "8f88d57c43c67df9c1beb816e0c11d5c",
+   "game": "Northwestern Wildcats at Virginia Tech Hokies",
+   "kickoff": "2026-11-20T20:00:00Z"
+  },
+  {
+   "id": "58fd00286fe702703270602ff058da8b",
+   "game": "South Dakota St Jackrabbits at Idaho State Bengals",
+   "kickoff": "2026-11-20T21:00:00Z"
+  },
+  {
+   "id": "9d327abf7311461d1cfaeb835057b5db",
+   "game": "Rhode Island Rams at Liberty Flames",
+   "kickoff": "2026-11-20T21:30:00Z"
+  },
+  {
+   "id": "86aad9e9d1093833464eac0c88635a2c",
+   "game": "Manhattan Jaspers at Miami Hurricanes",
+   "kickoff": "2026-11-20T22:00:00Z"
+  },
+  {
+   "id": "d0029acaae5a5244f37f2de648af2fac",
+   "game": "Mercyhurst Lakers at Canisius Golden Griffins",
+   "kickoff": "2026-11-20T22:30:00Z"
+  },
+  {
+   "id": "e1804fe8283327513088eada01a00c7e",
+   "game": "Dayton Flyers at Utah Utes",
+   "kickoff": "2026-11-20T22:30:00Z"
+  },
+  {
+   "id": "18bce8d38273bd5b44a6768f1d5aa1d6",
+   "game": "Tenn-Martin Skyhawks at Southern Illinois Salukis",
+   "kickoff": "2026-11-20T22:30:00Z"
+  },
+  {
+   "id": "eaa7e563508f83b89da51b138fda7d0b",
+   "game": "Delaware Blue Hens at CSU Northridge Matadors",
+   "kickoff": "2026-11-20T23:00:00Z"
+  },
+  {
+   "id": "90a6a382f23f5dc02ca9a06d1a019861",
+   "game": "North Texas Mean Green at Appalachian St Mountaineers",
+   "kickoff": "2026-11-20T23:30:00Z"
+  },
+  {
+   "id": "4f71b0b4696cf2d3fa0688acb7fe896a",
+   "game": "Bellarmine Knights at Eastern Kentucky Colonels",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "0744ae65a239d93ad6981bcca04ec1d1",
+   "game": "Central Michigan Chippewas at Pittsburgh Panthers",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "cdf9ed66e5ad6a4af973a7c08740af15",
+   "game": "Coastal Carolina Chanticleers at Tennessee Volunteers",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "a4ecade84e986fc8617884b7fe54581e",
+   "game": "Niagara Purple Eagles at Delaware St Hornets",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "3290d93b2078b71d318a773cb4252d89",
+   "game": "Saint Joseph's Hawks at Drexel Dragons",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "70ee5e0a821c9547549edc4e946098e2",
+   "game": "Georgia St Panthers at Jacksonville St Gamecocks",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "60dd6652c2f1e4af18cc3ce565e8dd1d",
+   "game": "Harvard Crimson at Holy Cross Crusaders",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "f23f37ea3ecae62d09994228b460a5bb",
+   "game": "UMKC Kangaroos at Iona Gaels",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "75dbb2a9b9e7a17415777572d1623ad8",
+   "game": "SE Louisiana Lions at Kennesaw St Owls",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "6490128d2a737c7c4b91289a0b40a5d0",
+   "game": "Loyola (MD) Greyhounds at Virginia Cavaliers",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "660bc79d92165bc04fe6db1c51bfa80d",
+   "game": "Wagner Seahawks at Maryland Terrapins",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "d6bf1938b3e709f64957d9e071899659",
+   "game": "Monmouth Hawks at Princeton Tigers",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "e0a864edd8896bd3eb30a0eb1cd518fb",
+   "game": "Western Michigan Broncos at Mt. St. Mary's Mountaineers",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "f74a59473918b8b98feab33b4bf8b836",
+   "game": "Murray St Racers at Wisconsin Badgers",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "eba8e4a8e30f46858748483483f488ea",
+   "game": "Oakland Golden Grizzlies at Purdue Boilermakers",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "a873493a7ad136458cf98553f9c8a216",
+   "game": "Western Kentucky Hilltoppers at Richmond Spiders",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "8451559752d29c603ed0de56691dd802",
+   "game": "South Carolina St Bulldogs at The Citadel Bulldogs",
+   "kickoff": "2026-11-21T00:00:00Z"
+  },
+  {
+   "id": "100d3d166816eec2b3b05481324cd009",
+   "game": "Iowa Hawkeyes at Xavier Musketeers",
+   "kickoff": "2026-11-21T00:30:00Z"
+  },
+  {
+   "id": "8c80c405ee0dd1df68d714b6d8e13ec9",
+   "game": "Tulsa Golden Hurricane at Mississippi St Bulldogs",
+   "kickoff": "2026-11-21T00:30:00Z"
+  },
+  {
+   "id": "06df46ace9654cc71563660d03a73cf4",
+   "game": "UT-Arlington Mavericks at Northwestern St Demons",
+   "kickoff": "2026-11-21T00:30:00Z"
+  },
+  {
+   "id": "66a5eceb22c3b172e759e7b78d5c5b44",
+   "game": "Lipscomb Bisons at Alabama A&M Bulldogs",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "1979721bb34c2e7d265ac1601275c08e",
+   "game": "Miss Valley St Delta Devils at Arkansas Razorbacks",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "7dca3ce414b200c5bf9e73a01896e0a0",
+   "game": "Campbell Fighting Camels at Kansas St Wildcats",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "7a7ea19f66aa175473014416c6d00417",
+   "game": "East Carolina Pirates at Utah Valley Wolverines",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "9953076d1a99f171f14ffe7ea369f012",
+   "game": "Georgia Bulldogs at Georgia Tech Yellow Jackets",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "cd962be2d33dbd38b2b7d21dcd5fe124",
+   "game": "Kentucky Wildcats at Indiana Hoosiers",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "5510f024997e32ccb84f6d5ad2b58e8d",
+   "game": "Le Moyne Dolphins at Missouri Tigers",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "fcabf1a2b0755f9cb7af39534aae66a2",
+   "game": "South Alabama Jaguars at SMU Mustangs",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "d44e3c27019bbb61def8acdb1f51c22d",
+   "game": "UCF Knights at Vanderbilt Commodores",
+   "kickoff": "2026-11-21T01:00:00Z"
+  },
+  {
+   "id": "0bc84da1a3e9aff13e6946b3b29cf21a",
+   "game": "Sam Houston St Bearkats at Boise State Broncos",
+   "kickoff": "2026-11-21T02:00:00Z"
+  },
+  {
+   "id": "73becee99238228e81a7770cea1108c8",
+   "game": "CSU Bakersfield Roadrunners at Idaho Vandals",
+   "kickoff": "2026-11-21T02:00:00Z"
+  },
+  {
+   "id": "ccd4397771cec2458b64efaca3c2c783",
+   "game": "Eastern Illinois Panthers at Illinois Fighting Illini",
+   "kickoff": "2026-11-21T02:00:00Z"
+  },
+  {
+   "id": "6b10d0e25f551c8d3eb324fc144777a8",
+   "game": "Marshall Thundering Herd at North Carolina Tar Heels",
+   "kickoff": "2026-11-21T02:00:00Z"
+  },
+  {
+   "id": "e1a630421d7f278a4da6480a7d1c788f",
+   "game": "NC State Wolfpack at Seton Hall Pirates",
+   "kickoff": "2026-11-21T02:30:00Z"
+  },
+  {
+   "id": "4cdc62eabb761684bea423f40e8aa358",
+   "game": "Alabama St Hornets at Fresno St Bulldogs",
+   "kickoff": "2026-11-21T03:00:00Z"
+  },
+  {
+   "id": "facfbe499809f5b11e275d41d8d5b49d",
+   "game": "Saint Louis Billikens at Saint Mary's Gaels",
+   "kickoff": "2026-11-21T04:00:00Z"
+  }
+ ]
+}
