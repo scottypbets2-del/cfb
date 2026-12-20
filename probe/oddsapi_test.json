@@ -1,0 +1,2231 @@
+{
+ "credits_remaining": "18316",
+ "games": [
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2023-11-18",
+   "game": "Coastal Carolina Chanticleers at Army Black Knights",
+   "kickoff": "2023-11-18T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2023-11-18T16:50:41Z",
+     "books": {
+      "betonlineag": {
+       "spreads": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          -0.0,
+          -102
+         ],
+         [
+          "Coastal Carolina Chanticleers",
+          0.0,
+          -118
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "Over",
+          40.0,
+          -110
+         ],
+         [
+          "Under",
+          40.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2023-11-18T16:49:02Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          -0.0,
+          -105
+         ],
+         [
+          "Coastal Carolina Chanticleers",
+          0.0,
+          -115
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2023-11-18T16:49:02Z",
+        "outcomes": [
+         [
+          "Over",
+          20.5,
+          -105
+         ],
+         [
+          "Under",
+          20.5,
+          -115
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          null,
+          100
+         ],
+         [
+          "Coastal Carolina Chanticleers",
+          null,
+          -120
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          1.0,
+          -110
+         ],
+         [
+          "Coastal Carolina Chanticleers",
+          -1.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "Over",
+          40.5,
+          -110
+         ],
+         [
+          "Under",
+          40.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          0.5,
+          -117
+         ],
+         [
+          "Coastal Carolina Chanticleers",
+          -0.5,
+          -103
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "Over",
+          20.5,
+          -105
+         ],
+         [
+          "Under",
+          20.5,
+          -115
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2023-11-18T18:20:42Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2023-11-18T18:30:40Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2023-11-18T18:40:42Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2023-11-18T18:50:41Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2023-11-18",
+   "game": "Oklahoma Sooners at BYU Cougars",
+   "kickoff": "2023-11-18T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2023-11-18T16:50:41Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "BYU Cougars",
+          null,
+          1150
+         ],
+         [
+          "Oklahoma Sooners",
+          null,
+          -2500
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "BYU Cougars",
+          24.5,
+          -105
+         ],
+         [
+          "Oklahoma Sooners",
+          -24.5,
+          -115
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "Over",
+          59.0,
+          -115
+         ],
+         [
+          "Under",
+          59.0,
+          -105
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2023-11-18T16:49:04Z",
+        "outcomes": [
+         [
+          "BYU Cougars",
+          14.0,
+          105
+         ],
+         [
+          "Oklahoma Sooners",
+          -14.0,
+          -125
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2023-11-18T16:49:04Z",
+        "outcomes": [
+         [
+          "Over",
+          31.5,
+          -110
+         ],
+         [
+          "Under",
+          31.5,
+          -110
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "spreads": {
+        "last_update": "2023-11-18T16:49:51Z",
+        "outcomes": [
+         [
+          "BYU Cougars",
+          25.0,
+          -110
+         ],
+         [
+          "Oklahoma Sooners",
+          -25.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2023-11-18T16:49:51Z",
+        "outcomes": [
+         [
+          "Over",
+          59.5,
+          -110
+         ],
+         [
+          "Under",
+          59.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2023-11-18T16:49:51Z",
+        "outcomes": [
+         [
+          "BYU Cougars",
+          14.0,
+          105
+         ],
+         [
+          "Oklahoma Sooners",
+          -14.0,
+          -125
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2023-11-18T16:49:51Z",
+        "outcomes": [
+         [
+          "Over",
+          31.5,
+          -110
+         ],
+         [
+          "Under",
+          31.5,
+          -110
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2023-11-18T18:20:42Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2023-11-18T18:30:40Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2023-11-18T18:40:42Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2023-11-18T18:50:41Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2023-11-18",
+   "game": "East Carolina Pirates at Navy Midshipmen",
+   "kickoff": "2023-11-18T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2023-11-18T16:50:41Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "East Carolina Pirates",
+          null,
+          122
+         ],
+         [
+          "Navy Midshipmen",
+          null,
+          -143
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "East Carolina Pirates",
+          2.5,
+          -106
+         ],
+         [
+          "Navy Midshipmen",
+          -2.5,
+          -114
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2023-11-18T16:50:26Z",
+        "outcomes": [
+         [
+          "Over",
+          30.5,
+          -105
+         ],
+         [
+          "Under",
+          30.5,
+          -115
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2023-11-18T16:49:07Z",
+        "outcomes": [
+         [
+          "East Carolina Pirates",
+          1.0,
+          -115
+         ],
+         [
+          "Navy Midshipmen",
+          -1.0,
+          -105
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2023-11-18T16:49:07Z",
+        "outcomes": [
+         [
+          "Over",
+          15.5,
+          -120
+         ],
+         [
+          "Under",
+          15.5,
+          100
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "East Carolina Pirates",
+          null,
+          120
+         ],
+         [
+          "Navy Midshipmen",
+          null,
+          -140
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "East Carolina Pirates",
+          2.5,
+          -105
+         ],
+         [
+          "Navy Midshipmen",
+          -2.5,
+          -115
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "Over",
+          30.5,
+          -110
+         ],
+         [
+          "Under",
+          30.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "East Carolina Pirates",
+          1.0,
+          -115
+         ],
+         [
+          "Navy Midshipmen",
+          -1.0,
+          -105
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2023-11-18T16:49:50Z",
+        "outcomes": [
+         [
+          "Over",
+          15.5,
+          -123
+         ],
+         [
+          "Under",
+          15.5,
+          103
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2023-11-18T18:20:42Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2023-11-18T18:30:40Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2023-11-18T18:40:42Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2023-11-18T18:50:41Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2024-11-16",
+   "game": "Texas Longhorns at Arkansas Razorbacks",
+   "kickoff": "2024-11-16T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2024-11-16T16:50:38Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          null,
+          520
+         ],
+         [
+          "Texas Longhorns",
+          null,
+          -700
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          13.0,
+          -109
+         ],
+         [
+          "Texas Longhorns",
+          -13.0,
+          -111
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Over",
+          56.0,
+          -110
+         ],
+         [
+          "Under",
+          56.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2024-11-16T16:50:48Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          7.0,
+          -105
+         ],
+         [
+          "Texas Longhorns",
+          -7.0,
+          -115
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2024-11-16T16:50:48Z",
+        "outcomes": [
+         [
+          "Over",
+          28.5,
+          -110
+         ],
+         [
+          "Under",
+          28.5,
+          -110
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          null,
+          530
+         ],
+         [
+          "Texas Longhorns",
+          null,
+          -750
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          13.0,
+          -110
+         ],
+         [
+          "Texas Longhorns",
+          -13.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Over",
+          56.0,
+          -110
+         ],
+         [
+          "Under",
+          56.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          7.0,
+          100
+         ],
+         [
+          "Texas Longhorns",
+          -7.0,
+          -120
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Over",
+          28.5,
+          -115
+         ],
+         [
+          "Under",
+          28.5,
+          -105
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2024-11-16T18:20:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2024-11-16T18:30:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2024-11-16T18:40:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2024-11-16T18:50:39Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2024-11-16",
+   "game": "Clemson Tigers at Pittsburgh Panthers",
+   "kickoff": "2024-11-16T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2024-11-16T16:50:38Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          null,
+          -475
+         ],
+         [
+          "Pittsburgh Panthers",
+          null,
+          385
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -11.0,
+          -116
+         ],
+         [
+          "Pittsburgh Panthers",
+          11.0,
+          -104
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Over",
+          51.5,
+          -110
+         ],
+         [
+          "Under",
+          51.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2024-11-16T16:50:06Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -7.0,
+          -103
+         ],
+         [
+          "Pittsburgh Panthers",
+          7.0,
+          -117
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2024-11-16T16:50:06Z",
+        "outcomes": [
+         [
+          "Over",
+          26.0,
+          -115
+         ],
+         [
+          "Under",
+          26.0,
+          -105
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          null,
+          -500
+         ],
+         [
+          "Pittsburgh Panthers",
+          null,
+          390
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -12.0,
+          -110
+         ],
+         [
+          "Pittsburgh Panthers",
+          12.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Over",
+          51.0,
+          -110
+         ],
+         [
+          "Under",
+          51.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -7.0,
+          -105
+         ],
+         [
+          "Pittsburgh Panthers",
+          7.0,
+          -115
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Over",
+          26.0,
+          -105
+         ],
+         [
+          "Under",
+          26.0,
+          -115
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2024-11-16T18:20:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2024-11-16T18:30:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2024-11-16T18:40:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2024-11-16T18:50:39Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2024-11-16",
+   "game": "Utah Utes at Colorado Buffaloes",
+   "kickoff": "2024-11-16T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2024-11-16T16:50:38Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Colorado Buffaloes",
+          null,
+          -550
+         ],
+         [
+          "Utah Utes",
+          null,
+          430
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Colorado Buffaloes",
+          -13.5,
+          -113
+         ],
+         [
+          "Utah Utes",
+          13.5,
+          -107
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2024-11-16T16:50:17Z",
+        "outcomes": [
+         [
+          "Over",
+          43.0,
+          -110
+         ],
+         [
+          "Under",
+          43.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2024-11-16T16:50:21Z",
+        "outcomes": [
+         [
+          "Colorado Buffaloes",
+          -7.0,
+          -115
+         ],
+         [
+          "Utah Utes",
+          7.0,
+          -105
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2024-11-16T16:50:21Z",
+        "outcomes": [
+         [
+          "Over",
+          21.5,
+          -104
+         ],
+         [
+          "Under",
+          21.5,
+          -116
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Colorado Buffaloes",
+          null,
+          -600
+         ],
+         [
+          "Utah Utes",
+          null,
+          450
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Colorado Buffaloes",
+          -13.5,
+          -110
+         ],
+         [
+          "Utah Utes",
+          13.5,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Over",
+          43.0,
+          -110
+         ],
+         [
+          "Under",
+          43.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Colorado Buffaloes",
+          -7.5,
+          -110
+         ],
+         [
+          "Utah Utes",
+          7.5,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2024-11-16T16:50:36Z",
+        "outcomes": [
+         [
+          "Over",
+          21.5,
+          -105
+         ],
+         [
+          "Under",
+          21.5,
+          -115
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2024-11-16T18:20:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2024-11-16T18:30:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2024-11-16T18:40:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2024-11-16T18:50:39Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2025-11-22",
+   "game": "Tulsa Golden Hurricane at Army Black Knights",
+   "kickoff": "2025-11-22T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2025-11-22T16:50:37Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          null,
+          -365
+         ],
+         [
+          "Tulsa Golden Hurricane",
+          null,
+          292
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          -10.0,
+          -110
+         ],
+         [
+          "Tulsa Golden Hurricane",
+          10.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Over",
+          44.0,
+          -110
+         ],
+         [
+          "Under",
+          44.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-11-22T16:50:37Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          -6.0,
+          -110
+         ],
+         [
+          "Tulsa Golden Hurricane",
+          6.0,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-11-22T16:50:37Z",
+        "outcomes": [
+         [
+          "Over",
+          21.5,
+          -110
+         ],
+         [
+          "Under",
+          21.5,
+          -110
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          null,
+          -360
+         ],
+         [
+          "Tulsa Golden Hurricane",
+          null,
+          290
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          -10.0,
+          -110
+         ],
+         [
+          "Tulsa Golden Hurricane",
+          10.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Over",
+          44.0,
+          -110
+         ],
+         [
+          "Under",
+          44.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Army Black Knights",
+          -6.0,
+          -110
+         ],
+         [
+          "Tulsa Golden Hurricane",
+          6.0,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Over",
+          21.5,
+          -105
+         ],
+         [
+          "Under",
+          21.5,
+          -115
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2025-11-22T18:20:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2025-11-22T18:30:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2025-11-22T18:40:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2025-11-22T18:50:38Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2025-11-22",
+   "game": "Delaware Blue Hens at Wake Forest Demon Deacons",
+   "kickoff": "2025-11-22T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2025-11-22T16:50:37Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Delaware Blue Hens",
+          null,
+          637
+         ],
+         [
+          "Wake Forest Demon Deacons",
+          null,
+          -950
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Delaware Blue Hens",
+          18.0,
+          -115
+         ],
+         [
+          "Wake Forest Demon Deacons",
+          -18.0,
+          -105
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Over",
+          49.0,
+          -115
+         ],
+         [
+          "Under",
+          49.0,
+          -105
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-11-22T16:50:02Z",
+        "outcomes": [
+         [
+          "Delaware Blue Hens",
+          9.5,
+          100
+         ],
+         [
+          "Wake Forest Demon Deacons",
+          -9.5,
+          -120
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-11-22T16:50:02Z",
+        "outcomes": [
+         [
+          "Over",
+          26.5,
+          -110
+         ],
+         [
+          "Under",
+          26.5,
+          -110
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Delaware Blue Hens",
+          null,
+          650
+         ],
+         [
+          "Wake Forest Demon Deacons",
+          null,
+          -1000
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Delaware Blue Hens",
+          18.0,
+          -110
+         ],
+         [
+          "Wake Forest Demon Deacons",
+          -18.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Over",
+          49.5,
+          -110
+         ],
+         [
+          "Under",
+          49.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Delaware Blue Hens",
+          10.0,
+          -115
+         ],
+         [
+          "Wake Forest Demon Deacons",
+          -10.0,
+          -105
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Over",
+          26.5,
+          -110
+         ],
+         [
+          "Under",
+          26.5,
+          -110
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2025-11-22T18:20:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2025-11-22T18:30:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2025-11-22T18:40:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2025-11-22T18:50:38Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "americanfootball_ncaaf",
+   "date": "2025-11-22",
+   "game": "Kansas Jayhawks at Iowa State Cyclones",
+   "kickoff": "2025-11-22T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2025-11-22T16:50:37Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Iowa State Cyclones",
+          null,
+          -165
+         ],
+         [
+          "Kansas Jayhawks",
+          null,
+          145
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Iowa State Cyclones",
+          -3.5,
+          100
+         ],
+         [
+          "Kansas Jayhawks",
+          3.5,
+          -120
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-11-22T16:49:57Z",
+        "outcomes": [
+         [
+          "Over",
+          55.5,
+          -115
+         ],
+         [
+          "Under",
+          55.5,
+          -105
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-11-22T16:50:01Z",
+        "outcomes": [
+         [
+          "Iowa State Cyclones",
+          -2.5,
+          -110
+         ],
+         [
+          "Kansas Jayhawks",
+          2.5,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-11-22T16:50:01Z",
+        "outcomes": [
+         [
+          "Over",
+          27.5,
+          -115
+         ],
+         [
+          "Under",
+          27.5,
+          -105
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Iowa State Cyclones",
+          null,
+          -165
+         ],
+         [
+          "Kansas Jayhawks",
+          null,
+          142
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Iowa State Cyclones",
+          -3.5,
+          100
+         ],
+         [
+          "Kansas Jayhawks",
+          3.5,
+          -120
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Over",
+          55.5,
+          -110
+         ],
+         [
+          "Under",
+          55.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Iowa State Cyclones",
+          -2.5,
+          -110
+         ],
+         [
+          "Kansas Jayhawks",
+          2.5,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-11-22T16:49:44Z",
+        "outcomes": [
+         [
+          "Over",
+          27.5,
+          -115
+         ],
+         [
+          "Under",
+          27.5,
+          -105
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+85m",
+     "at": "2025-11-22T18:20:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+95m",
+     "at": "2025-11-22T18:30:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+105m",
+     "at": "2025-11-22T18:40:37Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+115m",
+     "at": "2025-11-22T18:50:38Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "basketball_ncaab",
+   "date": "2025-02-15",
+   "game": "Arkansas Razorbacks at Texas A&M Aggies",
+   "kickoff": "2025-02-15T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2025-02-15T16:50:38Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          null,
+          305
+         ],
+         [
+          "Texas A&M Aggies",
+          null,
+          -375
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          8.0,
+          -110
+         ],
+         [
+          "Texas A&M Aggies",
+          -8.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "Over",
+          142.0,
+          -120
+         ],
+         [
+          "Under",
+          142.0,
+          100
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-02-15T16:50:44Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          4.5,
+          -110
+         ],
+         [
+          "Texas A&M Aggies",
+          -4.5,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-02-15T16:50:44Z",
+        "outcomes": [
+         [
+          "Over",
+          66.0,
+          -110
+         ],
+         [
+          "Under",
+          66.0,
+          -110
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          null,
+          300
+         ],
+         [
+          "Texas A&M Aggies",
+          null,
+          -375
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          8.0,
+          -110
+         ],
+         [
+          "Texas A&M Aggies",
+          -8.0,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Over",
+          142.5,
+          -110
+         ],
+         [
+          "Under",
+          142.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Arkansas Razorbacks",
+          4.5,
+          -110
+         ],
+         [
+          "Texas A&M Aggies",
+          -4.5,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Over",
+          66.0,
+          -110
+         ],
+         [
+          "Under",
+          66.0,
+          -110
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+50m",
+     "at": "2025-02-15T17:45:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+58m",
+     "at": "2025-02-15T17:55:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+66m",
+     "at": "2025-02-15T18:05:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+74m",
+     "at": "2025-02-15T18:10:39Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "basketball_ncaab",
+   "date": "2025-02-15",
+   "game": "Clemson Tigers at Florida St Seminoles",
+   "kickoff": "2025-02-15T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2025-02-15T16:50:38Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          null,
+          -195
+         ],
+         [
+          "Florida St Seminoles",
+          null,
+          170
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -4.5,
+          -115
+         ],
+         [
+          "Florida St Seminoles",
+          4.5,
+          -105
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "Over",
+          141.5,
+          -135
+         ],
+         [
+          "Under",
+          141.5,
+          115
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-02-15T16:51:09Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -2.5,
+          -110
+         ],
+         [
+          "Florida St Seminoles",
+          2.5,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-02-15T16:51:09Z",
+        "outcomes": [
+         [
+          "Over",
+          66.5,
+          100
+         ],
+         [
+          "Under",
+          66.5,
+          -120
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          null,
+          -200
+         ],
+         [
+          "Florida St Seminoles",
+          null,
+          170
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -4.5,
+          -110
+         ],
+         [
+          "Florida St Seminoles",
+          4.5,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Over",
+          142.0,
+          -110
+         ],
+         [
+          "Under",
+          142.0,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Clemson Tigers",
+          -2.5,
+          -110
+         ],
+         [
+          "Florida St Seminoles",
+          2.5,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Over",
+          66.5,
+          -110
+         ],
+         [
+          "Under",
+          66.5,
+          -110
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+50m",
+     "at": "2025-02-15T17:45:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+58m",
+     "at": "2025-02-15T17:55:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+66m",
+     "at": "2025-02-15T18:05:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+74m",
+     "at": "2025-02-15T18:10:39Z",
+     "books": {}
+    }
+   ]
+  },
+  {
+   "sport": "basketball_ncaab",
+   "date": "2025-02-15",
+   "game": "DePaul Blue Demons at Xavier Musketeers",
+   "kickoff": "2025-02-15T17:00:00Z",
+   "snapshots": [
+    {
+     "when": "pre-game",
+     "at": "2025-02-15T16:50:38Z",
+     "books": {
+      "betonlineag": {
+       "h2h": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "DePaul Blue Demons",
+          null,
+          660
+         ],
+         [
+          "Xavier Musketeers",
+          null,
+          -1000
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "DePaul Blue Demons",
+          12.5,
+          -105
+         ],
+         [
+          "Xavier Musketeers",
+          -12.5,
+          -115
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-02-15T16:49:48Z",
+        "outcomes": [
+         [
+          "Over",
+          145.0,
+          110
+         ],
+         [
+          "Under",
+          145.0,
+          -130
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-02-15T16:51:09Z",
+        "outcomes": [
+         [
+          "DePaul Blue Demons",
+          7.0,
+          -110
+         ],
+         [
+          "Xavier Musketeers",
+          -7.0,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-02-15T16:51:09Z",
+        "outcomes": [
+         [
+          "Over",
+          68.0,
+          100
+         ],
+         [
+          "Under",
+          68.0,
+          -120
+         ]
+        ]
+       }
+      },
+      "betus": {
+       "h2h": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "DePaul Blue Demons",
+          null,
+          650
+         ],
+         [
+          "Xavier Musketeers",
+          null,
+          -1000
+         ]
+        ]
+       },
+       "spreads": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "DePaul Blue Demons",
+          12.5,
+          -110
+         ],
+         [
+          "Xavier Musketeers",
+          -12.5,
+          -110
+         ]
+        ]
+       },
+       "totals": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Over",
+          143.5,
+          -110
+         ],
+         [
+          "Under",
+          143.5,
+          -110
+         ]
+        ]
+       },
+       "spreads_h1": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "DePaul Blue Demons",
+          7.0,
+          -110
+         ],
+         [
+          "Xavier Musketeers",
+          -7.0,
+          -110
+         ]
+        ]
+       },
+       "totals_h1": {
+        "last_update": "2025-02-15T16:49:49Z",
+        "outcomes": [
+         [
+          "Over",
+          68.0,
+          100
+         ],
+         [
+          "Under",
+          68.0,
+          -120
+         ]
+        ]
+       }
+      }
+     }
+    },
+    {
+     "when": "kickoff+50m",
+     "at": "2025-02-15T17:45:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+58m",
+     "at": "2025-02-15T17:55:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+66m",
+     "at": "2025-02-15T18:05:38Z",
+     "books": {}
+    },
+    {
+     "when": "kickoff+74m",
+     "at": "2025-02-15T18:10:39Z",
+     "books": {}
+    }
+   ]
+  }
+ ]
+}
