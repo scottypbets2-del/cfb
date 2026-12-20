@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       script: {description: "script in tools/", default: oddsapi_test.py}
+      limit: {description: "LIMIT env (0 = no limit)", default: "0"}
 
 permissions:
   contents: write
@@ -13,7 +14,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,6 +22,7 @@ jobs:
       - run: python tools/${{ inputs.script || 'oddsapi_test.py' }}
         env:
           THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
+          LIMIT: ${{ inputs.limit || '0' }}
       - name: Save findings
         if: always()
         run: |

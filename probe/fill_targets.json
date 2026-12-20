@@ -1,0 +1,10679 @@
+[
+{
+"id": "401540431",
+"season": 2023,
+"date": "2023-10-14T20:00Z",
+"teams": {
+"2447": "Nicholls Colonels",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401540394",
+"season": 2023,
+"date": "2023-10-29T00:00Z",
+"teams": {
+"2377": "McNeese Cowboys",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401540360",
+"season": 2023,
+"date": "2023-11-04T19:00Z",
+"teams": {
+"2277": "Houston Christian Huskies",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401540433",
+"season": 2023,
+"date": "2023-11-11T20:00Z",
+"teams": {
+"2916": "Incarnate Word Cardinals",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401540434",
+"season": 2023,
+"date": "2023-11-18T20:00Z",
+"teams": {
+"2837": "Texas A&M-Commerce Lions",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401551756",
+"season": 2023,
+"date": "2023-12-26T19:00Z",
+"teams": {
+"135": "Minnesota Golden Gophers",
+"189": "Bowling Green Falcons"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551748",
+"season": 2023,
+"date": "2023-12-26T22:30Z",
+"teams": {
+"242": "Rice Owls",
+"326": "Texas State Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551757",
+"season": 2023,
+"date": "2023-12-27T02:00Z",
+"teams": {
+"2439": "UNLV Rebels",
+"2305": "Kansas Jayhawks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551758",
+"season": 2023,
+"date": "2023-12-27T19:00Z",
+"teams": {
+"2655": "Tulane Green Wave",
+"259": "Virginia Tech Hokies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551761",
+"season": 2023,
+"date": "2023-12-27T22:30Z",
+"teams": {
+"277": "West Virginia Mountaineers",
+"153": "North Carolina Tar Heels"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401581109",
+"season": 2023,
+"date": "2023-12-28T01:00Z",
+"teams": {
+"97": "Louisville Cardinals",
+"30": "USC Trojans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551749",
+"season": 2023,
+"date": "2023-12-28T02:00Z",
+"teams": {
+"197": "Oklahoma State Cowboys",
+"245": "Texas A&M Aggies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551750",
+"season": 2023,
+"date": "2023-12-28T16:00Z",
+"teams": {
+"2567": "SMU Mustangs",
+"103": "Boston College Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551762",
+"season": 2023,
+"date": "2023-12-28T19:15Z",
+"teams": {
+"2390": "Miami Hurricanes",
+"164": "Rutgers Scarlet Knights"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551764",
+"season": 2023,
+"date": "2023-12-28T22:45Z",
+"teams": {
+"2306": "Kansas State Wildcats",
+"152": "NC State Wolfpack"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551765",
+"season": 2023,
+"date": "2023-12-29T02:15Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"12": "Arizona Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551766",
+"season": 2023,
+"date": "2023-12-29T17:00Z",
+"teams": {
+"228": "Clemson Tigers",
+"96": "Kentucky Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551798",
+"season": 2023,
+"date": "2023-12-29T19:00Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"204": "Oregon State Beavers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551767",
+"season": 2023,
+"date": "2023-12-29T20:30Z",
+"teams": {
+"235": "Memphis Tigers",
+"66": "Iowa State Cyclones"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551768",
+"season": 2023,
+"date": "2023-12-30T01:00Z",
+"teams": {
+"142": "Missouri Tigers",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551769",
+"season": 2023,
+"date": "2023-12-30T17:00Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"213": "Penn State Nittany Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551770",
+"season": 2023,
+"date": "2023-12-30T19:00Z",
+"teams": {
+"120": "Maryland Terrapins",
+"2": "Auburn Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551773",
+"season": 2023,
+"date": "2023-12-30T21:00Z",
+"teams": {
+"52": "Florida State Seminoles",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401554566",
+"season": 2023,
+"date": "2023-12-30T21:30Z",
+"teams": {
+"2649": "Toledo Rockets",
+"2751": "Wyoming Cowboys"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551778",
+"season": 2023,
+"date": "2024-01-01T17:00Z",
+"teams": {
+"275": "Wisconsin Badgers",
+"99": "LSU Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551780",
+"season": 2023,
+"date": "2024-01-01T18:00Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"2633": "Tennessee Volunteers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551782",
+"season": 2023,
+"date": "2024-01-01T18:00Z",
+"teams": {
+"2483": "Oregon Ducks",
+"2335": "Liberty Flames"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551786",
+"season": 2023,
+"date": "2024-01-01T22:00Z",
+"teams": {
+"130": "Michigan Wolverines",
+"333": "Alabama Crimson Tide"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401551788",
+"season": 2023,
+"date": "2024-01-02T02:00Z",
+"teams": {
+"251": "Texas Longhorns",
+"264": "Washington Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401555031",
+"season": 2023,
+"date": "2024-01-07T19:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401551789",
+"season": 2023,
+"date": "2024-01-09T00:30Z",
+"teams": {
+"264": "Washington Huskies",
+"130": "Michigan Wolverines"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401634133",
+"season": 2024,
+"date": "2024-08-31T19:30Z",
+"teams": {
+"2026": "App State Mountaineers",
+"2193": "East Tennessee State Buccaneers"
+},
+"need": [
+"h2h",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401628596",
+"season": 2024,
+"date": "2024-09-07T16:00Z",
+"teams": {
+"322": "Lafayette Leopards",
+"2405": "Monmouth Hawks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401654583",
+"season": 2024,
+"date": "2024-09-07T18:00Z",
+"teams": {
+"2900": "St. Thomas-Minnesota Tommies",
+"2460": "Northern Iowa Panthers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401632067",
+"season": 2024,
+"date": "2024-09-08T00:00Z",
+"teams": {
+"2000": "Abilene Christian Wildcats",
+"2698": "West Georgia Wolves"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401654611",
+"season": 2024,
+"date": "2024-09-14T22:00Z",
+"teams": {
+"2083": "Bucknell Bison",
+"2771": "Merrimack Warriors"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401655634",
+"season": 2024,
+"date": "2024-09-21T18:00Z",
+"teams": {
+"2900": "St. Thomas-Minnesota Tommies",
+"2815": "Lindenwood Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401638659",
+"season": 2024,
+"date": "2024-09-29T21:00Z",
+"teams": {
+"2506": "Presbyterian Blue Hose",
+"2166": "Davidson Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401677083",
+"season": 2024,
+"date": "2024-12-20T17:00Z",
+"teams": {
+"55": "Jacksonville State Gamecocks",
+"195": "Ohio Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677084",
+"season": 2024,
+"date": "2024-12-20T20:30Z",
+"teams": {
+"2655": "Tulane Green Wave",
+"57": "Florida Gators"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677179",
+"season": 2024,
+"date": "2024-12-21T01:00Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"84": "Indiana Hoosiers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677178",
+"season": 2024,
+"date": "2024-12-21T17:00Z",
+"teams": {
+"2567": "SMU Mustangs",
+"213": "Penn State Nittany Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401729786",
+"season": 2024,
+"date": "2024-12-21T17:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401729787",
+"season": 2024,
+"date": "2024-12-21T20:30Z",
+"teams": {
+"147": "Montana State Bobcats",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401677176",
+"season": 2024,
+"date": "2024-12-21T21:00Z",
+"teams": {
+"228": "Clemson Tigers",
+"251": "Texas Longhorns"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677177",
+"season": 2024,
+"date": "2024-12-22T01:00Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677085",
+"season": 2024,
+"date": "2024-12-23T16:00Z",
+"teams": {
+"324": "Coastal Carolina Chanticleers",
+"2636": "UTSA Roadrunners"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677086",
+"season": 2024,
+"date": "2024-12-23T19:30Z",
+"teams": {
+"278": "Fresno State Bulldogs",
+"2459": "Northern Illinois Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677087",
+"season": 2024,
+"date": "2024-12-25T01:00Z",
+"teams": {
+"58": "South Florida Bulls",
+"23": "San Jos\u00e9 State Spartans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677180",
+"season": 2024,
+"date": "2024-12-26T19:00Z",
+"teams": {
+"2649": "Toledo Rockets",
+"221": "Pittsburgh Panthers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677088",
+"season": 2024,
+"date": "2024-12-26T22:40Z",
+"teams": {
+"2306": "Kansas State Wildcats",
+"164": "Rutgers Scarlet Knights"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677089",
+"season": 2024,
+"date": "2024-12-27T02:10Z",
+"teams": {
+"189": "Bowling Green Falcons",
+"2032": "Arkansas State Red Wolves"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677090",
+"season": 2024,
+"date": "2024-12-27T17:00Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"2426": "Navy Midshipmen"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677091",
+"season": 2024,
+"date": "2024-12-27T20:30Z",
+"teams": {
+"59": "Georgia Tech Yellow Jackets",
+"238": "Vanderbilt Commodores"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677092",
+"season": 2024,
+"date": "2024-12-28T00:00Z",
+"teams": {
+"2641": "Texas Tech Red Raiders",
+"8": "Arkansas Razorbacks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401729867",
+"season": 2024,
+"date": "2024-12-28T01:00Z",
+"teams": {
+"183": "Syracuse Orange",
+"265": "Washington State Cougars"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677093",
+"season": 2024,
+"date": "2024-12-28T03:30Z",
+"teams": {
+"30": "USC Trojans",
+"245": "Texas A&M Aggies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677094",
+"season": 2024,
+"date": "2024-12-28T16:00Z",
+"teams": {
+"41": "UConn Huskies",
+"153": "North Carolina Tar Heels"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677095",
+"season": 2024,
+"date": "2024-12-28T17:00Z",
+"teams": {
+"103": "Boston College Eagles",
+"158": "Nebraska Cornhuskers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677096",
+"season": 2024,
+"date": "2024-12-28T19:15Z",
+"teams": {
+"309": "Louisiana Ragin' Cajuns",
+"2628": "TCU Horned Frogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677097",
+"season": 2024,
+"date": "2024-12-28T20:30Z",
+"teams": {
+"2390": "Miami Hurricanes",
+"66": "Iowa State Cyclones"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677188",
+"season": 2024,
+"date": "2024-12-28T21:30Z",
+"teams": {
+"193": "Miami (OH) RedHawks",
+"36": "Colorado State Rams"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677098",
+"season": 2024,
+"date": "2024-12-28T22:45Z",
+"teams": {
+"151": "East Carolina Pirates",
+"152": "NC State Wolfpack"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677099",
+"season": 2024,
+"date": "2024-12-29T00:30Z",
+"teams": {
+"38": "Colorado Buffaloes",
+"252": "BYU Cougars"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677100",
+"season": 2024,
+"date": "2024-12-29T02:15Z",
+"teams": {
+"349": "Army Black Knights",
+"2348": "Louisiana Tech Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677101",
+"season": 2024,
+"date": "2024-12-30T19:30Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"142": "Missouri Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677102",
+"season": 2024,
+"date": "2024-12-31T17:00Z",
+"teams": {
+"130": "Michigan Wolverines",
+"333": "Alabama Crimson Tide"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677190",
+"season": 2024,
+"date": "2024-12-31T19:00Z",
+"teams": {
+"97": "Louisville Cardinals",
+"264": "Washington Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677103",
+"season": 2024,
+"date": "2024-12-31T20:00Z",
+"teams": {
+"2579": "South Carolina Gamecocks",
+"356": "Illinois Fighting Illini"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677104",
+"season": 2024,
+"date": "2024-12-31T20:30Z",
+"teams": {
+"239": "Baylor Bears",
+"99": "LSU Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677181",
+"season": 2024,
+"date": "2025-01-01T00:30Z",
+"teams": {
+"68": "Boise State Broncos",
+"213": "Penn State Nittany Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677182",
+"season": 2024,
+"date": "2025-01-01T18:00Z",
+"teams": {
+"251": "Texas Longhorns",
+"9": "Arizona State Sun Devils"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677183",
+"season": 2024,
+"date": "2025-01-01T22:00Z",
+"teams": {
+"2483": "Oregon Ducks",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677184",
+"season": 2024,
+"date": "2025-01-02T21:00Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677105",
+"season": 2024,
+"date": "2025-01-03T01:00Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"150": "Duke Blue Devils"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677106",
+"season": 2024,
+"date": "2025-01-03T21:00Z",
+"teams": {
+"249": "North Texas Mean Green",
+"326": "Texas State Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677107",
+"season": 2024,
+"date": "2025-01-04T00:30Z",
+"teams": {
+"135": "Minnesota Golden Gophers",
+"259": "Virginia Tech Hokies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677108",
+"season": 2024,
+"date": "2025-01-04T16:00Z",
+"teams": {
+"2084": "Buffalo Bulls",
+"2335": "Liberty Flames"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401680057",
+"season": 2024,
+"date": "2025-01-07T00:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"147": "Montana State Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401677189",
+"season": 2024,
+"date": "2025-01-10T00:30Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"213": "Penn State Nittany Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677191",
+"season": 2024,
+"date": "2025-01-11T00:30Z",
+"teams": {
+"251": "Texas Longhorns",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401677192",
+"season": 2024,
+"date": "2025-01-21T00:30Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401756908",
+"season": 2025,
+"date": "2025-09-27T19:30Z",
+"teams": {
+"277": "West Virginia Mountaineers",
+"254": "Utah Utes"
+},
+"need": [
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401767255",
+"season": 2025,
+"date": "2025-11-15T19:00Z",
+"teams": {
+"2046": "Austin Peay Governors",
+"2535": "Samford Bulldogs"
+},
+"need": [
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401833680",
+"season": 2025,
+"date": "2026-01-06T00:30Z",
+"teams": {
+"147": "Montana State Bobcats",
+"2287": "Illinois State Redbirds"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401769075",
+"season": 2025,
+"date": "2026-01-09T00:30Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"2390": "Miami Hurricanes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401769074",
+"season": 2025,
+"date": "2026-01-10T00:30Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"2483": "Oregon Ducks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401769076",
+"season": 2025,
+"date": "2026-01-20T00:30Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"2390": "Miami Hurricanes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856869",
+"season": 2026,
+"date": "2026-11-20T23:00Z",
+"teams": {
+"66": "Iowa State Cyclones",
+"2116": "UCF Knights"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858303",
+"season": 2026,
+"date": "2026-11-21T00:30Z",
+"teams": {
+"228": "Clemson Tigers",
+"150": "Duke Blue Devils"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866468",
+"season": 2026,
+"date": "2026-11-21T00:30Z",
+"teams": {
+"2649": "Toledo Rockets",
+"189": "Bowling Green Falcons"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864545",
+"season": 2026,
+"date": "2026-11-21T01:00Z",
+"teams": {
+"2638": "UTEP Miners",
+"2005": "Air Force Falcons"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858529",
+"season": 2026,
+"date": "2026-11-21T01:00Z",
+"teams": {
+"2483": "Oregon Ducks",
+"127": "Michigan State Spartans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864542",
+"season": 2026,
+"date": "2026-11-21T02:00Z",
+"teams": {
+"167": "New Mexico Lobos",
+"2751": "Wyoming Cowboys"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858530",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"135": "Minnesota Golden Gophers",
+"77": "Northwestern Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401867906",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2184": "Duquesne Dukes",
+"2115": "Central Connecticut Blue Devils"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401862835",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2655": "Tulane Green Wave",
+"249": "North Texas Mean Green"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866697",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2097": "Campbell Fighting Camels",
+"2405": "Monmouth Hawks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401872643",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2441": "New Haven Chargers",
+"2385": "Mercyhurst Lakers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856749",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2747": "Wofford Terriers",
+"145": "Ole Miss Rebels"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401872619",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"219": "Pennsylvania Quakers",
+"163": "Princeton Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868015",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2230": "Fordham Rams",
+"107": "Holy Cross Crusaders"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867825",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"171": "Columbia Lions",
+"172": "Cornell Big Red"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858533",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2509": "Purdue Boilermakers",
+"275": "Wisconsin Badgers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862831",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"349": "Army Black Knights",
+"151": "East Carolina Pirates"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866695",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2619": "Stony Brook Seawolves",
+"2261": "Hampton Pirates"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867965",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"47": "Howard Bison",
+"2450": "Norfolk State Spartans"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858309",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"183": "Syracuse Orange",
+"103": "Boston College Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868380",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"231": "Furman Paladins",
+"2678": "VMI Keydets"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856748",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"57": "Florida Gators",
+"238": "Vanderbilt Commodores"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868039",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"257": "Richmond Spiders",
+"2729": "William & Mary Tribe"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858310",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"59": "Georgia Tech Yellow Jackets",
+"154": "Wake Forest Demon Deacons"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856867",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"38": "Colorado Buffaloes",
+"2132": "Cincinnati Bearcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866694",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2448": "North Carolina A&T Aggies",
+"399": "UAlbany Great Danes"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858531",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"158": "Nebraska Cornhuskers",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862834",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"235": "Memphis Tigers",
+"2426": "Navy Midshipmen"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866700",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2529": "Sacred Heart Pioneers",
+"2771": "Merrimack Warriors"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867915",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2523": "Robert Morris Colonials",
+"2341": "Long Island University Sharks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856866",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2305": "Kansas Jayhawks",
+"252": "BYU Cougars"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401867927",
+"season": 2026,
+"date": "2026-11-21T17:00Z",
+"teams": {
+"2681": "Wagner Seahawks",
+"284": "Stonehill Skyhawks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868032",
+"season": 2026,
+"date": "2026-11-21T17:30Z",
+"teams": {
+"2329": "Lehigh Mountain Hawks",
+"322": "Lafayette Leopards"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858305",
+"season": 2026,
+"date": "2026-11-21T17:30Z",
+"teams": {
+"258": "Virginia Cavaliers",
+"153": "North Carolina Tar Heels"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856750",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"344": "Mississippi State Bulldogs",
+"2635": "Tennessee Tech Golden Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868218",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2086": "Butler Bulldogs",
+"2413": "Morehead State Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868253",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2506": "Presbyterian Blue Hose",
+"2168": "Dayton Flyers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867812",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"225": "Brown Bears",
+"159": "Dartmouth Big Green"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868396",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2717": "Western Carolina Catamounts",
+"2643": "The Citadel Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868304",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2010": "Alabama A&M Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867998",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2083": "Bucknell Bison",
+"2142": "Colgate Raiders"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401866699",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"311": "Maine Black Bears",
+"160": "New Hampshire Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868226",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2368": "Marist Red Foxes",
+"2166": "Davidson Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868178",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2127": "Charleston Southern Buccaneers",
+"2197": "Eastern Illinois Panthers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867854",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2287": "Illinois State Redbirds",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401866698",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"2210": "Elon Phoenix",
+"119": "Towson Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856868",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"277": "West Virginia Mountaineers",
+"248": "Houston Cougars"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868021",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"222": "Villanova Wildcats",
+"46": "Georgetown Hoyas"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401871080",
+"season": 2026,
+"date": "2026-11-21T18:00Z",
+"teams": {
+"98": "Western Kentucky Hilltoppers",
+"2335": "Liberty Flames"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866696",
+"season": 2026,
+"date": "2026-11-21T18:20Z",
+"teams": {
+"227": "Rhode Island Rams",
+"2803": "Bryant Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868193",
+"season": 2026,
+"date": "2026-11-21T18:30Z",
+"teams": {
+"2241": "Gardner-Webb Runnin' Bulldogs",
+"2634": "Tennessee State Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867959",
+"season": 2026,
+"date": "2026-11-21T18:30Z",
+"teams": {
+"2569": "South Carolina State Bulldogs",
+"2169": "Delaware State Hornets"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401862832",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"2429": "Charlotte 49ers",
+"202": "Tulsa Golden Hurricane"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871081",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"2534": "Sam Houston Bearkats",
+"2393": "Middle Tennessee Blue Raiders"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871079",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"55": "Jacksonville State Gamecocks",
+"2623": "Missouri State Bears"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868203",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"2630": "UT Martin Skyhawks",
+"2546": "Southeast Missouri State Redhawks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868117",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"147": "Montana State Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868283",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"2900": "St. Thomas Tommies",
+"2674": "Valparaiso Beacons"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867873",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"2460": "Northern Iowa Panthers",
+"93": "Murray State Racers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868244",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"110242": "West Florida Argonauts",
+"2698": "West Georgia Wolves"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868059",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"2198": "Eastern Kentucky Colonels",
+"2000": "Abilene Christian Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867881",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"155": "North Dakota Fighting Hawks",
+"79": "Southern Illinois Salukis"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401867971",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"2415": "Morgan State Bears",
+"2428": "North Carolina Central Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856746",
+"season": 2026,
+"date": "2026-11-21T19:00Z",
+"teams": {
+"236": "Chattanooga Mocs",
+"333": "Alabama Crimson Tide"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862833",
+"season": 2026,
+"date": "2026-11-21T19:30Z",
+"teams": {
+"2226": "Florida Atlantic Owls",
+"58": "South Florida Bulls"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858527",
+"season": 2026,
+"date": "2026-11-21T19:30Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"356": "Illinois Fighting Illini"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869929",
+"season": 2026,
+"date": "2026-11-21T19:30Z",
+"teams": {
+"2026": "App State Mountaineers",
+"2433": "UL Monroe Warhawks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868208",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"2815": "Lindenwood Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401869946",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"324": "Coastal Carolina Chanticleers",
+"309": "Louisiana Ragin' Cajuns"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871078",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"2229": "Florida International Panthers",
+"338": "Kennesaw State Owls"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868353",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"2011": "Alabama State Hornets",
+"2504": "Prairie View A&M Panthers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401871077",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"48": "Delaware Blue Hens",
+"166": "New Mexico State Aggies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401867864",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"282": "Indiana State Sycamores",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868167",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"3101": "Utah Tech Trailblazers",
+"2692": "Weber State Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868352",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"2193": "East Tennessee State Buccaneers",
+"2382": "Mercer Bears"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868941",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"2029": "Arkansas-Pine Bluff Golden Lions",
+"2640": "Texas Southern Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868365",
+"season": 2026,
+"date": "2026-11-21T20:00Z",
+"teams": {
+"2296": "Jackson State Tigers",
+"2016": "Alcorn State Braves"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856871",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"239": "Baylor Bears",
+"2641": "Texas Tech Red Raiders"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401867844",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"108": "Harvard Crimson",
+"43": "Yale Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401861968",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"41": "UConn Huskies",
+"295": "Old Dominion Monarchs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858535",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"264": "Washington Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868947",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"2065": "Bethune-Cookman Wildcats",
+"50": "Florida A&M Rattlers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856754",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"99": "LSU Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858532",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"213": "Penn State Nittany Lions",
+"164": "Rutgers Scarlet Knights"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856755",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"251": "Texas Longhorns",
+"8": "Arkansas Razorbacks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858528",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"26": "UCLA Bruins",
+"130": "Michigan Wolverines"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856747",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"2": "Auburn Tigers",
+"2535": "Samford Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858304",
+"season": 2026,
+"date": "2026-11-21T20:30Z",
+"teams": {
+"52": "Florida State Seminoles",
+"152": "NC State Wolfpack"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856752",
+"season": 2026,
+"date": "2026-11-21T20:45Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"245": "Texas A&M Aggies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864543",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2459": "Northern Illinois Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868234",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"2453": "North Alabama Lions",
+"2627": "Tarleton State Texans"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868128",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"2464": "Northern Arizona Lumberjacks",
+"2458": "Northern Colorado Bears"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401869149",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"2916": "Incarnate Word Cardinals",
+"2837": "East Texas A&M Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401871101",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"6": "South Alabama Jaguars",
+"2572": "Southern Miss Golden Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868083",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"13": "Cal Poly Mustangs",
+"302": "UC Davis Aggies"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868092",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"2502": "Portland State Vikings",
+"331": "Eastern Washington Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401869958",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"2247": "Georgia State Panthers",
+"276": "Marshall Thundering Herd"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869953",
+"season": 2026,
+"date": "2026-11-21T21:00Z",
+"teams": {
+"2653": "Troy Trojans",
+"290": "Georgia Southern Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868294",
+"season": 2026,
+"date": "2026-11-21T22:00Z",
+"teams": {
+"2277": "Houston Christian Huskies",
+"292": "UT Rio Grande Valley Vaqueros"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401891330",
+"season": 2026,
+"date": "2026-11-21T22:00Z",
+"teams": {
+"253": "Southern Utah Thunderbirds",
+"2130": "Chicago State Cougars"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868069",
+"season": 2026,
+"date": "2026-11-21T22:00Z",
+"teams": {
+"2110": "Central Arkansas Bears",
+"2046": "Austin Peay Governors"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401868100",
+"season": 2026,
+"date": "2026-11-21T23:00Z",
+"teams": {
+"70": "Idaho Vandals",
+"304": "Idaho State Bengals"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401860920",
+"season": 2026,
+"date": "2026-11-21T23:00Z",
+"teams": {
+"265": "Washington State Cougars",
+"326": "Texas State Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858534",
+"season": 2026,
+"date": "2026-11-21T23:15Z",
+"teams": {
+"120": "Maryland Terrapins",
+"30": "USC Trojans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869141",
+"season": 2026,
+"date": "2026-11-22T00:00Z",
+"teams": {
+"2377": "McNeese Cowboys",
+"2320": "Lamar Cardinals"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401856865",
+"season": 2026,
+"date": "2026-11-22T00:00Z",
+"teams": {
+"2306": "Kansas State Wildcats",
+"12": "Arizona Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864544",
+"season": 2026,
+"date": "2026-11-22T00:00Z",
+"teams": {
+"2439": "UNLV Rebels",
+"23": "San Jos\u00e9 State Spartans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858302",
+"season": 2026,
+"date": "2026-11-22T00:00Z",
+"teams": {
+"259": "Virginia Tech Hokies",
+"2390": "Miami Hurricanes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869938",
+"season": 2026,
+"date": "2026-11-22T00:00Z",
+"teams": {
+"2032": "Arkansas State Red Wolves",
+"2348": "Louisiana Tech Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858307",
+"season": 2026,
+"date": "2026-11-22T00:30Z",
+"teams": {
+"2567": "SMU Mustangs",
+"87": "Notre Dame Fighting Irish"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858306",
+"season": 2026,
+"date": "2026-11-22T00:30Z",
+"teams": {
+"97": "Louisville Cardinals",
+"221": "Pittsburgh Panthers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401860918",
+"season": 2026,
+"date": "2026-11-22T00:30Z",
+"teams": {
+"278": "Fresno State Bulldogs",
+"36": "Colorado State Rams"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856751",
+"season": 2026,
+"date": "2026-11-22T00:30Z",
+"teams": {
+"96": "Kentucky Wildcats",
+"142": "Missouri Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856753",
+"season": 2026,
+"date": "2026-11-22T00:30Z",
+"teams": {
+"2579": "South Carolina Gamecocks",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858308",
+"season": 2026,
+"date": "2026-11-22T00:30Z",
+"teams": {
+"24": "Stanford Cardinal",
+"25": "California Golden Bears"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868287",
+"season": 2026,
+"date": "2026-11-22T01:00Z",
+"teams": {
+"56": "Stetson Hatters",
+"301": "San Diego Toreros"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401862836",
+"season": 2026,
+"date": "2026-11-22T01:00Z",
+"teams": {
+"2636": "UTSA Roadrunners",
+"5": "UAB Blazers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856872",
+"season": 2026,
+"date": "2026-11-22T02:00Z",
+"teams": {
+"2628": "TCU Horned Frogs",
+"254": "Utah Utes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401860925",
+"season": 2026,
+"date": "2026-11-22T02:30Z",
+"teams": {
+"68": "Boise State Broncos",
+"21": "San Diego State Aztecs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856870",
+"season": 2026,
+"date": "2026-11-22T03:30Z",
+"teams": {
+"197": "Oklahoma State Cowboys",
+"9": "Arizona State Sun Devils"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401860919",
+"season": 2026,
+"date": "2026-11-22T03:30Z",
+"teams": {
+"328": "Utah State Aggies",
+"204": "Oregon State Beavers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864541",
+"season": 2026,
+"date": "2026-11-22T03:30Z",
+"teams": {
+"2440": "Nevada Wolf Pack",
+"62": "Hawai'i Rainbow Warriors"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866471",
+"season": 2026,
+"date": "2026-11-25T00:00Z",
+"teams": {
+"193": "Miami (OH) RedHawks",
+"2711": "Western Michigan Broncos"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866470",
+"season": 2026,
+"date": "2026-11-25T00:00Z",
+"teams": {
+"2309": "Kent State Golden Flashes",
+"2199": "Eastern Michigan Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856879",
+"season": 2026,
+"date": "2026-11-27T01:00Z",
+"teams": {
+"2641": "Texas Tech Red Raiders",
+"2628": "TCU Horned Frogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866472",
+"season": 2026,
+"date": "2026-11-27T17:00Z",
+"teams": {
+"2084": "Buffalo Bulls",
+"2006": "Akron Zips"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856762",
+"season": 2026,
+"date": "2026-11-27T17:00Z",
+"teams": {
+"344": "Mississippi State Bulldogs",
+"145": "Ole Miss Rebels"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866473",
+"season": 2026,
+"date": "2026-11-27T17:00Z",
+"teams": {
+"2649": "Toledo Rockets",
+"195": "Ohio Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862840",
+"season": 2026,
+"date": "2026-11-27T17:00Z",
+"teams": {
+"202": "Tulsa Golden Hurricane",
+"2636": "UTSA Roadrunners"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858536",
+"season": 2026,
+"date": "2026-11-27T17:08Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"158": "Nebraska Cornhuskers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869930",
+"season": 2026,
+"date": "2026-11-27T20:00Z",
+"teams": {
+"6": "South Alabama Jaguars",
+"2026": "App State Mountaineers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864549",
+"season": 2026,
+"date": "2026-11-27T20:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"23": "San Jos\u00e9 State Spartans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856759",
+"season": 2026,
+"date": "2026-11-27T20:30Z",
+"teams": {
+"57": "Florida Gators",
+"52": "Florida State Seminoles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862838",
+"season": 2026,
+"date": "2026-11-27T20:30Z",
+"teams": {
+"218": "Temple Owls",
+"235": "Memphis Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864546",
+"season": 2026,
+"date": "2026-11-27T21:30Z",
+"teams": {
+"167": "New Mexico Lobos",
+"2005": "Air Force Falcons"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858544",
+"season": 2026,
+"date": "2026-11-28T00:30Z",
+"teams": {
+"135": "Minnesota Golden Gophers",
+"275": "Wisconsin Badgers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856756",
+"season": 2026,
+"date": "2026-11-28T00:30Z",
+"teams": {
+"251": "Texas Longhorns",
+"245": "Texas A&M Aggies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856880",
+"season": 2026,
+"date": "2026-11-28T02:00Z",
+"teams": {
+"277": "West Virginia Mountaineers",
+"254": "Utah Utes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934095",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"108": "Harvard Crimson",
+"2405": "Monmouth Hawks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401862842",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"2429": "Charlotte 49ers",
+"2426": "Navy Midshipmen"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858314",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"183": "Syracuse Orange"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401861969",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"41": "UConn Huskies",
+"2751": "Wyoming Cowboys"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856761",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"97": "Louisville Cardinals",
+"96": "Kentucky Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934097",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"2329": "Lehigh Mountain Hawks",
+"399": "UAlbany Great Danes"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858311",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"103": "Boston College Eagles",
+"2390": "Miami Hurricanes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866474",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"2117": "Central Michigan Chippewas",
+"2050": "Ball State Cardinals"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858313",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"153": "North Carolina Tar Heels",
+"152": "NC State Wolfpack"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869954",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"2348": "Louisiana Tech Bulldogs",
+"290": "Georgia Southern Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858540",
+"season": 2026,
+"date": "2026-11-28T17:00Z",
+"teams": {
+"194": "Ohio State Buckeyes",
+"130": "Michigan Wolverines"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858537",
+"season": 2026,
+"date": "2026-11-28T17:30Z",
+"teams": {
+"77": "Northwestern Wildcats",
+"356": "Illinois Fighting Illini"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856758",
+"season": 2026,
+"date": "2026-11-28T17:45Z",
+"teams": {
+"99": "LSU Tigers",
+"8": "Arkansas Razorbacks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862837",
+"season": 2026,
+"date": "2026-11-28T18:00Z",
+"teams": {
+"2226": "Florida Atlantic Owls",
+"151": "East Carolina Pirates"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401870804",
+"season": 2026,
+"date": "2026-11-28T18:00Z",
+"teams": {
+"338": "Kennesaw State Owls",
+"98": "Western Kentucky Hilltoppers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934096",
+"season": 2026,
+"date": "2026-11-28T18:00Z",
+"teams": {
+"304": "Idaho State Bengals",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401871103",
+"season": 2026,
+"date": "2026-11-28T18:00Z",
+"teams": {
+"2572": "Southern Miss Golden Eagles",
+"295": "Old Dominion Monarchs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871102",
+"season": 2026,
+"date": "2026-11-28T18:00Z",
+"teams": {
+"276": "Marshall Thundering Herd",
+"2433": "UL Monroe Warhawks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869947",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"324": "Coastal Carolina Chanticleers",
+"256": "James Madison Dukes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871082",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"2229": "Florida International Panthers",
+"2534": "Sam Houston Bearkats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856878",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"2306": "Kansas State Wildcats",
+"66": "Iowa State Cyclones"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934100",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"2635": "Tennessee Tech Golden Eagles",
+"2168": "Dayton Flyers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401869959",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"309": "Louisiana Ragin' Cajuns",
+"2247": "Georgia State Panthers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862841",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"349": "Army Black Knights",
+"242": "Rice Owls"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856875",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"38": "Colorado Buffaloes",
+"2116": "UCF Knights"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871083",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"2393": "Middle Tennessee Blue Raiders",
+"166": "New Mexico State Aggies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871063",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"2623": "Missouri State Bears",
+"2335": "Liberty Flames"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401868957",
+"season": 2026,
+"date": "2026-11-28T19:00Z",
+"teams": {
+"2755": "Grambling Tigers",
+"2582": "Southern Jaguars"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934099",
+"season": 2026,
+"date": "2026-11-28T20:00Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"2692": "Weber State Wildcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858317",
+"season": 2026,
+"date": "2026-11-28T20:00Z",
+"teams": {
+"259": "Virginia Tech Hokies",
+"258": "Virginia Cavaliers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869939",
+"season": 2026,
+"date": "2026-11-28T20:00Z",
+"teams": {
+"2032": "Arkansas State Red Wolves",
+"2653": "Troy Trojans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856764",
+"season": 2026,
+"date": "2026-11-28T20:10Z",
+"teams": {
+"228": "Clemson Tigers",
+"2579": "South Carolina Gamecocks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858316",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"2567": "SMU Mustangs",
+"24": "Stanford Cardinal"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401862839",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"2655": "Tulane Green Wave",
+"58": "South Florida Bulls"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401871062",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"55": "Jacksonville State Gamecocks",
+"48": "Delaware Blue Hens"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858539",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"120": "Maryland Terrapins",
+"213": "Penn State Nittany Lions"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858543",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"30": "USC Trojans",
+"26": "UCLA Bruins"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864550",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"2638": "UTEP Miners",
+"2459": "Northern Illinois Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401866475",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"189": "Bowling Green Falcons",
+"113": "Massachusetts Minutemen"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856760",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"59": "Georgia Tech Yellow Jackets",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858312",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"150": "Duke Blue Devils",
+"154": "Wake Forest Demon Deacons"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856876",
+"season": 2026,
+"date": "2026-11-28T20:30Z",
+"teams": {
+"252": "BYU Cougars",
+"2132": "Cincinnati Bearcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934098",
+"season": 2026,
+"date": "2026-11-28T21:00Z",
+"teams": {
+"2046": "Austin Peay Governors",
+"2287": "Illinois State Redbirds"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934101",
+"season": 2026,
+"date": "2026-11-28T21:00Z",
+"teams": {
+"2464": "Northern Arizona Lumberjacks",
+"2341": "Long Island University Sharks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401862843",
+"season": 2026,
+"date": "2026-11-28T21:00Z",
+"teams": {
+"249": "North Texas Mean Green",
+"5": "UAB Blazers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856763",
+"season": 2026,
+"date": "2026-11-28T21:15Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"142": "Missouri Tigers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858542",
+"season": 2026,
+"date": "2026-11-28T21:15Z",
+"teams": {
+"164": "Rutgers Scarlet Knights",
+"127": "Michigan State Spartans"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401860926",
+"season": 2026,
+"date": "2026-11-28T23:00Z",
+"teams": {
+"36": "Colorado State Rams",
+"68": "Boise State Broncos"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856877",
+"season": 2026,
+"date": "2026-11-28T23:15Z",
+"teams": {
+"197": "Oklahoma State Cowboys",
+"2305": "Kansas Jayhawks"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401860929",
+"season": 2026,
+"date": "2026-11-28T23:30Z",
+"teams": {
+"265": "Washington State Cougars",
+"21": "San Diego State Aztecs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858538",
+"season": 2026,
+"date": "2026-11-29T00:00Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"2509": "Purdue Boilermakers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856765",
+"season": 2026,
+"date": "2026-11-29T00:00Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"238": "Vanderbilt Commodores"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858315",
+"season": 2026,
+"date": "2026-11-29T00:30Z",
+"teams": {
+"221": "Pittsburgh Panthers",
+"25": "California Golden Bears"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401858541",
+"season": 2026,
+"date": "2026-11-29T00:30Z",
+"teams": {
+"2483": "Oregon Ducks",
+"264": "Washington Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856757",
+"season": 2026,
+"date": "2026-11-29T00:30Z",
+"teams": {
+"2": "Auburn Tigers",
+"333": "Alabama Crimson Tide"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934102",
+"season": 2026,
+"date": "2026-11-29T01:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"2916": "Incarnate Word Cardinals"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401864548",
+"season": 2026,
+"date": "2026-11-29T02:00Z",
+"teams": {
+"2439": "UNLV Rebels",
+"2440": "Nevada Wolf Pack"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856873",
+"season": 2026,
+"date": "2026-11-29T02:00Z",
+"teams": {
+"12": "Arizona Wildcats",
+"9": "Arizona State Sun Devils"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401856874",
+"season": 2026,
+"date": "2026-11-29T02:30Z",
+"teams": {
+"239": "Baylor Bears",
+"248": "Houston Cougars"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401860928",
+"season": 2026,
+"date": "2026-11-29T02:30Z",
+"teams": {
+"328": "Utah State Aggies",
+"326": "Texas State Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401860927",
+"season": 2026,
+"date": "2026-11-29T03:00Z",
+"teams": {
+"278": "Fresno State Bulldogs",
+"204": "Oregon State Beavers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401864547",
+"season": 2026,
+"date": "2026-11-29T04:00Z",
+"teams": {
+"62": "Hawai'i Rainbow Warriors",
+"16": "Sacramento State Hornets"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869535",
+"season": 2026,
+"date": "2026-12-04T23:00Z",
+"teams": {
+"55": "Jacksonville State Gamecocks",
+"2335": "Liberty Flames"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869546",
+"season": 2026,
+"date": "2026-12-05T00:00Z",
+"teams": {
+"2348": "Louisiana Tech Bulldogs",
+"290": "Georgia Southern Eagles"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869533",
+"season": 2026,
+"date": "2026-12-05T01:00Z",
+"teams": {
+"2641": "Texas Tech Red Raiders",
+"254": "Utah Utes"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869542",
+"season": 2026,
+"date": "2026-12-05T01:00Z",
+"teams": {
+"68": "Boise State Broncos",
+"21": "San Diego State Aztecs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401874049",
+"season": 2026,
+"date": "2026-12-05T02:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"167": "New Mexico Lobos"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869536",
+"season": 2026,
+"date": "2026-12-05T17:00Z",
+"teams": {
+"2084": "Buffalo Bulls",
+"2649": "Toledo Rockets"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934110",
+"season": 2026,
+"date": "2026-12-05T17:00Z",
+"teams": {
+"2635": "Tennessee Tech Golden Eagles",
+"2754": "Youngstown State Penguins"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401858318",
+"season": 2026,
+"date": "2026-12-05T17:00Z",
+"teams": {
+"2390": "Miami Hurricanes",
+"154": "Wake Forest Demon Deacons"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934104",
+"season": 2026,
+"date": "2026-12-05T17:00Z",
+"teams": {
+"155": "North Dakota Fighting Hawks",
+"2382": "Mercer Bears"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934108",
+"season": 2026,
+"date": "2026-12-05T19:00Z",
+"teams": {
+"2320": "Lamar Cardinals",
+"2046": "Austin Peay Governors"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934109",
+"season": 2026,
+"date": "2026-12-05T19:00Z",
+"teams": {
+"2617": "Stephen F. Austin Lumberjacks",
+"2329": "Lehigh Mountain Hawks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401872642",
+"season": 2026,
+"date": "2026-12-05T19:00Z",
+"teams": {
+"2504": "Prairie View A&M Panthers",
+"2010": "Alabama A&M Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934105",
+"season": 2026,
+"date": "2026-12-05T20:00Z",
+"teams": {
+"108": "Harvard Crimson",
+"147": "Montana State Bobcats"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934107",
+"season": 2026,
+"date": "2026-12-05T20:00Z",
+"teams": {
+"2692": "Weber State Wildcats",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934106",
+"season": 2026,
+"date": "2026-12-05T21:00Z",
+"teams": {
+"2627": "Tarleton State Texans",
+"149": "Montana Grizzlies"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401869545",
+"season": 2026,
+"date": "2026-12-05T21:00Z",
+"teams": {
+"251": "Texas Longhorns",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869534",
+"season": 2026,
+"date": "2026-12-06T01:00Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"26": "UCLA Bruins"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401869532",
+"season": 2026,
+"date": "2026-12-06T01:00Z",
+"teams": {
+"249": "North Texas Mean Green",
+"2636": "UTSA Roadrunners"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934103",
+"season": 2026,
+"date": "2026-12-06T03:00Z",
+"teams": {
+"2464": "Northern Arizona Lumberjacks",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934111",
+"season": 2026,
+"date": "2026-12-12T02:00Z",
+"teams": {
+"147": "Montana State Bobcats",
+"2382": "Mercer Bears"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401874421",
+"season": 2026,
+"date": "2026-12-12T17:00Z",
+"teams": {
+"2569": "South Carolina State Bulldogs",
+"2504": "Prairie View A&M Panthers"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934112",
+"season": 2026,
+"date": "2026-12-12T17:00Z",
+"teams": {
+"2754": "Youngstown State Penguins",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401934114",
+"season": 2026,
+"date": "2026-12-12T20:00Z",
+"teams": {
+"2046": "Austin Peay Governors",
+"2617": "Stephen F. Austin Lumberjacks"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401862844",
+"season": 2026,
+"date": "2026-12-12T20:00Z",
+"teams": {
+"349": "Army Black Knights",
+"2426": "Navy Midshipmen"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401934113",
+"season": 2026,
+"date": "2026-12-13T00:45Z",
+"teams": {
+"2627": "Tarleton State Texans",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401874403",
+"season": 2026,
+"date": "2026-12-15T22:30Z",
+"teams": {
+"338": "Kennesaw State Owls",
+"202": "Tulsa Golden Hurricane"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401874404",
+"season": 2026,
+"date": "2026-12-16T02:00Z",
+"teams": {
+"2084": "Buffalo Bulls",
+"249": "North Texas Mean Green"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401932016",
+"season": 2026,
+"date": "2026-12-17T00:30Z",
+"teams": {
+"278": "Fresno State Bulldogs",
+"6": "South Alabama Jaguars"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401874405",
+"season": 2026,
+"date": "2026-12-18T16:00Z",
+"teams": {
+"2226": "Florida Atlantic Owls",
+"41": "UConn Huskies"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401874406",
+"season": 2026,
+"date": "2026-12-18T19:30Z",
+"teams": {
+"2132": "Cincinnati Bearcats",
+"333": "Alabama Crimson Tide"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401874295",
+"season": 2026,
+"date": "2026-12-19T01:00Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"252": "BYU Cougars"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401874296",
+"season": 2026,
+"date": "2026-12-19T17:00Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"2633": "Tennessee Volunteers"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401874297",
+"season": 2026,
+"date": "2026-12-19T20:30Z",
+"teams": {
+"68": "Boise State Broncos",
+"251": "Texas Longhorns"
+},
+"need": [
+"h2h",
+"spreads",
+"spreads_h1",
+"totals",
+"totals_h1"
+],
+"priority": 0
+},
+{
+"id": "401935634",
+"season": 2026,
+"date": "2026-12-19T21:00Z",
+"teams": {
+"2571": "South Dakota State Jackrabbits",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h",
+"spreads",
+"totals"
+],
+"priority": 0
+},
+{
+"id": "401415637",
+"season": 2022,
+"date": "2022-10-15T23:30Z",
+"teams": {
+"235": "Memphis Tigers",
+"151": "East Carolina Pirates"
+},
+"need": [
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401635590",
+"season": 2024,
+"date": "2024-10-20T00:00Z",
+"teams": {
+"2567": "SMU Mustangs",
+"24": "Stanford Cardinal"
+},
+"need": [
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401645308",
+"season": 2024,
+"date": "2024-10-26T19:30Z",
+"teams": {
+"113": "Massachusetts Minutemen",
+"2681": "Wagner Seahawks"
+},
+"need": [
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401628414",
+"season": 2024,
+"date": "2024-11-09T20:30Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401754541",
+"season": 2025,
+"date": "2025-09-20T19:30Z",
+"teams": {
+"2309": "Kent State Golden Flashes",
+"52": "Florida State Seminoles"
+},
+"need": [
+"h2h",
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401762828",
+"season": 2025,
+"date": "2025-09-27T22:30Z",
+"teams": {
+"2711": "Western Michigan Broncos",
+"227": "Rhode Island Rams"
+},
+"need": [
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401858233",
+"season": 2026,
+"date": "2026-09-19T19:30Z",
+"teams": {
+"2681": "Wagner Seahawks",
+"25": "California Golden Bears"
+},
+"need": [
+"h2h",
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401858261",
+"season": 2026,
+"date": "2026-10-17T16:00Z",
+"teams": {
+"228": "Clemson Tigers",
+"2127": "Charleston Southern Buccaneers"
+},
+"need": [
+"h2h",
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401856725",
+"season": 2026,
+"date": "2026-10-17T17:00Z",
+"teams": {
+"245": "Texas A&M Aggies",
+"2643": "The Citadel Bulldogs"
+},
+"need": [
+"h2h",
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401858262",
+"season": 2026,
+"date": "2026-10-17T23:30Z",
+"teams": {
+"2210": "Elon Phoenix",
+"24": "Stanford Cardinal"
+},
+"need": [
+"h2h",
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401858290",
+"season": 2026,
+"date": "2026-11-07T20:30Z",
+"teams": {
+"2771": "Merrimack Warriors",
+"154": "Wake Forest Demon Deacons"
+},
+"need": [
+"h2h",
+"spreads_h1",
+"totals_h1"
+],
+"priority": 1
+},
+{
+"id": "401404162",
+"season": 2022,
+"date": "2022-10-15T19:30Z",
+"teams": {
+"2241": "Gardner-Webb Runnin' Bulldogs",
+"2335": "Liberty Flames"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401420850",
+"season": 2022,
+"date": "2022-10-15T20:00Z",
+"teams": {
+"2916": "Incarnate Word Cardinals",
+"2447": "Nicholls Colonels"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401421098",
+"season": 2022,
+"date": "2022-10-15T21:00Z",
+"teams": {
+"2506": "Presbyterian Blue Hose",
+"301": "San Diego Toreros"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540534",
+"season": 2023,
+"date": "2023-08-31T23:00Z",
+"teams": {
+"2635": "Tennessee Tech Golden Eagles",
+"231": "Furman Paladins"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540285",
+"season": 2023,
+"date": "2023-08-31T23:00Z",
+"teams": {
+"2447": "Nicholls Colonels",
+"16": "Sacramento State Hornets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401531337",
+"season": 2023,
+"date": "2023-09-01T00:00Z",
+"teams": {
+"202": "Tulsa Golden Hurricane",
+"2029": "Arkansas-Pine Bluff Golden Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540078",
+"season": 2023,
+"date": "2023-09-02T16:00Z",
+"teams": {
+"2329": "Lehigh Mountain Hawks",
+"222": "Villanova Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401520150",
+"season": 2023,
+"date": "2023-09-02T17:00Z",
+"teams": {
+"2717": "Western Carolina Catamounts",
+"8": "Arkansas Razorbacks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540508",
+"season": 2023,
+"date": "2023-09-02T17:00Z",
+"teams": {
+"160": "New Hampshire Wildcats",
+"284": "Stonehill Skyhawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540099",
+"season": 2023,
+"date": "2023-09-02T17:00Z",
+"teams": {
+"2287": "Illinois State Redbirds",
+"2168": "Dayton Flyers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401532570",
+"season": 2023,
+"date": "2023-09-02T17:00Z",
+"teams": {
+"2523": "Robert Morris Colonials",
+"2005": "Air Force Falcons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540396",
+"season": 2023,
+"date": "2023-09-02T17:30Z",
+"teams": {
+"2166": "Davidson Wildcats",
+"2678": "VMI Keydets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540258",
+"season": 2023,
+"date": "2023-09-02T18:00Z",
+"teams": {
+"2086": "Butler Bulldogs",
+"149": "Montana Grizzlies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401520168",
+"season": 2023,
+"date": "2023-09-02T18:00Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"2382": "Mercer Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401523992",
+"season": 2023,
+"date": "2023-09-02T19:00Z",
+"teams": {
+"2502": "Portland State Vikings",
+"2483": "Oregon Ducks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401525435",
+"season": 2023,
+"date": "2023-09-02T19:30Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"2634": "Tennessee State Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401525465",
+"season": 2023,
+"date": "2023-09-02T19:30Z",
+"teams": {
+"2747": "Wofford Terriers",
+"221": "Pittsburgh Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401520161",
+"season": 2023,
+"date": "2023-09-02T19:30Z",
+"teams": {
+"120": "Maryland Terrapins",
+"119": "Towson Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401520164",
+"season": 2023,
+"date": "2023-09-02T20:00Z",
+"teams": {
+"344": "Mississippi State Bulldogs",
+"2545": "SE Louisiana Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540369",
+"season": 2023,
+"date": "2023-09-02T20:00Z",
+"teams": {
+"2181": "Drake Bulldogs",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401525466",
+"season": 2023,
+"date": "2023-09-02T20:00Z",
+"teams": {
+"2142": "Colgate Raiders",
+"183": "Syracuse Orange"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401531837",
+"season": 2023,
+"date": "2023-09-02T22:00Z",
+"teams": {
+"256": "James Madison Dukes",
+"2083": "Bucknell Bison"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401520154",
+"season": 2023,
+"date": "2023-09-02T22:00Z",
+"teams": {
+"2630": "UT Martin Skyhawks",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401539978",
+"season": 2023,
+"date": "2023-09-02T22:00Z",
+"teams": {
+"257": "Richmond Spiders",
+"2415": "Morgan State Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401531836",
+"season": 2023,
+"date": "2023-09-02T22:00Z",
+"teams": {
+"290": "Georgia Southern Eagles",
+"2643": "The Citadel Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540200",
+"season": 2023,
+"date": "2023-09-02T23:00Z",
+"teams": {
+"2453": "North Alabama Lions",
+"236": "Chattanooga Mocs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540173",
+"season": 2023,
+"date": "2023-09-02T23:00Z",
+"teams": {
+"2046": "Austin Peay Governors",
+"79": "Southern Illinois Salukis"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401531426",
+"season": 2023,
+"date": "2023-09-02T23:00Z",
+"teams": {
+"2065": "Bethune-Cookman Wildcats",
+"235": "Memphis Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401520178",
+"season": 2023,
+"date": "2023-09-02T23:00Z",
+"teams": {
+"2010": "Alabama A&M Bulldogs",
+"238": "Vanderbilt Commodores"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540219",
+"season": 2023,
+"date": "2023-09-03T00:00Z",
+"teams": {
+"147": "Montana State Bobcats",
+"3101": "Utah Tech Trailblazers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540166",
+"season": 2023,
+"date": "2023-09-03T00:00Z",
+"teams": {
+"2640": "Texas Southern Tigers",
+"2504": "Prairie View A&M Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401531839",
+"season": 2023,
+"date": "2023-09-03T00:30Z",
+"teams": {
+"309": "Louisiana Ragin' Cajuns",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401540213",
+"season": 2023,
+"date": "2023-09-03T00:55Z",
+"teams": {
+"2377": "McNeese Cowboys",
+"2627": "Tarleton State Texans"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401532571",
+"season": 2023,
+"date": "2023-09-03T02:30Z",
+"teams": {
+"304": "Idaho State Bengals",
+"21": "San Diego State Aztecs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401525499",
+"season": 2023,
+"date": "2023-09-14T23:30Z",
+"teams": {
+"2065": "Bethune-Cookman Wildcats",
+"2390": "Miami Hurricanes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401643858",
+"season": 2024,
+"date": "2024-08-25T03:59Z",
+"teams": {
+"2169": "Delaware State Hornets",
+"62": "Hawai'i Rainbow Warriors"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628458",
+"season": 2024,
+"date": "2024-08-29T22:00Z",
+"teams": {
+"47": "Howard Bison",
+"164": "Rutgers Scarlet Knights"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628582",
+"season": 2024,
+"date": "2024-08-29T23:00Z",
+"teams": {
+"160": "New Hampshire Wildcats",
+"2116": "UCF Knights"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628581",
+"season": 2024,
+"date": "2024-08-29T23:00Z",
+"teams": {
+"2448": "North Carolina A&T Aggies",
+"154": "Wake Forest Demon Deacons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628320",
+"season": 2024,
+"date": "2024-08-29T23:30Z",
+"teams": {
+"2029": "Arkansas-Pine Bluff Golden Lions",
+"8": "Arkansas Razorbacks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401645318",
+"season": 2024,
+"date": "2024-08-30T00:00Z",
+"teams": {
+"202": "Tulsa Golden Hurricane",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628327",
+"season": 2024,
+"date": "2024-08-30T00:00Z",
+"teams": {
+"93": "Murray State Racers",
+"142": "Missouri Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636606",
+"season": 2024,
+"date": "2024-08-30T00:00Z",
+"teams": {
+"2305": "Kansas Jayhawks",
+"2815": "Lindenwood Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401645316",
+"season": 2024,
+"date": "2024-08-30T00:00Z",
+"teams": {
+"5": "UAB Blazers",
+"2016": "Alcorn State Braves"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634143",
+"season": 2024,
+"date": "2024-08-30T00:30Z",
+"teams": {
+"2506": "Presbyterian Blue Hose",
+"2382": "Mercer Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636607",
+"season": 2024,
+"date": "2024-08-30T01:00Z",
+"teams": {
+"253": "Southern Utah Thunderbirds",
+"254": "Utah Utes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628328",
+"season": 2024,
+"date": "2024-08-30T23:00Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"218": "Temple Owls"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401632062",
+"season": 2024,
+"date": "2024-08-31T16:00Z",
+"teams": {
+"97": "Louisville Cardinals",
+"2046": "Austin Peay Governors"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401645322",
+"season": 2024,
+"date": "2024-08-31T16:00Z",
+"teams": {
+"2083": "Bucknell Bison",
+"2426": "Navy Midshipmen"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634169",
+"season": 2024,
+"date": "2024-08-31T16:00Z",
+"teams": {
+"2509": "Purdue Boilermakers",
+"282": "Indiana State Sycamores"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628330",
+"season": 2024,
+"date": "2024-08-31T16:45Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"236": "Chattanooga Mocs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628591",
+"season": 2024,
+"date": "2024-08-31T18:30Z",
+"teams": {
+"2132": "Cincinnati Bearcats",
+"119": "Towson Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401644731",
+"season": 2024,
+"date": "2024-08-31T19:30Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"2459": "Northern Illinois Huskies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628331",
+"season": 2024,
+"date": "2024-08-31T19:30Z",
+"teams": {
+"36": "Colorado State Rams",
+"251": "Texas Longhorns"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628455",
+"season": 2024,
+"date": "2024-08-31T19:30Z",
+"teams": {
+"194": "Ohio State Buckeyes",
+"2006": "Akron Zips"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401654582",
+"season": 2024,
+"date": "2024-08-31T21:00Z",
+"teams": {
+"2674": "Valparaiso Beacons",
+"2460": "Northern Iowa Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628586",
+"season": 2024,
+"date": "2024-08-31T22:00Z",
+"teams": {
+"2097": "Campbell Fighting Camels",
+"2335": "Liberty Flames"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636612",
+"season": 2024,
+"date": "2024-08-31T23:00Z",
+"teams": {
+"2306": "Kansas State Wildcats",
+"2630": "UT Martin Skyhawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401645321",
+"season": 2024,
+"date": "2024-08-31T23:00Z",
+"teams": {
+"2453": "North Alabama Lions",
+"235": "Memphis Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628325",
+"season": 2024,
+"date": "2024-08-31T23:00Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"231": "Furman Paladins"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636363",
+"season": 2024,
+"date": "2024-08-31T23:00Z",
+"teams": {
+"58": "South Florida Bulls",
+"2065": "Bethune-Cookman Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628456",
+"season": 2024,
+"date": "2024-08-31T23:30Z",
+"teams": {
+"70": "Idaho Vandals",
+"2483": "Oregon Ducks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628321",
+"season": 2024,
+"date": "2024-08-31T23:30Z",
+"teams": {
+"2": "Auburn Tigers",
+"2010": "Alabama A&M Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634303",
+"season": 2024,
+"date": "2024-09-01T00:00Z",
+"teams": {
+"2567": "SMU Mustangs",
+"2277": "Houston Christian Huskies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401643776",
+"season": 2024,
+"date": "2024-09-01T00:00Z",
+"teams": {
+"2320": "Lamar Cardinals",
+"326": "Texas State Bobcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636380",
+"season": 2024,
+"date": "2024-09-01T00:00Z",
+"teams": {
+"309": "Louisiana Ragin' Cajuns",
+"2755": "Grambling Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401643703",
+"season": 2024,
+"date": "2024-09-01T00:00Z",
+"teams": {
+"328": "Utah State Aggies",
+"2523": "Robert Morris Colonials"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401643702",
+"season": 2024,
+"date": "2024-09-01T00:00Z",
+"teams": {
+"2837": "East Texas A&M Lions",
+"21": "San Diego State Aztecs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401632066",
+"season": 2024,
+"date": "2024-09-01T02:00Z",
+"teams": {
+"147": "Montana State Bobcats",
+"3101": "Utah Tech Trailblazers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628463",
+"season": 2024,
+"date": "2024-09-06T23:00Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"84": "Indiana Hoosiers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628348",
+"season": 2024,
+"date": "2024-09-07T16:45Z",
+"teams": {
+"2377": "McNeese Cowboys",
+"245": "Texas A&M Aggies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628339",
+"season": 2024,
+"date": "2024-09-07T18:00Z",
+"teams": {
+"2635": "Tennessee Tech Golden Eagles",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634245",
+"season": 2024,
+"date": "2024-09-07T18:00Z",
+"teams": {
+"2754": "Youngstown State Penguins",
+"2674": "Valparaiso Beacons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401632071",
+"season": 2024,
+"date": "2024-09-07T19:00Z",
+"teams": {
+"2439": "UNLV Rebels",
+"3101": "Utah Tech Trailblazers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634207",
+"season": 2024,
+"date": "2024-09-07T19:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2634": "Tennessee State Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401635531",
+"season": 2024,
+"date": "2024-09-07T19:30Z",
+"teams": {
+"2184": "Duquesne Dukes",
+"103": "Boston College Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628342",
+"season": 2024,
+"date": "2024-09-07T20:15Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"2393": "Middle Tennessee Blue Raiders"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401643777",
+"season": 2024,
+"date": "2024-09-07T22:00Z",
+"teams": {
+"256": "James Madison Dukes",
+"2241": "Gardner-Webb Runnin' Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401635536",
+"season": 2024,
+"date": "2024-09-07T22:00Z",
+"teams": {
+"2390": "Miami Hurricanes",
+"50": "Florida A&M Rattlers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628593",
+"season": 2024,
+"date": "2024-09-07T22:00Z",
+"teams": {
+"277": "West Virginia Mountaineers",
+"399": "UAlbany Great Danes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628344",
+"season": 2024,
+"date": "2024-09-07T23:00Z",
+"teams": {
+"2084": "Buffalo Bulls",
+"142": "Missouri Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401655623",
+"season": 2024,
+"date": "2024-09-07T23:00Z",
+"teams": {
+"2181": "Drake Bulldogs",
+"331": "Eastern Washington Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401656598",
+"season": 2024,
+"date": "2024-09-07T23:00Z",
+"teams": {
+"47": "Howard Bison",
+"2385": "Mercyhurst Lakers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628338",
+"season": 2024,
+"date": "2024-09-07T23:00Z",
+"teams": {
+"57": "Florida Gators",
+"2535": "Samford Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401635539",
+"season": 2024,
+"date": "2024-09-07T23:00Z",
+"teams": {
+"13": "Cal Poly Mustangs",
+"24": "Stanford Cardinal"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628468",
+"season": 2024,
+"date": "2024-09-07T23:30Z",
+"teams": {
+"2711": "Western Michigan Broncos",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628341",
+"season": 2024,
+"date": "2024-09-07T23:30Z",
+"teams": {
+"2447": "Nicholls Colonels",
+"99": "LSU Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636615",
+"season": 2024,
+"date": "2024-09-08T00:00Z",
+"teams": {
+"2628": "TCU Horned Frogs",
+"2341": "Long Island University Sharks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636614",
+"season": 2024,
+"date": "2024-09-08T02:00Z",
+"teams": {
+"2464": "Northern Arizona Lumberjacks",
+"12": "Arizona Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401643788",
+"season": 2024,
+"date": "2024-09-12T23:30Z",
+"teams": {
+"6": "South Alabama Jaguars",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401654624",
+"season": 2024,
+"date": "2024-09-14T16:30Z",
+"teams": {
+"2368": "Marist Red Foxes",
+"322": "Lafayette Leopards"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634159",
+"season": 2024,
+"date": "2024-09-14T17:00Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"2287": "Illinois State Redbirds"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401654678",
+"season": 2024,
+"date": "2024-09-14T18:00Z",
+"teams": {
+"56": "Stetson Hatters",
+"231": "Furman Paladins"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401655625",
+"season": 2024,
+"date": "2024-09-14T19:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"2413": "Morehead State Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401635543",
+"season": 2024,
+"date": "2024-09-14T19:30Z",
+"teams": {
+"59": "Georgia Tech Yellow Jackets",
+"2678": "VMI Keydets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628480",
+"season": 2024,
+"date": "2024-09-14T19:30Z",
+"teams": {
+"2504": "Prairie View A&M Panthers",
+"127": "Michigan State Spartans"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401635545",
+"season": 2024,
+"date": "2024-09-14T22:00Z",
+"teams": {
+"153": "North Carolina Tar Heels",
+"2428": "North Carolina Central Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636364",
+"season": 2024,
+"date": "2024-09-14T22:30Z",
+"teams": {
+"2711": "Western Michigan Broncos",
+"2065": "Bethune-Cookman Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628360",
+"season": 2024,
+"date": "2024-09-14T23:45Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"2309": "Kent State Golden Flashes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401644596",
+"season": 2024,
+"date": "2024-09-21T16:00Z",
+"teams": {
+"108": "Harvard Crimson",
+"56": "Stetson Hatters"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628492",
+"season": 2024,
+"date": "2024-09-21T16:00Z",
+"teams": {
+"276": "Marshall Thundering Herd",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628629",
+"season": 2024,
+"date": "2024-09-21T18:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"119": "Towson Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401654563",
+"season": 2024,
+"date": "2024-09-21T18:00Z",
+"teams": {
+"2181": "Drake Bulldogs",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634200",
+"season": 2024,
+"date": "2024-09-21T18:00Z",
+"teams": {
+"301": "San Diego Toreros",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401677764",
+"season": 2024,
+"date": "2024-09-21T19:05Z",
+"teams": {
+"147": "Montana State Bobcats",
+"2385": "Mercyhurst Lakers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401645330",
+"season": 2024,
+"date": "2024-09-21T19:30Z",
+"teams": {
+"2277": "Houston Christian Huskies",
+"2636": "UTSA Roadrunners"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628493",
+"season": 2024,
+"date": "2024-09-21T19:30Z",
+"teams": {
+"213": "Penn State Nittany Lions",
+"2309": "Kent State Golden Flashes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401654586",
+"season": 2024,
+"date": "2024-09-21T20:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2447": "Nicholls Colonels"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401632078",
+"season": 2024,
+"date": "2024-09-21T22:00Z",
+"teams": {
+"2413": "Morehead State Eagles",
+"2198": "Eastern Kentucky Colonels"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401632099",
+"season": 2024,
+"date": "2024-09-21T23:00Z",
+"teams": {
+"2110": "Central Arkansas Bears",
+"2029": "Arkansas-Pine Bluff Golden Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401655619",
+"season": 2024,
+"date": "2024-09-21T23:00Z",
+"teams": {
+"2692": "Weber State Wildcats",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628366",
+"season": 2024,
+"date": "2024-09-21T23:45Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"290": "Georgia Southern Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628371",
+"season": 2024,
+"date": "2024-09-22T00:00Z",
+"teams": {
+"251": "Texas Longhorns",
+"2433": "UL Monroe Warhawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401637162",
+"season": 2024,
+"date": "2024-09-22T01:45Z",
+"teams": {
+"68": "Boise State Broncos",
+"2502": "Portland State Vikings"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628635",
+"season": 2024,
+"date": "2024-09-28T19:30Z",
+"teams": {
+"48": "Delaware Blue Hens",
+"2529": "Sacred Heart Pioneers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401654846",
+"season": 2024,
+"date": "2024-09-28T20:00Z",
+"teams": {
+"2546": "Southeast Missouri State Redhawks",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628378",
+"season": 2024,
+"date": "2024-09-28T20:15Z",
+"teams": {
+"344": "Mississippi State Bulldogs",
+"251": "Texas Longhorns"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634136",
+"season": 2024,
+"date": "2024-09-28T21:00Z",
+"teams": {
+"2193": "East Tennessee State Buccaneers",
+"2643": "The Citadel Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634193",
+"season": 2024,
+"date": "2024-10-05T19:00Z",
+"teams": {
+"93": "Murray State Racers",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634054",
+"season": 2024,
+"date": "2024-10-05T20:00Z",
+"teams": {
+"147": "Montana State Bobcats",
+"2458": "Northern Colorado Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401675117",
+"season": 2024,
+"date": "2024-10-06T00:00Z",
+"teams": {
+"2617": "Stephen F. Austin Lumberjacks",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628651",
+"season": 2024,
+"date": "2024-10-12T18:00Z",
+"teams": {
+"160": "New Hampshire Wildcats",
+"2210": "Elon Phoenix"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636348",
+"season": 2024,
+"date": "2024-10-12T19:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2011": "Alabama State Hornets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634217",
+"season": 2024,
+"date": "2024-10-12T19:00Z",
+"teams": {
+"2754": "Youngstown State Penguins",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628386",
+"season": 2024,
+"date": "2024-10-12T20:15Z",
+"teams": {
+"344": "Mississippi State Bulldogs",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634101",
+"season": 2024,
+"date": "2024-10-13T00:00Z",
+"teams": {
+"2692": "Weber State Wildcats",
+"2458": "Northern Colorado Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401638677",
+"season": 2024,
+"date": "2024-10-19T18:00Z",
+"teams": {
+"2900": "St. Thomas-Minnesota Tommies",
+"2674": "Valparaiso Beacons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634194",
+"season": 2024,
+"date": "2024-10-26T18:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"93": "Murray State Racers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401632465",
+"season": 2024,
+"date": "2024-10-26T20:00Z",
+"teams": {
+"2678": "VMI Keydets",
+"236": "Chattanooga Mocs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628410",
+"season": 2024,
+"date": "2024-11-02T16:00Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"311": "Maine Black Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634195",
+"season": 2024,
+"date": "2024-11-02T19:00Z",
+"teams": {
+"93": "Murray State Racers",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634210",
+"season": 2024,
+"date": "2024-11-02T19:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2460": "Northern Iowa Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628545",
+"season": 2024,
+"date": "2024-11-09T17:00Z",
+"teams": {
+"2509": "Purdue Boilermakers",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401638690",
+"season": 2024,
+"date": "2024-11-09T18:00Z",
+"teams": {
+"56": "Stetson Hatters",
+"2368": "Marist Red Foxes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634178",
+"season": 2024,
+"date": "2024-11-09T19:00Z",
+"teams": {
+"282": "Indiana State Sycamores",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636391",
+"season": 2024,
+"date": "2024-11-09T20:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2296": "Jackson State Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401636379",
+"season": 2024,
+"date": "2024-11-16T18:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"50": "Florida A&M Rattlers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628422",
+"season": 2024,
+"date": "2024-11-16T18:30Z",
+"teams": {
+"96": "Kentucky Wildcats",
+"93": "Murray State Racers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628425",
+"season": 2024,
+"date": "2024-11-16T19:00Z",
+"teams": {
+"2382": "Mercer Bears",
+"333": "Alabama Crimson Tide"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401634239",
+"season": 2024,
+"date": "2024-11-16T20:00Z",
+"teams": {
+"2571": "South Dakota State Jackrabbits",
+"79": "Southern Illinois Salukis"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401638695",
+"season": 2024,
+"date": "2024-11-16T21:00Z",
+"teams": {
+"56": "Stetson Hatters",
+"301": "San Diego Toreros"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628424",
+"season": 2024,
+"date": "2024-11-17T00:45Z",
+"teams": {
+"166": "New Mexico State Aggies",
+"245": "Texas A&M Aggies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628430",
+"season": 2024,
+"date": "2024-11-23T17:45Z",
+"teams": {
+"61": "Georgia Bulldogs",
+"113": "Massachusetts Minutemen"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628435",
+"season": 2024,
+"date": "2024-11-23T18:00Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"2638": "UTEP Miners"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401635616",
+"season": 2024,
+"date": "2024-11-23T18:30Z",
+"teams": {
+"2127": "Charleston Southern Buccaneers",
+"52": "Florida State Seminoles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401635614",
+"season": 2024,
+"date": "2024-11-23T20:30Z",
+"teams": {
+"228": "Clemson Tigers",
+"2643": "The Citadel Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401628434",
+"season": 2024,
+"date": "2024-11-23T21:00Z",
+"teams": {
+"2747": "Wofford Terriers",
+"2579": "South Carolina Gamecocks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401757219",
+"season": 2025,
+"date": "2025-08-28T23:00Z",
+"teams": {
+"48": "Delaware Blue Hens",
+"2169": "Delaware State Hornets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401761588",
+"season": 2025,
+"date": "2025-08-28T23:00Z",
+"teams": {
+"2433": "UL Monroe Warhawks",
+"2598": "Saint Francis Red Flash"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752674",
+"season": 2025,
+"date": "2025-08-28T23:30Z",
+"teams": {
+"2110": "Central Arkansas Bears",
+"142": "Missouri Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754517",
+"season": 2025,
+"date": "2025-08-28T23:30Z",
+"teams": {
+"2210": "Elon Phoenix",
+"150": "Duke Blue Devils"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752795",
+"season": 2025,
+"date": "2025-08-29T23:30Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"356": "Illinois Fighting Illini"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756854",
+"season": 2025,
+"date": "2025-08-29T23:30Z",
+"teams": {
+"2305": "Kansas Jayhawks",
+"2681": "Wagner Seahawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767509",
+"season": 2025,
+"date": "2025-08-30T16:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2643": "The Citadel Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754520",
+"season": 2025,
+"date": "2025-08-30T16:00Z",
+"teams": {
+"2184": "Duquesne Dukes",
+"221": "Pittsburgh Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401762434",
+"season": 2025,
+"date": "2025-08-30T16:00Z",
+"teams": {
+"2426": "Navy Midshipmen",
+"2678": "VMI Keydets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754519",
+"season": 2025,
+"date": "2025-08-30T19:00Z",
+"teams": {
+"97": "Louisville Cardinals",
+"2198": "Eastern Kentucky Colonels"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767179",
+"season": 2025,
+"date": "2025-08-30T19:00Z",
+"teams": {
+"2296": "Jackson State Tigers",
+"2261": "Hampton Pirates"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752807",
+"season": 2025,
+"date": "2025-08-30T19:30Z",
+"teams": {
+"213": "Penn State Nittany Lions",
+"2440": "Nevada Wolf Pack"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752669",
+"season": 2025,
+"date": "2025-08-30T19:30Z",
+"teams": {
+"276": "Marshall Thundering Herd",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752666",
+"season": 2025,
+"date": "2025-08-30T20:15Z",
+"teams": {
+"2010": "Alabama A&M Bulldogs",
+"8": "Arkansas Razorbacks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767454",
+"season": 2025,
+"date": "2025-08-30T21:30Z",
+"teams": {
+"2193": "East Tennessee State Buccaneers",
+"93": "Murray State Racers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752799",
+"season": 2025,
+"date": "2025-08-30T22:00Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"399": "UAlbany Great Danes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752675",
+"season": 2025,
+"date": "2025-08-30T22:00Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"2287": "Illinois State Redbirds"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752679",
+"season": 2025,
+"date": "2025-08-30T23:00Z",
+"teams": {
+"2127": "Charleston Southern Buccaneers",
+"238": "Vanderbilt Commodores"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752668",
+"season": 2025,
+"date": "2025-08-30T23:00Z",
+"teams": {
+"57": "Florida Gators",
+"2341": "Long Island University Sharks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756877",
+"season": 2025,
+"date": "2025-08-30T23:30Z",
+"teams": {
+"2641": "Texas Tech Red Raiders",
+"2029": "Arkansas-Pine Bluff Golden Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752798",
+"season": 2025,
+"date": "2025-08-30T23:30Z",
+"teams": {
+"30": "USC Trojans",
+"2623": "Missouri State Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752808",
+"season": 2025,
+"date": "2025-08-30T23:30Z",
+"teams": {
+"167": "New Mexico Lobos",
+"130": "Michigan Wolverines"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752672",
+"season": 2025,
+"date": "2025-08-30T23:45Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"2247": "Georgia State Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756851",
+"season": 2025,
+"date": "2025-08-31T00:00Z",
+"teams": {
+"2502": "Portland State Vikings",
+"252": "BYU Cougars"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754521",
+"season": 2025,
+"date": "2025-08-31T01:15Z",
+"teams": {
+"2567": "SMU Mustangs",
+"2837": "East Texas A&M Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756850",
+"season": 2025,
+"date": "2025-08-31T02:00Z",
+"teams": {
+"2464": "Northern Arizona Lumberjacks",
+"9": "Arizona State Sun Devils"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752811",
+"season": 2025,
+"date": "2025-09-06T16:00Z",
+"teams": {
+"2229": "Florida International Panthers",
+"213": "Penn State Nittany Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752813",
+"season": 2025,
+"date": "2025-09-06T16:00Z",
+"teams": {
+"135": "Minnesota Golden Gophers",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756885",
+"season": 2025,
+"date": "2025-09-06T16:00Z",
+"teams": {
+"2641": "Texas Tech Red Raiders",
+"2309": "Kent State Golden Flashes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752812",
+"season": 2025,
+"date": "2025-09-06T16:00Z",
+"teams": {
+"338": "Kennesaw State Owls",
+"84": "Indiana Hoosiers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752693",
+"season": 2025,
+"date": "2025-09-06T16:00Z",
+"teams": {
+"23": "San Jos\u00e9 State Spartans",
+"251": "Texas Longhorns"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754621",
+"season": 2025,
+"date": "2025-09-06T16:00Z",
+"teams": {
+"52": "Florida State Seminoles",
+"2837": "East Texas A&M Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752685",
+"season": 2025,
+"date": "2025-09-06T18:28Z",
+"teams": {
+"2046": "Austin Peay Governors",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767224",
+"season": 2025,
+"date": "2025-09-06T18:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2634": "Tennessee State Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401762794",
+"season": 2025,
+"date": "2025-09-06T19:30Z",
+"teams": {
+"2084": "Buffalo Bulls",
+"2598": "Saint Francis Red Flash"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754622",
+"season": 2025,
+"date": "2025-09-06T19:30Z",
+"teams": {
+"2241": "Gardner-Webb Runnin' Bulldogs",
+"59": "Georgia Tech Yellow Jackets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752692",
+"season": 2025,
+"date": "2025-09-06T19:30Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"2193": "East Tennessee State Buccaneers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752815",
+"season": 2025,
+"date": "2025-09-06T19:30Z",
+"teams": {
+"2755": "Grambling Tigers",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756887",
+"season": 2025,
+"date": "2025-09-06T22:00Z",
+"teams": {
+"13": "Cal Poly Mustangs",
+"254": "Utah Utes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754530",
+"season": 2025,
+"date": "2025-09-06T22:00Z",
+"teams": {
+"2640": "Texas Southern Tigers",
+"25": "California Golden Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767304",
+"season": 2025,
+"date": "2025-09-06T23:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2627": "Tarleton State Texans"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754641",
+"season": 2025,
+"date": "2025-09-06T23:00Z",
+"teams": {
+"2065": "Bethune-Cookman Wildcats",
+"2390": "Miami Hurricanes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752691",
+"season": 2025,
+"date": "2025-09-06T23:00Z",
+"teams": {
+"2569": "South Carolina State Bulldogs",
+"2579": "South Carolina Gamecocks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401760364",
+"season": 2025,
+"date": "2025-09-06T23:00Z",
+"teams": {
+"36": "Colorado State Rams",
+"2458": "Northern Colorado Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767127",
+"season": 2025,
+"date": "2025-09-06T23:00Z",
+"teams": {
+"2502": "Portland State Vikings",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767437",
+"season": 2025,
+"date": "2025-09-06T23:00Z",
+"teams": {
+"2287": "Illinois State Redbirds",
+"2413": "Morehead State Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401761597",
+"season": 2025,
+"date": "2025-09-06T23:30Z",
+"teams": {
+"324": "Coastal Carolina Chanticleers",
+"2127": "Charleston Southern Buccaneers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752810",
+"season": 2025,
+"date": "2025-09-06T23:30Z",
+"teams": {
+"158": "Nebraska Cornhuskers",
+"2006": "Akron Zips"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752683",
+"season": 2025,
+"date": "2025-09-06T23:30Z",
+"teams": {
+"2": "Auburn Tigers",
+"2050": "Ball State Cardinals"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752687",
+"season": 2025,
+"date": "2025-09-06T23:30Z",
+"teams": {
+"99": "LSU Tigers",
+"2348": "Louisiana Tech Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752681",
+"season": 2025,
+"date": "2025-09-06T23:45Z",
+"teams": {
+"2433": "UL Monroe Warhawks",
+"333": "Alabama Crimson Tide"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756879",
+"season": 2025,
+"date": "2025-09-07T02:00Z",
+"teams": {
+"12": "Arizona Wildcats",
+"2692": "Weber State Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752836",
+"season": 2025,
+"date": "2025-09-12T22:30Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"282": "Indiana State Sycamores"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754532",
+"season": 2025,
+"date": "2025-09-12T23:00Z",
+"teams": {
+"2142": "Colgate Raiders",
+"183": "Syracuse Orange"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756891",
+"season": 2025,
+"date": "2025-09-13T16:00Z",
+"teams": {
+"239": "Baylor Bears",
+"2535": "Samford Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752828",
+"season": 2025,
+"date": "2025-09-13T16:00Z",
+"teams": {
+"2277": "Houston Christian Huskies",
+"158": "Nebraska Cornhuskers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767232",
+"season": 2025,
+"date": "2025-09-13T17:00Z",
+"teams": {
+"2635": "Tennessee Tech Golden Eagles",
+"2166": "Davidson Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767120",
+"season": 2025,
+"date": "2025-09-13T18:00Z",
+"teams": {
+"233": "South Dakota Coyotes",
+"2458": "Northern Colorado Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767106",
+"season": 2025,
+"date": "2025-09-13T19:00Z",
+"teams": {
+"147": "Montana State Bobcats",
+"301": "San Diego Toreros"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767217",
+"season": 2025,
+"date": "2025-09-13T19:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2546": "Southeast Missouri State Redhawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401762819",
+"season": 2025,
+"date": "2025-09-13T19:30Z",
+"teams": {
+"2649": "Toledo Rockets",
+"2415": "Morgan State Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752835",
+"season": 2025,
+"date": "2025-09-13T19:30Z",
+"teams": {
+"213": "Penn State Nittany Lions",
+"222": "Villanova Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752833",
+"season": 2025,
+"date": "2025-09-13T19:30Z",
+"teams": {
+"2450": "Norfolk State Spartans",
+"164": "Rutgers Scarlet Knights"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756892",
+"season": 2025,
+"date": "2025-09-13T19:30Z",
+"teams": {
+"2132": "Cincinnati Bearcats",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752706",
+"season": 2025,
+"date": "2025-09-13T20:15Z",
+"teams": {
+"2638": "UTEP Miners",
+"251": "Texas Longhorns"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752701",
+"season": 2025,
+"date": "2025-09-13T22:00Z",
+"teams": {
+"344": "Mississippi State Bulldogs",
+"2016": "Alcorn State Braves"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767544",
+"season": 2025,
+"date": "2025-09-13T23:00Z",
+"teams": {
+"2181": "Drake Bulldogs",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401762466",
+"season": 2025,
+"date": "2025-09-13T23:00Z",
+"teams": {
+"242": "Rice Owls",
+"2504": "Prairie View A&M Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401761605",
+"season": 2025,
+"date": "2025-09-13T23:00Z",
+"teams": {
+"2247": "Georgia State Panthers",
+"93": "Murray State Racers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752830",
+"season": 2025,
+"date": "2025-09-13T23:30Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"113": "Massachusetts Minutemen"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756894",
+"season": 2025,
+"date": "2025-09-14T00:00Z",
+"teams": {
+"2000": "Abilene Christian Wildcats",
+"2628": "TCU Horned Frogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767131",
+"season": 2025,
+"date": "2025-09-14T01:00Z",
+"teams": {
+"2385": "Mercyhurst Lakers",
+"16": "Sacramento State Hornets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401760369",
+"season": 2025,
+"date": "2025-09-14T02:00Z",
+"teams": {
+"278": "Fresno State Bulldogs",
+"2582": "Southern Jaguars"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401760370",
+"season": 2025,
+"date": "2025-09-14T03:59Z",
+"teams": {
+"2502": "Portland State Vikings",
+"62": "Hawai'i Rainbow Warriors"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754617",
+"season": 2025,
+"date": "2025-09-20T16:00Z",
+"teams": {
+"2747": "Wofford Terriers",
+"259": "Virginia Tech Hokies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752715",
+"season": 2025,
+"date": "2025-09-20T16:45Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"5": "UAB Blazers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767653",
+"season": 2025,
+"date": "2025-09-20T17:00Z",
+"teams": {
+"108": "Harvard Crimson",
+"56": "Stetson Hatters"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767107",
+"season": 2025,
+"date": "2025-09-20T19:00Z",
+"teams": {
+"147": "Montana State Bobcats",
+"2385": "Mercyhurst Lakers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752841",
+"season": 2025,
+"date": "2025-09-20T19:00Z",
+"teams": {
+"204": "Oregon State Beavers",
+"2483": "Oregon Ducks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767502",
+"season": 2025,
+"date": "2025-09-20T20:00Z",
+"teams": {
+"2674": "Valparaiso Beacons",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401757260",
+"season": 2025,
+"date": "2025-09-20T23:00Z",
+"teams": {
+"55": "Jacksonville State Gamecocks",
+"93": "Murray State Racers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752710",
+"season": 2025,
+"date": "2025-09-20T23:45Z",
+"teams": {
+"2545": "SE Louisiana Lions",
+"99": "LSU Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752723",
+"season": 2025,
+"date": "2025-09-21T00:00Z",
+"teams": {
+"2534": "Sam Houston Bearkats",
+"251": "Texas Longhorns"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767545",
+"season": 2025,
+"date": "2025-09-27T19:00Z",
+"teams": {
+"2385": "Mercyhurst Lakers",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767645",
+"season": 2025,
+"date": "2025-09-27T20:00Z",
+"teams": {
+"2900": "St. Thomas-Minnesota Tommies",
+"301": "San Diego Toreros"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767226",
+"season": 2025,
+"date": "2025-09-27T20:30Z",
+"teams": {
+"2635": "Tennessee Tech Golden Eagles",
+"2634": "Tennessee State Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752721",
+"season": 2025,
+"date": "2025-09-27T23:30Z",
+"teams": {
+"142": "Missouri Tigers",
+"113": "Massachusetts Minutemen"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767233",
+"season": 2025,
+"date": "2025-10-04T17:00Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"2635": "Tennessee Tech Golden Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754557",
+"season": 2025,
+"date": "2025-10-04T18:00Z",
+"teams": {
+"2097": "Campbell Fighting Camels",
+"152": "NC State Wolfpack"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767595",
+"season": 2025,
+"date": "2025-10-04T18:00Z",
+"teams": {
+"2086": "Butler Bulldogs",
+"2900": "St. Thomas Tommies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752729",
+"season": 2025,
+"date": "2025-10-04T20:00Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"2309": "Kent State Golden Flashes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767691",
+"season": 2025,
+"date": "2025-10-10T23:00Z",
+"teams": {
+"108": "Harvard Crimson",
+"172": "Cornell Big Red"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767165",
+"season": 2025,
+"date": "2025-10-11T20:00Z",
+"teams": {
+"2635": "Tennessee Tech Golden Eagles",
+"2127": "Charleston Southern Buccaneers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767449",
+"season": 2025,
+"date": "2025-10-18T17:00Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"282": "Indiana State Sycamores"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767641",
+"season": 2025,
+"date": "2025-10-18T17:00Z",
+"teams": {
+"2506": "Presbyterian Blue Hose",
+"56": "Stetson Hatters"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767606",
+"season": 2025,
+"date": "2025-10-18T17:00Z",
+"teams": {
+"2181": "Drake Bulldogs",
+"2166": "Davidson Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767184",
+"season": 2025,
+"date": "2025-10-18T17:00Z",
+"teams": {
+"222": "Villanova Wildcats",
+"2261": "Hampton Pirates"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767497",
+"season": 2025,
+"date": "2025-10-18T18:00Z",
+"teams": {
+"93": "Murray State Racers",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767521",
+"season": 2025,
+"date": "2025-10-18T21:00Z",
+"teams": {
+"2545": "SE Louisiana Lions",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767334",
+"season": 2025,
+"date": "2025-10-25T19:30Z",
+"teams": {
+"222": "Villanova Wildcats",
+"399": "UAlbany Great Danes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401756933",
+"season": 2025,
+"date": "2025-10-25T20:00Z",
+"teams": {
+"197": "Oklahoma State Cowboys",
+"2641": "Texas Tech Red Raiders"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767450",
+"season": 2025,
+"date": "2025-10-25T20:00Z",
+"teams": {
+"282": "Indiana State Sycamores",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754572",
+"season": 2025,
+"date": "2025-10-25T23:00Z",
+"teams": {
+"2390": "Miami Hurricanes",
+"24": "Stanford Cardinal"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752886",
+"season": 2025,
+"date": "2025-10-25T23:00Z",
+"teams": {
+"2483": "Oregon Ducks",
+"275": "Wisconsin Badgers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767642",
+"season": 2025,
+"date": "2025-11-01T17:00Z",
+"teams": {
+"2506": "Presbyterian Blue Hose",
+"2674": "Valparaiso Beacons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767451",
+"season": 2025,
+"date": "2025-11-01T19:00Z",
+"teams": {
+"282": "Indiana State Sycamores",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767706",
+"season": 2025,
+"date": "2025-11-08T00:00Z",
+"teams": {
+"108": "Harvard Crimson",
+"171": "Columbia Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767609",
+"season": 2025,
+"date": "2025-11-08T18:00Z",
+"teams": {
+"2506": "Presbyterian Blue Hose",
+"2166": "Davidson Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752761",
+"season": 2025,
+"date": "2025-11-08T18:00Z",
+"teams": {
+"145": "Ole Miss Rebels",
+"2643": "The Citadel Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767480",
+"season": 2025,
+"date": "2025-11-08T19:00Z",
+"teams": {
+"2916": "Incarnate Word Cardinals",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767409",
+"season": 2025,
+"date": "2025-11-08T19:00Z",
+"teams": {
+"2450": "Norfolk State Spartans",
+"2428": "North Carolina Central Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767424",
+"season": 2025,
+"date": "2025-11-08T20:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2296": "Jackson State Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767069",
+"season": 2025,
+"date": "2025-11-08T20:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"331": "Eastern Washington Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767110",
+"season": 2025,
+"date": "2025-11-08T20:00Z",
+"teams": {
+"147": "Montana State Bobcats",
+"2692": "Weber State Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401783279",
+"season": 2025,
+"date": "2025-11-08T20:30Z",
+"teams": {
+"2441": "New Haven Chargers",
+"2771": "Merrimack Warriors"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767562",
+"season": 2025,
+"date": "2025-11-08T20:30Z",
+"teams": {
+"2193": "East Tennessee State Buccaneers",
+"2535": "Samford Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767501",
+"season": 2025,
+"date": "2025-11-15T17:00Z",
+"teams": {
+"93": "Murray State Racers",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767514",
+"season": 2025,
+"date": "2025-11-15T20:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2460": "Northern Iowa Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752771",
+"season": 2025,
+"date": "2025-11-15T21:15Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"166": "New Mexico State Aggies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767103",
+"season": 2025,
+"date": "2025-11-15T22:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"2502": "Portland State Vikings"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767522",
+"season": 2025,
+"date": "2025-11-21T00:30Z",
+"teams": {
+"2617": "Stephen F. Austin Lumberjacks",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767264",
+"season": 2025,
+"date": "2025-11-22T17:00Z",
+"teams": {
+"399": "UAlbany Great Danes",
+"2405": "Monmouth Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752781",
+"season": 2025,
+"date": "2025-11-22T17:00Z",
+"teams": {
+"245": "Texas A&M Aggies",
+"2535": "Samford Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752912",
+"season": 2025,
+"date": "2025-11-22T17:00Z",
+"teams": {
+"194": "Ohio State Buckeyes",
+"164": "Rutgers Scarlet Knights"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752776",
+"season": 2025,
+"date": "2025-11-22T17:45Z",
+"teams": {
+"2429": "Charlotte 49ers",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767367",
+"season": 2025,
+"date": "2025-11-22T18:00Z",
+"teams": {
+"2011": "Alabama State Hornets",
+"2029": "Arkansas-Pine Bluff Golden Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767188",
+"season": 2025,
+"date": "2025-11-22T18:00Z",
+"teams": {
+"227": "Rhode Island Rams",
+"2261": "Hampton Pirates"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767625",
+"season": 2025,
+"date": "2025-11-22T18:00Z",
+"teams": {
+"2181": "Drake Bulldogs",
+"2413": "Morehead State Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767647",
+"season": 2025,
+"date": "2025-11-22T18:00Z",
+"teams": {
+"56": "Stetson Hatters",
+"301": "San Diego Toreros"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401752773",
+"season": 2025,
+"date": "2025-11-22T19:00Z",
+"teams": {
+"333": "Alabama Crimson Tide",
+"2197": "Eastern Illinois Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767430",
+"season": 2025,
+"date": "2025-11-22T20:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2504": "Prairie View A&M Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401767515",
+"season": 2025,
+"date": "2025-11-22T20:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2900": "St. Thomas Tommies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754604",
+"season": 2025,
+"date": "2025-11-22T20:30Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"183": "Syracuse Orange"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401754605",
+"season": 2025,
+"date": "2025-11-22T21:30Z",
+"teams": {
+"228": "Clemson Tigers",
+"231": "Furman Paladins"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868962",
+"season": 2026,
+"date": "2026-08-27T23:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2447": "Nicholls Colonels"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401864494",
+"season": 2026,
+"date": "2026-08-29T19:00Z",
+"teams": {
+"30": "USC Trojans",
+"23": "San Jos\u00e9 State Spartans"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868154",
+"season": 2026,
+"date": "2026-08-29T19:00Z",
+"teams": {
+"2502": "Portland State Vikings",
+"302": "UC Davis Aggies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401872615",
+"season": 2026,
+"date": "2026-08-29T23:00Z",
+"teams": {
+"56": "Stetson Hatters",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401864570",
+"season": 2026,
+"date": "2026-08-29T23:00Z",
+"teams": {
+"52": "Florida State Seminoles",
+"166": "New Mexico State Aggies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856767",
+"season": 2026,
+"date": "2026-09-03T23:00Z",
+"teams": {
+"2065": "Bethune-Cookman Wildcats",
+"2116": "UCF Knights"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858422",
+"season": 2026,
+"date": "2026-09-04T00:00Z",
+"teams": {
+"135": "Minnesota Golden Gophers",
+"2197": "Eastern Illinois Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856663",
+"season": 2026,
+"date": "2026-09-04T00:00Z",
+"teams": {
+"142": "Missouri Tigers",
+"2029": "Arkansas-Pine Bluff Golden Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856664",
+"season": 2026,
+"date": "2026-09-05T00:00Z",
+"teams": {
+"201": "Oklahoma Sooners",
+"2638": "UTEP Miners"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858425",
+"season": 2026,
+"date": "2026-09-05T16:00Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"249": "North Texas Mean Green"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862701",
+"season": 2026,
+"date": "2026-09-05T16:00Z",
+"teams": {
+"349": "Army Black Knights",
+"2803": "Bryant Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858432",
+"season": 2026,
+"date": "2026-09-05T16:30Z",
+"teams": {
+"194": "Ohio State Buckeyes",
+"2050": "Ball State Cardinals"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856658",
+"season": 2026,
+"date": "2026-09-05T19:00Z",
+"teams": {
+"2634": "Tennessee State Tigers",
+"61": "Georgia Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401864499",
+"season": 2026,
+"date": "2026-09-05T19:30Z",
+"teams": {
+"2449": "North Dakota State Bison",
+"2230": "Fordham Rams"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856666",
+"season": 2026,
+"date": "2026-09-05T19:30Z",
+"teams": {
+"2633": "Tennessee Volunteers",
+"231": "Furman Paladins"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867875",
+"season": 2026,
+"date": "2026-09-05T20:00Z",
+"teams": {
+"2900": "St. Thomas Tommies",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856635",
+"season": 2026,
+"date": "2026-09-05T20:15Z",
+"teams": {
+"2453": "North Alabama Lions",
+"8": "Arkansas Razorbacks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867973",
+"season": 2026,
+"date": "2026-09-05T22:00Z",
+"teams": {
+"2450": "Norfolk State Spartans",
+"295": "Old Dominion Monarchs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856771",
+"season": 2026,
+"date": "2026-09-05T23:00Z",
+"teams": {
+"2306": "Kansas State Wildcats",
+"2447": "Nicholls Colonels"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856770",
+"season": 2026,
+"date": "2026-09-05T23:00Z",
+"teams": {
+"2641": "Texas Tech Red Raiders",
+"2000": "Abilene Christian Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867684",
+"season": 2026,
+"date": "2026-09-05T23:00Z",
+"teams": {
+"2630": "UT Martin Skyhawks",
+"2130": "Chicago State Cougars"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856668",
+"season": 2026,
+"date": "2026-09-05T23:00Z",
+"teams": {
+"2623": "Missouri State Bears",
+"245": "Texas A&M Aggies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858211",
+"season": 2026,
+"date": "2026-09-05T23:30Z",
+"teams": {
+"259": "Virginia Tech Hokies",
+"2678": "VMI Keydets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401869129",
+"season": 2026,
+"date": "2026-09-05T23:30Z",
+"teams": {
+"2348": "Louisiana Tech Bulldogs",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401869142",
+"season": 2026,
+"date": "2026-09-06T00:00Z",
+"teams": {
+"2320": "Lamar Cardinals",
+"309": "Louisiana Ragin' Cajuns"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858427",
+"season": 2026,
+"date": "2026-09-06T00:00Z",
+"teams": {
+"120": "Maryland Terrapins",
+"2261": "Hampton Pirates"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856775",
+"season": 2026,
+"date": "2026-09-06T00:00Z",
+"teams": {
+"3101": "Utah Tech Trailblazers",
+"252": "BYU Cougars"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868119",
+"season": 2026,
+"date": "2026-09-06T00:30Z",
+"teams": {
+"2086": "Butler Bulldogs",
+"147": "Montana State Bobcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401860879",
+"season": 2026,
+"date": "2026-09-06T01:30Z",
+"teams": {
+"2502": "Portland State Vikings",
+"21": "San Diego State Aztecs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401866411",
+"season": 2026,
+"date": "2026-09-06T02:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"16": "Sacramento State Hornets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856774",
+"season": 2026,
+"date": "2026-09-06T02:00Z",
+"teams": {
+"9": "Arizona State Sun Devils",
+"2415": "Morgan State Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401864432",
+"season": 2026,
+"date": "2026-09-06T02:30Z",
+"teams": {
+"2440": "Nevada Wolf Pack",
+"98": "Western Kentucky Hilltoppers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858213",
+"season": 2026,
+"date": "2026-09-11T00:00Z",
+"teams": {
+"2390": "Miami Hurricanes",
+"50": "Florida A&M Rattlers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858215",
+"season": 2026,
+"date": "2026-09-11T23:00Z",
+"teams": {
+"97": "Louisville Cardinals",
+"222": "Villanova Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858220",
+"season": 2026,
+"date": "2026-09-11T23:00Z",
+"teams": {
+"2450": "Norfolk State Spartans",
+"258": "Virginia Cavaliers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867929",
+"season": 2026,
+"date": "2026-09-12T16:00Z",
+"teams": {
+"256": "James Madison Dukes",
+"2681": "Wagner Seahawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858439",
+"season": 2026,
+"date": "2026-09-12T16:00Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"47": "Howard Bison"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856791",
+"season": 2026,
+"date": "2026-09-12T17:00Z",
+"teams": {
+"2630": "UT Martin Skyhawks",
+"277": "West Virginia Mountaineers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868112",
+"season": 2026,
+"date": "2026-09-12T19:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"3101": "Utah Tech Trailblazers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401859184",
+"season": 2026,
+"date": "2026-09-12T19:30Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"242": "Rice Owls"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401865252",
+"season": 2026,
+"date": "2026-09-12T20:00Z",
+"teams": {
+"167": "New Mexico Lobos",
+"2385": "Mercyhurst Lakers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868061",
+"season": 2026,
+"date": "2026-09-12T21:00Z",
+"teams": {
+"2046": "Austin Peay Governors",
+"2413": "Morehead State Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856672",
+"season": 2026,
+"date": "2026-09-12T21:30Z",
+"teams": {
+"2097": "Campbell Fighting Camels",
+"57": "Florida Gators"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401872616",
+"season": 2026,
+"date": "2026-09-12T23:00Z",
+"teams": {
+"2441": "New Haven Chargers",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856786",
+"season": 2026,
+"date": "2026-09-12T23:00Z",
+"teams": {
+"2717": "Western Carolina Catamounts",
+"2132": "Cincinnati Bearcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856680",
+"season": 2026,
+"date": "2026-09-12T23:00Z",
+"teams": {
+"2579": "South Carolina Gamecocks",
+"119": "Towson Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856787",
+"season": 2026,
+"date": "2026-09-12T23:00Z",
+"teams": {
+"2582": "Southern Jaguars",
+"248": "Houston Cougars"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858447",
+"season": 2026,
+"date": "2026-09-12T23:15Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"275": "Wisconsin Badgers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868008",
+"season": 2026,
+"date": "2026-09-12T23:30Z",
+"teams": {
+"324": "Coastal Carolina Chanticleers",
+"2230": "Fordham Rams"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856676",
+"season": 2026,
+"date": "2026-09-12T23:45Z",
+"teams": {
+"2429": "Charlotte 49ers",
+"145": "Ole Miss Rebels"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856789",
+"season": 2026,
+"date": "2026-09-13T00:00Z",
+"teams": {
+"2755": "Grambling Tigers",
+"2628": "TCU Horned Frogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856784",
+"season": 2026,
+"date": "2026-09-13T00:08Z",
+"teams": {
+"239": "Baylor Bears",
+"2504": "Prairie View A&M Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858455",
+"season": 2026,
+"date": "2026-09-19T02:30Z",
+"teams": {
+"2502": "Portland State Vikings",
+"2483": "Oregon Ducks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858456",
+"season": 2026,
+"date": "2026-09-19T16:00Z",
+"teams": {
+"2084": "Buffalo Bulls",
+"213": "Penn State Nittany Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858228",
+"season": 2026,
+"date": "2026-09-19T16:00Z",
+"teams": {
+"59": "Georgia Tech Yellow Jackets",
+"2382": "Mercer Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858454",
+"season": 2026,
+"date": "2026-09-19T16:00Z",
+"teams": {
+"2309": "Kent State Golden Flashes",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858227",
+"season": 2026,
+"date": "2026-09-19T18:00Z",
+"teams": {
+"311": "Maine Black Bears",
+"103": "Boston College Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858448",
+"season": 2026,
+"date": "2026-09-19T18:00Z",
+"teams": {
+"79": "Southern Illinois Salukis",
+"356": "Illinois Fighting Illini"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867898",
+"season": 2026,
+"date": "2026-09-19T19:00Z",
+"teams": {
+"2115": "Central Connecticut Blue Devils",
+"147": "Montana State Bobcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867846",
+"season": 2026,
+"date": "2026-09-19T19:00Z",
+"teams": {
+"2287": "Illinois State Redbirds",
+"2197": "Eastern Illinois Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401860890",
+"season": 2026,
+"date": "2026-09-19T19:30Z",
+"teams": {
+"2184": "Duquesne Dukes",
+"265": "Washington State Cougars"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858450",
+"season": 2026,
+"date": "2026-09-19T19:30Z",
+"teams": {
+"2638": "UTEP Miners",
+"130": "Michigan Wolverines"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401866424",
+"season": 2026,
+"date": "2026-09-19T19:30Z",
+"teams": {
+"113": "Massachusetts Minutemen",
+"284": "Stonehill Skyhawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858471",
+"season": 2026,
+"date": "2026-09-19T20:00Z",
+"teams": {
+"2294": "Iowa Hawkeyes",
+"2460": "Northern Iowa Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858449",
+"season": 2026,
+"date": "2026-09-19T20:00Z",
+"teams": {
+"84": "Indiana Hoosiers",
+"98": "Western Kentucky Hilltoppers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401866637",
+"season": 2026,
+"date": "2026-09-19T22:00Z",
+"teams": {
+"2210": "Elon Phoenix",
+"2529": "Sacred Heart Pioneers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856803",
+"season": 2026,
+"date": "2026-09-19T23:00Z",
+"teams": {
+"197": "Oklahoma State Cowboys",
+"93": "Murray State Racers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862772",
+"season": 2026,
+"date": "2026-09-19T23:00Z",
+"teams": {
+"2630": "UT Martin Skyhawks",
+"235": "Memphis Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868237",
+"season": 2026,
+"date": "2026-09-19T23:00Z",
+"teams": {
+"2627": "Tarleton State Texans",
+"2771": "Merrimack Warriors"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862777",
+"season": 2026,
+"date": "2026-09-19T23:00Z",
+"teams": {
+"58": "South Florida Bulls",
+"2169": "Delaware State Hornets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858459",
+"season": 2026,
+"date": "2026-09-19T23:15Z",
+"teams": {
+"331": "Eastern Washington Eagles",
+"264": "Washington Huskies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858453",
+"season": 2026,
+"date": "2026-09-19T23:30Z",
+"teams": {
+"87": "Notre Dame Fighting Irish",
+"127": "Michigan State Spartans"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856692",
+"season": 2026,
+"date": "2026-09-19T23:45Z",
+"teams": {
+"338": "Kennesaw State Owls",
+"2633": "Tennessee Volunteers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862775",
+"season": 2026,
+"date": "2026-09-20T00:00Z",
+"teams": {
+"202": "Tulsa Golden Hurricane",
+"2837": "East Texas A&M Lions"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868168",
+"season": 2026,
+"date": "2026-09-20T00:00Z",
+"teams": {
+"2692": "Weber State Wildcats",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868164",
+"season": 2026,
+"date": "2026-09-20T02:00Z",
+"teams": {
+"56": "Stetson Hatters",
+"302": "UC Davis Aggies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858468",
+"season": 2026,
+"date": "2026-09-25T23:00Z",
+"teams": {
+"47": "Howard Bison",
+"164": "Rutgers Scarlet Knights"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858236",
+"season": 2026,
+"date": "2026-09-26T16:00Z",
+"teams": {
+"2083": "Bucknell Bison",
+"221": "Pittsburgh Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868281",
+"season": 2026,
+"date": "2026-09-26T18:00Z",
+"teams": {
+"2900": "St. Thomas Tommies",
+"301": "San Diego Toreros"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858237",
+"season": 2026,
+"date": "2026-09-26T19:00Z",
+"teams": {
+"2110": "Central Arkansas Bears",
+"52": "Florida State Seminoles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401866646",
+"season": 2026,
+"date": "2026-09-26T19:00Z",
+"teams": {
+"163": "Princeton Tigers",
+"399": "UAlbany Great Danes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858244",
+"season": 2026,
+"date": "2026-09-26T19:30Z",
+"teams": {
+"150": "Duke Blue Devils",
+"2729": "William & Mary Tribe"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862781",
+"season": 2026,
+"date": "2026-09-26T20:00Z",
+"teams": {
+"151": "East Carolina Pirates",
+"2428": "North Carolina Central Eagles"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867909",
+"season": 2026,
+"date": "2026-09-26T22:00Z",
+"teams": {
+"2229": "Florida International Panthers",
+"2341": "Long Island University Sharks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401866645",
+"season": 2026,
+"date": "2026-09-26T22:00Z",
+"teams": {
+"2097": "Campbell Fighting Camels",
+"2261": "Hampton Pirates"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868327",
+"season": 2026,
+"date": "2026-09-26T22:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2011": "Alabama State Hornets"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401866649",
+"season": 2026,
+"date": "2026-09-26T22:00Z",
+"teams": {
+"2169": "Delaware State Hornets",
+"119": "Towson Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858238",
+"season": 2026,
+"date": "2026-09-26T22:30Z",
+"teams": {
+"2117": "Central Michigan Chippewas",
+"2390": "Miami Hurricanes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868318",
+"season": 2026,
+"date": "2026-09-26T23:00Z",
+"teams": {
+"2545": "SE Louisiana Lions",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401870745",
+"season": 2026,
+"date": "2026-09-26T23:00Z",
+"teams": {
+"2385": "Mercyhurst Lakers",
+"98": "Western Kentucky Hilltoppers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868179",
+"season": 2026,
+"date": "2026-09-26T23:00Z",
+"teams": {
+"2571": "South Dakota State Jackrabbits",
+"2197": "Eastern Illinois Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862783",
+"season": 2026,
+"date": "2026-09-26T23:30Z",
+"teams": {
+"2277": "Houston Christian Huskies",
+"249": "North Texas Mean Green"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868155",
+"season": 2026,
+"date": "2026-09-27T00:00Z",
+"teams": {
+"2502": "Portland State Vikings",
+"2692": "Weber State Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867835",
+"season": 2026,
+"date": "2026-10-03T17:30Z",
+"teams": {
+"219": "Pennsylvania Quakers",
+"159": "Dartmouth Big Green"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868381",
+"season": 2026,
+"date": "2026-10-03T17:30Z",
+"teams": {
+"2678": "VMI Keydets",
+"2382": "Mercer Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867869",
+"season": 2026,
+"date": "2026-10-03T18:00Z",
+"teams": {
+"93": "Murray State Racers",
+"155": "North Dakota Fighting Hawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868064",
+"season": 2026,
+"date": "2026-10-03T21:00Z",
+"teams": {
+"2441": "New Haven Chargers",
+"2046": "Austin Peay Governors"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862790",
+"season": 2026,
+"date": "2026-10-03T22:00Z",
+"teams": {
+"2226": "Florida Atlantic Owls",
+"2640": "Texas Southern Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401869131",
+"season": 2026,
+"date": "2026-10-03T23:00Z",
+"teams": {
+"2320": "Lamar Cardinals",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867688",
+"season": 2026,
+"date": "2026-10-03T23:00Z",
+"teams": {
+"2627": "Tarleton State Texans",
+"2130": "Chicago State Cougars"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401856706",
+"season": 2026,
+"date": "2026-10-03T23:45Z",
+"teams": {
+"2377": "McNeese Cowboys",
+"99": "LSU Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858482",
+"season": 2026,
+"date": "2026-10-10T16:30Z",
+"teams": {
+"77": "Northwestern Wildcats",
+"2050": "Ball State Cardinals"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868966",
+"season": 2026,
+"date": "2026-10-10T19:00Z",
+"teams": {
+"2400": "Mississippi Valley State Delta Devils",
+"2640": "Texas Southern Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401862796",
+"season": 2026,
+"date": "2026-10-10T19:30Z",
+"teams": {
+"2429": "Charlotte 49ers",
+"249": "North Texas Mean Green"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401858483",
+"season": 2026,
+"date": "2026-10-10T20:15Z",
+"teams": {
+"120": "Maryland Terrapins",
+"194": "Ohio State Buckeyes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868207",
+"season": 2026,
+"date": "2026-10-17T19:00Z",
+"teams": {
+"2710": "Western Illinois Leathernecks",
+"2546": "Southeast Missouri State Redhawks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868096",
+"season": 2026,
+"date": "2026-10-17T19:00Z",
+"teams": {
+"70": "Idaho Vandals",
+"149": "Montana Grizzlies"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868181",
+"season": 2026,
+"date": "2026-10-17T19:00Z",
+"teams": {
+"2815": "Lindenwood Lions",
+"2197": "Eastern Illinois Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867968",
+"season": 2026,
+"date": "2026-10-17T22:30Z",
+"teams": {
+"2634": "Tennessee State Tigers",
+"2415": "Morgan State Bears"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868013",
+"season": 2026,
+"date": "2026-10-24T17:00Z",
+"teams": {
+"2230": "Fordham Rams",
+"322": "Lafayette Leopards"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868341",
+"season": 2026,
+"date": "2026-10-24T18:30Z",
+"teams": {
+"2717": "Western Carolina Catamounts",
+"236": "Chattanooga Mocs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868182",
+"season": 2026,
+"date": "2026-10-24T19:00Z",
+"teams": {
+"2546": "Southeast Missouri State Redhawks",
+"2197": "Eastern Illinois Panthers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867871",
+"season": 2026,
+"date": "2026-10-24T19:00Z",
+"teams": {
+"93": "Murray State Racers",
+"2571": "South Dakota State Jackrabbits"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868035",
+"season": 2026,
+"date": "2026-10-24T19:30Z",
+"teams": {
+"2329": "Lehigh Mountain Hawks",
+"222": "Villanova Wildcats"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868019",
+"season": 2026,
+"date": "2026-10-24T19:30Z",
+"teams": {
+"46": "Georgetown Hoyas",
+"2729": "William & Mary Tribe"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867823",
+"season": 2026,
+"date": "2026-10-31T16:00Z",
+"teams": {
+"171": "Columbia Lions",
+"43": "Yale Bulldogs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868342",
+"season": 2026,
+"date": "2026-10-31T17:00Z",
+"teams": {
+"2678": "VMI Keydets",
+"236": "Chattanooga Mocs"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868956",
+"season": 2026,
+"date": "2026-11-01T00:30Z",
+"teams": {
+"2755": "Grambling Tigers",
+"2640": "Texas Southern Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867914",
+"season": 2026,
+"date": "2026-11-07T17:00Z",
+"teams": {
+"2441": "New Haven Chargers",
+"2341": "Long Island University Sharks"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868116",
+"season": 2026,
+"date": "2026-11-07T20:00Z",
+"teams": {
+"149": "Montana Grizzlies",
+"2502": "Portland State Vikings"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401866689",
+"season": 2026,
+"date": "2026-11-14T17:00Z",
+"teams": {
+"227": "Rhode Island Rams",
+"119": "Towson Tigers"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401867888",
+"season": 2026,
+"date": "2026-11-14T19:00Z",
+"teams": {
+"2460": "Northern Iowa Panthers",
+"233": "South Dakota Coyotes"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+},
+{
+"id": "401868314",
+"season": 2026,
+"date": "2026-11-20T00:00Z",
+"teams": {
+"2617": "Stephen F. Austin Lumberjacks",
+"2466": "Northwestern State Demons"
+},
+"need": [
+"h2h"
+],
+"priority": 2
+}
+]
