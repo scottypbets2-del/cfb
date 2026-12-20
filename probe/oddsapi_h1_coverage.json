@@ -1,0 +1,951 @@
+{
+ "americanfootball_ncaaf": {
+  "games": 20,
+  "with_h1": 9,
+  "with_pinnacle": 5,
+  "with_betonline": 5,
+  "books": {
+   "fanatics": 9,
+   "fanduel": 5,
+   "williamhill_us": 5,
+   "betonlineag": 5,
+   "betus": 5,
+   "pinnacle": 5,
+   "bovada": 5,
+   "hardrockbet": 5,
+   "draftkings": 5,
+   "fliff": 5,
+   "espnbet": 4,
+   "ballybet": 4,
+   "betrivers": 4,
+   "betparx": 4
+  },
+  "rows": [
+   {
+    "game": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
+    "start": "2026-12-21T16:00:00Z",
+    "books": {
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "ballybet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betparx": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanatics": [
+      "spreads_h1"
+     ],
+     "fliff": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Western Michigan Broncos @ Texas State Bobcats",
+    "start": "2026-12-21T19:30:00Z",
+    "books": {
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betparx": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "ballybet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanatics": [
+      "spreads_h1"
+     ],
+     "fliff": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+    "start": "2026-12-22T18:30:00Z",
+    "books": {
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betparx": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "ballybet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanatics": [
+      "spreads_h1"
+     ],
+     "fliff": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Toledo Rockets @ Georgia Southern Eagles",
+    "start": "2026-12-22T22:00:00Z",
+    "books": {
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betparx": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "ballybet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanatics": [
+      "spreads_h1"
+     ],
+     "fliff": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Arizona State Sun Devils @ Washington Huskies",
+    "start": "2026-12-23T01:30:00Z",
+    "books": {
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanatics": [
+      "spreads_h1"
+     ],
+     "fliff": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
+    "start": "2026-12-23T19:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "UTSA Roadrunners @ Air Force Falcons",
+    "start": "2026-12-23T22:30:00Z",
+    "books": {
+     "fanatics": [
+      "spreads_h1"
+     ]
+    }
+   },
+   {
+    "game": "Stanford Cardinal @ Oregon State Beavers",
+    "start": "2026-12-24T00:30:00Z",
+    "books": {
+     "fanatics": [
+      "spreads_h1"
+     ]
+    }
+   },
+   {
+    "game": "Liberty Flames @ New Mexico Lobos",
+    "start": "2026-12-24T02:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Wyoming Cowboys @ Tulane Green Wave",
+    "start": "2026-12-24T19:30:00Z",
+    "books": {
+     "fanatics": [
+      "spreads_h1"
+     ]
+    }
+   },
+   {
+    "game": "San Diego State Aztecs @ UNLV Rebels",
+    "start": "2026-12-25T00:00:00Z",
+    "books": {
+     "fanatics": [
+      "spreads_h1"
+     ]
+    }
+   },
+   {
+    "game": "Virginia Cavaliers @ Northwestern Wildcats",
+    "start": "2026-12-26T17:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "James Madison Dukes @ Pittsburgh Panthers",
+    "start": "2026-12-26T19:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Illinois Fighting Illini @ North Carolina Tar Heels",
+    "start": "2026-12-26T20:30:00Z",
+    "books": {}
+   },
+   {
+    "game": "Marshall Thundering Herd @ Central Michigan Chippewas",
+    "start": "2026-12-26T22:30:00Z",
+    "books": {}
+   },
+   {
+    "game": "Minnesota Golden Gophers @ UCF Knights",
+    "start": "2026-12-27T00:30:00Z",
+    "books": {}
+   },
+   {
+    "game": "Army Black Knights @ Virginia Tech Hokies",
+    "start": "2026-12-28T19:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Duke Blue Devils @ Arizona Wildcats",
+    "start": "2026-12-28T22:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "East Carolina Pirates @ South Carolina Gamecocks",
+    "start": "2026-12-29T19:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Oklahoma State Cowboys @ Clemson Tigers",
+    "start": "2026-12-29T22:30:00Z",
+    "books": {}
+   }
+  ],
+  "credits_left": "4575"
+ },
+ "basketball_ncaab": {
+  "games": 32,
+  "with_h1": 8,
+  "with_pinnacle": 7,
+  "with_betonline": 7,
+  "books": {
+   "fanduel": 8,
+   "draftkings": 8,
+   "espnbet": 8,
+   "bovada": 8,
+   "hardrockbet": 8,
+   "betonlineag": 7,
+   "betus": 7,
+   "betrivers": 7,
+   "circasports": 7,
+   "pinnacle": 7,
+   "williamhill_us": 6,
+   "betmgm": 6,
+   "fliff": 1
+  },
+  "rows": [
+   {
+    "game": "Florida Atlantic Owls @ Colorado St Rams",
+    "start": "2026-12-20T23:00:00Z",
+    "books": {
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betmgm": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "circasports": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "North Dakota Fighting Hawks @ Montana St Bobcats",
+    "start": "2026-12-20T23:00:00Z",
+    "books": {
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "circasports": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "San Diego Toreros @ Arizona St Sun Devils",
+    "start": "2026-12-21T00:00:00Z",
+    "books": {
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betmgm": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "circasports": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Kent State Golden Flashes @ Omaha Mavericks",
+    "start": "2026-12-21T00:00:00Z",
+    "books": {
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betmgm": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "circasports": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Illinois Fighting Illini @ Missouri Tigers",
+    "start": "2026-12-21T00:30:00Z",
+    "books": {
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betmgm": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "circasports": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Nevada Wolf Pack @ Loyola (Chi) Ramblers",
+    "start": "2026-12-21T01:30:00Z",
+    "books": {
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betmgm": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "circasports": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Howard Bison @ UTEP Miners",
+    "start": "2026-12-21T02:00:00Z",
+    "books": {
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betmgm": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "UC Irvine Anteaters @ Hawai'i Rainbow Warriors",
+    "start": "2026-12-21T03:00:00Z",
+    "books": {
+     "betonlineag": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fanduel": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "williamhill_us": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "draftkings": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "espnbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "bovada": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betus": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "betrivers": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "hardrockbet": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "circasports": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "pinnacle": [
+      "spreads_h1",
+      "totals_h1"
+     ],
+     "fliff": [
+      "spreads_h1",
+      "totals_h1"
+     ]
+    }
+   },
+   {
+    "game": "Eastern Kentucky Colonels @ Air Force Falcons",
+    "start": "2026-12-21T20:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "UIC Flames @ Missouri St Bears",
+    "start": "2026-12-21T20:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "SIU-Edwardsville Cougars @ UMKC Kangaroos",
+    "start": "2026-12-21T20:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Detroit Mercy Titans @ Michigan Wolverines",
+    "start": "2026-12-21T21:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Tulsa Golden Hurricane @ San Francisco Dons",
+    "start": "2026-12-21T21:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Milwaukee Panthers @ Vanderbilt Commodores",
+    "start": "2026-12-21T22:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Santa Clara Broncos @ Boise State Broncos",
+    "start": "2026-12-21T22:30:00Z",
+    "books": {}
+   },
+   {
+    "game": "Cal Baptist Lancers @ Purdue Boilermakers",
+    "start": "2026-12-21T23:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Northern Arizona Lumberjacks @ Iowa State Cyclones",
+    "start": "2026-12-21T23:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "VMI Keydets @ Virginia Tech Hokies",
+    "start": "2026-12-21T23:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "GW Revolutionaries @ Utah State Aggies",
+    "start": "2026-12-21T23:30:00Z",
+    "books": {}
+   },
+   {
+    "game": "Alabama Crimson Tide @ Iowa Hawkeyes",
+    "start": "2026-12-22T00:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Bradley Braves @ Northern Iowa Panthers",
+    "start": "2026-12-22T00:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Cleveland St Vikings @ Pittsburgh Panthers",
+    "start": "2026-12-22T00:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Cornell Big Red @ Monmouth Hawks",
+    "start": "2026-12-22T00:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Duke Blue Devils @ Texas Tech Red Raiders",
+    "start": "2026-12-22T00:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Jacksonville St Gamecocks @ Wichita St Shockers",
+    "start": "2026-12-22T00:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Quinnipiac Bobcats @ Pepperdine Waves",
+    "start": "2026-12-22T00:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Green Bay Phoenix @ South Dakota St Jackrabbits",
+    "start": "2026-12-22T01:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Lindenwood Lions @ Kansas St Wildcats",
+    "start": "2026-12-22T01:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "New Mexico Lobos @ Oregon St Beavers",
+    "start": "2026-12-22T01:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "The Citadel Bulldogs @ North Carolina Tar Heels",
+    "start": "2026-12-22T01:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Northern Illinois Huskies @ Arizona Wildcats",
+    "start": "2026-12-22T02:00:00Z",
+    "books": {}
+   },
+   {
+    "game": "Belmont Bruins @ Illinois St Redbirds",
+    "start": "2026-12-22T02:00:00Z",
+    "books": {}
+   }
+  ],
+  "credits_left": "4527"
+ }
+}
