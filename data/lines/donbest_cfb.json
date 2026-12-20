@@ -1,4 +1,11058 @@
 {
+"401525817": {
+"status": "ok",
+"teams": {
+"326": {
+"h2_spread": 12.5
+},
+"239": {
+"h2_spread": -12.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401520162": {
+"status": "ok",
+"teams": {
+"151": {
+"h2_spread": 14
+},
+"130": {
+"h2_spread": -14
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401520160": {
+"status": "ok",
+"teams": {
+"189": {
+"h2_spread": 3.5
+},
+"2335": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401525822": {
+"status": "ok",
+"teams": {
+"2032": {
+"h2_spread": 13.5
+},
+"201": {
+"h2_spread": -13.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5
+},
+"401520156": {
+"status": "ok",
+"teams": {
+"194": {
+"h2_spread": -14
+},
+"84": {
+"h2_spread": 14
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401520170": {
+"status": "ok",
+"teams": {
+"278": {
+"h2_spread": 0.5
+},
+"2509": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401531387": {
+"status": "ok",
+"teams": {
+"2006": {
+"h2_spread": 6
+},
+"218": {
+"h2_spread": -6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401525464": {
+"status": "ok",
+"teams": {
+"2459": {
+"h2_spread": 4
+},
+"103": {
+"h2_spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401525467": {
+"status": "ok",
+"teams": {
+"295": {
+"h2_spread": 7
+},
+"259": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401520159": {
+"status": "ok",
+"teams": {
+"2050": {
+"h2_spread": 8.5
+},
+"96": {
+"h2_spread": -8.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5
+},
+"401520167": {
+"status": "ok",
+"teams": {
+"153": {
+"h2_spread": -0.5
+},
+"2579": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31.5
+},
+"401520180": {
+"status": "ok",
+"teams": {
+"2084": {
+"h2_spread": 11
+},
+"275": {
+"h2_spread": -11
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401520157": {
+"status": "ok",
+"teams": {
+"328": {
+"h2_spread": 7.5
+},
+"2294": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401520155": {
+"status": "ok",
+"teams": {
+"2649": {
+"h2_spread": 4.5
+},
+"356": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401523994": {
+"status": "ok",
+"teams": {
+"38": {
+"h2_spread": 7.5
+},
+"2628": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 33.5
+},
+"401520152": {
+"status": "ok",
+"teams": {
+"2534": {
+"h2_spread": 7.5
+},
+"252": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5
+},
+"401525825": {
+"status": "ok",
+"teams": {
+"2641": {
+"h2_spread": -5
+},
+"2751": {
+"h2_spread": 5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401523990": {
+"status": "ok",
+"teams": {
+"265": {
+"h2_spread": -3
+},
+"36": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401523996": {
+"status": "ok",
+"teams": {
+"2440": {
+"h2_spread": 14
+},
+"30": {
+"h2_spread": -14
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401523997": {
+"status": "ok",
+"teams": {
+"68": {
+"h2_spread": 5.5
+},
+"264": {
+"h2_spread": -5.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401523995": {
+"status": "ok",
+"teams": {
+"324": {
+"h2_spread": 6.5
+},
+"26": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401520149": {
+"status": "ok",
+"teams": {
+"2393": {
+"h2_spread": 14.5
+},
+"333": {
+"h2_spread": -14.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401520151": {
+"status": "ok",
+"teams": {
+"113": {
+"h2_spread": 13
+},
+"2": {
+"h2_spread": -13
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401520173": {
+"status": "ok",
+"teams": {
+"167": {
+"h2_spread": 14
+},
+"245": {
+"h2_spread": -14
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401520181": {
+"status": "ok",
+"teams": {
+"58": {
+"h2_spread": 6.5
+},
+"98": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 35
+},
+"401525824": {
+"status": "ok",
+"teams": {
+"242": {
+"h2_spread": 14
+},
+"251": {
+"h2_spread": -14
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401525819": {
+"status": "ok",
+"teams": {
+"2636": {
+"h2_spread": -1.5
+},
+"248": {
+"h2_spread": 1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401523991": {
+"status": "ok",
+"teams": {
+"25": {
+"h2_spread": 0.0
+},
+"249": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401520179": {
+"status": "ok",
+"teams": {
+"258": {
+"h2_spread": 11.5
+},
+"2633": {
+"h2_spread": -11.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401520175": {
+"status": "ok",
+"teams": {
+"349": {
+"h2_spread": -3.5
+},
+"2433": {
+"h2_spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5
+},
+"401531347": {
+"status": "ok",
+"teams": {
+"6": {
+"h2_spread": 0.5
+},
+"2655": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401520172": {
+"status": "ok",
+"teams": {
+"2348": {
+"h2_spread": 7.5
+},
+"2567": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401520169": {
+"status": "ok",
+"teams": {
+"277": {
+"h2_spread": 10.5
+},
+"213": {
+"h2_spread": -10.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401532395": {
+"status": "ok",
+"teams": {
+"2341": {
+"h2_spread": 14.5
+},
+"195": {
+"h2_spread": -14.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27
+},
+"401532570": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 22.5
+},
+"401525820": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 17.5
+},
+"401520168": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 28.5
+},
+"401525818": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401520161": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 25.5
+},
+"401531835": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401525435": {
+"status": "ok",
+"teams": {
+"2634": {
+"h2_spread": 17.5
+},
+"87": {
+"h2_spread": -17.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401532572": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 30.5
+},
+"401525466": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 23.5
+},
+"401520164": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401531402": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401531418": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 28.5
+},
+"401520154": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401531837": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401531838": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401531836": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401520153": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401525823": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401525821": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 25.5
+},
+"401520178": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401531426": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 28.5
+},
+"401531841": {
+"status": "ok",
+"teams": {
+"2617": {
+"h2_spread": 7.5
+},
+"2653": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401531840": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 22.5
+},
+"401531839": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24
+},
+"401520166": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401520177": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26
+},
+"401523989": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 28.5
+},
+"401532571": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401520216": {
+"status": "ok",
+"teams": {
+"238": {
+"h2_spread": 4
+},
+"154": {
+"h2_spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401525436": {
+"status": "ok",
+"teams": {
+"87": {
+"h2_spread": -3
+},
+"152": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401525497": {
+"status": "ok",
+"teams": {
+"2711": {
+"h2_spread": 10
+},
+"183": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401520191": {
+"status": "ok",
+"teams": {
+"2050": {
+"h2_spread": 14.5
+},
+"61": {
+"h2_spread": -14.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5
+},
+"401531411": {
+"status": "ok",
+"teams": {
+"276": {
+"h2_spread": -2.5
+},
+"151": {
+"h2_spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401525496": {
+"status": "ok",
+"teams": {
+"2132": {
+"h2_spread": 3.5
+},
+"221": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401525498": {
+"status": "ok",
+"teams": {
+"256": {
+"h2_spread": 0.0
+},
+"258": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401520215": {
+"status": "ok",
+"teams": {
+"2509": {
+"h2_spread": 0.0
+},
+"259": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401520188": {
+"status": "ok",
+"teams": {
+"158": {
+"h2_spread": 0.5
+},
+"38": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401523999": {
+"status": "ok",
+"teams": {
+"254": {
+"h2_spread": -3
+},
+"239": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5
+},
+"401523998": {
+"status": "ok",
+"teams": {
+"197": {
+"h2_spread": -0.5
+},
+"9": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401524001": {
+"status": "ok",
+"teams": {
+"26": {
+"h2_spread": -4.5
+},
+"21": {
+"h2_spread": 4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401520217": {
+"status": "ok",
+"teams": {
+"275": {
+"h2_spread": -5.5
+},
+"265": {
+"h2_spread": 5.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401524004": {
+"status": "ok",
+"teams": {
+"202": {
+"h2_spread": 13
+},
+"264": {
+"h2_spread": -13
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401526833": {
+"status": "ok",
+"teams": {
+"193": {
+"h2_spread": -3
+},
+"113": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401520202": {
+"status": "ok",
+"teams": {
+"2439": {
+"h2_spread": 17
+},
+"130": {
+"h2_spread": -17
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401520201": {
+"status": "ok",
+"teams": {
+"245": {
+"h2_spread": -1.5
+},
+"2390": {
+"h2_spread": 1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401520194": {
+"status": "ok",
+"teams": {
+"2294": {
+"h2_spread": -0.5
+},
+"66": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 16
+},
+"401525830": {
+"status": "ok",
+"teams": {
+"2567": {
+"h2_spread": 5.5
+},
+"201": {
+"h2_spread": -5.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31
+},
+"401520211": {
+"status": "ok",
+"teams": {
+"2005": {
+"h2_spread": -6.5
+},
+"2534": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 16
+},
+"401531395": {
+"status": "ok",
+"teams": {
+"326": {
+"h2_spread": 3.5
+},
+"2636": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 25
+},
+"401525829": {
+"status": "ok",
+"teams": {
+"2653": {
+"h2_spread": 5
+},
+"2306": {
+"h2_spread": -5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401520184": {
+"status": "ok",
+"teams": {
+"2309": {
+"h2_spread": 15.5
+},
+"8": {
+"h2_spread": -15.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401520204": {
+"status": "ok",
+"teams": {
+"2199": {
+"h2_spread": 10
+},
+"135": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401520214": {
+"status": "ok",
+"teams": {
+"145": {
+"h2_spread": -6
+},
+"2655": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401520207": {
+"status": "ok",
+"teams": {
+"2638": {
+"h2_spread": 0.0
+},
+"77": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401520206": {
+"status": "ok",
+"teams": {
+"2393": {
+"h2_spread": 9
+},
+"142": {
+"h2_spread": -9
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5
+},
+"401525831": {
+"status": "ok",
+"teams": {
+"248": {
+"h2_spread": -5.5
+},
+"242": {
+"h2_spread": 5.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401524002": {
+"status": "ok",
+"teams": {
+"2483": {
+"h2_spread": -0.5
+},
+"2641": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 33.5
+},
+"401520205": {
+"status": "ok",
+"teams": {
+"12": {
+"h2_spread": 3
+},
+"344": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401525495": {
+"status": "ok",
+"teams": {
+"2026": {
+"h2_spread": 7.5
+},
+"153": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 29
+},
+"401520198": {
+"status": "ok",
+"teams": {
+"166": {
+"h2_spread": 3.5
+},
+"2335": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401531419": {
+"status": "ok",
+"teams": {
+"195": {
+"h2_spread": 0.5
+},
+"2226": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401531378": {
+"status": "ok",
+"teams": {
+"5": {
+"h2_spread": 2
+},
+"290": {
+"h2_spread": -2
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 33.5
+},
+"401531842": {
+"status": "ok",
+"teams": {
+"309": {
+"h2_spread": -3
+},
+"295": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401520189": {
+"status": "ok",
+"teams": {
+"249": {
+"h2_spread": -3.5
+},
+"2229": {
+"h2_spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401520187": {
+"status": "ok",
+"teams": {
+"55": {
+"h2_spread": 5
+},
+"324": {
+"h2_spread": -5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401520192": {
+"status": "ok",
+"teams": {
+"41": {
+"h2_spread": -0.5
+},
+"2247": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401531427": {
+"status": "ok",
+"teams": {
+"235": {
+"h2_spread": -7
+},
+"2032": {
+"h2_spread": 7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401525827": {
+"status": "ok",
+"teams": {
+"2116": {
+"h2_spread": -2
+},
+"68": {
+"h2_spread": 2
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401520183": {
+"status": "ok",
+"teams": {
+"251": {
+"h2_spread": 3.5
+},
+"333": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401520210": {
+"status": "ok",
+"teams": {
+"218": {
+"h2_spread": 3
+},
+"164": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401520200": {
+"status": "ok",
+"teams": {
+"2429": {
+"h2_spread": 11.5
+},
+"120": {
+"h2_spread": -11.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401525493": {
+"status": "ok",
+"teams": {
+"2572": {
+"h2_spread": 10.5
+},
+"52": {
+"h2_spread": -10.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5
+},
+"401524003": {
+"status": "ok",
+"teams": {
+"24": {
+"h2_spread": 12
+},
+"30": {
+"h2_spread": -12
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401520186": {
+"status": "ok",
+"teams": {
+"2": {
+"h2_spread": -3
+},
+"25": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 25.5
+},
+"401525490": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401520209": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401520185": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 17.5
+},
+"401520208": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401525494": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401532396": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 25.5
+},
+"401532400": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24
+},
+"401525491": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27
+},
+"401520196": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 31
+},
+"401525828": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 23.5
+},
+"401520203": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 20
+},
+"401532398": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401531432": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 23.5
+},
+"401532397": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401532578": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401532580": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 22.5
+},
+"401531844": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401525492": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 23.5
+},
+"401532401": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26
+},
+"401532399": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 20.5
+},
+"401532576": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26
+},
+"401531422": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401520197": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401520218": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 28.5
+},
+"401520190": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401520212": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401520199": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 25.5
+},
+"401532579": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401532577": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 23.5
+},
+"401525832": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401531843": {
+"status": "ok",
+"teams": {},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401532574": {
+"status": "ok",
+"teams": {
+"331": {
+"h2_spread": 14.5
+},
+"278": {
+"h2_spread": -14.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 30.5
+},
+"401524000": {
+"status": "ok",
+"teams": {
+"302": {
+"h2_spread": 7.5
+},
+"204": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401532575": {
+"status": "ok",
+"teams": {
+"399": {
+"h2_spread": 6.5
+},
+"62": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401551756": {
+"status": "ok",
+"teams": {
+"189": {
+"h2_spread": 2.5
+},
+"135": {
+"h2_spread": -2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401551748": {
+"status": "ok",
+"teams": {
+"326": {
+"h2_spread": -2
+},
+"242": {
+"h2_spread": 2
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401551757": {
+"status": "ok",
+"teams": {
+"2305": {
+"h2_spread": -6.5
+},
+"2439": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401551758": {
+"status": "ok",
+"teams": {
+"259": {
+"h2_spread": -6.5
+},
+"2655": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401551761": {
+"status": "ok",
+"teams": {
+"153": {
+"h2_spread": -1
+},
+"277": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401581109": {
+"status": "ok",
+"teams": {
+"97": {
+"h2_spread": -3.5
+},
+"30": {
+"h2_spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401551749": {
+"status": "ok",
+"teams": {
+"245": {
+"h2_spread": 4
+},
+"197": {
+"h2_spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401551750": {
+"status": "ok",
+"teams": {
+"2567": {
+"h2_spread": -6.5
+},
+"103": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401551762": {
+"status": "ok",
+"teams": {
+"164": {
+"h2_spread": -0.5
+},
+"2390": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401551764": {
+"status": "ok",
+"teams": {
+"152": {
+"h2_spread": -0.5
+},
+"2306": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401551765": {
+"status": "ok",
+"teams": {
+"12": {
+"h2_spread": 0.5
+},
+"201": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401551766": {
+"status": "ok",
+"teams": {
+"228": {
+"h2_spread": -1
+},
+"96": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5
+},
+"401551798": {
+"status": "ok",
+"teams": {
+"87": {
+"h2_spread": -6
+},
+"204": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 19.5
+},
+"401551767": {
+"status": "ok",
+"teams": {
+"235": {
+"h2_spread": 7.5
+},
+"66": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30
+},
+"401551768": {
+"status": "ok",
+"teams": {
+"142": {
+"h2_spread": -1
+},
+"194": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 17.5
+},
+"401551769": {
+"status": "ok",
+"teams": {
+"145": {
+"h2_spread": 3
+},
+"213": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401551770": {
+"status": "ok",
+"teams": {
+"2": {
+"h2_spread": -3.5
+},
+"120": {
+"h2_spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401551773": {
+"status": "ok",
+"teams": {
+"61": {
+"h2_spread": -13
+},
+"52": {
+"h2_spread": 13
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401554566": {
+"status": "ok",
+"teams": {
+"2649": {
+"h2_spread": 3.5
+},
+"2751": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401551778": {
+"status": "ok",
+"teams": {
+"275": {
+"h2_spread": 4.5
+},
+"99": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31
+},
+"401551780": {
+"status": "ok",
+"teams": {
+"2294": {
+"h2_spread": 6
+},
+"2633": {
+"h2_spread": -6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 17
+},
+"401551782": {
+"status": "ok",
+"teams": {
+"2335": {
+"h2_spread": 10
+},
+"2483": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 29.5
+},
+"401551786": {
+"status": "ok",
+"teams": {
+"333": {
+"h2_spread": 0.5
+},
+"130": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401551788": {
+"status": "ok",
+"teams": {
+"251": {
+"h2_spread": -2.5
+},
+"264": {
+"h2_spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31.5
+},
+"401555031": {
+"status": "ok",
+"teams": {
+"149": {
+"spread": 13.5
+},
+"2571": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401551789": {
+"status": "ok",
+"teams": {
+"264": {
+"h2_spread": 0.5
+},
+"130": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401635534": {
+"status": "ok",
+"teams": {
+"59": {
+"spread": -3
+},
+"183": {
+"spread": 3
+}
+},
+"book": {},
+"total": 59
+},
+"401636616": {
+"status": "ok",
+"teams": {
+"2306": {
+"spread": -8
+},
+"2655": {
+"spread": 8
+}
+},
+"book": {},
+"total": 46.5
+},
+"401628470": {
+"status": "ok",
+"teams": {
+"189": {
+"spread": 34.5
+},
+"213": {
+"spread": -34.5
+}
+},
+"book": {},
+"total": 51
+},
+"401643784": {
+"status": "ok",
+"teams": {
+"2653": {
+"spread": 18.5
+},
+"235": {
+"spread": -18.5
+}
+},
+"book": {},
+"total": 56
+},
+"401635538": {
+"status": "ok",
+"teams": {
+"221": {
+"spread": 1.5
+},
+"2132": {
+"spread": -1.5
+}
+},
+"book": {},
+"total": 61.5
+},
+"401628471": {
+"status": "ok",
+"teams": {
+"2006": {
+"spread": 24.5
+},
+"164": {
+"spread": -24.5
+}
+},
+"book": {},
+"total": 41.5
+},
+"401645323": {
+"status": "ok",
+"teams": {
+"349": {
+"spread": 0.0
+},
+"2226": {
+"spread": 0.0
+}
+},
+"book": {},
+"total": 42
+},
+"401628347": {
+"status": "ok",
+"teams": {
+"251": {
+"spread": -6.5
+},
+"130": {
+"spread": 6.5
+}
+},
+"book": {},
+"total": 42.5
+},
+"401628336": {
+"status": "ok",
+"teams": {
+"8": {
+"spread": 9.5
+},
+"197": {
+"spread": -9.5
+}
+},
+"book": {},
+"total": 61.5
+},
+"401628337": {
+"status": "ok",
+"teams": {
+"25": {
+"spread": 12.5
+},
+"2": {
+"spread": -12.5
+}
+},
+"book": {},
+"total": 52.5
+},
+"401635535": {
+"status": "ok",
+"teams": {
+"55": {
+"spread": 29
+},
+"97": {
+"spread": -29
+}
+},
+"book": {},
+"total": 56
+},
+"401645324": {
+"status": "ok",
+"teams": {
+"218": {
+"spread": 11.5
+},
+"2426": {
+"spread": -11.5
+}
+},
+"book": {},
+"total": 42
+},
+"401636618": {
+"status": "ok",
+"teams": {
+"239": {
+"spread": 15
+},
+"254": {
+"spread": -15
+}
+},
+"book": {},
+"total": 54
+},
+"401628340": {
+"status": "ok",
+"teams": {
+"2579": {
+"spread": 9
+},
+"96": {
+"spread": -9
+}
+},
+"book": {},
+"total": 40.5
+},
+"401635537": {
+"status": "ok",
+"teams": {
+"2429": {
+"spread": 21
+},
+"153": {
+"spread": -21
+}
+},
+"book": {},
+"total": 48
+},
+"401628977": {
+"status": "ok",
+"teams": {
+"2459": {
+"spread": 27.5
+},
+"87": {
+"spread": -27.5
+}
+},
+"book": {},
+"total": 46.5
+},
+"401628473": {
+"status": "ok",
+"teams": {
+"2199": {
+"spread": 25
+},
+"264": {
+"spread": -25
+}
+},
+"book": {},
+"total": 49.5
+},
+"401629040": {
+"status": "ok",
+"teams": {
+"113": {
+"spread": 17.5
+},
+"2649": {
+"spread": -17.5
+}
+},
+"book": {},
+"total": 51.5
+},
+"401628464": {
+"status": "ok",
+"teams": {
+"66": {
+"spread": 2.5
+},
+"2294": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 36.5
+},
+"401628465": {
+"status": "ok",
+"teams": {
+"127": {
+"spread": 7.5
+},
+"120": {
+"spread": -7.5
+}
+},
+"book": {},
+"total": 44.5
+},
+"401643783": {
+"status": "ok",
+"teams": {
+"2636": {
+"spread": 2
+},
+"326": {
+"spread": -2
+}
+},
+"book": {},
+"total": 58
+},
+"401628342": {
+"status": "ok",
+"teams": {
+"2393": {
+"spread": 42
+},
+"145": {
+"spread": -42
+}
+},
+"book": {},
+"total": 62
+},
+"401635540": {
+"status": "ok",
+"teams": {
+"276": {
+"spread": 21
+},
+"259": {
+"spread": -21
+}
+},
+"book": {},
+"total": 53.5
+},
+"401640979": {
+"status": "ok",
+"teams": {
+"2117": {
+"spread": -3.5
+},
+"2229": {
+"spread": 3.5
+}
+},
+"book": {},
+"total": 51.5
+},
+"401643778": {
+"status": "ok",
+"teams": {
+"151": {
+"spread": 1
+},
+"295": {
+"spread": -1
+}
+},
+"book": {},
+"total": 54.5
+},
+"401643781": {
+"status": "ok",
+"teams": {
+"6": {
+"spread": 0.0
+},
+"195": {
+"spread": 0.0
+}
+},
+"book": {},
+"total": 55
+},
+"401636617": {
+"status": "ok",
+"teams": {
+"2534": {
+"spread": 21.5
+},
+"2116": {
+"spread": -21.5
+}
+},
+"book": {},
+"total": 54
+},
+"401628335": {
+"status": "ok",
+"teams": {
+"58": {
+"spread": 30.5
+},
+"333": {
+"spread": -30.5
+}
+},
+"book": {},
+"total": 64.5
+},
+"401628344": {
+"status": "ok",
+"teams": {
+"2084": {
+"spread": 32.5
+},
+"142": {
+"spread": -32.5
+}
+},
+"book": {},
+"total": 52
+},
+"401635639": {
+"status": "ok",
+"teams": {
+"258": {
+"spread": -1
+},
+"154": {
+"spread": 1
+}
+},
+"book": {},
+"total": 55.5
+},
+"401628462": {
+"status": "ok",
+"teams": {
+"2305": {
+"spread": -5.5
+},
+"356": {
+"spread": 5.5
+}
+},
+"book": {},
+"total": 58.5
+},
+"401643708": {
+"status": "ok",
+"teams": {
+"290": {
+"spread": -1.5
+},
+"2440": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 56.5
+},
+"401643705": {
+"status": "ok",
+"teams": {
+"23": {
+"spread": 2.5
+},
+"2005": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 44.5
+},
+"401643780": {
+"status": "ok",
+"teams": {
+"5": {
+"spread": -11
+},
+"2433": {
+"spread": 11
+}
+},
+"book": {},
+"total": 55
+},
+"401643779": {
+"status": "ok",
+"teams": {
+"202": {
+"spread": 9
+},
+"2032": {
+"spread": -9
+}
+},
+"book": {},
+"total": 66
+},
+"401641016": {
+"status": "ok",
+"teams": {
+"309": {
+"spread": -14.5
+},
+"338": {
+"spread": 14.5
+}
+},
+"book": {},
+"total": 47
+},
+"401628468": {
+"status": "ok",
+"teams": {
+"2711": {
+"spread": 37
+},
+"194": {
+"spread": -37
+}
+},
+"book": {},
+"total": 54.5
+},
+"401628467": {
+"status": "ok",
+"teams": {
+"38": {
+"spread": 7
+},
+"158": {
+"spread": -7
+}
+},
+"book": {},
+"total": 55.5
+},
+"401628345": {
+"status": "ok",
+"teams": {
+"248": {
+"spread": 27.5
+},
+"201": {
+"spread": -27.5
+}
+},
+"book": {},
+"total": 50
+},
+"401635532": {
+"status": "ok",
+"teams": {
+"2026": {
+"spread": 17
+},
+"228": {
+"spread": -17
+}
+},
+"book": {},
+"total": 52
+},
+"401628469": {
+"status": "ok",
+"teams": {
+"68": {
+"spread": 17.5
+},
+"2483": {
+"spread": -17.5
+}
+},
+"book": {},
+"total": 61.5
+},
+"401636859": {
+"status": "ok",
+"teams": {
+"2641": {
+"spread": -2.5
+},
+"265": {
+"spread": 2.5
+}
+},
+"book": {},
+"total": 65
+},
+"401640989": {
+"status": "ok",
+"teams": {
+"2335": {
+"spread": -22
+},
+"166": {
+"spread": 22
+}
+},
+"book": {},
+"total": 54
+},
+"401643709": {
+"status": "ok",
+"teams": {
+"204": {
+"spread": -5.5
+},
+"21": {
+"spread": 5.5
+}
+},
+"book": {},
+"total": 53.5
+},
+"401628343": {
+"status": "ok",
+"teams": {
+"344": {
+"spread": 6.5
+},
+"9": {
+"spread": -6.5
+}
+},
+"book": {},
+"total": 58.5
+},
+"401628472": {
+"status": "ok",
+"teams": {
+"328": {
+"spread": 31.5
+},
+"30": {
+"spread": -31.5
+}
+},
+"book": {},
+"total": 64
+},
+"401628346": {
+"status": "ok",
+"teams": {
+"2633": {
+"spread": -9
+},
+"152": {
+"spread": 9
+}
+},
+"book": {},
+"total": 60
+},
+"401628466": {
+"status": "ok",
+"teams": {
+"227": {
+"spread": 27.5
+},
+"135": {
+"spread": -27.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401636999": {
+"status": "ok",
+"teams": {
+"2771": {
+"spread": 14.5
+},
+"41": {
+"spread": -14.5
+}
+},
+"book": {},
+"total": 45.5
+},
+"401628348": {
+"status": "ok",
+"teams": {
+"2377": {
+"spread": 48
+},
+"245": {
+"spread": -48
+}
+},
+"book": {},
+"total": 57.5
+},
+"401634181": {
+"status": "ok",
+"teams": {
+"2623": {
+"spread": 3
+},
+"2050": {
+"spread": -3
+}
+},
+"book": {},
+"total": 52
+},
+"401628339": {
+"status": "ok",
+"teams": {
+"2635": {
+"spread": 55
+},
+"61": {
+"spread": -55
+}
+},
+"book": {},
+"total": 67.5
+},
+"401644732": {
+"status": "ok",
+"teams": {
+"2598": {
+"spread": 16.5
+},
+"2309": {
+"spread": -16.5
+}
+},
+"book": {},
+"total": 50
+},
+"401632071": {
+"status": "ok",
+"teams": {
+"3101": {
+"spread": 40.5
+},
+"2439": {
+"spread": -40.5
+}
+},
+"book": {},
+"total": 55.5
+},
+"401635531": {
+"status": "ok",
+"teams": {
+"2184": {
+"spread": 36
+},
+"103": {
+"spread": -36
+}
+},
+"book": {},
+"total": 54.5
+},
+"401643710": {
+"status": "ok",
+"teams": {
+"70": {
+"spread": 7.5
+},
+"2751": {
+"spread": -7.5
+}
+},
+"book": {},
+"total": 40.5
+},
+"401628474": {
+"status": "ok",
+"teams": {
+"233": {
+"spread": 19.5
+},
+"275": {
+"spread": -19.5
+}
+},
+"book": {},
+"total": 45
+},
+"401635536": {
+"status": "ok",
+"teams": {
+"50": {
+"spread": 48
+},
+"2390": {
+"spread": -48
+}
+},
+"book": {},
+"total": 57
+},
+"401628593": {
+"status": "ok",
+"teams": {
+"399": {
+"spread": 37
+},
+"277": {
+"spread": -37
+}
+},
+"book": {},
+"total": 53.5
+},
+"401643777": {
+"status": "ok",
+"teams": {
+"2241": {
+"spread": 36
+},
+"256": {
+"spread": -36
+}
+},
+"book": {},
+"total": 51.5
+},
+"401635539": {
+"status": "ok",
+"teams": {
+"13": {
+"spread": 35
+},
+"24": {
+"spread": -35
+}
+},
+"book": {},
+"total": 61
+},
+"401632068": {
+"status": "ok",
+"teams": {
+"2198": {
+"spread": 19.5
+},
+"98": {
+"spread": -19.5
+}
+},
+"book": {},
+"total": 61.5
+},
+"401628338": {
+"status": "ok",
+"teams": {
+"2535": {
+"spread": 37.5
+},
+"57": {
+"spread": -37.5
+}
+},
+"book": {},
+"total": 56
+},
+"401643706": {
+"status": "ok",
+"teams": {
+"2458": {
+"spread": 30.5
+},
+"36": {
+"spread": -30.5
+}
+},
+"book": {},
+"total": 52
+},
+"401645326": {
+"status": "ok",
+"teams": {
+"2640": {
+"spread": 28
+},
+"242": {
+"spread": -28
+}
+},
+"book": {},
+"total": 52.5
+},
+"401628603": {
+"status": "ok",
+"teams": {
+"2729": {
+"spread": 16.5
+},
+"324": {
+"spread": -16.5
+}
+},
+"book": {},
+"total": 53.5
+},
+"401643782": {
+"status": "ok",
+"teams": {
+"2545": {
+"spread": 17.5
+},
+"2572": {
+"spread": -17.5
+}
+},
+"book": {},
+"total": 54
+},
+"401632459": {
+"status": "ok",
+"teams": {
+"236": {
+"spread": 10
+},
+"2247": {
+"spread": -10
+}
+},
+"book": {},
+"total": 52.5
+},
+"401628341": {
+"status": "ok",
+"teams": {
+"2447": {
+"spread": 47
+},
+"99": {
+"spread": -47
+}
+},
+"book": {},
+"total": 57
+},
+"401628349": {
+"status": "ok",
+"teams": {
+"2016": {
+"spread": 33.5
+},
+"238": {
+"spread": -33.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401645325": {
+"status": "ok",
+"teams": {
+"2617": {
+"spread": 23.5
+},
+"249": {
+"spread": -23.5
+}
+},
+"book": {},
+"total": 73
+},
+"401636615": {
+"status": "ok",
+"teams": {
+"2341": {
+"spread": 46.5
+},
+"2628": {
+"spread": -46.5
+}
+},
+"book": {},
+"total": 57.5
+},
+"401632072": {
+"status": "ok",
+"teams": {
+"253": {
+"spread": 6.5
+},
+"2638": {
+"spread": -6.5
+}
+},
+"book": {},
+"total": 56
+},
+"401643707": {
+"status": "ok",
+"teams": {
+"16": {
+"spread": 20
+},
+"278": {
+"spread": -20
+}
+},
+"book": {},
+"total": 57
+},
+"401636614": {
+"status": "ok",
+"teams": {
+"2464": {
+"spread": 38.5
+},
+"12": {
+"spread": -38.5
+}
+},
+"book": {},
+"total": 64
+},
+"401654642": {
+"status": "ok",
+"teams": {
+"46": {
+"spread": -18
+},
+"2368": {
+"spread": 18
+}
+},
+"book": {},
+"total": 49
+},
+"401654616": {
+"status": "ok",
+"teams": {
+"2681": {
+"spread": 13.5
+},
+"2329": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 43.5
+},
+"401654538": {
+"status": "ok",
+"teams": {
+"2569": {
+"spread": -4.5
+},
+"2643": {
+"spread": 4.5
+}
+},
+"book": {},
+"total": 42.5
+},
+"401628594": {
+"status": "ok",
+"teams": {
+"2097": {
+"spread": 14
+},
+"2717": {
+"spread": -14
+}
+},
+"book": {},
+"total": 62
+},
+"401654649": {
+"status": "ok",
+"teams": {
+"2083": {
+"spread": -1.5
+},
+"2678": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 52
+},
+"401628598": {
+"status": "ok",
+"teams": {
+"160": {
+"spread": 3
+},
+"107": {
+"spread": -3
+}
+},
+"book": {},
+"total": 54.5
+},
+"401634245": {
+"status": "ok",
+"teams": {
+"2674": {
+"spread": 35.5
+},
+"2754": {
+"spread": -35.5
+}
+},
+"book": {},
+"total": 49
+},
+"401634144": {
+"status": "ok",
+"teams": {
+"2382": {
+"spread": -20.5
+},
+"2065": {
+"spread": 20.5
+}
+},
+"book": {},
+"total": 47.5
+},
+"401634207": {
+"status": "ok",
+"teams": {
+"2634": {
+"spread": 35
+},
+"2449": {
+"spread": -35
+}
+},
+"book": {},
+"total": 52
+},
+"401628600": {
+"status": "ok",
+"teams": {
+"284": {
+"spread": 10
+},
+"2619": {
+"spread": -10
+}
+},
+"book": {},
+"total": 52
+},
+"401628599": {
+"status": "ok",
+"teams": {
+"2747": {
+"spread": 17.5
+},
+"257": {
+"spread": -17.5
+}
+},
+"book": {},
+"total": 46
+},
+"401628602": {
+"status": "ok",
+"teams": {
+"222": {
+"spread": -17.5
+},
+"2142": {
+"spread": 17.5
+}
+},
+"book": {},
+"total": 49.5
+},
+"401654573": {
+"status": "ok",
+"teams": {
+"2230": {
+"spread": -24.5
+},
+"2115": {
+"spread": 24.5
+}
+},
+"book": {},
+"total": 59.5
+},
+"401628595": {
+"status": "ok",
+"teams": {
+"2210": {
+"spread": -6.5
+},
+"2428": {
+"spread": 6.5
+}
+},
+"book": {},
+"total": 52
+},
+"401654677": {
+"status": "ok",
+"teams": {
+"2127": {
+"spread": 18
+},
+"231": {
+"spread": -18
+}
+},
+"book": {},
+"total": 47.5
+},
+"401628601": {
+"status": "ok",
+"teams": {
+"2415": {
+"spread": 10.5
+},
+"119": {
+"spread": -10.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401655623": {
+"status": "ok",
+"teams": {
+"2181": {
+"spread": 33.5
+},
+"331": {
+"spread": -33.5
+}
+},
+"book": {},
+"total": 60
+},
+"401654664": {
+"status": "ok",
+"teams": {
+"2627": {
+"spread": -14.5
+},
+"2277": {
+"spread": 14.5
+}
+},
+"book": {},
+"total": 52.5
+},
+"401634158": {
+"status": "ok",
+"teams": {
+"2287": {
+"spread": -13.5
+},
+"2453": {
+"spread": 13.5
+}
+},
+"book": {},
+"total": 51.5
+},
+"401656598": {
+"status": "ok",
+"teams": {
+"2385": {
+"spread": 27.5
+},
+"47": {
+"spread": -27.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401634190": {
+"status": "ok",
+"teams": {
+"2086": {
+"spread": 7
+},
+"93": {
+"spread": -7
+}
+},
+"book": {},
+"total": 49
+},
+"401634170": {
+"status": "ok",
+"teams": {
+"282": {
+"spread": 9
+},
+"2197": {
+"spread": -9
+}
+},
+"book": {},
+"total": 44.5
+},
+"401634198": {
+"status": "ok",
+"teams": {
+"149": {
+"spread": -7
+},
+"155": {
+"spread": 7
+}
+},
+"book": {},
+"total": 51
+},
+"401654585": {
+"status": "ok",
+"teams": {
+"2400": {
+"spread": 25.5
+},
+"2320": {
+"spread": -25.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401632070": {
+"status": "ok",
+"teams": {
+"79": {
+"spread": -9
+},
+"2046": {
+"spread": 9
+}
+},
+"book": {},
+"total": 53
+},
+"401633979": {
+"status": "ok",
+"teams": {
+"2630": {
+"spread": 2.5
+},
+"2546": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401654569": {
+"status": "ok",
+"teams": {
+"2504": {
+"spread": -1
+},
+"2466": {
+"spread": 1
+}
+},
+"book": {},
+"total": 54.5
+},
+"401634213": {
+"status": "ok",
+"teams": {
+"2916": {
+"spread": 25.5
+},
+"2571": {
+"spread": -25.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401632069": {
+"status": "ok",
+"teams": {
+"2110": {
+"spread": -20.5
+},
+"2815": {
+"spread": 20.5
+}
+},
+"book": {},
+"total": 55
+},
+"401628597": {
+"status": "ok",
+"teams": {
+"311": {
+"spread": 30.5
+},
+"147": {
+"spread": -30.5
+}
+},
+"book": {},
+"total": 53
+},
+"401637160": {
+"status": "ok",
+"teams": {
+"2502": {
+"spread": 9
+},
+"2692": {
+"spread": -9
+}
+},
+"book": {},
+"total": 61.5
+},
+"401654850": {
+"status": "ok",
+"teams": {
+"2837": {
+"spread": 27.5
+},
+"302": {
+"spread": -27.5
+}
+},
+"book": {},
+"total": 49
+},
+"401636869": {
+"status": "ok",
+"teams": {
+"197": {
+"spread": -17.5
+},
+"202": {
+"spread": 17.5
+}
+},
+"book": {},
+"total": 63.5
+},
+"401636868": {
+"status": "ok",
+"teams": {
+"249": {
+"spread": 11
+},
+"2641": {
+"spread": -11
+}
+},
+"book": {},
+"total": 70
+},
+"401628350": {
+"status": "ok",
+"teams": {
+"333": {
+"spread": -14.5
+},
+"275": {
+"spread": 14.5
+}
+},
+"book": {},
+"total": 47.5
+},
+"401628475": {
+"status": "ok",
+"teams": {
+"2117": {
+"spread": 21
+},
+"356": {
+"spread": -21
+}
+},
+"book": {},
+"total": 50.5
+},
+"401635542": {
+"status": "ok",
+"teams": {
+"235": {
+"spread": 6.5
+},
+"52": {
+"spread": -6.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401636865": {
+"status": "ok",
+"teams": {
+"2132": {
+"spread": -3
+},
+"193": {
+"spread": 3
+}
+},
+"book": {},
+"total": 47.5
+},
+"401635546": {
+"status": "ok",
+"teams": {
+"2348": {
+"spread": 20.5
+},
+"152": {
+"spread": -20.5
+}
+},
+"book": {},
+"total": 48
+},
+"401628359": {
+"status": "ok",
+"teams": {
+"99": {
+"spread": -6
+},
+"2579": {
+"spread": 6
+}
+},
+"book": {},
+"total": 48.5
+},
+"401628479": {
+"status": "ok",
+"teams": {
+"2032": {
+"spread": 21.5
+},
+"130": {
+"spread": -21.5
+}
+},
+"book": {},
+"total": 47
+},
+"401628357": {
+"status": "ok",
+"teams": {
+"103": {
+"spread": 14.5
+},
+"142": {
+"spread": -14.5
+}
+},
+"book": {},
+"total": 52
+},
+"401629041": {
+"status": "ok",
+"teams": {
+"113": {
+"spread": 3
+},
+"2084": {
+"spread": -3
+}
+},
+"book": {},
+"total": 46
+},
+"401643786": {
+"status": "ok",
+"teams": {
+"324": {
+"spread": -17
+},
+"218": {
+"spread": 17
+}
+},
+"book": {},
+"total": 52.5
+},
+"401628353": {
+"status": "ok",
+"teams": {
+"245": {
+"spread": -3
+},
+"57": {
+"spread": 3
+}
+},
+"book": {},
+"total": 46.5
+},
+"401628484": {
+"status": "ok",
+"teams": {
+"265": {
+"spread": 6
+},
+"264": {
+"spread": -6
+}
+},
+"book": {},
+"total": 54
+},
+"401628483": {
+"status": "ok",
+"teams": {
+"2483": {
+"spread": -18.5
+},
+"204": {
+"spread": 18.5
+}
+},
+"book": {},
+"total": 50
+},
+"401635547": {
+"status": "ok",
+"teams": {
+"277": {
+"spread": -1.5
+},
+"221": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 61.5
+},
+"401635544": {
+"status": "ok",
+"teams": {
+"2050": {
+"spread": 37.5
+},
+"2390": {
+"spread": -37.5
+}
+},
+"book": {},
+"total": 56
+},
+"401628358": {
+"status": "ok",
+"teams": {
+"2655": {
+"spread": 12.5
+},
+"201": {
+"spread": -12.5
+}
+},
+"book": {},
+"total": 50
+},
+"401628481": {
+"status": "ok",
+"teams": {
+"2440": {
+"spread": 16.5
+},
+"135": {
+"spread": -16.5
+}
+},
+"book": {},
+"total": 44.5
+},
+"401628978": {
+"status": "ok",
+"teams": {
+"87": {
+"spread": -7
+},
+"2509": {
+"spread": 7
+}
+},
+"book": {},
+"total": 47
+},
+"401643785": {
+"status": "ok",
+"teams": {
+"2026": {
+"spread": 1
+},
+"151": {
+"spread": -1
+}
+},
+"book": {},
+"total": 57.5
+},
+"401628477": {
+"status": "ok",
+"teams": {
+"2653": {
+"spread": 23.5
+},
+"2294": {
+"spread": -23.5
+}
+},
+"book": {},
+"total": 39
+},
+"401628351": {
+"status": "ok",
+"teams": {
+"5": {
+"spread": 22
+},
+"8": {
+"spread": -22
+}
+},
+"book": {},
+"total": 61
+},
+"401636870": {
+"status": "ok",
+"teams": {
+"254": {
+"spread": -19.5
+},
+"328": {
+"spread": 19.5
+}
+},
+"book": {},
+"total": 43.5
+},
+"401635548": {
+"status": "ok",
+"teams": {
+"259": {
+"spread": -16.5
+},
+"295": {
+"spread": 16.5
+}
+},
+"book": {},
+"total": 47.5
+},
+"401640990": {
+"status": "ok",
+"teams": {
+"2638": {
+"spread": 24
+},
+"2335": {
+"spread": -24
+}
+},
+"book": {},
+"total": 57.5
+},
+"401629030": {
+"status": "ok",
+"teams": {
+"41": {
+"spread": 17
+},
+"150": {
+"spread": -17
+}
+},
+"book": {},
+"total": 48
+},
+"401640980": {
+"status": "ok",
+"teams": {
+"2229": {
+"spread": 3.5
+},
+"2226": {
+"spread": -3.5
+}
+},
+"book": {},
+"total": 44
+},
+"401628355": {
+"status": "ok",
+"teams": {
+"145": {
+"spread": -21
+},
+"154": {
+"spread": 21
+}
+},
+"book": {},
+"total": 66
+},
+"401641024": {
+"status": "ok",
+"teams": {
+"98": {
+"spread": -7.5
+},
+"2393": {
+"spread": 7.5
+}
+},
+"book": {},
+"total": 54
+},
+"401640999": {
+"status": "ok",
+"teams": {
+"55": {
+"spread": -2.5
+},
+"2199": {
+"spread": 2.5
+}
+},
+"book": {},
+"total": 54
+},
+"401628362": {
+"status": "ok",
+"teams": {
+"238": {
+"spread": -8.5
+},
+"2247": {
+"spread": 8.5
+}
+},
+"book": {},
+"total": 45
+},
+"401628361": {
+"status": "ok",
+"teams": {
+"2636": {
+"spread": 35.5
+},
+"251": {
+"spread": -35.5
+}
+},
+"book": {},
+"total": 56.5
+},
+"401641040": {
+"status": "ok",
+"teams": {
+"62": {
+"spread": 4.5
+},
+"2534": {
+"spread": -4.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401643789": {
+"status": "ok",
+"teams": {
+"58": {
+"spread": -13.5
+},
+"2572": {
+"spread": 13.5
+}
+},
+"book": {},
+"total": 58
+},
+"401628356": {
+"status": "ok",
+"teams": {
+"2649": {
+"spread": 10.5
+},
+"344": {
+"spread": -10.5
+}
+},
+"book": {},
+"total": 57
+},
+"401628352": {
+"status": "ok",
+"teams": {
+"167": {
+"spread": 24
+},
+"2": {
+"spread": -24
+}
+},
+"book": {},
+"total": 58
+},
+"401636860": {
+"status": "ok",
+"teams": {
+"2005": {
+"spread": 17
+},
+"239": {
+"spread": -17
+}
+},
+"book": {},
+"total": 40.5
+},
+"401636866": {
+"status": "ok",
+"teams": {
+"2116": {
+"spread": 3
+},
+"2628": {
+"spread": -3
+}
+},
+"book": {},
+"total": 61.5
+},
+"401628354": {
+"status": "ok",
+"teams": {
+"61": {
+"spread": -22
+},
+"96": {
+"spread": 22
+}
+},
+"book": {},
+"total": 45.5
+},
+"401636861": {
+"status": "ok",
+"teams": {
+"38": {
+"spread": -7.5
+},
+"36": {
+"spread": 7.5
+}
+},
+"book": {},
+"total": 59
+},
+"401628476": {
+"status": "ok",
+"teams": {
+"84": {
+"spread": -3
+},
+"26": {
+"spread": 3
+}
+},
+"book": {},
+"total": 46
+},
+"401628360": {
+"status": "ok",
+"teams": {
+"2309": {
+"spread": 49
+},
+"2633": {
+"spread": -49
+}
+},
+"book": {},
+"total": 62
+},
+"401636862": {
+"status": "ok",
+"teams": {
+"242": {
+"spread": 4.5
+},
+"248": {
+"spread": -4.5
+}
+},
+"book": {},
+"total": 46
+},
+"401628478": {
+"status": "ok",
+"teams": {
+"120": {
+"spread": 2.5
+},
+"258": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 55.5
+},
+"401636871": {
+"status": "ok",
+"teams": {
+"252": {
+"spread": -9.5
+},
+"2751": {
+"spread": 9.5
+}
+},
+"book": {},
+"total": 40.5
+},
+"401641033": {
+"status": "ok",
+"teams": {
+"166": {
+"spread": 20
+},
+"278": {
+"spread": -20
+}
+},
+"book": {},
+"total": 47.5
+},
+"401635541": {
+"status": "ok",
+"teams": {
+"21": {
+"spread": 19.5
+},
+"25": {
+"spread": -19.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401641017": {
+"status": "ok",
+"teams": {
+"338": {
+"spread": 16.5
+},
+"23": {
+"spread": -16.5
+}
+},
+"book": {},
+"total": 43
+},
+"401644734": {
+"status": "ok",
+"teams": {
+"2415": {
+"spread": 25
+},
+"195": {
+"spread": -25
+}
+},
+"book": {},
+"total": 44
+},
+"401635543": {
+"status": "ok",
+"teams": {
+"2678": {
+"spread": 45.5
+},
+"59": {
+"spread": -45.5
+}
+},
+"book": {},
+"total": 56
+},
+"401628480": {
+"status": "ok",
+"teams": {
+"2504": {
+"spread": 44
+},
+"127": {
+"spread": -44
+}
+},
+"book": {},
+"total": 54
+},
+"401644733": {
+"status": "ok",
+"teams": {
+"2142": {
+"spread": 14
+},
+"2006": {
+"spread": -14
+}
+},
+"book": {},
+"total": 47
+},
+"401645327": {
+"status": "ok",
+"teams": {
+"2241": {
+"spread": 14
+},
+"2429": {
+"spread": -14
+}
+},
+"book": {},
+"total": 46.5
+},
+"401635545": {
+"status": "ok",
+"teams": {
+"2428": {
+"spread": 38
+},
+"153": {
+"spread": -38
+}
+},
+"book": {},
+"total": 55.5
+},
+"401636364": {
+"status": "ok",
+"teams": {
+"2065": {
+"spread": 33
+},
+"2711": {
+"spread": -33
+}
+},
+"book": {},
+"total": 54.5
+},
+"401643787": {
+"status": "ok",
+"teams": {
+"2569": {
+"spread": 28
+},
+"290": {
+"spread": -28
+}
+},
+"book": {},
+"total": 54
+},
+"401628482": {
+"status": "ok",
+"teams": {
+"2460": {
+"spread": 30.5
+},
+"158": {
+"spread": -30.5
+}
+},
+"book": {},
+"total": 50
+},
+"401655632": {
+"status": "ok",
+"teams": {
+"2197": {
+"spread": 24.5
+},
+"77": {
+"spread": -24.5
+}
+},
+"book": {},
+"total": 38
+},
+"401654595": {
+"status": "ok",
+"teams": {
+"2329": {
+"spread": 3.5
+},
+"2341": {
+"spread": -3.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401654574": {
+"status": "ok",
+"teams": {
+"2115": {
+"spread": 6
+},
+"2598": {
+"spread": -6
+}
+},
+"book": {},
+"total": 48.5
+},
+"401656952": {
+"status": "ok",
+"teams": {
+"2385": {
+"spread": 12
+},
+"2523": {
+"spread": -12
+}
+},
+"book": {},
+"total": 54
+},
+"401654624": {
+"status": "ok",
+"teams": {
+"2368": {
+"spread": 32
+},
+"322": {
+"spread": -32
+}
+},
+"book": {},
+"total": 50
+},
+"401628609": {
+"status": "ok",
+"teams": {
+"48": {
+"spread": -16
+},
+"2448": {
+"spread": 16
+}
+},
+"book": {},
+"total": 49.5
+},
+"401654633": {
+"status": "ok",
+"teams": {
+"46": {
+"spread": -11
+},
+"2529": {
+"spread": 11
+}
+},
+"book": {},
+"total": 44.5
+},
+"401634159": {
+"status": "ok",
+"teams": {
+"2710": {
+"spread": 34
+},
+"2287": {
+"spread": -34
+}
+},
+"book": {},
+"total": 52
+},
+"401628616": {
+"status": "ok",
+"teams": {
+"2619": {
+"spread": 9
+},
+"2230": {
+"spread": -9
+}
+},
+"book": {},
+"total": 53
+},
+"401628618": {
+"status": "ok",
+"teams": {
+"107": {
+"spread": -6.5
+},
+"2803": {
+"spread": 6.5
+}
+},
+"book": {},
+"total": 53.5
+},
+"401628615": {
+"status": "ok",
+"teams": {
+"2127": {
+"spread": 13.5
+},
+"257": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 44.5
+},
+"401634246": {
+"status": "ok",
+"teams": {
+"2184": {
+"spread": 18
+},
+"2754": {
+"spread": -18
+}
+},
+"book": {},
+"total": 55
+},
+"401634199": {
+"status": "ok",
+"teams": {
+"304": {
+"spread": 10
+},
+"155": {
+"spread": -10
+}
+},
+"book": {},
+"total": 58
+},
+"401654678": {
+"status": "ok",
+"teams": {
+"56": {
+"spread": 30.5
+},
+"231": {
+"spread": -30.5
+}
+},
+"book": {},
+"total": 46
+},
+"401654498": {
+"status": "ok",
+"teams": {
+"2681": {
+"spread": 10
+},
+"2169": {
+"spread": -10
+}
+},
+"book": {},
+"total": 47
+},
+"401655625": {
+"status": "ok",
+"teams": {
+"2413": {
+"spread": 36
+},
+"149": {
+"spread": -36
+}
+},
+"book": {},
+"total": 50
+},
+"401628610": {
+"status": "ok",
+"teams": {
+"119": {
+"spread": 18
+},
+"222": {
+"spread": -18
+}
+},
+"book": {},
+"total": 50.5
+},
+"401628607": {
+"status": "ok",
+"teams": {
+"2405": {
+"spread": 2.5
+},
+"311": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401628613": {
+"status": "ok",
+"teams": {
+"2261": {
+"spread": 2.5
+},
+"2450": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 50
+},
+"401654603": {
+"status": "ok",
+"teams": {
+"2000": {
+"spread": -14.5
+},
+"2458": {
+"spread": 14.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401628617": {
+"status": "ok",
+"teams": {
+"399": {
+"spread": 15.5
+},
+"70": {
+"spread": -15.5
+}
+},
+"book": {},
+"total": 43.5
+},
+"401637161": {
+"status": "ok",
+"teams": {
+"233": {
+"spread": -18
+},
+"2502": {
+"spread": 18
+}
+},
+"book": {},
+"total": 53
+},
+"401634135": {
+"status": "ok",
+"teams": {
+"2449": {
+"spread": -27
+},
+"2193": {
+"spread": 27
+}
+},
+"book": {},
+"total": 53.5
+},
+"401632074": {
+"status": "ok",
+"teams": {
+"2698": {
+"spread": 10.5
+},
+"2198": {
+"spread": -10.5
+}
+},
+"book": {},
+"total": 58
+},
+"401634171": {
+"status": "ok",
+"teams": {
+"2168": {
+"spread": 10.5
+},
+"282": {
+"spread": -10.5
+}
+},
+"book": {},
+"total": 45.5
+},
+"401628614": {
+"status": "ok",
+"teams": {
+"284": {
+"spread": 28
+},
+"160": {
+"spread": -28
+}
+},
+"book": {},
+"total": 52.5
+},
+"401632460": {
+"status": "ok",
+"teams": {
+"2382": {
+"spread": 5.5
+},
+"236": {
+"spread": -5.5
+}
+},
+"book": {},
+"total": 48
+},
+"401628612": {
+"status": "ok",
+"teams": {
+"2717": {
+"spread": 6
+},
+"2210": {
+"spread": -6
+}
+},
+"book": {},
+"total": 54.5
+},
+"401628608": {
+"status": "ok",
+"teams": {
+"2097": {
+"spread": 3
+},
+"227": {
+"spread": -3
+}
+},
+"book": {},
+"total": 49.5
+},
+"401628611": {
+"status": "ok",
+"teams": {
+"2729": {
+"spread": -9
+},
+"2747": {
+"spread": 9
+}
+},
+"book": {},
+"total": 45.5
+},
+"401654663": {
+"status": "ok",
+"teams": {
+"2453": {
+"spread": 13
+},
+"2630": {
+"spread": -13
+}
+},
+"book": {},
+"total": 56.5
+},
+"401632073": {
+"status": "ok",
+"teams": {
+"2046": {
+"spread": 15.5
+},
+"2110": {
+"spread": -15.5
+}
+},
+"book": {},
+"total": 55.5
+},
+"401634241": {
+"status": "ok",
+"teams": {
+"2916": {
+"spread": 4
+},
+"79": {
+"spread": -4
+}
+},
+"book": {},
+"total": 56.5
+},
+"401654674": {
+"status": "ok",
+"teams": {
+"2755": {
+"spread": 3.5
+},
+"2837": {
+"spread": -3.5
+}
+},
+"book": {},
+"total": 52
+},
+"401634182": {
+"status": "ok",
+"teams": {
+"2815": {
+"spread": 26.5
+},
+"2623": {
+"spread": -26.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401634191": {
+"status": "ok",
+"teams": {
+"2400": {
+"spread": 14.5
+},
+"93": {
+"spread": -14.5
+}
+},
+"book": {},
+"total": 49
+},
+"401655620": {
+"status": "ok",
+"teams": {
+"331": {
+"spread": -7.5
+},
+"2545": {
+"spread": 7.5
+}
+},
+"book": {},
+"total": 64
+},
+"401636355": {
+"status": "ok",
+"teams": {
+"2029": {
+"spread": 20
+},
+"2634": {
+"spread": -20
+}
+},
+"book": {},
+"total": 56
+},
+"401636345": {
+"status": "ok",
+"teams": {
+"2011": {
+"spread": 14
+},
+"2535": {
+"spread": -14
+}
+},
+"book": {},
+"total": 47
+},
+"401636389": {
+"status": "ok",
+"teams": {
+"2582": {
+"spread": 9.5
+},
+"2296": {
+"spread": -9.5
+}
+},
+"book": {},
+"total": 42
+},
+"401655616": {
+"status": "ok",
+"teams": {
+"2692": {
+"spread": -10.5
+},
+"2320": {
+"spread": 10.5
+}
+},
+"book": {},
+"total": 49
+},
+"401675115": {
+"status": "ok",
+"teams": {
+"2617": {
+"spread": -3.5
+},
+"2377": {
+"spread": 3.5
+}
+},
+"book": {},
+"total": 56.5
+},
+"401632075": {
+"status": "ok",
+"teams": {
+"302": {
+"spread": -6.5
+},
+"253": {
+"spread": 6.5
+}
+},
+"book": {},
+"total": 53.5
+},
+"401632076": {
+"status": "ok",
+"teams": {
+"2464": {
+"spread": -19.5
+},
+"3101": {
+"spread": 19.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401655618": {
+"status": "ok",
+"teams": {
+"2447": {
+"spread": 9
+},
+"16": {
+"spread": -9
+}
+},
+"book": {},
+"total": 61
+},
+"401636873": {
+"status": "ok",
+"teams": {
+"248": {
+"spread": 4
+},
+"2132": {
+"spread": -4
+}
+},
+"book": {},
+"total": 47
+},
+"401635558": {
+"status": "ok",
+"teams": {
+"258": {
+"spread": -3.5
+},
+"324": {
+"spread": 3.5
+}
+},
+"book": {},
+"total": 52
+},
+"401628493": {
+"status": "ok",
+"teams": {
+"2309": {
+"spread": 48.5
+},
+"213": {
+"spread": -48.5
+}
+},
+"book": {},
+"total": 58
+},
+"401628492": {
+"status": "ok",
+"teams": {
+"276": {
+"spread": 40
+},
+"194": {
+"spread": -40
+}
+},
+"book": {},
+"total": 57
+},
+"401628490": {
+"status": "ok",
+"teams": {
+"127": {
+"spread": 4
+},
+"103": {
+"spread": -4
+}
+},
+"book": {},
+"total": 45.5
+},
+"401644736": {
+"status": "ok",
+"teams": {
+"2084": {
+"spread": 13
+},
+"2459": {
+"spread": -13
+}
+},
+"book": {},
+"total": 43
+},
+"401628370": {
+"status": "ok",
+"teams": {
+"2006": {
+"spread": 24.5
+},
+"2579": {
+"spread": -24.5
+}
+},
+"book": {},
+"total": 42
+},
+"401628486": {
+"status": "ok",
+"teams": {
+"2429": {
+"spread": 29
+},
+"84": {
+"spread": -29
+}
+},
+"book": {},
+"total": 50
+},
+"401636879": {
+"status": "ok",
+"teams": {
+"2305": {
+"spread": 1
+},
+"277": {
+"spread": -1
+}
+},
+"book": {},
+"total": 55
+},
+"401635556": {
+"status": "ok",
+"teams": {
+"256": {
+"spread": 11
+},
+"153": {
+"spread": -11
+}
+},
+"book": {},
+"total": 48.5
+},
+"401635554": {
+"status": "ok",
+"teams": {
+"59": {
+"spread": 9.5
+},
+"97": {
+"spread": -9.5
+}
+},
+"book": {},
+"total": 55
+},
+"401635552": {
+"status": "ok",
+"teams": {
+"152": {
+"spread": 17
+},
+"228": {
+"spread": -17
+}
+},
+"book": {},
+"total": 44
+},
+"401635555": {
+"status": "ok",
+"teams": {
+"2390": {
+"spread": -16
+},
+"58": {
+"spread": 16
+}
+},
+"book": {},
+"total": 65
+},
+"401628487": {
+"status": "ok",
+"teams": {
+"2294": {
+"spread": -2.5
+},
+"135": {
+"spread": 2.5
+}
+},
+"book": {},
+"total": 35.5
+},
+"401635551": {
+"status": "ok",
+"teams": {
+"25": {
+"spread": 2.5
+},
+"52": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 44
+},
+"401644735": {
+"status": "ok",
+"teams": {
+"2050": {
+"spread": 6.5
+},
+"2117": {
+"spread": -6.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401628364": {
+"status": "ok",
+"teams": {
+"195": {
+"spread": 22
+},
+"96": {
+"spread": -22
+}
+},
+"book": {},
+"total": 41.5
+},
+"401643715": {
+"status": "ok",
+"teams": {
+"328": {
+"spread": -6.5
+},
+"218": {
+"spread": 6.5
+}
+},
+"book": {},
+"total": 53.5
+},
+"401645328": {
+"status": "ok",
+"teams": {
+"242": {
+"spread": 7
+},
+"349": {
+"spread": -7
+}
+},
+"book": {},
+"total": 44
+},
+"401628494": {
+"status": "ok",
+"teams": {
+"164": {
+"spread": 3
+},
+"259": {
+"spread": -3
+}
+},
+"book": {},
+"total": 45.5
+},
+"401643711": {
+"status": "ok",
+"teams": {
+"278": {
+"spread": -11.5
+},
+"167": {
+"spread": 11.5
+}
+},
+"book": {},
+"total": 61
+},
+"401636872": {
+"status": "ok",
+"teams": {
+"2306": {
+"spread": -7.5
+},
+"252": {
+"spread": 7.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401641028": {
+"status": "ok",
+"teams": {
+"2638": {
+"spread": 8
+},
+"36": {
+"spread": -8
+}
+},
+"book": {},
+"total": 48.5
+},
+"401636874": {
+"status": "ok",
+"teams": {
+"239": {
+"spread": 2.5
+},
+"38": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 53
+},
+"401636875": {
+"status": "ok",
+"teams": {
+"2032": {
+"spread": 20.5
+},
+"66": {
+"spread": -20.5
+}
+},
+"book": {},
+"total": 52
+},
+"401641000": {
+"status": "ok",
+"teams": {
+"2572": {
+"spread": 6
+},
+"55": {
+"spread": -6
+}
+},
+"book": {},
+"total": 58
+},
+"401643717": {
+"status": "ok",
+"teams": {
+"2509": {
+"spread": 1
+},
+"204": {
+"spread": -1
+}
+},
+"book": {},
+"total": 52
+},
+"401628363": {
+"status": "ok",
+"teams": {
+"8": {
+"spread": 2.5
+},
+"2": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 53.5
+},
+"401628366": {
+"status": "ok",
+"teams": {
+"290": {
+"spread": 35.5
+},
+"145": {
+"spread": -35.5
+}
+},
+"book": {},
+"total": 68.5
+},
+"401635557": {
+"status": "ok",
+"teams": {
+"2628": {
+"spread": -1
+},
+"2567": {
+"spread": 1
+}
+},
+"book": {},
+"total": 58.5
+},
+"401628369": {
+"status": "ok",
+"teams": {
+"2633": {
+"spread": -5.5
+},
+"201": {
+"spread": 5.5
+}
+},
+"book": {},
+"total": 57
+},
+"401628371": {
+"status": "ok",
+"teams": {
+"2433": {
+"spread": 42
+},
+"251": {
+"spread": -42
+}
+},
+"book": {},
+"total": 54
+},
+"401628491": {
+"status": "ok",
+"teams": {
+"77": {
+"spread": 12
+},
+"264": {
+"spread": -12
+}
+},
+"book": {},
+"total": 43
+},
+"401643791": {
+"status": "ok",
+"teams": {
+"2655": {
+"spread": -1.5
+},
+"309": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 52.5
+},
+"401636876": {
+"status": "ok",
+"teams": {
+"254": {
+"spread": -1
+},
+"197": {
+"spread": 1
+}
+},
+"book": {},
+"total": 53.5
+},
+"401643716": {
+"status": "ok",
+"teams": {
+"2751": {
+"spread": 7
+},
+"249": {
+"spread": -7
+}
+},
+"book": {},
+"total": 55
+},
+"401636877": {
+"status": "ok",
+"teams": {
+"9": {
+"spread": 4.5
+},
+"2641": {
+"spread": -4.5
+}
+},
+"book": {},
+"total": 58
+},
+"401628368": {
+"status": "ok",
+"teams": {
+"238": {
+"spread": 17.5
+},
+"142": {
+"spread": -17.5
+}
+},
+"book": {},
+"total": 52
+},
+"401628489": {
+"status": "ok",
+"teams": {
+"30": {
+"spread": -4
+},
+"130": {
+"spread": 4
+}
+},
+"book": {},
+"total": 44
+},
+"401628365": {
+"status": "ok",
+"teams": {
+"26": {
+"spread": 21.5
+},
+"99": {
+"spread": -21.5
+}
+},
+"book": {},
+"total": 57
+},
+"401628367": {
+"status": "ok",
+"teams": {
+"57": {
+"spread": -7
+},
+"344": {
+"spread": 7
+}
+},
+"book": {},
+"total": 58
+},
+"401628979": {
+"status": "ok",
+"teams": {
+"193": {
+"spread": 27
+},
+"87": {
+"spread": -27
+}
+},
+"book": {},
+"total": 44.5
+},
+"401628372": {
+"status": "ok",
+"teams": {
+"189": {
+"spread": 20.5
+},
+"245": {
+"spread": -20.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401645329": {
+"status": "ok",
+"teams": {
+"235": {
+"spread": -9
+},
+"2426": {
+"spread": 9
+}
+},
+"book": {},
+"total": 47
+},
+"401640991": {
+"status": "ok",
+"teams": {
+"151": {
+"spread": 7.5
+},
+"2335": {
+"spread": -7.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401629031": {
+"status": "ok",
+"teams": {
+"2226": {
+"spread": 0.0
+},
+"41": {
+"spread": 0.0
+}
+},
+"book": {},
+"total": 46
+},
+"401641008": {
+"status": "ok",
+"teams": {
+"202": {
+"spread": 3
+},
+"2348": {
+"spread": -3
+}
+},
+"book": {},
+"total": 57
+},
+"401635553": {
+"status": "ok",
+"teams": {
+"150": {
+"spread": -14.5
+},
+"2393": {
+"spread": 14.5
+}
+},
+"book": {},
+"total": 51
+},
+"401641034": {
+"status": "ok",
+"teams": {
+"166": {
+"spread": 14.5
+},
+"2534": {
+"spread": -14.5
+}
+},
+"book": {},
+"total": 45
+},
+"401641037": {
+"status": "ok",
+"teams": {
+"2649": {
+"spread": -1.5
+},
+"98": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 59.5
+},
+"401628488": {
+"status": "ok",
+"teams": {
+"222": {
+"spread": 22.5
+},
+"120": {
+"spread": -22.5
+}
+},
+"book": {},
+"total": 48
+},
+"401644737": {
+"status": "ok",
+"teams": {
+"2598": {
+"spread": 25.5
+},
+"2199": {
+"spread": -25.5
+}
+},
+"book": {},
+"total": 46.5
+},
+"401643713": {
+"status": "ok",
+"teams": {
+"331": {
+"spread": 13.5
+},
+"2440": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 55.5
+},
+"401645330": {
+"status": "ok",
+"teams": {
+"2277": {
+"spread": 35.5
+},
+"2636": {
+"spread": -35.5
+}
+},
+"book": {},
+"total": 54.5
+},
+"401629042": {
+"status": "ok",
+"teams": {
+"2115": {
+"spread": 19
+},
+"113": {
+"spread": -19
+}
+},
+"book": {},
+"total": 52
+},
+"401634247": {
+"status": "ok",
+"teams": {
+"2754": {
+"spread": 26.5
+},
+"221": {
+"spread": -26.5
+}
+},
+"book": {},
+"total": 60
+},
+"401628625": {
+"status": "ok",
+"teams": {
+"2405": {
+"spread": 12
+},
+"2229": {
+"spread": -12
+}
+},
+"book": {},
+"total": 60.5
+},
+"401636374": {
+"status": "ok",
+"teams": {
+"50": {
+"spread": 21.5
+},
+"2653": {
+"spread": -21.5
+}
+},
+"book": {},
+"total": 49.5
+},
+"401637162": {
+"status": "ok",
+"teams": {
+"2502": {
+"spread": 43.5
+},
+"68": {
+"spread": -43.5
+}
+},
+"book": {},
+"total": 69.5
+},
+"401643712": {
+"status": "ok",
+"teams": {
+"2460": {
+"spread": 10
+},
+"62": {
+"spread": -10
+}
+},
+"book": {},
+"total": 46.5
+},
+"401654463": {
+"status": "ok",
+"teams": {
+"163": {
+"spread": -12
+},
+"2329": {
+"spread": 12
+}
+},
+"book": {},
+"total": 43.5
+},
+"401628627": {
+"status": "ok",
+"teams": {
+"227": {
+"spread": -9.5
+},
+"2341": {
+"spread": 9.5
+}
+},
+"book": {},
+"total": 47
+},
+"401654487": {
+"status": "ok",
+"teams": {
+"322": {
+"spread": -8
+},
+"171": {
+"spread": 8
+}
+},
+"book": {},
+"total": 43.5
+},
+"401644596": {
+"status": "ok",
+"teams": {
+"56": {
+"spread": 34.5
+},
+"108": {
+"spread": -34.5
+}
+},
+"book": {},
+"total": 51
+},
+"401654505": {
+"status": "ok",
+"teams": {
+"172": {
+"spread": 3
+},
+"2142": {
+"spread": -3
+}
+},
+"book": {},
+"total": 46.5
+},
+"401654470": {
+"status": "ok",
+"teams": {
+"2230": {
+"spread": 9
+},
+"159": {
+"spread": -9
+}
+},
+"book": {},
+"total": 50.5
+},
+"401628624": {
+"status": "ok",
+"teams": {
+"311": {
+"spread": -1.5
+},
+"2771": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 47
+},
+"401654456": {
+"status": "ok",
+"teams": {
+"225": {
+"spread": -3
+},
+"46": {
+"spread": 3
+}
+},
+"book": {},
+"total": 57
+},
+"401654634": {
+"status": "ok",
+"teams": {
+"2529": {
+"spread": -6.5
+},
+"284": {
+"spread": 6.5
+}
+},
+"book": {},
+"total": 42.5
+},
+"401654550": {
+"status": "ok",
+"teams": {
+"2450": {
+"spread": 5
+},
+"2678": {
+"spread": -5
+}
+},
+"book": {},
+"total": 46.5
+},
+"401654636": {
+"status": "ok",
+"teams": {
+"43": {
+"spread": 2
+},
+"107": {
+"spread": -2
+}
+},
+"book": {},
+"total": 50
+},
+"401634200": {
+"status": "ok",
+"teams": {
+"301": {
+"spread": 27.5
+},
+"155": {
+"spread": -27.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401628629": {
+"status": "ok",
+"teams": {
+"119": {
+"spread": 25
+},
+"2449": {
+"spread": -25
+}
+},
+"book": {},
+"total": 54.5
+},
+"401654563": {
+"status": "ok",
+"teams": {
+"2181": {
+"spread": 27.5
+},
+"233": {
+"spread": -27.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401633980": {
+"status": "ok",
+"teams": {
+"2634": {
+"spread": 6.5
+},
+"2635": {
+"spread": -6.5
+}
+},
+"book": {},
+"total": 54
+},
+"401655626": {
+"status": "ok",
+"teams": {
+"2717": {
+"spread": 18.5
+},
+"149": {
+"spread": -18.5
+}
+},
+"book": {},
+"total": 58
+},
+"401677764": {
+"status": "ok",
+"teams": {
+"2385": {
+"spread": 48.5
+},
+"147": {
+"spread": -48.5
+}
+},
+"book": {},
+"total": 60.5
+},
+"401628619": {
+"status": "ok",
+"teams": {
+"2803": {
+"spread": 17.5
+},
+"160": {
+"spread": -17.5
+}
+},
+"book": {},
+"total": 52.5
+},
+"401628623": {
+"status": "ok",
+"teams": {
+"47": {
+"spread": 5
+},
+"2261": {
+"spread": -5
+}
+},
+"book": {},
+"total": 54
+},
+"401654586": {
+"status": "ok",
+"teams": {
+"2400": {
+"spread": 31
+},
+"2447": {
+"spread": -31
+}
+},
+"book": {},
+"total": 48.5
+},
+"401654606": {
+"status": "ok",
+"teams": {
+"2523": {
+"spread": -7
+},
+"2681": {
+"spread": 7
+}
+},
+"book": {},
+"total": 51.5
+},
+"401628620": {
+"status": "ok",
+"teams": {
+"2619": {
+"spread": 7.5
+},
+"2097": {
+"spread": -7.5
+}
+},
+"book": {},
+"total": 52.5
+},
+"401654650": {
+"status": "ok",
+"teams": {
+"2368": {
+"spread": 17
+},
+"2083": {
+"spread": -17
+}
+},
+"book": {},
+"total": 55
+},
+"401634145": {
+"status": "ok",
+"teams": {
+"2643": {
+"spread": 21
+},
+"2382": {
+"spread": -21
+}
+},
+"book": {},
+"total": 45.5
+},
+"401632078": {
+"status": "ok",
+"teams": {
+"2413": {
+"spread": 28
+},
+"2198": {
+"spread": -28
+}
+},
+"book": {},
+"total": 52.5
+},
+"401628628": {
+"status": "ok",
+"teams": {
+"257": {
+"spread": -23
+},
+"2169": {
+"spread": 23
+}
+},
+"book": {},
+"total": 47.5
+},
+"401632102": {
+"status": "ok",
+"teams": {
+"253": {
+"spread": -3.5
+},
+"304": {
+"spread": 3.5
+}
+},
+"book": {},
+"total": 58.5
+},
+"401628630": {
+"status": "ok",
+"teams": {
+"231": {
+"spread": 9.5
+},
+"2729": {
+"spread": -9.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401628622": {
+"status": "ok",
+"teams": {
+"2193": {
+"spread": 7
+},
+"2210": {
+"spread": -7
+}
+},
+"book": {},
+"total": 49
+},
+"401628621": {
+"status": "ok",
+"teams": {
+"219": {
+"spread": 13.5
+},
+"48": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 51
+},
+"401654559": {
+"status": "ok",
+"teams": {
+"2582": {
+"spread": -3
+},
+"2504": {
+"spread": 3
+}
+},
+"book": {},
+"total": 46
+},
+"401654851": {
+"status": "ok",
+"teams": {
+"16": {
+"spread": -19.5
+},
+"2837": {
+"spread": 19.5
+}
+},
+"book": {},
+"total": 58
+},
+"401654566": {
+"status": "ok",
+"teams": {
+"2640": {
+"spread": 10.5
+},
+"2320": {
+"spread": -10.5
+}
+},
+"book": {},
+"total": 48.5
+},
+"401632100": {
+"status": "ok",
+"teams": {
+"2010": {
+"spread": 13.5
+},
+"2046": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 56
+},
+"401634242": {
+"status": "ok",
+"teams": {
+"2546": {
+"spread": 5.5
+},
+"79": {
+"spread": -5.5
+}
+},
+"book": {},
+"total": 53.5
+},
+"401632099": {
+"status": "ok",
+"teams": {
+"2110": {
+"spread": -34
+},
+"2029": {
+"spread": 34
+}
+},
+"book": {},
+"total": 58.5
+},
+"401655619": {
+"status": "ok",
+"teams": {
+"2692": {
+"spread": -31
+},
+"2466": {
+"spread": 31
+}
+},
+"book": {},
+"total": 56
+},
+"401628626": {
+"status": "ok",
+"teams": {
+"2448": {
+"spread": 6
+},
+"2428": {
+"spread": -6
+}
+},
+"book": {},
+"total": 53.5
+},
+"401636382": {
+"status": "ok",
+"teams": {
+"2296": {
+"spread": -7.5
+},
+"2755": {
+"spread": 7.5
+}
+},
+"book": {},
+"total": 52.5
+},
+"401655631": {
+"status": "ok",
+"teams": {
+"2241": {
+"spread": -22
+},
+"2506": {
+"spread": 22
+}
+},
+"book": {},
+"total": 50.5
+},
+"401638360": {
+"status": "ok",
+"teams": {
+"2464": {
+"spread": 3
+},
+"2916": {
+"spread": -3
+}
+},
+"book": {},
+"total": 57.5
+},
+"401678897": {
+"status": "ok",
+"teams": {
+"2627": {
+"spread": -5
+},
+"2453": {
+"spread": 5
+}
+},
+"book": {},
+"total": 56
+},
+"401634215": {
+"status": "ok",
+"teams": {
+"2571": {
+"spread": -28
+},
+"2545": {
+"spread": 28
+}
+},
+"book": {},
+"total": 52
+},
+"401634183": {
+"status": "ok",
+"teams": {
+"2623": {
+"spread": -3
+},
+"2630": {
+"spread": 3
+}
+},
+"book": {},
+"total": 57
+},
+"401634160": {
+"status": "ok",
+"teams": {
+"2197": {
+"spread": 10.5
+},
+"2287": {
+"spread": -10.5
+}
+},
+"book": {},
+"total": 50
+},
+"401655630": {
+"status": "ok",
+"teams": {
+"2458": {
+"spread": 13
+},
+"2617": {
+"spread": -13
+}
+},
+"book": {},
+"total": 53.5
+},
+"401654604": {
+"status": "ok",
+"teams": {
+"70": {
+"spread": -9.5
+},
+"2000": {
+"spread": 9.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401654602": {
+"status": "ok",
+"teams": {
+"2016": {
+"spread": 10
+},
+"2377": {
+"spread": -10
+}
+},
+"book": {},
+"total": 48.5
+},
+"401632101": {
+"status": "ok",
+"teams": {
+"3101": {
+"spread": 24.5
+},
+"302": {
+"spread": -24.5
+}
+},
+"book": {},
+"total": 57.5
+},
+"401638659": {
+"status": "ok",
+"teams": {
+"2506": {
+"spread": 13.5
+},
+"2166": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 56.5
+},
+"401644754": {
+"status": "ok",
+"teams": {
+"189": {
+"h2_spread": 1
+},
+"2649": {
+"h2_spread": -1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401635596": {
+"status": "ok",
+"teams": {
+"52": {
+"h2_spread": 9.5
+},
+"2390": {
+"h2_spread": -9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401636911": {
+"status": "ok",
+"teams": {
+"252": {
+"h2_spread": 3.5
+},
+"2116": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401635598": {
+"status": "ok",
+"teams": {
+"153": {
+"h2_spread": 2
+},
+"258": {
+"h2_spread": -2
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401644752": {
+"status": "ok",
+"teams": {
+"2199": {
+"h2_spread": -0.5
+},
+"2006": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401643817": {
+"status": "ok",
+"teams": {
+"2572": {
+"h2_spread": 10.5
+},
+"256": {
+"h2_spread": -10.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26
+},
+"401644753": {
+"status": "ok",
+"teams": {
+"2459": {
+"h2_spread": -7.5
+},
+"2050": {
+"h2_spread": 7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 25.5
+},
+"401635597": {
+"status": "ok",
+"teams": {
+"59": {
+"h2_spread": 3.5
+},
+"259": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401644755": {
+"status": "ok",
+"teams": {
+"2084": {
+"h2_spread": 0.5
+},
+"195": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401643816": {
+"status": "ok",
+"teams": {
+"2247": {
+"h2_spread": 3.5
+},
+"2026": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31.5
+},
+"401644756": {
+"status": "ok",
+"teams": {
+"2309": {
+"h2_spread": 10
+},
+"2711": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401635595": {
+"status": "ok",
+"teams": {
+"2567": {
+"h2_spread": -4
+},
+"150": {
+"h2_spread": 4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401644687": {
+"status": "ok",
+"teams": {
+"2117": {
+"h2_spread": 3
+},
+"193": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401645352": {
+"status": "ok",
+"teams": {
+"218": {
+"h2_spread": 4
+},
+"151": {
+"h2_spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401628401": {
+"status": "ok",
+"teams": {
+"2": {
+"h2_spread": 0.0
+},
+"96": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401629035": {
+"status": "ok",
+"teams": {
+"242": {
+"h2_spread": 3
+},
+"41": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401628983": {
+"status": "ok",
+"teams": {
+"87": {
+"h2_spread": -6
+},
+"2426": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401643818": {
+"status": "ok",
+"teams": {
+"2653": {
+"h2_spread": 3
+},
+"2032": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401628529": {
+"status": "ok",
+"teams": {
+"127": {
+"h2_spread": 1
+},
+"130": {
+"h2_spread": -1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 17.5
+},
+"401628528": {
+"status": "ok",
+"teams": {
+"120": {
+"h2_spread": 1.5
+},
+"135": {
+"h2_spread": -1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401628526": {
+"status": "ok",
+"teams": {
+"264": {
+"h2_spread": 0.5
+},
+"84": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401636910": {
+"status": "ok",
+"teams": {
+"2641": {
+"h2_spread": 3
+},
+"2628": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 33.5
+},
+"401643819": {
+"status": "ok",
+"teams": {
+"2433": {
+"h2_spread": 4
+},
+"6": {
+"h2_spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401628404": {
+"status": "ok",
+"teams": {
+"99": {
+"h2_spread": 3
+},
+"245": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401636908": {
+"status": "ok",
+"teams": {
+"254": {
+"h2_spread": -3
+},
+"248": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 17
+},
+"401628402": {
+"status": "ok",
+"teams": {
+"201": {
+"h2_spread": 7.5
+},
+"145": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 25.5
+},
+"401636906": {
+"status": "ok",
+"teams": {
+"197": {
+"h2_spread": 3
+},
+"239": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 34
+},
+"401645354": {
+"status": "ok",
+"teams": {
+"2655": {
+"h2_spread": -1
+},
+"249": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 37
+},
+"401628400": {
+"status": "ok",
+"teams": {
+"142": {
+"h2_spread": 10
+},
+"333": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401645353": {
+"status": "ok",
+"teams": {
+"2429": {
+"h2_spread": 7.5
+},
+"235": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26
+},
+"401628405": {
+"status": "ok",
+"teams": {
+"251": {
+"h2_spread": -7
+},
+"238": {
+"h2_spread": 7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401636909": {
+"status": "ok",
+"teams": {
+"2305": {
+"h2_spread": 6
+},
+"2306": {
+"h2_spread": -6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401628403": {
+"status": "ok",
+"teams": {
+"8": {
+"h2_spread": -3
+},
+"344": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401645355": {
+"status": "ok",
+"teams": {
+"2636": {
+"h2_spread": -6.5
+},
+"202": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401636907": {
+"status": "ok",
+"teams": {
+"2132": {
+"h2_spread": 3
+},
+"38": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401643741": {
+"status": "ok",
+"teams": {
+"167": {
+"h2_spread": 0.5
+},
+"36": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30
+},
+"401643745": {
+"status": "ok",
+"teams": {
+"328": {
+"h2_spread": 0.0
+},
+"2751": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401636905": {
+"status": "ok",
+"teams": {
+"277": {
+"h2_spread": 4.5
+},
+"12": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401635594": {
+"status": "ok",
+"teams": {
+"204": {
+"h2_spread": 6
+},
+"25": {
+"h2_spread": -6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401643744": {
+"status": "ok",
+"teams": {
+"265": {
+"h2_spread": -7.5
+},
+"21": {
+"h2_spread": 7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26
+},
+"401643742": {
+"status": "ok",
+"teams": {
+"23": {
+"h2_spread": 3
+},
+"278": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401635599": {
+"status": "ok",
+"teams": {
+"154": {
+"h2_spread": -3
+},
+"24": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401628531": {
+"status": "ok",
+"teams": {
+"213": {
+"h2_spread": -5.5
+},
+"275": {
+"h2_spread": 5.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401628527": {
+"status": "ok",
+"teams": {
+"77": {
+"h2_spread": 7.5
+},
+"2294": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 17.5
+},
+"401628530": {
+"status": "ok",
+"teams": {
+"158": {
+"h2_spread": 12
+},
+"194": {
+"h2_spread": -12
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401628525": {
+"status": "ok",
+"teams": {
+"356": {
+"h2_spread": 7
+},
+"2483": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401643743": {
+"status": "ok",
+"teams": {
+"2440": {
+"h2_spread": 0.0
+},
+"62": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401677083": {
+"status": "ok",
+"teams": {
+"195": {
+"h2_spread": -3
+},
+"55": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401677084": {
+"status": "ok",
+"teams": {
+"2655": {
+"h2_spread": 4.5
+},
+"57": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401677179": {
+"status": "ok",
+"teams": {
+"84": {
+"h2_spread": 3
+},
+"87": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401677178": {
+"status": "ok",
+"teams": {
+"2567": {
+"h2_spread": 2.5,
+"spread": 9
+},
+"213": {
+"h2_spread": -2.5,
+"spread": -9
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5,
+"total": 52
+},
+"401677176": {
+"status": "ok",
+"teams": {
+"228": {
+"h2_spread": 7,
+"spread": 13.5
+},
+"251": {
+"h2_spread": -7,
+"spread": -13.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23,
+"total": 49.5
+},
+"401677177": {
+"status": "ok",
+"teams": {
+"2633": {
+"h2_spread": 2.5,
+"spread": 7
+},
+"194": {
+"h2_spread": -2.5,
+"spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5,
+"total": 47
+},
+"401729786": {
+"status": "ok",
+"teams": {
+"2571": {
+"h2_spread": -2.5,
+"spread": -3.5
+},
+"2449": {
+"h2_spread": 2.5,
+"spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5,
+"total": 50.5
+},
+"401729787": {
+"status": "ok",
+"teams": {
+"233": {
+"h2_spread": 2,
+"spread": 9.5
+},
+"147": {
+"h2_spread": -2,
+"spread": -9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30,
+"total": 58
+},
+"401677085": {
+"status": "ok",
+"teams": {
+"324": {
+"h2_spread": 10
+},
+"2636": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401677086": {
+"status": "ok",
+"teams": {
+"2459": {
+"h2_spread": -0.5
+},
+"278": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5
+},
+"401677087": {
+"status": "ok",
+"teams": {
+"58": {
+"h2_spread": 3
+},
+"23": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 34
+},
+"401677180": {
+"status": "ok",
+"teams": {
+"221": {
+"h2_spread": -4.5
+},
+"2649": {
+"h2_spread": 4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401677088": {
+"status": "ok",
+"teams": {
+"164": {
+"h2_spread": 6.5
+},
+"2306": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401677089": {
+"status": "ok",
+"teams": {
+"2032": {
+"h2_spread": 7.5
+},
+"189": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401677091": {
+"status": "ok",
+"teams": {
+"59": {
+"h2_spread": -1
+},
+"238": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401677090": {
+"status": "ok",
+"teams": {
+"201": {
+"h2_spread": 1
+},
+"2426": {
+"h2_spread": -1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401677092": {
+"status": "ok",
+"teams": {
+"2641": {
+"h2_spread": -2.5
+},
+"8": {
+"h2_spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31
+},
+"401729867": {
+"status": "ok",
+"teams": {
+"183": {
+"h2_spread": -7.5
+},
+"265": {
+"h2_spread": 7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30
+},
+"401677093": {
+"status": "ok",
+"teams": {
+"245": {
+"h2_spread": -3
+},
+"30": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401677094": {
+"status": "ok",
+"teams": {
+"41": {
+"h2_spread": -6.5
+},
+"153": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5
+},
+"401677095": {
+"status": "ok",
+"teams": {
+"103": {
+"h2_spread": -0.5
+},
+"158": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401677096": {
+"status": "ok",
+"teams": {
+"309": {
+"h2_spread": 4.5
+},
+"2628": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401677097": {
+"status": "ok",
+"teams": {
+"66": {
+"h2_spread": 1.5
+},
+"2390": {
+"h2_spread": -1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 34
+},
+"401677188": {
+"status": "ok",
+"teams": {
+"193": {
+"h2_spread": 0.0
+},
+"36": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401677098": {
+"status": "ok",
+"teams": {
+"151": {
+"h2_spread": 4
+},
+"152": {
+"h2_spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401677099": {
+"status": "ok",
+"teams": {
+"252": {
+"h2_spread": 3
+},
+"38": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401677100": {
+"status": "ok",
+"teams": {
+"2348": {
+"h2_spread": 7.5
+},
+"349": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401677101": {
+"status": "ok",
+"teams": {
+"2294": {
+"h2_spread": 1
+},
+"142": {
+"h2_spread": -1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5
+},
+"401677102": {
+"status": "ok",
+"teams": {
+"333": {
+"h2_spread": -11
+},
+"130": {
+"h2_spread": 11
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22
+},
+"401677190": {
+"status": "ok",
+"teams": {
+"97": {
+"h2_spread": 3
+},
+"264": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401677103": {
+"status": "ok",
+"teams": {
+"2579": {
+"h2_spread": -6
+},
+"356": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401677104": {
+"status": "ok",
+"teams": {
+"239": {
+"h2_spread": -6
+},
+"99": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31.5
+},
+"401677181": {
+"status": "ok",
+"teams": {
+"213": {
+"h2_spread": -6.5
+},
+"68": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26
+},
+"401677182": {
+"status": "ok",
+"teams": {
+"251": {
+"h2_spread": -7.5
+},
+"9": {
+"h2_spread": 7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401677183": {
+"status": "ok",
+"teams": {
+"194": {
+"h2_spread": 3
+},
+"2483": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401677105": {
+"status": "ok",
+"teams": {
+"150": {
+"h2_spread": 7
+},
+"145": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401677184": {
+"status": "ok",
+"teams": {
+"87": {
+"h2_spread": 1.5
+},
+"61": {
+"h2_spread": -1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401677106": {
+"status": "ok",
+"teams": {
+"249": {
+"h2_spread": 8.5
+},
+"326": {
+"h2_spread": -8.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 33.5
+},
+"401677107": {
+"status": "ok",
+"teams": {
+"135": {
+"h2_spread": -7
+},
+"259": {
+"h2_spread": 7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401677108": {
+"status": "ok",
+"teams": {
+"2084": {
+"h2_spread": -4.5
+},
+"2335": {
+"h2_spread": 4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401680057": {
+"status": "ok",
+"teams": {
+"2449": {
+"spread": 5.5
+},
+"147": {
+"spread": -5.5
+}
+},
+"book": {},
+"total": 59
+},
+"401677189": {
+"status": "ok",
+"teams": {
+"87": {
+"h2_spread": 0.5
+},
+"213": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401677191": {
+"status": "ok",
+"teams": {
+"194": {
+"h2_spread": -1.5
+},
+"251": {
+"h2_spread": 1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401677192": {
+"status": "ok",
+"teams": {
+"194": {
+"h2_spread": -6.5
+},
+"87": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401762469": {
+"status": "ok",
+"teams": {
+"249": {
+"h2_spread": 0.5
+},
+"349": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401754636": {
+"status": "ok",
+"teams": {
+"2567": {
+"h2_spread": 3
+},
+"2628": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401761610": {
+"status": "ok",
+"teams": {
+"309": {
+"h2_spread": -0.5
+},
+"2199": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401754542": {
+"status": "ok",
+"teams": {
+"218": {
+"h2_spread": 10.5
+},
+"59": {
+"h2_spread": -10.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401754640": {
+"status": "ok",
+"teams": {
+"153": {
+"h2_spread": 2.5
+},
+"2116": {
+"h2_spread": -2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401760376": {
+"status": "ok",
+"teams": {
+"2439": {
+"h2_spread": -3.5
+},
+"193": {
+"h2_spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401756898": {
+"status": "ok",
+"teams": {
+"252": {
+"h2_spread": -3.5
+},
+"151": {
+"h2_spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401752709": {
+"status": "ok",
+"teams": {
+"57": {
+"h2_spread": 6.5
+},
+"2390": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401754642": {
+"status": "ok",
+"teams": {
+"189": {
+"h2_spread": 13
+},
+"97": {
+"h2_spread": -13
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401754537": {
+"status": "ok",
+"teams": {
+"183": {
+"h2_spread": 11
+},
+"228": {
+"h2_spread": -11
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401752843": {
+"status": "ok",
+"teams": {
+"356": {
+"h2_spread": 4
+},
+"84": {
+"h2_spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401754538": {
+"status": "ok",
+"teams": {
+"152": {
+"h2_spread": 1.5
+},
+"150": {
+"h2_spread": -1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401762820": {
+"status": "ok",
+"teams": {
+"2649": {
+"h2_spread": -5.5
+},
+"2711": {
+"h2_spread": 5.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401761613": {
+"status": "ok",
+"teams": {
+"2653": {
+"h2_spread": 2.5
+},
+"2084": {
+"h2_spread": -2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401752845": {
+"status": "ok",
+"teams": {
+"120": {
+"h2_spread": 2.5
+},
+"275": {
+"h2_spread": -2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 19.5
+},
+"401761611": {
+"status": "ok",
+"teams": {
+"324": {
+"h2_spread": 7
+},
+"6": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401752715": {
+"status": "ok",
+"teams": {
+"5": {
+"h2_spread": 17
+},
+"2633": {
+"h2_spread": -17
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401760373": {
+"status": "ok",
+"teams": {
+"2636": {
+"h2_spread": -3
+},
+"36": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401756897": {
+"status": "ok",
+"teams": {
+"2751": {
+"h2_spread": 7
+},
+"38": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401756901": {
+"status": "ok",
+"teams": {
+"2641": {
+"h2_spread": 1
+},
+"254": {
+"h2_spread": -1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401752841": {
+"status": "ok",
+"teams": {
+"204": {
+"h2_spread": 13.5
+},
+"2483": {
+"h2_spread": -13.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26
+},
+"401752714": {
+"status": "ok",
+"teams": {
+"2": {
+"h2_spread": 3.5
+},
+"201": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401752711": {
+"status": "ok",
+"teams": {
+"2655": {
+"h2_spread": 3.5
+},
+"145": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401756899": {
+"status": "ok",
+"teams": {
+"277": {
+"h2_spread": 6.5
+},
+"2305": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401756896": {
+"status": "ok",
+"teams": {
+"9": {
+"h2_spread": 0.0
+},
+"239": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5
+},
+"401752847": {
+"status": "ok",
+"teams": {
+"127": {
+"h2_spread": 7.5
+},
+"30": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401757169": {
+"status": "ok",
+"teams": {
+"2050": {
+"h2_spread": 10.5
+},
+"41": {
+"h2_spread": -10.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401752708": {
+"status": "ok",
+"teams": {
+"8": {
+"h2_spread": -3
+},
+"235": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401752846": {
+"status": "ok",
+"teams": {
+"130": {
+"h2_spread": -2
+},
+"158": {
+"h2_spread": 2
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401752848": {
+"status": "ok",
+"teams": {
+"2509": {
+"h2_spread": 9.5
+},
+"87": {
+"h2_spread": -9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401754539": {
+"status": "ok",
+"teams": {
+"24": {
+"h2_spread": 7
+},
+"258": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401752713": {
+"status": "ok",
+"teams": {
+"2579": {
+"h2_spread": 6.5
+},
+"142": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401752712": {
+"status": "ok",
+"teams": {
+"2459": {
+"h2_spread": 13
+},
+"344": {
+"h2_spread": -13
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401760374": {
+"status": "ok",
+"teams": {
+"278": {
+"h2_spread": -1
+},
+"62": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401757262": {
+"status": "ok",
+"teams": {
+"256": {
+"h2_spread": -4.5
+},
+"2335": {
+"h2_spread": 4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401757261": {
+"status": "ok",
+"teams": {
+"2032": {
+"h2_spread": -3.5
+},
+"338": {
+"h2_spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401757259": {
+"status": "ok",
+"teams": {
+"48": {
+"h2_spread": 3.5
+},
+"2229": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401757268": {
+"status": "ok",
+"teams": {
+"2440": {
+"h2_spread": 4.5
+},
+"98": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401760372": {
+"status": "ok",
+"teams": {
+"68": {
+"h2_spread": -6
+},
+"2005": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401757264": {
+"status": "ok",
+"teams": {
+"276": {
+"h2_spread": -0.5
+},
+"2393": {
+"h2_spread": 0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401757263": {
+"status": "ok",
+"teams": {
+"2572": {
+"h2_spread": 0.5
+},
+"2348": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401752842": {
+"status": "ok",
+"teams": {
+"264": {
+"h2_spread": -10.5
+},
+"265": {
+"h2_spread": 10.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401752716": {
+"status": "ok",
+"teams": {
+"2247": {
+"h2_spread": 13.5
+},
+"238": {
+"h2_spread": -13.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401752723": {
+"status": "ok",
+"teams": {
+"2534": {
+"h2_spread": 17
+},
+"251": {
+"h2_spread": -17
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401757267": {
+"status": "ok",
+"teams": {
+"2433": {
+"h2_spread": 3.5
+},
+"2638": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401754540": {
+"status": "ok",
+"teams": {
+"25": {
+"h2_spread": -7
+},
+"21": {
+"h2_spread": 7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401754541": {
+"status": "ok",
+"teams": {
+"2309": {
+"h2_spread": 17.5
+},
+"52": {
+"h2_spread": -17.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401762470": {
+"status": "ok",
+"teams": {
+"2569": {
+"h2_spread": 17.5
+},
+"58": {
+"h2_spread": -17.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5
+},
+"401754617": {
+"status": "ok",
+"teams": {
+"2747": {
+"h2_spread": 14.5
+},
+"259": {
+"h2_spread": -14.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 23.5
+},
+"401762822": {
+"status": "ok",
+"teams": {
+"2681": {
+"h2_spread": 14
+},
+"2117": {
+"h2_spread": -14
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 23
+},
+"401762823": {
+"status": "ok",
+"teams": {
+"2241": {
+"h2_spread": 13.5
+},
+"195": {
+"h2_spread": -13.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27
+},
+"401760375": {
+"status": "ok",
+"teams": {
+"70": {
+"h2_spread": 6.5
+},
+"23": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24.5
+},
+"401762821": {
+"status": "ok",
+"teams": {
+"2184": {
+"h2_spread": 7
+},
+"2006": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401757260": {
+"status": "ok",
+"teams": {
+"93": {
+"h2_spread": 14.5
+},
+"55": {
+"h2_spread": -14.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27
+},
+"401761609": {
+"status": "ok",
+"teams": {
+"311": {
+"h2_spread": 10.5
+},
+"290": {
+"h2_spread": -10.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27
+},
+"401757265": {
+"status": "ok",
+"teams": {
+"2630": {
+"h2_spread": 7
+},
+"2623": {
+"h2_spread": -7
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 24
+},
+"401752710": {
+"status": "ok",
+"teams": {
+"2545": {
+"h2_spread": 17.5
+},
+"99": {
+"h2_spread": -17.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401760377": {
+"status": "ok",
+"teams": {
+"2377": {
+"h2_spread": 10
+},
+"328": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 27.5
+},
+"401761612": {
+"status": "ok",
+"teams": {
+"2447": {
+"h2_spread": 13
+},
+"326": {
+"h2_spread": -13
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26
+},
+"401754545": {
+"status": "ok",
+"teams": {
+"150": {
+"h2_spread": -2.5,
+"h1_spread": -3
+},
+"183": {
+"h2_spread": 2.5,
+"h1_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline",
+"1H": "BetUS"
+},
+"h2_total": 27,
+"h1_total": 30
+},
+"401760378": {
+"status": "ok",
+"teams": {
+"62": {
+"h2_spread": 6.5,
+"h1_spread": 3.5
+},
+"2005": {
+"h2_spread": -6.5,
+"h1_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline",
+"1H": "BetUS"
+},
+"h2_total": 28,
+"h1_total": 26.5
+},
+"401762825": {
+"status": "ok",
+"teams": {
+"189": {
+"h2_spread": 3.5
+},
+"195": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401761614": {
+"status": "ok",
+"teams": {
+"290": {
+"h2_spread": 9.5
+},
+"256": {
+"h2_spread": -9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401762824": {
+"status": "ok",
+"teams": {
+"2006": {
+"h2_spread": 11
+},
+"2649": {
+"h2_spread": -11
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401756908": {
+"status": "ok",
+"teams": {
+"254": {
+"h2_spread": -7
+},
+"277": {
+"h2_spread": 7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401757271": {
+"status": "ok",
+"teams": {
+"2335": {
+"h2_spread": 7.5
+},
+"295": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401762472": {
+"status": "ok",
+"teams": {
+"235": {
+"h2_spread": -6
+},
+"2226": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31
+},
+"401760380": {
+"status": "ok",
+"teams": {
+"21": {
+"h2_spread": -2.5
+},
+"2459": {
+"h2_spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 19.5
+},
+"401752717": {
+"status": "ok",
+"teams": {
+"87": {
+"h2_spread": -5.5
+},
+"8": {
+"h2_spread": 5.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 29
+},
+"401754544": {
+"status": "ok",
+"teams": {
+"25": {
+"h2_spread": 2.5
+},
+"103": {
+"h2_spread": -2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401757170": {
+"status": "ok",
+"teams": {
+"41": {
+"h2_spread": -3
+},
+"2084": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401754548": {
+"status": "ok",
+"teams": {
+"259": {
+"h2_spread": 6
+},
+"152": {
+"h2_spread": -6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401752853": {
+"status": "ok",
+"teams": {
+"84": {
+"h2_spread": -6
+},
+"2294": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401754547": {
+"status": "ok",
+"teams": {
+"97": {
+"h2_spread": -3
+},
+"221": {
+"h2_spread": 3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401754546": {
+"status": "ok",
+"teams": {
+"59": {
+"h2_spread": -6.5
+},
+"154": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 25.5
+},
+"401762826": {
+"status": "ok",
+"teams": {
+"2199": {
+"h2_spread": -2.5
+},
+"2117": {
+"h2_spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401752851": {
+"status": "ok",
+"teams": {
+"26": {
+"h2_spread": 3
+},
+"77": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5
+},
+"401752849": {
+"status": "ok",
+"teams": {
+"164": {
+"h2_spread": 3
+},
+"135": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401752725": {
+"status": "ok",
+"teams": {
+"328": {
+"h2_spread": 11
+},
+"238": {
+"h2_spread": -11
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401760379": {
+"status": "ok",
+"teams": {
+"2026": {
+"h2_spread": 7.5
+},
+"68": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401757274": {
+"status": "ok",
+"teams": {
+"166": {
+"h2_spread": 10
+},
+"167": {
+"h2_spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401754549": {
+"status": "ok",
+"teams": {
+"23": {
+"h2_spread": 0.5
+},
+"24": {
+"h2_spread": -0.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401757269": {
+"status": "ok",
+"teams": {
+"55": {
+"h2_spread": 0.0
+},
+"2572": {
+"h2_spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 25
+},
+"401756905": {
+"status": "ok",
+"teams": {
+"2132": {
+"h2_spread": 4.5
+},
+"2305": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401756904": {
+"status": "ok",
+"teams": {
+"12": {
+"h2_spread": 1.5
+},
+"66": {
+"h2_spread": -1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401762473": {
+"status": "ok",
+"teams": {
+"242": {
+"h2_spread": 7.5
+},
+"2426": {
+"h2_spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20
+},
+"401752720": {
+"status": "ok",
+"teams": {
+"2633": {
+"h2_spread": -6
+},
+"344": {
+"h2_spread": 6
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401756907": {
+"status": "ok",
+"teams": {
+"239": {
+"h2_spread": -10
+},
+"197": {
+"h2_spread": 10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30
+},
+"401752722": {
+"status": "ok",
+"teams": {
+"96": {
+"h2_spread": 3
+},
+"2579": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401761617": {
+"status": "ok",
+"teams": {
+"6": {
+"h2_spread": 6.5
+},
+"249": {
+"h2_spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30
+},
+"401756906": {
+"status": "ok",
+"teams": {
+"2116": {
+"h2_spread": 3
+},
+"2306": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23
+},
+"401752719": {
+"status": "ok",
+"teams": {
+"99": {
+"h2_spread": -2
+},
+"145": {
+"h2_spread": 2
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5
+},
+"401762474": {
+"status": "ok",
+"teams": {
+"2655": {
+"h2_spread": -6.5
+},
+"202": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401761615": {
+"status": "ok",
+"teams": {
+"276": {
+"h2_spread": -2.5
+},
+"309": {
+"h2_spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401752850": {
+"status": "ok",
+"teams": {
+"30": {
+"h2_spread": -5
+},
+"356": {
+"h2_spread": 5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5
+},
+"401761616": {
+"status": "ok",
+"teams": {
+"2032": {
+"h2_spread": -1
+},
+"2433": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5
+},
+"401752721": {
+"status": "ok",
+"teams": {
+"113": {
+"h2_spread": 18
+},
+"142": {
+"h2_spread": -18
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401752724": {
+"status": "ok",
+"teams": {
+"2": {
+"h2_spread": 3
+},
+"245": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401757270": {
+"status": "ok",
+"teams": {
+"2393": {
+"h2_spread": 3.5
+},
+"338": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401757273": {
+"status": "ok",
+"teams": {
+"98": {
+"h2_spread": -1
+},
+"2623": {
+"h2_spread": 1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5
+},
+"401752950": {
+"status": "ok",
+"teams": {
+"265": {
+"h2_spread": 3
+},
+"36": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5
+},
+"401752854": {
+"status": "ok",
+"teams": {
+"2483": {
+"h2_spread": 2.5
+},
+"213": {
+"h2_spread": -2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5
+},
+"401752718": {
+"status": "ok",
+"teams": {
+"333": {
+"h2_spread": 3
+},
+"61": {
+"h2_spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28
+},
+"401757272": {
+"status": "ok",
+"teams": {
+"2348": {
+"h2_spread": -2.5
+},
+"2638": {
+"h2_spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
+"401752852": {
+"status": "ok",
+"teams": {
+"194": {
+"h2_spread": -5
+},
+"264": {
+"h2_spread": 5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 25.5
+},
+"401756903": {
+"status": "ok",
+"teams": {
+"252": {
+"h2_spread": -6.5
+},
+"38": {
+"h2_spread": 6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401762827": {
+"status": "ok",
+"teams": {
+"2815": {
+"h2_spread": 10.5
+},
+"193": {
+"h2_spread": -10.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 20.5
+},
+"401762828": {
+"status": "ok",
+"teams": {
+"227": {
+"h2_spread": 3.5
+},
+"2711": {
+"h2_spread": -3.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 21.5
+},
+"401761650": {
+"status": "ok",
+"teams": {
+"324": {
+"h2_spread": -0.5,
+"spread": 3
+},
+"290": {
+"h2_spread": 0.5,
+"spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31.5,
+"total": 59.5
+},
+"401757174": {
+"status": "ok",
+"teams": {
+"2005": {
+"h2_spread": 4.5,
+"spread": 7.5
+},
+"41": {
+"h2_spread": -4.5,
+"spread": -7.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5,
+"total": 65
+},
+"401762507": {
+"status": "ok",
+"teams": {
+"2636": {
+"h2_spread": -9.5,
+"spread": -17
+},
+"2429": {
+"h2_spread": 9.5,
+"spread": 17
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5,
+"total": 57.5
+},
+"401752766": {
+"status": "ok",
+"teams": {
+"251": {
+"h2_spread": 0.0,
+"spread": 4
+},
+"61": {
+"h2_spread": 0.0,
+"spread": -4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5,
+"total": 50.5
+},
+"401761652": {
+"status": "ok",
+"teams": {
+"2026": {
+"h2_spread": 9,
+"spread": 21
+},
+"256": {
+"h2_spread": -9,
+"spread": -21
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24,
+"total": 53
+},
+"401756951": {
+"status": "ok",
+"teams": {
+"12": {
+"h2_spread": 1,
+"spread": 5
+},
+"2132": {
+"h2_spread": -1,
+"spread": -5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5,
+"total": 56.5
+},
+"401762508": {
+"status": "ok",
+"teams": {
+"235": {
+"h2_spread": 1.5,
+"spread": 3
+},
+"151": {
+"h2_spread": -1.5,
+"spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5,
+"total": 57
+},
+"401761651": {
+"status": "ok",
+"teams": {
+"276": {
+"h2_spread": -5.5,
+"spread": -9.5
+},
+"2247": {
+"h2_spread": 5.5,
+"spread": 9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5,
+"total": 59.5
+},
+"401762510": {
+"status": "ok",
+"teams": {
+"58": {
+"h2_spread": -6.5,
+"spread": -9.5
+},
+"2426": {
+"h2_spread": 6.5,
+"spread": 9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 32,
+"total": 63
+},
+"401754592": {
+"status": "ok",
+"teams": {
+"59": {
+"h2_spread": -7,
+"spread": -16.5
+},
+"103": {
+"h2_spread": 7,
+"spread": 16.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 31.5,
+"total": 61
+},
+"401754593": {
+"status": "ok",
+"teams": {
+"258": {
+"h2_spread": 4,
+"spread": 4.5
+},
+"150": {
+"h2_spread": -4,
+"spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27.5,
+"total": 60
+},
+"401754594": {
+"status": "ok",
+"teams": {
+"259": {
+"h2_spread": 6.5,
+"spread": 14
+},
+"52": {
+"h2_spread": -6.5,
+"spread": -14
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27,
+"total": 55.5
+},
+"401752901": {
+"status": "ok",
+"teams": {
+"275": {
+"h2_spread": 14,
+"spread": 28.5
+},
+"84": {
+"h2_spread": -14,
+"spread": -28.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21,
+"total": 44
+},
+"401754595": {
+"status": "ok",
+"teams": {
+"152": {
+"h2_spread": 7.5,
+"spread": 16
+},
+"2390": {
+"h2_spread": -7.5,
+"spread": -16
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24,
+"total": 54.5
+},
+"401752903": {
+"status": "ok",
+"teams": {
+"213": {
+"h2_spread": -2,
+"spread": -7
+},
+"127": {
+"h2_spread": 2,
+"spread": 7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5,
+"total": 48.5
+},
+"401752900": {
+"status": "ok",
+"teams": {
+"26": {
+"h2_spread": 16.5,
+"spread": 33.5
+},
+"194": {
+"h2_spread": -16.5,
+"spread": -33.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21,
+"total": 46.5
+},
+"401754597": {
+"status": "ok",
+"teams": {
+"87": {
+"h2_spread": -7.5,
+"spread": -13
+},
+"221": {
+"h2_spread": 7.5,
+"spread": 13
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5,
+"total": 54.5
+},
+"401754596": {
+"status": "ok",
+"teams": {
+"153": {
+"h2_spread": 0.0,
+"spread": 3.5
+},
+"154": {
+"h2_spread": 0.0,
+"spread": -3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 17.5,
+"total": 37
+},
+"401762861": {
+"status": "ok",
+"teams": {
+"2199": {
+"h2_spread": 0.5,
+"spread": -2.5
+},
+"2050": {
+"h2_spread": -0.5,
+"spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5,
+"total": 47.5
+},
+"401752765": {
+"status": "ok",
+"teams": {
+"201": {
+"h2_spread": 4.5,
+"spread": 6.5
+},
+"333": {
+"h2_spread": -4.5,
+"spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5,
+"total": 46.5
+},
+"401757300": {
+"status": "ok",
+"teams": {
+"48": {
+"h2_spread": -6.5,
+"spread": -12
+},
+"2534": {
+"h2_spread": 6.5,
+"spread": 12
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26,
+"total": 56
+},
+"401752945": {
+"status": "ok",
+"teams": {
+"204": {
+"h2_spread": 2.5,
+"spread": 0.0
+},
+"202": {
+"h2_spread": -2.5,
+"spread": 0.0
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5,
+"total": 50.5
+},
+"401761654": {
+"status": "ok",
+"teams": {
+"326": {
+"h2_spread": 3.5,
+"spread": 2.5
+},
+"2572": {
+"h2_spread": -3.5,
+"spread": -2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30.5,
+"total": 65
+},
+"401756953": {
+"status": "ok",
+"teams": {
+"2116": {
+"h2_spread": 10.5,
+"spread": 24
+},
+"2641": {
+"h2_spread": -10.5,
+"spread": -24
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21.5,
+"total": 48.5
+},
+"401756952": {
+"status": "ok",
+"teams": {
+"2306": {
+"h2_spread": -8,
+"spread": -20
+},
+"197": {
+"h2_spread": 8,
+"spread": 20
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23,
+"total": 50
+},
+"401756949": {
+"status": "ok",
+"teams": {
+"254": {
+"h2_spread": -5,
+"spread": -9.5
+},
+"239": {
+"h2_spread": 5,
+"spread": 9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30,
+"total": 60
+},
+"401752769": {
+"status": "ok",
+"teams": {
+"57": {
+"h2_spread": 7,
+"spread": 9.5
+},
+"145": {
+"h2_spread": -7,
+"spread": -9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 29,
+"total": 53.5
+},
+"401752770": {
+"status": "ok",
+"teams": {
+"344": {
+"h2_spread": 3.5,
+"spread": 7
+},
+"142": {
+"h2_spread": -3.5,
+"spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5,
+"total": 50.5
+},
+"401762509": {
+"status": "ok",
+"teams": {
+"2226": {
+"h2_spread": 8,
+"spread": 17
+},
+"2655": {
+"h2_spread": -8,
+"spread": -17
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 30,
+"total": 61.5
+},
+"401752772": {
+"status": "ok",
+"teams": {
+"2579": {
+"h2_spread": 11,
+"spread": 17
+},
+"245": {
+"h2_spread": -11,
+"spread": -17
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26,
+"total": 50.5
+},
+"401752768": {
+"status": "ok",
+"teams": {
+"8": {
+"h2_spread": 1,
+"spread": 4.5
+},
+"99": {
+"h2_spread": -1,
+"spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28.5,
+"total": 59
+},
+"401761653": {
+"status": "ok",
+"teams": {
+"6": {
+"h2_spread": -1.5,
+"spread": -4
+},
+"2433": {
+"h2_spread": 1.5,
+"spread": 4
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23,
+"total": 49.5
+},
+"401762506": {
+"status": "ok",
+"teams": {
+"249": {
+"h2_spread": -7,
+"spread": -17.5
+},
+"5": {
+"h2_spread": 7,
+"spread": 17.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 33.5,
+"total": 69
+},
+"401752906": {
+"status": "ok",
+"teams": {
+"120": {
+"h2_spread": 7.5,
+"spread": 17
+},
+"356": {
+"h2_spread": -7.5,
+"spread": -17
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24,
+"total": 51.5
+},
+"401752905": {
+"status": "ok",
+"teams": {
+"130": {
+"h2_spread": -5,
+"spread": -10
+},
+"77": {
+"h2_spread": 5,
+"spread": 10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5,
+"total": 42
+},
+"401757302": {
+"status": "ok",
+"teams": {
+"338": {
+"h2_spread": -3.5,
+"spread": -3.5
+},
+"55": {
+"h2_spread": 3.5,
+"spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 28,
+"total": 56
+},
+"401760411": {
+"status": "ok",
+"teams": {
+"36": {
+"h2_spread": 9,
+"spread": 16
+},
+"167": {
+"h2_spread": -9,
+"spread": -16
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24,
+"total": 53.5
+},
+"401756950": {
+"status": "ok",
+"teams": {
+"2628": {
+"h2_spread": 0.0,
+"spread": 3
+},
+"252": {
+"h2_spread": 0.0,
+"spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5,
+"total": 52
+},
+"401756948": {
+"status": "ok",
+"teams": {
+"277": {
+"h2_spread": 4.5,
+"spread": 10
+},
+"9": {
+"h2_spread": -4.5,
+"spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5,
+"total": 46.5
+},
+"401757304": {
+"status": "ok",
+"teams": {
+"2638": {
+"h2_spread": 3,
+"spread": 6.5
+},
+"2623": {
+"h2_spread": -3,
+"spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23,
+"total": 47.5
+},
+"401760412": {
+"status": "ok",
+"teams": {
+"2751": {
+"h2_spread": 0.0,
+"spread": 3
+},
+"278": {
+"h2_spread": 0.0,
+"spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 19.5,
+"total": 39.5
+},
+"401752907": {
+"status": "ok",
+"teams": {
+"2294": {
+"h2_spread": 6,
+"spread": 6.5
+},
+"30": {
+"h2_spread": -6,
+"spread": -6.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5,
+"total": 49
+},
+"401752902": {
+"status": "ok",
+"teams": {
+"2509": {
+"h2_spread": 7,
+"spread": 14.5
+},
+"264": {
+"h2_spread": -7,
+"spread": -14.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23.5,
+"total": 50
+},
+"401757303": {
+"status": "ok",
+"teams": {
+"2393": {
+"h2_spread": 4,
+"spread": 13.5
+},
+"98": {
+"h2_spread": -4,
+"spread": -13.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 26.5,
+"total": 52.5
+},
+"401760413": {
+"status": "ok",
+"teams": {
+"23": {
+"h2_spread": -5.5,
+"spread": -9.5
+},
+"2440": {
+"h2_spread": 5.5,
+"spread": 9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23,
+"total": 50
+},
+"401752771": {
+"status": "ok",
+"teams": {
+"166": {
+"h2_spread": 20,
+"spread": 42
+},
+"2633": {
+"h2_spread": -20,
+"spread": -42
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27,
+"total": 60
+},
+"401757301": {
+"status": "ok",
+"teams": {
+"2335": {
+"h2_spread": -1,
+"spread": -2.5
+},
+"2229": {
+"h2_spread": 1,
+"spread": 2.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24.5,
+"total": 51.5
+},
+"401760414": {
+"status": "ok",
+"teams": {
+"328": {
+"h2_spread": 5,
+"spread": 5
+},
+"2439": {
+"h2_spread": -5,
+"spread": -5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 33,
+"total": 68
+},
+"401752953": {
+"status": "ok",
+"teams": {
+"2348": {
+"h2_spread": 6,
+"spread": 10
+},
+"265": {
+"h2_spread": -6,
+"spread": -10
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5,
+"total": 43
+},
+"401760410": {
+"status": "ok",
+"teams": {
+"68": {
+"h2_spread": 0.0,
+"spread": 2
+},
+"21": {
+"h2_spread": 0.0,
+"spread": -2
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5,
+"total": 42
+},
+"401752767": {
+"status": "ok",
+"teams": {
+"2635": {
+"h2_spread": 10.5,
+"spread": 23.5
+},
+"96": {
+"h2_spread": -10.5,
+"spread": -23.5
+}
+},
+"book": {
+"2H": "BetUS"
+},
+"h2_total": 26.5,
+"total": 51
+},
+"401767707": {
+"status": "ok",
+"teams": {
+"219": {
+"spread": 21.5
+},
+"108": {
+"spread": -21.5
+}
+},
+"book": {},
+"total": 52.5
+},
+"401767610": {
+"status": "ok",
+"teams": {
+"2166": {
+"spread": 13.5
+},
+"2368": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 56
+},
+"401788998": {
+"status": "ok",
+"teams": {
+"43": {
+"spread": -8.5
+},
+"163": {
+"spread": 8.5
+}
+},
+"book": {},
+"total": 51.5
+},
+"401767677": {
+"status": "ok",
+"teams": {
+"225": {
+"spread": -2.5
+},
+"171": {
+"spread": 2.5
+}
+},
+"book": {},
+"total": 49
+},
+"401767331": {
+"status": "ok",
+"teams": {
+"119": {
+"spread": -13.5
+},
+"399": {
+"spread": 13.5
+}
+},
+"book": {},
+"total": 47
+},
+"401767138": {
+"status": "ok",
+"teams": {
+"160": {
+"spread": -11
+},
+"2803": {
+"spread": 11
+}
+},
+"book": {},
+"total": 46.5
+},
+"401767263": {
+"status": "ok",
+"teams": {
+"2405": {
+"spread": -20.5
+},
+"2448": {
+"spread": 20.5
+}
+},
+"book": {},
+"total": 60
+},
+"401767452": {
+"status": "ok",
+"teams": {
+"282": {
+"spread": 20
+},
+"2754": {
+"spread": -20
+}
+},
+"book": {},
+"total": 61.5
+},
+"401767748": {
+"status": "ok",
+"teams": {
+"2115": {
+"spread": -1.5
+},
+"2184": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 46.5
+},
+"401767402": {
+"status": "ok",
+"teams": {
+"2415": {
+"spread": -5.5
+},
+"2450": {
+"spread": 5.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401767760": {
+"status": "ok",
+"teams": {
+"2341": {
+"spread": -11
+},
+"2598": {
+"spread": 11
+}
+},
+"book": {},
+"total": 38
+},
+"401767670": {
+"status": "ok",
+"teams": {
+"107": {
+"spread": -1
+},
+"2083": {
+"spread": 1
+}
+},
+"book": {},
+"total": 53.5
+},
+"401767619": {
+"status": "ok",
+"teams": {
+"2181": {
+"spread": -3.5
+},
+"2168": {
+"spread": 3.5
+}
+},
+"book": {},
+"total": 42
+},
+"401767663": {
+"status": "ok",
+"teams": {
+"2771": {
+"spread": 5.5
+},
+"2529": {
+"spread": -5.5
+}
+},
+"book": {},
+"total": 45.5
+},
+"401767501": {
+"status": "ok",
+"teams": {
+"155": {
+"spread": -32
+},
+"93": {
+"spread": 32
+}
+},
+"book": {},
+"total": 54.5
+},
+"401767775": {
+"status": "ok",
+"teams": {
+"284": {
+"spread": 2
+},
+"2681": {
+"spread": -2
+}
+},
+"book": {},
+"total": 39.5
+},
+"401767767": {
+"status": "ok",
+"teams": {
+"2523": {
+"spread": 4.5
+},
+"2385": {
+"spread": -4.5
+}
+},
+"book": {},
+"total": 38
+},
+"401767563": {
+"status": "ok",
+"teams": {
+"2193": {
+"spread": 6
+},
+"2717": {
+"spread": -6
+}
+},
+"book": {},
+"total": 68
+},
+"401767348": {
+"status": "ok",
+"teams": {
+"47": {
+"spread": 13.5
+},
+"2169": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 50.5
+},
+"401767571": {
+"status": "ok",
+"teams": {
+"2678": {
+"spread": 20.5
+},
+"231": {
+"spread": -20.5
+}
+},
+"book": {},
+"total": 51.5
+},
+"401767695": {
+"status": "ok",
+"teams": {
+"172": {
+"spread": 10
+},
+"159": {
+"spread": -10
+}
+},
+"book": {},
+"total": 49
+},
+"401767737": {
+"status": "ok",
+"teams": {
+"2329": {
+"spread": -18
+},
+"2142": {
+"spread": 18
+}
+},
+"book": {},
+"total": 56
+},
+"401767187": {
+"status": "ok",
+"teams": {
+"2729": {
+"spread": -18
+},
+"2261": {
+"spread": 18
+}
+},
+"book": {},
+"total": 53.5
+},
+"401767194": {
+"status": "ok",
+"teams": {
+"227": {
+"spread": -3
+},
+"311": {
+"spread": 3
+}
+},
+"book": {},
+"total": 50
+},
+"401767326": {
+"status": "ok",
+"teams": {
+"2619": {
+"spread": 9
+},
+"222": {
+"spread": -9
+}
+},
+"book": {},
+"total": 51.5
+},
+"401767654": {
+"status": "ok",
+"teams": {
+"56": {
+"spread": 2.5
+},
+"2674": {
+"spread": -2.5
+}
+},
+"book": {},
+"total": 49
+},
+"401767543": {
+"status": "ok",
+"teams": {
+"233": {
+"spread": 4
+},
+"79": {
+"spread": -4
+}
+},
+"book": {},
+"total": 50.5
+},
+"401767717": {
+"status": "ok",
+"teams": {
+"2230": {
+"spread": 5.5
+},
+"46": {
+"spread": -5.5
+}
+},
+"book": {},
+"total": 49
+},
+"401767393": {
+"status": "ok",
+"teams": {
+"2065": {
+"spread": 23.5
+},
+"2296": {
+"spread": -23.5
+}
+},
+"book": {},
+"total": 60
+},
+"401767169": {
+"status": "ok",
+"teams": {
+"2127": {
+"spread": 9.5
+},
+"2630": {
+"spread": -9.5
+}
+},
+"book": {},
+"total": 43.5
+},
+"401767740": {
+"status": "ok",
+"teams": {
+"322": {
+"spread": -3.5
+},
+"257": {
+"spread": 3.5
+}
+},
+"book": {},
+"total": 52
+},
+"401767255": {
+"status": "ok",
+"teams": {
+"2535": {
+"spread": 24.5
+},
+"2046": {
+"spread": -24.5
+}
+},
+"book": {},
+"total": 56.5
+},
+"401767303": {
+"status": "ok",
+"teams": {
+"3101": {
+"spread": 14.5
+},
+"2698": {
+"spread": -14.5
+}
+},
+"book": {},
+"total": 47
+},
+"401767147": {
+"status": "ok",
+"teams": {
+"2210": {
+"spread": -4
+},
+"2097": {
+"spread": 4
+}
+},
+"book": {},
+"total": 52
+},
+"401767222": {
+"status": "ok",
+"teams": {
+"2546": {
+"spread": -7
+},
+"2710": {
+"spread": 7
+}
+},
+"book": {},
+"total": 58.5
+},
+"401767586": {
+"status": "ok",
+"teams": {
+"2747": {
+"spread": -3
+},
+"2643": {
+"spread": 3
+}
+},
+"book": {},
+"total": 43.5
+},
+"401767643": {
+"status": "ok",
+"teams": {
+"2506": {
+"spread": 6.5
+},
+"2900": {
+"spread": -6.5
+}
+},
+"book": {},
+"total": 48
+},
+"401767207": {
+"status": "ok",
+"teams": {
+"2241": {
+"spread": -14
+},
+"2634": {
+"spread": 14
+}
+},
+"book": {},
+"total": 52
+},
+"401767457": {
+"status": "ok",
+"teams": {
+"2640": {
+"spread": -7
+},
+"2582": {
+"spread": 7
+}
+},
+"book": {},
+"total": 50.5
+},
+"401767444": {
+"status": "ok",
+"teams": {
+"2287": {
+"spread": 3
+},
+"2571": {
+"spread": -3
+}
+},
+"book": {},
+"total": 52
+},
+"401767377": {
+"status": "ok",
+"teams": {
+"2755": {
+"spread": -1.5
+},
+"2016": {
+"spread": 1.5
+}
+},
+"book": {},
+"total": 45
+},
+"401767357": {
+"status": "ok",
+"teams": {
+"50": {
+"spread": -2.5
+},
+"2010": {
+"spread": 2.5
+}
+},
+"book": {},
+"total": 55
+},
+"401767556": {
+"status": "ok",
+"teams": {
+"236": {
+"spread": 14.5
+},
+"2382": {
+"spread": -14.5
+}
+},
+"book": {},
+"total": 57.5
+},
+"401767387": {
+"status": "ok",
+"teams": {
+"2029": {
+"spread": 19.5
+},
+"2504": {
+"spread": -19.5
+}
+},
+"book": {},
+"total": 51.5
+},
+"401767246": {
+"status": "ok",
+"teams": {
+"2000": {
+"spread": -8.5
+},
+"2198": {
+"spread": 8.5
+}
+},
+"book": {},
+"total": 48
+},
+"401767481": {
+"status": "ok",
+"teams": {
+"2545": {
+"spread": -5.5
+},
+"2916": {
+"spread": 5.5
+}
+},
+"book": {},
+"total": 51.5
+},
+"401767200": {
+"status": "ok",
+"teams": {
+"2197": {
+"spread": 5.5
+},
+"2815": {
+"spread": -5.5
+}
+},
+"book": {},
+"total": 49.5
+},
+"401767514": {
+"status": "ok",
+"teams": {
+"2460": {
+"spread": 33.5
+},
+"2449": {
+"spread": -33.5
+}
+},
+"book": {},
+"total": 47
+},
+"401767600": {
+"status": "ok",
+"teams": {
+"2086": {
+"spread": 7.5
+},
+"301": {
+"spread": -7.5
+}
+},
+"book": {},
+"total": 47.5
+},
+"401767067": {
+"status": "ok",
+"teams": {
+"2458": {
+"spread": 4
+},
+"331": {
+"spread": -4
+}
+},
+"book": {},
+"total": 54.5
+},
+"401767519": {
+"status": "ok",
+"teams": {
+"2466": {
+"spread": 24.5
+},
+"2447": {
+"spread": -24.5
+}
+},
+"book": {},
+"total": 45.5
+},
+"401767078": {
+"status": "ok",
+"teams": {
+"13": {
+"spread": 11.5
+},
+"2464": {
+"spread": -11.5
+}
+},
+"book": {},
+"total": 57.5
+},
+"401767103": {
+"status": "ok",
+"teams": {
+"149": {
+"spread": -30.5
+},
+"2502": {
+"spread": 30.5
+}
+},
+"book": {},
+"total": 61
+},
+"401767366": {
+"status": "ok",
+"teams": {
+"2011": {
+"spread": -29.5
+},
+"2400": {
+"spread": 29.5
+}
+},
+"book": {},
+"total": 56
+},
+"401767466": {
+"status": "ok",
+"teams": {
+"2277": {
+"spread": 7.5
+},
+"2837": {
+"spread": -7.5
+}
+},
+"book": {},
+"total": 50
+},
+"401767087": {
+"status": "ok",
+"teams": {
+"2692": {
+"spread": 12.5
+},
+"304": {
+"spread": -12.5
+}
+},
+"book": {},
+"total": 60.5
+},
+"401767488": {
+"status": "ok",
+"teams": {
+"2320": {
+"spread": 13.5
+},
+"2617": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 45.5
+},
+"401767495": {
+"status": "ok",
+"teams": {
+"292": {
+"spread": -4
+},
+"2377": {
+"spread": 4
+}
+},
+"book": {},
+"total": 50.5
+},
+"401767290": {
+"status": "ok",
+"teams": {
+"2453": {
+"spread": 31.5
+},
+"2627": {
+"spread": -31.5
+}
+},
+"book": {},
+"total": 58.5
+},
+"401767296": {
+"status": "ok",
+"teams": {
+"2110": {
+"spread": 13.5
+},
+"253": {
+"spread": -13.5
+}
+},
+"book": {},
+"total": 59.5
+},
+"401767096": {
+"status": "ok",
+"teams": {
+"70": {
+"spread": 6.5
+},
+"16": {
+"spread": -6.5
+}
+},
+"book": {},
+"total": 59.5
+},
+"401767111": {
+"status": "ok",
+"teams": {
+"302": {
+"spread": 18.5
+},
+"147": {
+"spread": -18.5
+}
+},
+"book": {},
+"total": 58.5
+},
+"401769075": {
+"status": "ok",
+"teams": {
+"2390": {
+"h2_spread": -1.5
+},
+"145": {
+"h2_spread": 1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 27
+},
+"401769074": {
+"status": "ok",
+"teams": {
+"2483": {
+"h2_spread": 1.5
+},
+"84": {
+"h2_spread": -1.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24
+},
+"401769076": {
+"status": "ok",
+"teams": {
+"2390": {
+"h2_spread": 4.5
+},
+"84": {
+"h2_spread": -4.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 21
+},
 "401858423": {
 "status": "ok",
 "teams": {
@@ -10,7 +11064,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -25,7 +11079,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -40,7 +11094,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -55,7 +11109,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -70,7 +11124,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23
 },
@@ -85,7 +11139,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21.5
 },
@@ -100,7 +11154,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 }
 },
 "401866409": {
@@ -114,7 +11168,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -129,7 +11183,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -144,7 +11198,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 }
 },
 "401856768": {
@@ -158,7 +11212,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27
 },
@@ -173,7 +11227,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -188,7 +11242,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -203,7 +11257,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -218,7 +11272,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -233,7 +11287,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -248,7 +11302,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -263,7 +11317,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -278,7 +11332,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -293,7 +11347,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -308,7 +11362,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -323,7 +11377,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28.5
 },
@@ -338,7 +11392,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -353,7 +11407,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -368,7 +11422,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -383,7 +11437,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -398,7 +11452,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -413,7 +11467,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -428,7 +11482,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -443,7 +11497,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -458,7 +11512,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -473,7 +11527,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -488,7 +11542,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -503,7 +11557,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -518,7 +11572,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -533,7 +11587,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -548,7 +11602,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -563,7 +11617,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -578,7 +11632,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -593,7 +11647,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 25.5
 },
@@ -608,7 +11662,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -623,7 +11677,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -638,7 +11692,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21.5
 },
@@ -653,7 +11707,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -668,7 +11722,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21.5
 },
@@ -683,7 +11737,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27
 },
@@ -698,7 +11752,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -713,7 +11767,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23
 },
@@ -728,7 +11782,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -743,7 +11797,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21.5
 },
@@ -758,7 +11812,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -773,7 +11827,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24
 },
@@ -788,7 +11842,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27.5
 },
@@ -803,7 +11857,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23
 },
@@ -818,7 +11872,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23
 },
@@ -833,7 +11887,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 28
 },
@@ -848,7 +11902,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27.5
 },
@@ -863,7 +11917,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23
 },
@@ -878,7 +11932,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -893,7 +11947,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -908,7 +11962,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24
 },
@@ -923,7 +11977,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -938,7 +11992,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -953,7 +12007,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -968,7 +12022,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24
 },
@@ -983,7 +12037,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 26.5
 },
@@ -998,7 +12052,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23
 },
@@ -1013,7 +12067,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21
 },
@@ -1028,7 +12082,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27.5
 },
@@ -1043,7 +12097,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 }
 },
 "401869129": {
@@ -1057,7 +12111,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 }
 },
 "401858427": {
@@ -1071,7 +12125,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 }
 },
 "401858431": {
@@ -1085,7 +12139,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 26.5
 },
@@ -1100,7 +12154,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27
 },
@@ -1115,7 +12169,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21.5
 },
@@ -1130,7 +12184,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 26.5
 },
@@ -1145,7 +12199,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -1160,7 +12214,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -1175,7 +12229,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -1190,7 +12244,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -1205,7 +12259,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -1220,7 +12274,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24
 },
@@ -1235,7 +12289,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27
 },
@@ -1250,7 +12304,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -1265,7 +12319,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -1280,7 +12334,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -1295,7 +12349,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -1310,7 +12364,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -1325,7 +12379,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -1340,7 +12394,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1355,7 +12409,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1370,7 +12424,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -1385,7 +12439,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 35.5
 },
@@ -1400,7 +12454,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -1415,7 +12469,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1430,7 +12484,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -1445,7 +12499,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -1460,7 +12514,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -1475,7 +12529,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30
 },
@@ -1490,7 +12544,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -1505,7 +12559,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -1520,7 +12574,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30.5
 },
@@ -1535,7 +12589,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -1550,7 +12604,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -1565,7 +12619,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -1580,7 +12634,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -1595,7 +12649,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1610,7 +12664,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -1625,7 +12679,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -1640,7 +12694,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30.5
 },
@@ -1655,7 +12709,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1670,7 +12724,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -1685,7 +12739,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -1700,7 +12754,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -1715,7 +12769,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -1730,7 +12784,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -1745,7 +12799,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1760,7 +12814,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -1775,7 +12829,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -1790,7 +12844,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -1805,7 +12859,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -1820,7 +12874,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -1835,7 +12889,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -1850,7 +12904,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -1865,7 +12919,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -1880,7 +12934,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1895,7 +12949,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -1910,7 +12964,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1925,7 +12979,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -1940,7 +12994,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -1955,7 +13009,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1970,7 +13024,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -1985,7 +13039,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22
 },
@@ -2000,7 +13054,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -2015,7 +13069,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -2030,7 +13084,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -2045,7 +13099,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -2060,7 +13114,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -2075,7 +13129,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -2090,7 +13144,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -2105,7 +13159,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 }
 },
 "401860890": {
@@ -2119,7 +13173,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24
 },
@@ -2134,7 +13188,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -2149,7 +13203,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21.5
 },
@@ -2164,7 +13218,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -2179,7 +13233,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 22.5
 },
@@ -2194,7 +13248,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 29.5
 },
@@ -2209,7 +13263,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27.5
 },
@@ -2224,7 +13278,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27.5
 },
@@ -2239,7 +13293,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 27
 },
@@ -2254,7 +13308,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 26.5
 },
@@ -2269,7 +13323,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5
 },
@@ -2284,7 +13338,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 28.5
 },
@@ -2299,7 +13353,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24
 },
@@ -2314,7 +13368,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -2329,7 +13383,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30
 },
@@ -2344,7 +13398,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -2359,7 +13413,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -2374,7 +13428,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -2389,7 +13443,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26
 },
@@ -2404,7 +13458,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -2419,7 +13473,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -2434,7 +13488,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -2449,7 +13503,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -2464,7 +13518,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -2479,7 +13533,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 18.5
 },
@@ -2494,7 +13548,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -2509,7 +13563,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -2524,7 +13578,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28.5
 },
@@ -2539,7 +13593,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -2554,7 +13608,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -2569,7 +13623,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -2584,7 +13638,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -2599,7 +13653,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -2614,7 +13668,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -2629,7 +13683,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 33.5
 },
@@ -2644,7 +13698,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -2659,7 +13713,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -2674,7 +13728,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -2689,7 +13743,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -2704,7 +13758,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -2719,7 +13773,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -2734,7 +13788,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26
 },
@@ -2749,7 +13803,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -2764,7 +13818,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -2779,7 +13833,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -2794,7 +13848,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -2809,7 +13863,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -2824,7 +13878,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -2839,7 +13893,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -2854,7 +13908,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -2869,7 +13923,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -2884,7 +13938,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -2899,7 +13953,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -2914,7 +13968,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -2929,7 +13983,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -2944,7 +13998,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -2959,7 +14013,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -2974,7 +14028,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 25.5
 },
@@ -2989,7 +14043,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -3004,7 +14058,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3019,7 +14073,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3034,7 +14088,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -3049,7 +14103,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 }
 },
 "401856725": {
@@ -3063,7 +14117,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 26.5
 },
@@ -3078,7 +14132,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5
 },
@@ -3093,7 +14147,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -3108,7 +14162,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -3123,7 +14177,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -3138,7 +14192,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -3153,7 +14207,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 19.5
 },
@@ -3168,7 +14222,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -3183,7 +14237,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -3198,7 +14252,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 18.5
 },
@@ -3213,7 +14267,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -3228,7 +14282,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3243,7 +14297,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -3258,7 +14312,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -3273,7 +14327,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -3288,7 +14342,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -3303,7 +14357,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31.5
 },
@@ -3318,7 +14372,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 29.5
 },
@@ -3333,7 +14387,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3348,7 +14402,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -3363,7 +14417,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -3378,7 +14432,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -3393,7 +14447,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -3408,7 +14462,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -3423,7 +14477,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31
 },
@@ -3438,7 +14492,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5
 },
@@ -3453,7 +14507,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -3468,7 +14522,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -3483,7 +14537,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -3498,7 +14552,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -3513,7 +14567,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 36
 },
@@ -3528,7 +14582,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -3543,7 +14597,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28.5
 },
@@ -3558,7 +14612,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -3573,7 +14627,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3588,7 +14642,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31.5
 },
@@ -3603,7 +14657,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -3618,7 +14672,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -3633,7 +14687,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -3648,7 +14702,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -3663,7 +14717,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -3678,7 +14732,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -3693,7 +14747,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -3708,7 +14762,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -3723,7 +14777,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -3738,7 +14792,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 33.5
 },
@@ -3753,7 +14807,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3768,7 +14822,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -3783,7 +14837,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -3798,7 +14852,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3813,7 +14867,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 35.5
 },
@@ -3828,7 +14882,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -3843,7 +14897,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 21.5
 },
@@ -3858,7 +14912,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -3873,7 +14927,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 19
 },
@@ -3888,7 +14942,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21
 },
@@ -3903,7 +14957,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 19.5
 },
@@ -3918,7 +14972,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -3933,7 +14987,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -3950,7 +15004,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24,
 "total": 49
@@ -3968,7 +15022,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26,
 "total": 52.5
@@ -3986,7 +15040,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 48
@@ -4004,7 +15058,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 50.5
@@ -4022,7 +15076,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 56
@@ -4040,7 +15094,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 48.5
@@ -4058,7 +15112,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5,
 "total": 46
@@ -4076,7 +15130,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28,
 "total": 56
@@ -4094,7 +15148,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 47
@@ -4112,7 +15166,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28,
 "total": 62
@@ -4130,7 +15184,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 46.5
@@ -4148,7 +15202,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 50.5
@@ -4166,7 +15220,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 56.5
@@ -4184,7 +15238,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31.5,
 "total": 69
@@ -4202,7 +15256,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 42.5
@@ -4220,7 +15274,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 35.5,
 "total": 71
@@ -4238,7 +15292,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 42.5
@@ -4256,7 +15310,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 25.5,
 "total": 56
@@ -4274,7 +15328,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31.5,
 "total": 62
@@ -4292,7 +15346,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 57.5
@@ -4310,7 +15364,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 43
@@ -4328,7 +15382,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 55
@@ -4346,7 +15400,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 17.5,
 "total": 36.5
@@ -4364,7 +15418,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20,
 "total": 41.5
@@ -4382,7 +15436,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 49
@@ -4400,7 +15454,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31.5,
 "total": 65.5
@@ -4418,7 +15472,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24,
 "total": 52
@@ -4436,7 +15490,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 54
@@ -4454,7 +15508,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 52.5
@@ -4472,7 +15526,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30,
 "total": 62
@@ -4490,7 +15544,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24,
 "total": 47.5
@@ -4508,7 +15562,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 18.5,
 "total": 40.5
@@ -4526,7 +15580,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 55.5
@@ -4544,7 +15598,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 57.5
@@ -4562,7 +15616,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 53.5
@@ -4580,7 +15634,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 44
@@ -4598,7 +15652,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5,
 "total": 46.5
@@ -4616,7 +15670,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 17,
 "total": 36.5
@@ -4634,7 +15688,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 51
@@ -4652,7 +15706,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 56
@@ -4670,7 +15724,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 45.5
@@ -4688,7 +15742,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 53
@@ -4706,7 +15760,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 46.5
@@ -4724,7 +15778,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 44.5
@@ -4742,7 +15796,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26,
 "total": 48.5
@@ -4760,7 +15814,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 46
@@ -4778,7 +15832,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5,
 "total": 47.5
@@ -4796,7 +15850,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 50
@@ -4814,7 +15868,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28,
 "total": 60.5
@@ -4832,7 +15886,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24,
 "total": 47.5
@@ -4850,7 +15904,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24,
 "total": 55.5
@@ -4868,7 +15922,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 34,
 "total": 67.5
@@ -4886,7 +15940,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28,
 "total": 60.5
@@ -4904,7 +15958,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 51.5
@@ -4922,7 +15976,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5,
 "total": 60
@@ -4940,7 +15994,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5,
 "total": 57.5
@@ -4958,7 +16012,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 23.5,
 "total": 56.5
@@ -4976,7 +16030,7 @@
 }
 },
 "book": {
-"h2": "BetUS"
+"2H": "BetUS"
 },
 "h2_total": 24.5,
 "total": 59.5
@@ -5746,7 +16800,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5
 },
@@ -5761,7 +16815,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -5776,7 +16830,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -5791,7 +16845,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5
 },
@@ -5806,7 +16860,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -5821,7 +16875,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -5836,7 +16890,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5
 },
@@ -5851,7 +16905,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31
 },
@@ -5866,7 +16920,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -5881,7 +16935,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27
 },
@@ -5896,7 +16950,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -5911,7 +16965,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5
 },
@@ -5926,7 +16980,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -5941,7 +16995,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -5956,7 +17010,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 17
 },
@@ -5971,7 +17025,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28.5
 },
@@ -5988,7 +17042,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 45
@@ -6006,7 +17060,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 59
@@ -6024,7 +17078,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5,
 "total": 47
@@ -6042,7 +17096,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 51
@@ -6060,7 +17114,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 54.5
@@ -6078,7 +17132,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 49
@@ -6096,7 +17150,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 53.5
@@ -6114,7 +17168,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 22.5,
 "total": 50
@@ -6132,7 +17186,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24,
 "total": 52.5
@@ -6150,7 +17204,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 55.5
@@ -6168,7 +17222,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 44
@@ -6186,7 +17240,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26,
 "total": 53.5
@@ -6204,7 +17258,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 17.5,
 "total": 39
@@ -6222,7 +17276,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 55.5
@@ -6240,7 +17294,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 17,
 "total": 38
@@ -6258,7 +17312,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 49.5
@@ -6276,7 +17330,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 47
@@ -6294,7 +17348,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 48.5
@@ -6312,7 +17366,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 46
@@ -6330,7 +17384,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26,
 "total": 54
@@ -6348,7 +17402,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 52.5
@@ -6366,7 +17420,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 45.5
@@ -6384,7 +17438,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 52.5
@@ -6402,7 +17456,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 36,
 "total": 65.5
@@ -6420,7 +17474,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5,
 "total": 45.5
@@ -6438,7 +17492,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26,
 "total": 51.5
@@ -6456,7 +17510,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28.5,
 "total": 57
@@ -6474,7 +17528,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 25.5,
 "total": 51
@@ -6492,7 +17546,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28,
 "total": 52.5
@@ -6510,7 +17564,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 45.5
@@ -6528,7 +17582,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24,
 "total": 52.5
@@ -6546,7 +17600,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 44.5
@@ -6564,7 +17618,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 53
@@ -6582,7 +17636,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 18,
 "total": 41
@@ -6600,7 +17654,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 51
@@ -6618,7 +17672,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 51.5
@@ -6636,7 +17690,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30.5,
 "total": 59.5
@@ -6654,7 +17708,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 47
@@ -6672,7 +17726,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 46
@@ -6690,7 +17744,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 47.5
@@ -6708,7 +17762,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 42
@@ -6726,7 +17780,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28,
 "total": 53
@@ -6744,7 +17798,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5,
 "total": 55
@@ -6762,7 +17816,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 54.5
@@ -6780,7 +17834,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 57
@@ -6798,7 +17852,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23.5,
 "total": 50.5
@@ -6816,7 +17870,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 19.5,
 "total": 43
@@ -6834,7 +17888,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 44.5
@@ -6852,7 +17906,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20.5,
 "total": 39.5
@@ -6870,7 +17924,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 40.5,
 "total": 77
@@ -6888,7 +17942,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 46.5
@@ -6906,7 +17960,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 53.5
@@ -6924,7 +17978,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 29.5,
 "total": 60.5
@@ -7057,7 +18111,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23
 },
@@ -7072,7 +18126,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 26.5
 },
@@ -7087,7 +18141,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 31.5
 },
@@ -7102,7 +18156,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -7117,7 +18171,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 20
 },
@@ -7134,7 +18188,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21.5,
 "total": 49.5
@@ -7152,7 +18206,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30.5,
 "total": 59
@@ -7170,7 +18224,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 44.5
@@ -7188,7 +18242,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 57.5
@@ -7206,7 +18260,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 21,
 "total": 41.5
@@ -7224,7 +18278,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5,
 "total": 49.5
@@ -7359,7 +18413,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28.5,
 "total": 62.5
@@ -7427,7 +18481,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28
 },
@@ -7442,7 +18496,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 30
 },
@@ -7457,7 +18511,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -7472,7 +18526,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 28.5
 },
@@ -7487,7 +18541,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24.5
 },
@@ -7502,7 +18556,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 24
 },
@@ -7519,7 +18573,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 18.5,
 "total": 37.5
@@ -7537,7 +18591,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 61.5
@@ -7555,7 +18609,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 23,
 "total": 50.5
@@ -7573,7 +18627,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27,
 "total": 57
@@ -7591,7 +18645,7 @@
 }
 },
 "book": {
-"h2": "BetOnline"
+"2H": "BetOnline"
 },
 "h2_total": 27.5,
 "total": 60.5
