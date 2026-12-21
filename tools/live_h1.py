@@ -1,6 +1,7 @@
 """Test run: save 1st-half spread/total for CFB and CBB games in their last ~40 minutes before kickoff.
 Every run appends a snapshot per game to probe/live_h1/<ET date>.json; the last one before kickoff is the closer.
-Only runs on the test days in DAYS, and stops if credits drop below FLOOR."""
+College football runs every day (its closers feed system/h2plays.py); basketball only on the test days in DAYS.
+Stops if credits drop below FLOOR."""
 import json, os, urllib.request, urllib.error, datetime as dt
 KEY = os.environ["THEODDSAPI_KEY"].strip()
 B = "https://api.the-odds-api.com/v4"
@@ -9,8 +10,7 @@ FLOOR = 1500
 BOOKS = ["pinnacle", "betonlineag", "betus"]
 now = dt.datetime.now(dt.timezone.utc)
 et_day = (now - dt.timedelta(hours=5)).date().isoformat()
-if et_day not in DAYS:
-    print("not a test day", et_day); raise SystemExit
+SPORTS = ["americanfootball_ncaaf"] + (["basketball_ncaab"] if et_day in DAYS else [])   # CFB every day (feeds the 2nd Half System)
 def get(p):
     try:
         with urllib.request.urlopen(f"{B}{p}{'&' if '?' in p else '?'}apiKey={KEY}", timeout=60) as r:
@@ -21,7 +21,7 @@ path = f"probe/live_h1/{et_day}.json"
 os.makedirs("probe/live_h1", exist_ok=True)
 data = json.load(open(path)) if os.path.exists(path) else {}
 left = None
-for sport in ("americanfootball_ncaaf", "basketball_ncaab"):
+for sport in SPORTS:
     evs, _ = get(f"/sports/{sport}/events")          # free
     for e in evs or []:
         ko = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
