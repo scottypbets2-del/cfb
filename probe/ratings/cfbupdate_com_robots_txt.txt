@@ -1,0 +1,48 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://cfbupdate.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /profile
+Disallow: /beer-games
+Disallow: /board-activity
+
+# Disallow share URLs
+Disallow: /*/share
+
+# Allow important public areas
+Allow: /organizations/
+Allow: /games/
+Allow: /posts/
+Allow: /recruits/
+Allow: /athlete/
+Allow: /conference/
+Allow: /transfer-portal/
+Allow: /compare/
+Allow: /image-designer/
+
+# Crawl delay (optional - be respectful to your server)
+Crawl-delay: 1
+
+# AI training crawlers: these copy pages into training datasets and send no
+# visitors back. AI search/answer crawlers (OAI-SearchBot, ChatGPT-User,
+# Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User) are left out
+# on purpose: they fall under the * rules above and do send referral traffic.
+# Google-Extended only controls Gemini training; it does not affect Google Search.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Timpibot
+User-agent: omgili
+Disallow: /
