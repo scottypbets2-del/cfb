@@ -1005,6 +1005,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T19:55:32+00:00",
+    "mins_to_ko": 4.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.0,
+        -115
+       ],
+       "Eastern Kentucky Colonels": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:55:17Z",
+      "total": {
+       "Over": [
+        81.0,
+        -115
+       ],
+       "Under": [
+        81.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.0,
+        -115
+       ],
+       "Eastern Kentucky Colonels": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:55:09Z",
+      "total": {
+       "Over": [
+        80.5,
+        -110
+       ],
+       "Under": [
+        80.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.5,
+        -101
+       ],
+       "Eastern Kentucky Colonels": [
+        3.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-21T19:54:41Z",
+      "total": {
+       "Over": [
+        81.0,
+        -114
+       ],
+       "Under": [
+        81.0,
+        -107
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1152,6 +1227,81 @@
        ]
       },
       "updated": "2026-12-21T19:30:57Z",
+      "total": {
+       "Over": [
+        63.0,
+        -114
+       ],
+       "Under": [
+        63.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:55:32+00:00",
+    "mins_to_ko": 4.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T19:55:15Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T19:55:09Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-21T19:55:06Z",
       "total": {
        "Over": [
         63.0,
@@ -1323,6 +1473,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T19:55:32+00:00",
+    "mins_to_ko": 4.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -108
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T19:53:25Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -110
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T19:55:09Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -113
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:55:05Z",
+      "total": {
+       "Over": [
+        66.5,
+        -112
+       ],
+       "Under": [
+        66.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1341,6 +1566,11 @@
    {
     "at": "2026-12-21T19:31:12+00:00",
     "mins_to_ko": 28.8,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T19:55:32+00:00",
+    "mins_to_ko": 4.5,
     "books": {}
    }
   ]
