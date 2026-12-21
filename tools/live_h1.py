@@ -29,7 +29,7 @@ for sport in SPORTS:
         if (ko - dt.timedelta(hours=5)).date().isoformat() == et_day:
             data.setdefault(e["id"], {"sport": sport, "game": f'{e["away_team"]} @ {e["home_team"]}', "away": e["away_team"],
                                       "home": e["home_team"], "kickoff": e["commence_time"], "snaps": []})
-        if not (-2 < mins <= 12 or 25 < mins <= 35):      # ~4 checks per game when run every 5 minutes
+        if not (-1 < mins <= 5 or 28 < mins <= 31):        # ~4 checks per game with the 2-minute loop
             continue
         if left is not None and left < FLOOR:
             print("credit floor reached"); break

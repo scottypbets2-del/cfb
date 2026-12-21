@@ -1,39 +1,37 @@
 name: 2nd Half System Plays
-# Every 5 minutes during game hours: save 1st-half closers before kickoff (The Odds API),
-# then at halftime check the 2nd Half System rules, post plays to docs/data/plays.json and alert by ntfy.
+# A long-running loop (system/live_loop.sh) covers game hours in three ~5h40m shifts:
+# 10 AM, 4 PM and 10 PM ET. Every 2 minutes it saves 1st-half lines near kickoff (The Odds API),
+# checks halftimes for 2nd Half System plays (alerts by ntfy), grades finished plays and refreshes the schedule feed.
 on:
   schedule:
-    - cron: "*/5 15-23 * * *"
-    - cron: "*/5 0-5 * * *"
+    - cron: "55 14 * * *"
+    - cron: "40 20 * * *"
+    - cron: "25 2 * * *"
   workflow_dispatch:
     inputs:
       test_alert: {description: "Send a test alert to the phone", type: boolean, default: false}
+      minutes: {description: "How long to keep checking (minutes)", type: string, default: "340"}
 permissions:
   contents: write
-concurrency: {group: h2plays, cancel-in-progress: false}
+concurrency: {group: h2plays, cancel-in-progress: true}
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q openpyxl
-      - name: 1st-half lines near kickoff
-        run: python tools/live_h1.py || true
-        env:
-          THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
-      - name: Halftime check and grading
+      - name: Test alert (manual)
+        if: inputs.test_alert
         run: python system/h2plays.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_2HCFB }}
-          NTFY_TEST: ${{ inputs.test_alert && '1' || '' }}
-      - name: Homepage schedule feed
-        run: python system/schedule.py || true
-      - name: Save
-        run: |
-          git config user.name "cfb-updater"
-          git config user.email "actions@users.noreply.github.com"
-          git add probe/live_h1 docs/data/plays.json docs/data/schedule.json docs/data/schedule_season.json || true
-          git diff --cached --quiet || (git commit -qm "2nd Half System update" && git pull --rebase -X theirs -q && git push)
+          NTFY_TEST: "1"
+      - name: Live loop
+        run: bash system/live_loop.sh
+        env:
+          THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_2HCFB }}
+          LOOP_SECONDS_MIN: ${{ inputs.minutes || '340' }}

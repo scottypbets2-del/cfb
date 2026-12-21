@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# One long-running job instead of a 5-minute schedule (GitHub only ran the 5-minute schedule about once an hour).
+# Every 2 minutes: save 1st-half lines near kickoff, check halftimes / grade plays, refresh the schedule feed.
+# Pushes right away when a play is posted or graded; otherwise at most every 10 minutes (GitHub Pages build limit).
+set -u
+END=$((SECONDS + ${LOOP_SECONDS_MIN:-340} * 60))
+i=0
+git config user.name "cfb-updater"; git config user.email "actions@users.noreply.github.com"
+while [ $SECONDS -lt $END ]; do
+  python tools/live_h1.py || true
+  before=$(md5sum docs/data/plays.json 2>/dev/null | cut -c1-32)
+  python system/h2plays.py || true
+  after=$(md5sum docs/data/plays.json 2>/dev/null | cut -c1-32)
+  python system/schedule.py >/dev/null 2>&1 || true
+  i=$((i + 1))
+  if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
+    git add probe/live_h1 docs/data/plays.json docs/data/schedule.json docs/data/schedule_season.json 2>/dev/null || true
+    if ! git diff --cached --quiet; then
+      git commit -qm "Live update" && (git pull --rebase -X theirs -q && git push -q || (sleep 5; git pull --rebase -X theirs -q && git push -q)) || true
+    fi
+  fi
+  sleep 120
+done
