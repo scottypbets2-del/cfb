@@ -4804,6 +4804,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:26:16+00:00",
+    "mins_to_ko": 3.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:24:57Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:26:00Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -113
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:25:27Z",
+      "total": {
+       "Over": [
+        74.0,
+        -106
+       ],
+       "Under": [
+        74.0,
+        -114
+       ]
+      }
+     }
+    }
    }
   ]
  },
