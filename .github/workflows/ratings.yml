@@ -1,0 +1,26 @@
+name: Collect ratings
+# Saves a dated snapshot of every rating source (Sagarin, FPI, FEI, NCAA plays; SP+ once CFBD_KEY is set).
+on:
+  schedule:
+    - cron: "41 13 * * *"      # every morning ~8:41 AM ET
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: ratings, cancel-in-progress: false}
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python system/collect_ratings.py
+        env:
+          CFBD_KEY: ${{ secrets.CFBD_KEY }}
+      - name: Save
+        run: |
+          git config user.name "cfb-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ratings || true
+          git diff --cached --quiet || (git commit -qm "Ratings snapshot" && git pull --rebase -X theirs -q && git push)
