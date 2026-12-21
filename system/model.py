@@ -12,7 +12,7 @@ One change, on purpose: every z-score (FBS and FCS) is measured against the FBS 
 so FCS teams land on the FBS scale (the old workbook centred FCS at 0, rating South Dakota State above Ohio State).
 "Massey-slot" = Massey if a Massey file is supplied, otherwise our own score-based ratings (see score_ratings).
 """
-import json, os, glob, statistics as st, datetime as dt, math, sys
+import json, os, glob, statistics as st, datetime as dt, math, sys, collections
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 SET = {"scale": 13.31, "hfa": 2.5, "pace_w": 0.5,
        "fbs_w": {"sp": 0.30, "fpi": 0.25, "fei": 0.15, "sagarin": 0.15, "massey": 0.15},
@@ -41,14 +41,26 @@ def score_ratings(season, teams):
     for t in ids: O[t] = 0.0; A[t] = 0.0
     by_off = {t: [] for t in ids}; by_def = {t: [] for t in ids}
     for i, r in enumerate(rows): by_off[r[0]].append(r); by_def[r[1]].append(r)
-    for _ in range(60):
+    grp = {t: (teams[t]["level"] if t in teams else "other") for t in ids}      # FBS / FCS / non-D-I
+    gm = {"O": collections.defaultdict(float), "A": collections.defaultdict(float)}
+    for _ in range(80):
+        # each team is shrunk toward its own division's average (not toward 0), so the FBS-FCS gap is not squeezed
         for t in ids:
-            rs = by_off[t]; O[t] = sum(p - mu - A[d] - hfa * hv for _, d, p, hv in rs) / (len(rs) + lam)
+            rs = by_off[t]; O[t] = (sum(p - mu - A[d] - hfa * hv for _, d, p, hv in rs) + lam * gm["O"][grp[t]]) / (len(rs) + lam)
         for t in ids:
-            rs = by_def[t]; A[t] = sum(p - mu - O[o] - hfa * hv for o, _, p, hv in rs) / (len(rs) + lam)
-        mu = st.mean(p - O[o] - A[d] - hfa * hv for o, d, p, hv in rows)      # home edge fixed at 2.5 (1.25 each side)
+            rs = by_def[t]; A[t] = (sum(p - mu - O[o] - hfa * hv for o, _, p, hv in rs) + lam * gm["A"][grp[t]]) / (len(rs) + lam)
+        for k, D in (("O", O), ("A", A)):
+            acc = collections.defaultdict(list)
+            for t in ids: acc[grp[t]].append(D[t])
+            for g2, v in acc.items(): gm[k][g2] = sum(v) / len(v)
+        shift = gm["O"]["FBS"]; mu += shift                      # keep the average FBS team at 0
+        for t in ids: O[t] -= shift
+        for g2 in gm["O"]: gm["O"][g2] -= shift
+        shift = gm["A"]["FBS"]; mu += shift
+        for t in ids: A[t] -= shift
+        for g2 in gm["A"]: gm["A"][g2] -= shift
     out = {t: {"off": mu + O[t], "def": mu + A[t], "power": O[t] - A[t]} for t in ids if t in teams}
-    return out, {"mu": mu, "hfa_half": hfa, "games": len(games)}
+    return out, {"mu": mu, "hfa_half": hfa, "games": len(games), "fcs_gap": gm["O"]["FBS"] - gm["A"]["FBS"] - (gm["O"]["FCS"] - gm["A"]["FCS"])}
 
 
 def z_against(values, ref_ids):
