@@ -13,6 +13,7 @@ URLS = {
     "sagarin": "http://sagarin.com/sports/cfsend.htm",
     "fpi": "https://site.web.api.espn.com/apis/fitt/v3/sports/football/college-football/powerindex?region=us&lang=en&limit=300",
     "fei": "https://www.bcftoys.com/{year}-fei/",
+    "sp": "https://cfbupdate.com/sp-ratings",
     "ncaa_fbs": "https://www.ncaa.com/stats/football/fbs/current/team/21",
     "ncaa_fcs": "https://www.ncaa.com/stats/football/fcs/current/team/21",
 }
@@ -146,6 +147,28 @@ def parse_ncaa(pages, teams, level):
             tid = teams.find(name, level) or teams.find(name)
             if tid:
                 out[tid] = {"games": int(g), "plays": int(plays), "name": name}
+            else:
+                miss.append(name)
+    return out, miss, None
+
+
+def parse_sp(text, teams):
+    """SP+ overall / offense / defense from cfbupdate.com's SP+ table."""
+    out, miss = {}, []
+    for tbl in re.findall(r"<table.*?</table>", text, re.S):
+        heads = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip() for h in re.findall(r"<th[^>]*>(.*?)</th>", tbl, re.S)]
+        if heads[:4] != ["Team", "SP+ Rating", "Offense", "Defense"]:
+            continue
+        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", tbl, re.S):
+            c = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+            if len(c) < 4:
+                continue
+            m = re.match(r"\d+\.\s+(.+?)\s+\(\d+-\d+(?:-\d+)?\)$", c[0])
+            name = m.group(1) if m else c[0]
+            num = lambda x: float(x.split()[0])
+            tid = teams.find(name, "FBS")
+            if tid:
+                out[tid] = {"sp": num(c[1]), "off": num(c[2]), "def": num(c[3]), "name": name}
             else:
                 miss.append(name)
     return out, miss, None
