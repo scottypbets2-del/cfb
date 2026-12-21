@@ -54,6 +54,8 @@ def main():
     mlines = json.load(open(mpath)) if os.path.exists(mpath) else {}
     for gid, pg in proj.items():
         m = pg.get("model") or {}
+        if proj_updated and pg["date"].replace("Z", "+00:00") <= proj_updated.replace("Z", "+00:00"):
+            continue                                  # projection made after kickoff: keep the pre-kickoff numbers
         if m.get("home_spread") is not None:
             mlines[gid] = {"home_spread": m["home_spread"], "total": m.get("total"), "at": proj_updated,
                            "market": pg.get("market")}

@@ -45,7 +45,8 @@ def main():
     mk = market_lines()
     games = []
     for e in ev:
-        if e.get("completed") or e.get("state") == "post" or len(e["comps"]) != 2: continue
+        if e.get("completed") or e.get("state") != "pre" or len(e["comps"]) != 2: continue      # once a game starts, its lines are in-game, not closers
+        if dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00")) <= NOW: continue
         a, h = (e["comps"] if e["comps"][0]["ha"] == "away" else e["comps"][::-1])
         if a["id"] not in teams or h["id"] not in teams: continue
         P = M.project(teams[a["id"]], teams[h["id"]], e.get("neutral"), meta)
