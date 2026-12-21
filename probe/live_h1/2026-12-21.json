@@ -50,7 +50,37 @@
   "away": "South Carolina Upstate Spartans",
   "home": "Miami Hurricanes",
   "kickoff": "2026-12-21T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T17:29:12+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -23.5,
+        -110
+       ],
+       "South Carolina Upstate Spartans": [
+        23.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T17:28:21Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5f1427cee3f77e6b6566a1774b5f2101": {
   "sport": "basketball_ncaab",
