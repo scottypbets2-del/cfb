@@ -34,15 +34,15 @@ def live_overlay():
 def main():
     season = season_now()
     ev = json.load(open(os.path.join(ROOT, "data", "history", f"cfb_{season}.json")))
-    lines = {}
+    lines = {}                      # game id -> {team id: closing spread from that team's side, "total": ...}
     for f in glob.glob(os.path.join(ROOT, "docs", "data", "teams", "*.json")):
         T = json.load(open(f)); tid = os.path.basename(f)[:-5]
         for s in T["seasons"][:1]:
             for g in s["games"]:
-                if g.get("ha") == "home" or (g.get("ha") is None and g["id"] not in lines):
-                    L = g.get("lines") or {}
-                    lines[g["id"]] = {"home_spread": (L.get("spread") or {}).get("close") if g.get("ha") == "home" else None,
-                                      "total": (L.get("total") or {}).get("close")}
+                L = g.get("lines") or {}
+                d = lines.setdefault(g["id"], {})
+                if (L.get("spread") or {}).get("close") is not None: d[tid] = L["spread"]["close"]
+                if (L.get("total") or {}).get("close") is not None: d["total"] = L["total"]["close"]
     proj = {}
     p = os.path.join(ROOT, "docs", "data", "projections.json")
     if os.path.exists(p):
@@ -58,7 +58,9 @@ def main():
         g = {"id": e["id"], "date": e["date"], "wk": "Bowls" if e.get("stype") == 3 else f'Week {e.get("week")}', "neutral": e.get("neutral"), "note": e.get("note"), "tv": e.get("tv"),
              "state": lv.get("state") or e.get("state"), "completed": lv.get("completed", e.get("completed")),
              "detail": lv.get("detail") or e.get("detail"), "away": side(a), "home": side(h)}
-        ln = lines.get(e["id"]) or {}
+        d = lines.get(e["id"]) or {}
+        hs = d.get(h["id"], -d[a["id"]] if a["id"] in d else None)
+        ln = {"home_spread": hs, "total": d.get("total")}
         if g["state"] == "pre" and e["id"] in proj and proj[e["id"]].get("market"):
             ln = proj[e["id"]]["market"]
         if ln.get("home_spread") is not None or ln.get("total") is not None:
