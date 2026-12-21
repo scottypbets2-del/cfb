@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Football Ratings Page</title>
+<script language="javascript">
+<!--
+   if (window != window.top)
+     top.location.href = location.href;
+  / -->
+</script>
+</head>
+<body>
+<br>
+<body bgcolor="#ffffff" text="#000000" link="#0000FF"
+vlink="#551A8B" alink="#FF0000">
+<a href="http:/aa.usno.navy.mil/data/docs/RS_OneDay.html"> <img border=0 width=200
+height=200 src="http://sagarin.com/sports/AAlogo.jpg"></a>&nbsp;
+<p>
+<font size=6> <a href="http:/tycho.usno.navy.mil/"><b>United States Naval
+Observatory</b></a></font>
+<p>&nbsp; <br>
+<table border=3><tr><th bgcolor=000000>
+<img border=0 width=113 height=20
+src="http:/tycho.usno.navy.mil/cgi-bin/nph-usnoclock.gif?zone=UTC;ticks=60"
+alt="Clock requires Netscape"></th></tr></table> <p>
+<font size=2 color="#0000ff">note: clock runs for 30 seconds; it may skip
+seconds; to restart click reload</font><br>
+<p></p>
+</td></tr>
+<center><hr></center>
+<h2><font size=+3>Jeff Sagarin's<sup><font size=1>tm</font></sup> College Football Ratings - Indiana: Bring Back Dane Fife!</font></h2>
+<center><hr></center>
+<p></p><center><strong><font color="#bb0000">[ <a
+href="http://sagarin.com/sports/computer.jpg">My Computer Room</a>
+</font><font color="#bb0000"> ]</font></strong></center>
+<p>
+</p><p></p><center><strong><font color="#bb0000">[ <a
+href="http://sagarin.com/sports/sports.html"><font size=6>Jeff's Sports Ratings</font> - <font size=4>the only place to find my updated ratings</font></a>]
+</strong></center></font color>
+<p></p><center><b>my ratings are no longer updated on the USA Today website</b></center>
+<p>
+<center><b>Email:</b>
+<a href="mailto:Jeff Sagarin<jsagarin@attglobal.net>">Jeff Sagarin</center></a></p>
+<p>
+<center>All Contents Copyright &copy; 2026 Jeff Sagarin<sup><font size=1>tm</font></sup>. All Rights
+Reserved.</center></p>
+<pre>
+<p>
+<center>
+"I particularly condemn the way our political leaders supplied the
+manpower for that war.  The policies - determining who would be
+drafted and who would be deferred, who would serve and who would
+escape, who would die and who would live - were an antidemocratic
+disgrace.  I can never forgive a leadership that said, in effect: These
+young men - poorer, less educated, less privileged - are expendable
+(someone described them as 'economic cannon fodder'), but the rest are
+too good to risk.  <b>I am angry that so many of the sons of the powerful
+and well placed and so many professional athletes (who were probably
+healthier than any of us) managed to wangle slots in Reserve and
+National Guard units.</b>  Of the many tragedies of <b>Vietnam</b>, this raw
+class discrimination strikes me as the most damaging to the ideal that
+all Americans are created equal and owe equal allegiance to their country."
+</center>
+</pre>
+<p>
+<center>page 148  <b>"MY AMERICAN JOURNEY"</b> by <b>Colin Powell</b></center>
+<center>Copyright 1995 by <b>Colin L. Powell</b></center>
+<center>published by Random House</center>
+<center>ISBN 0-679-43296-5</center>
+</p>
+<pre>
+<b>
+2026 COLLEGE FOOTBALL through results of DECEMBER 12 SATURDAY - WEEK 15
+</b>
+this output has three parts: (1) teams listed by RATING top-to-bottom
+                             (2) CONFERENCE AVERAGES
+                                 (listed top-to-bottom & alphabetically)
+                             (3) teams listed by CONFERENCE
+                                 (listed in order within conferences)
+The SCHEDULE ratings represent what the rating would have to be for a
+hypothetical team to have a mathematical expectation of winning precisely 50%
+of their games against the schedule played by the team in question in the games
+that it has played so far.  The schedule difficulty of each given game takes
+into account the rating of the opponent and the location of the game. This
+is the same concept that is used in computing the WIN50% conference ratings.
+In COLLEGE FOOTBALL the W-L records include ALL games, but ONLY
+games between the <b>266 TEAMS RATED</b> here are used for RATING and SCHEDULE
+STRENGTH computations.
+To make predictions for upcoming games, simply compare the RATINGS of
+the teams in question and allow an ADDITIONAL  3  points for the home
+team.  Thus, for example, a HOME team with a rating of 92 would be
+favored by  5  points over a VISITING team having a rating of 90.
+Or a VISITING team with a rating of 89 would be favored by  7  points
+over a HOME team having a rating of 79.
+NOTE: Use whatever home advantage is listed in the output below.
+      In the example just above, a home edge of 3 was shown for
+      illustrative purposes. The home edge will vary during the season.
+<b>Several different home edges are shown, one for each of the several different type of ratings
+directly over their respective columns.</b>
+<h3><font size=+2>The numbers to the right of a team's schedule strength
+are its rank of schedule - (in parentheses) - and its
+record versus teams in <b><font color="#0000ff">these rating's</font> <font color="#9900ff">CURRENT</font> top 10</b>
+and <b>top 30</b> respectively.</font></h3>
+<b>Teams that appear to be tied to two decimal places in a given column are actually
+different when carried to more decimal places in the computer's internal arithmetic.</b>
+----------------------------------------------------------------------------------------------------------------
+The <b><font color="#0000ff">PREDICTOR</font></b>, is such that the <b>score</b> is the <b>only thing</b> that <b>matters</b>.
+<b><font color="#0000ff">PREDICTOR</font></b> is also known as <b><font color="#0000ff">PURE_POINTS</font>, BALLANTINE, RHEINGOLD, WHITE OWL</b>
+and is a very good <b><font color="#0000ff">PREDICTOR</font></b> of <b>future games</b>.
+----------------------------------------------------------------------------------------------------------------
+<b><font color="#bb0000">GOLDEN_MEAN</font></b> also utilizes the <b>actual SCORES</b> of the games in a different way but is also <b>completely SCORE BASED</b>
+and thus should be a good match for the <b><font color="#0000ff">PURE POINTS</font></b> in terms of predictive accuracy for upcoming games.
+----------------------------------------------------------------------------------------------------------------
+The <b><font color="#006B3C">RECENT</font></b>, is <b>score-based</b> and weights <b><font color="#006B3C">RECENT</font></b> play more heavily than earlier games. Its effect will become
+more pronounced the longer a season goes if a given team happens to have an upward or downward trend.
+----------------------------------------------------------------------------------------------------------------
+The overall <b><font color="#9900ff">RATING</font></b> is a <b>synthesis</b> of the three different <b>SCORE-BASED</b> methods, <b><font color="#0000ff">PREDICTOR(PURE_POINTS)</font></b>, <b><font color="#bb0000">GOLDEN_MEAN</font></b>,
+and <b><font color="#006B3C">RECENT</font></b> and thus should be a good predictor in its own right.
+<h2>These ratings reflect a score of Western Michigan defeating Michigan 12-7 on Saturday, September 5, 2026.
+<a name="Top_of_Page"></a>
+<h2><font size=+2><a href="#Predictions_with_Totals_and_Moneylines"><b>Predictions_with_Totals_and_Moneylines</b></a></h2></font>
+<b>just click on "Predictions_with_Totals_and_Moneylines" and it will take you to the daily predictions at the bottom of the file
+   where you'll also see the additional set of EXPERIMENTAL predictions which are the basic predictions that are adjusted to take into
+   account each team's tendencies of performance at home and away along with the extra picks column of <font size=+2>STRONG RECENT</font></b>
+</pre>
+<b>
+<pre>
+_________________________________________________________________________________________________________________________________________________
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+   1  Georgia              A  = 100.23   12   1   79.48(  16)    2   0  |    6   1  |  101.68    1 |   99.48    1 |  100.23    1 |  103.34    1  SEC                 (A)
+   2  Notre Dame           A  =  94.04   11   1   71.99(  60)    1   0  |    2   1  |   93.89    3 |   95.69    2 |   90.81    3 |   90.64    4  I-A IND.            (A)
+   3  Texas                A  =  93.06   10   3   83.39(   1)    2   1  |    5   3  |   93.16    4 |   94.30    3 |   90.71    4 |   89.50    7  SEC                 (A)
+   4  Ohio State           A  =  91.32    8   4   80.55(  10)    1   2  |    3   4  |   91.91    5 |   92.90    5 |   87.19   10 |   85.50   12  BIG TEN             (A)
+   5  Tennessee            A  =  90.79   10   2   78.54(  19)    1   1  |    4   1  |   91.05    7 |   91.42    8 |   89.03    6 |   90.32    6  SEC                 (A)
+   6  Wake Forest          A  =  90.85   12   1   72.27(  57)    1   1  |    2   1  |   94.52    2 |   88.66   14 |   91.55    2 |   95.30    2  ACC                 (A)
+   7  Miami-Florida        A  =  90.41   11   2   72.67(  54)    1   2  |    1   2  |   89.76    9 |   93.08    4 |   87.26    9 |   85.87   10  ACC                 (A)
+   8  Alabama              A  =  89.85    9   3   78.37(  20)    0   2  |    2   3  |   91.19    6 |   91.47    7 |   85.96   14 |   85.15   13  SEC                 (A)
+   9  Oregon               A  =  89.74    8   4   78.72(  17)    1   0  |    4   3  |   89.36   10 |   90.79    9 |   86.24   13 |   84.78   14  BIG TEN             (A)
+  10  Iowa                 A  =  89.49   10   2   76.35(  27)    0   1  |    4   1  |   89.83    8 |   89.20   11 |   88.46    7 |   90.40    5  BIG TEN             (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  11  Utah                 A  =  89.42   13   0   74.91(  40)    0   0  |    3   0  |   89.00   12 |   89.89   10 |   90.18    5 |   91.77    3  BIG 12              (A)
+  12  Indiana              A  =  88.87   11   2   74.49(  44)    0   1  |    4   2  |   87.94   13 |   92.44    6 |   84.06   17 |   82.24   20  BIG TEN             (A)
+  13  LSU                  A  =  88.68    7   5   80.26(  14)    0   3  |    1   5  |   89.22   11 |   88.85   12 |   86.66   11 |   85.60   11  SEC                 (A)
+  14  Texas Tech           A  =  87.63   11   2   74.07(  47)    0   0  |    2   1  |   84.99   18 |   88.28   16 |   88.13    8 |   87.88    8  BIG 12              (A)
+  15  Mississippi          A  =  87.14    8   4   81.99(   4)    0   2  |    4   4  |   87.86   14 |   88.84   13 |   82.93   18 |   81.91   21  SEC                 (A)
+  16  Oklahoma             A  =  86.53    8   4   80.40(  12)    1   1  |    4   2  |   85.07   17 |   87.25   17 |   84.14   16 |   84.14   16  SEC                 (A)
+  17  Southern California  A  =  86.38    9   3   77.56(  23)    1   1  |    3   3  |   86.09   15 |   88.66   15 |   82.75   19 |   81.11   23  BIG TEN             (A)
+  18  BYU                  A  =  85.80   10   2   74.79(  42)    1   0  |    2   1  |   84.58   19 |   86.11   18 |   86.53   12 |   86.68    9  BIG 12              (A)
+  19  Florida              A  =  84.28    8   4   81.27(   8)    1   1  |    4   3  |   84.01   20 |   85.83   19 |   80.37   27 |   79.87   27  SEC                 (A)
+  20  Louisville           A  =  84.14    8   4   72.81(  52)    0   1  |    0   3  |   85.17   16 |   83.52   25 |   81.55   23 |   82.41   19  ACC                 (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  21  Auburn               A  =  84.03    8   4   80.61(   9)    2   1  |    2   4  |   83.94   21 |   85.47   20 |   81.63   22 |   80.51   25  SEC                 (A)
+  22  Wisconsin            A  =  83.94    8   4   74.46(  45)    0   2  |    1   3  |   83.92   22 |   84.02   23 |   81.86   21 |   82.55   18  BIG TEN             (A)
+  23  Missouri             A  =  83.81    7   5   79.69(  15)    0   2  |    2   4  |   83.82   24 |   85.00   21 |   81.24   25 |   80.12   26  SEC                 (A)
+  24  Washington           A  =  83.20    8   4   76.25(  28)    1   1  |    3   2  |   81.24   29 |   84.70   22 |   80.86   26 |   80.68   24  BIG TEN             (A)
+  25  Arizona              A  =  83.17    9   3   71.92(  61)    0   0  |    0   3  |   83.12   26 |   82.61   27 |   84.20   15 |   84.50   15  BIG 12              (A)
+  26  Nebraska             A  =  82.29    7   5   75.54(  36)    1   2  |    1   4  |   83.68   25 |   81.74   30 |   79.53   30 |   79.60   28  BIG TEN             (A)
+  27  Northwestern         A  =  82.05    7   5   76.51(  25)    0   3  |    0   4  |   83.83   23 |   81.78   29 |   79.04   32 |   79.38   29  BIG TEN             (A)
+  28  UCLA                 A  =  81.95   10   3   74.36(  46)    1   0  |    2   2  |   82.58   27 |   83.85   24 |   77.89   33 |   77.42   35  BIG TEN             (A)
+  29  Kentucky             A  =  81.12    8   4   81.87(   6)    0   2  |    3   4  |   81.18   30 |   83.09   26 |   77.66   34 |   77.12   37  SEC                 (A)
+  30  Oklahoma State       A  =  80.83    8   4   74.52(  43)    1   0  |    1   1  |   81.75   28 |   79.41   34 |   82.27   20 |   81.84   22  BIG 12              (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  31  Houston              A  =  80.45    9   3   73.94(  48)    0   0  |    1   2  |   79.78   33 |   80.99   32 |   80.07   28 |   79.23   30  BIG 12              (A)
+  32  South Carolina       A  =  79.80    6   6   80.29(  13)    1   2  |    3   3  |   79.43   34 |   82.30   28 |   75.88   42 |   73.81   47  SEC                 (A)
+  33  Penn State           A  =  79.60    7   5   71.46(  62)    0   0  |    1   3  |   79.27   35 |   80.91   33 |   75.54   43 |   73.61   49  BIG TEN             (A)
+  34  Texas A&M            A  =  79.33    4   8   82.11(   3)    0   3  |    0   7  |   78.41   37 |   81.23   31 |   75.99   40 |   71.95   52  SEC                 (A)
+  35  Baylor               A  =  79.27    6   6   75.77(  31)    0   0  |    0   3  |   80.20   32 |   78.23   39 |   79.96   29 |   78.76   32  BIG 12              (A)
+  36  Duke                 A  =  78.47    7   5   72.04(  58)    0   2  |    0   2  |   80.63   31 |   77.45   40 |   77.28   35 |   76.51   39  ACC                 (A)
+  37  North Carolina       A  =  77.63    6   6   75.35(  37)    0   2  |    0   3  |   79.06   36 |   75.98   43 |   77.17   36 |   78.14   33  ACC                 (A)
+  38  Illinois             A  =  77.37    6   6   77.65(  22)    1   2  |    2   4  |   77.40   38 |   79.02   35 |   73.85   50 |   71.65   55  BIG TEN             (A)
+  39  Virginia             A  =  77.08    7   5   70.01(  66)    0   1  |    0   1  |   77.09   39 |   75.85   44 |   75.15   45 |   76.15   41  ACC                 (A)
+  40  Clemson              A  =  76.68    8   4   72.45(  56)    0   1  |    0   2  |   74.11   45 |   78.42   36 |   74.16   48 |   74.11   45  ACC                 (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  41  Kansas               A  =  76.39    4   8   75.25(  38)    0   0  |    0   4  |   77.08   40 |   73.11   51 |   79.52   31 |   79.15   31  BIG 12              (A)
+  42  SMU                  A  =  76.10    7   5   70.21(  65)    0   2  |    0   3  |   75.04   42 |   78.23   38 |   71.79   57 |   70.14   64  ACC                 (A)
+  43  Arkansas             A  =  75.43    4   8   83.30(   2)    0   3  |    0   7  |   75.30   41 |   76.44   42 |   72.99   53 |   71.65   56  SEC                 (A)
+  44  TCU                  A  =  75.38    5   7   75.80(  29)    0   0  |    0   4  |   74.82   43 |   74.97   45 |   75.33   44 |   73.64   48  BIG 12              (A)
+  45  Michigan             A  =  75.18    5   7   78.19(  21)    0   3  |    2   4  |   73.04   49 |   78.40   37 |   69.56   65 |   66.57   76  BIG TEN             (A)
+  46  Arizona State        A  =  74.73    6   6   75.65(  34)    0   0  |    0   4  |   72.61   51 |   74.78   47 |   75.00   47 |   74.74   43  BIG 12              (A)
+  47  Boise State          A  =  74.54   11   2   62.70(  76)    0   1  |    0   1  |   73.47   47 |   74.87   46 |   75.93   41 |   75.34   42  PAC-12              (A)
+  48  Vanderbilt           A  =  74.17    4   8   80.46(  11)    0   3  |    0   7  |   72.81   50 |   74.29   49 |   72.74   56 |   71.21   58  SEC                 (A)
+  49  Iowa State           A  =  74.16    6   6   75.71(  32)    0   1  |    1   4  |   73.72   46 |   72.66   52 |   76.74   39 |   77.41   36  BIG 12              (A)
+  50  Minnesota            A  =  73.56    6   6   77.46(  24)    1   0  |    3   3  |   72.20   55 |   74.72   48 |   70.41   60 |   69.35   68  BIG TEN             (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  51  Central Florida(UCF) A  =  72.93    6   6   73.81(  50)    0   0  |    1   1  |   72.33   54 |   72.49   54 |   73.61   51 |   72.50   51  BIG 12              (A)
+  52  Colorado             A  =  72.75    5   7   76.48(  26)    0   0  |    0   4  |   71.92   57 |   72.11   56 |   74.15   49 |   73.98   46  BIG 12              (A)
+  53  Mississippi State    A  =  72.37    5   7   81.30(   7)    0   2  |    1   6  |   72.43   52 |   77.28   41 |   65.91   83 |   62.51   92  SEC                 (A)
+  54  West Virginia        A  =  71.98    5   7   75.80(  30)    0   0  |    0   4  |   70.62   62 |   71.62   57 |   72.86   55 |   71.86   53  BIG 12              (A)
+  55  Georgia Southern     A  =  71.89    9   4   58.93(  91)    0   0  |    0   0  |   74.27   44 |   67.22   73 |   81.43   24 |   83.77   17  SUN BELT EAST       (A)
+  56  Florida State        A  =  71.69    5   7   73.83(  49)    0   2  |    0   4  |   71.59   59 |   73.27   50 |   67.39   75 |   65.09   82  ACC                 (A)
+  57  Maryland             A  =  71.75    4   8   75.22(  39)    0   1  |    1   4  |   71.11   61 |   70.76   63 |   69.80   62 |   70.67   62  BIG TEN             (A)
+  58  Michigan State       A  =  71.56    4   8   78.54(  18)    0   2  |    0   7  |   71.42   60 |   72.13   55 |   68.87   69 |   68.19   73  BIG TEN             (A)
+  59  New Mexico           A  =  71.49   11   2   56.94( 102)    0   0  |    0   1  |   72.06   56 |   70.59   64 |   72.94   54 |   72.84   50  MOUNTAIN WEST       (A)
+  60  Texas State          A  =  71.41    7   5   63.98(  73)    0   1  |    0   1  |   72.38   53 |   68.55   70 |   76.86   38 |   76.79   38  PAC-12              (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  61  Cincinnati           A  =  70.83    6   6   74.84(  41)    0   0  |    1   3  |   69.51   66 |   72.50   53 |   70.22   61 |   68.57   71  BIG 12              (A)
+  62  James Madison        A  =  70.68    9   3   55.30( 115)    0   0  |    0   0  |   71.86   58 |   67.02   74 |   75.11   46 |   76.23   40  SUN BELT EAST       (A)
+  63  Oregon State         A  =  70.57    7   5   63.92(  74)    0   0  |    0   1  |   73.26   48 |   66.25   78 |   77.00   37 |   77.93   34  PAC-12              (A)
+  64  Montana State        AA =  69.93   13   1   46.67( 161)    0   0  |    0   0  |   69.39   67 |   69.64   66 |   69.38   67 |   70.15   63  BIG SKY             (AA)
+  65  South Dakota State   AA =  69.84   12   2   47.75( 158)    0   0  |    0   1  |   69.51   65 |   68.88   67 |   69.41   66 |   70.05   65  MISSOURI VALLEY     (AA)
+  66  NC State             A  =  69.46    5   7   72.03(  59)    0   1  |    1   1  |   69.05   69 |   71.11   61 |   65.09   85 |   63.22   88  ACC                 (A)
+  67  Kansas State         A  =  69.40    4   8   72.75(  53)    0   0  |    0   2  |   67.31   75 |   69.68   65 |   68.72   71 |   66.42   78  BIG 12              (A)
+  68  Purdue               A  =  69.25    3   9   81.97(   5)    0   3  |    0   7  |   70.35   63 |   71.37   58 |   64.11   90 |   61.97   96  BIG TEN             (A)
+  69  Virginia Tech        A  =  69.08    6   6   68.52(  67)    0   1  |    0   1  |   67.93   72 |   70.92   62 |   64.29   89 |   62.77   90  ACC                 (A)
+  70  Pittsburgh           A  =  68.94    6   6   68.49(  68)    0   1  |    0   2  |   68.35   71 |   71.30   59 |   63.19   93 |   60.74  102  ACC                 (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  71  Syracuse             A  =  68.84    5   7   72.55(  55)    0   1  |    0   2  |   69.85   64 |   68.68   68 |   65.77   84 |   64.76   84  ACC                 (A)
+  72  Liberty              A  =  68.45   11   2   51.59( 137)    0   0  |    0   0  |   68.54   70 |   66.26   77 |   73.24   52 |   74.59   44  CONF-USA            (A)
+  73  Stanford             A  =  68.21    7   5   73.74(  51)    0   3  |    0   4  |   66.63   76 |   71.30   60 |   64.57   87 |   65.21   81  ACC                 (A)
+  74  Tulsa                A  =  67.53    7   5   60.17(  83)    0   0  |    1   0  |   69.06   68 |   65.49   79 |   70.89   58 |   70.82   61  AMERICAN            (A)
+  75  UTSA                 A  =  67.40   11   2   60.98(  81)    0   1  |    0   1  |   65.23   82 |   68.64   69 |   69.06   68 |   69.13   69  AMERICAN            (A)
+  76  North Texas          A  =  66.53    8   5   62.01(  78)    0   0  |    0   1  |   67.40   73 |   64.89   81 |   68.84   70 |   69.55   66  AMERICAN            (A)
+  77  Rutgers              A  =  66.28    3   9   75.63(  35)    0   0  |    0   5  |   66.04   78 |   65.27   80 |   63.90   91 |   62.82   89  BIG TEN             (A)
+  78  North Dakota State   A  =  66.11   10   3   55.52( 113)    0   0  |    0   0  |   64.67   84 |   66.76   75 |   66.77   78 |   66.68   75  MOUNTAIN WEST       (A)
+  79  Georgia Tech         A  =  65.96    3   9   75.70(  33)    0   3  |    0   4  |   64.36   86 |   68.15   71 |   61.97   96 |   59.20  108  ACC                 (A)
+  80  Louisiana Tech       A  =  65.82    9   4   57.99(  97)    0   0  |    0   1  |   66.26   77 |   63.54   84 |   70.77   59 |   71.78   54  SUN BELT WEST       (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  81  Boston College       A  =  65.74    5   7   71.29(  64)    0   2  |    0   2  |   64.50   85 |   67.27   72 |   63.51   92 |   63.69   87  ACC                 (A)
+  82  Florida Atlantic     A  =  65.62    8   4   59.04(  89)    0   0  |    0   1  |   65.32   81 |   63.95   83 |   69.72   63 |   71.12   59  AMERICAN            (A)
+  83  Memphis              A  =  65.23    8   4   56.85( 103)    0   0  |    0   0  |   65.36   80 |   64.25   82 |   66.18   80 |   65.23   80  AMERICAN            (A)
+  84  Stephen F. Austin    AA =  65.11   13   1   40.51( 195)    0   0  |    0   0  |   67.37   74 |   61.18   94 |   68.50   72 |   71.40   57  SOUTHLAND           (AA)
+  85  Air Force            A  =  64.99    9   3   57.25(  99)    0   0  |    0   0  |   64.72   83 |   63.28   85 |   68.29   73 |   69.38   67  MOUNTAIN WEST       (A)
+  86  Connecticut          A  =  64.08    7   5   59.30(  86)    0   0  |    0   0  |   65.41   79 |   62.20   89 |   66.82   77 |   66.76   74  I-A IND.            (A)
+  87  Fresno State         A  =  63.84    6   6   63.60(  75)    0   0  |    0   1  |   63.63   87 |   62.98   87 |   66.48   79 |   65.58   79  PAC-12              (A)
+  88  Army West Point      A  =  63.62    7   5   59.09(  87)    0   0  |    0   0  |   63.13   88 |   62.81   88 |   64.95   86 |   64.15   85  AMERICAN            (A)
+  89  UNLV                 A  =  63.26    8   4   58.75(  95)    0   0  |    0   0  |   61.28   93 |   63.27   86 |   64.55   88 |   64.82   83  MOUNTAIN WEST       (A)
+  90  Jacksonville State   A  =  62.80   10   3   54.75( 121)    0   0  |    0   0  |   61.80   92 |   61.25   92 |   67.85   74 |   69.08   70  CONF-USA            (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  91  San Diego State      A  =  62.78    6   7   65.65(  72)    0   0  |    0   1  |   60.11   99 |   61.20   93 |   66.99   76 |   68.30   72  PAC-12              (A)
+  92  Utah State           A  =  62.57    5   7   66.49(  71)    0   0  |    0   2  |   62.62   90 |   58.94  101 |   69.59   64 |   70.94   60  PAC-12              (A)
+  93  California           A  =  62.37    4   8   71.40(  63)    0   1  |    0   2  |   60.93   95 |   66.36   76 |   55.86  117 |   52.61  135  ACC                 (A)
+  94  Louisiana-Lafayette  A  =  62.30    9   3   53.03( 131)    0   0  |    0   1  |   62.24   91 |   60.91   95 |   65.93   82 |   66.55   77  SUN BELT WEST       (A)
+  95  Washington State     A  =  62.08    3   9   67.31(  69)    0   0  |    0   2  |   62.95   89 |   58.81  103 |   66.14   81 |   64.03   86  PAC-12              (A)
+  96  Navy                 A  =  61.73    5   7   62.19(  77)    0   1  |    0   1  |   60.77   97 |   60.85   96 |   63.10   94 |   61.95   97  AMERICAN            (A)
+  97  Toledo               A  =  61.41   11   2   51.75( 135)    0   0  |    0   0  |   61.01   94 |   61.56   91 |   62.07   95 |   62.51   91  MAC                 (A)
+  98  Western Michigan     A  =  60.70    9   3   53.66( 128)    0   0  |    0   0  |   60.82   96 |   61.74   90 |   59.65  105 |   58.87  110  MAC                 (A)
+  99  South Dakota         AA =  60.45   11   3   49.33( 150)    0   0  |    0   0  |   59.69  100 |   60.56   97 |   60.81   98 |   61.66   98  MISSOURI VALLEY     (AA)
+ 100  South Florida        A  =  60.02    7   5   54.96( 120)    0   0  |    0   0  |   58.75  101 |   59.80   98 |   60.71  101 |   59.81  105  AMERICAN            (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 101  Youngstown State     AA =  59.47    9   4   49.57( 147)    0   0  |    0   1  |   60.65   98 |   59.13  100 |   59.15  108 |   59.33  107  MISSOURI VALLEY     (AA)
+ 102  Miami-Ohio           A  =  58.98    8   4   53.52( 129)    0   0  |    0   0  |   57.93  102 |   58.37  104 |   60.48  102 |   62.05   94  MAC                 (A)
+ 103  Tarleton State       AA =  57.74   13   1   42.37( 183)    0   0  |    0   0  |   57.21  104 |   59.21   99 |   56.73  113 |   56.17  115  UAC                 (AA)
+ 104  Wyoming              A  =  57.39    7   5   56.18( 108)    0   0  |    0   0  |   56.57  106 |   56.02  107 |   60.78  100 |   62.03   95  MOUNTAIN WEST       (A)
+ 105  Tulane               A  =  57.19    6   6   61.58(  80)    0   0  |    0   0  |   53.81  117 |   58.86  102 |   57.47  111 |   57.32  111  AMERICAN            (A)
+ 106  South Alabama        A  =  57.02    7   5   54.57( 122)    0   0  |    0   1  |   56.48  107 |   55.86  108 |   59.78  104 |   60.59  103  SUN BELT WEST       (A)
+ 107  East Carolina        A  =  56.67    7   5   56.10( 110)    0   1  |    0   1  |   54.87  113 |   57.04  105 |   57.24  112 |   56.81  113  AMERICAN            (A)
+ 108  Buffalo              A  =  56.58    9   4   51.88( 134)    0   0  |    0   0  |   55.81  111 |   56.37  106 |   59.32  107 |   61.16   99  MAC                 (A)
+ 109  Delaware             A  =  56.49    6   6   55.75( 111)    0   0  |    0   0  |   56.18  109 |   55.10  111 |   59.41  106 |   59.64  106  CONF-USA            (A)
+ 110  UAB                  A  =  56.47    6   6   58.92(  92)    0   0  |    0   0  |   57.14  105 |   54.93  113 |   59.84  103 |   60.82  101  AMERICAN            (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 111  Kennesaw State       A  =  56.42    6   6   54.42( 123)    0   1  |    0   1  |   56.02  110 |   53.82  118 |   60.78   99 |   62.07   93  CONF-USA            (A)
+ 112  Georgia State        A  =  56.04    5   7   56.20( 107)    0   0  |    0   0  |   57.66  103 |   52.96  121 |   60.95   97 |   61.14  100  SUN BELT EAST       (A)
+ 113  Nevada               A  =  56.02    5   7   58.86(  93)    0   0  |    0   1  |   56.43  108 |   54.35  116 |   58.65  109 |   58.90  109  MOUNTAIN WEST       (A)
+ 114  Ohio                 A  =  54.94    8   4   51.11( 140)    0   0  |    0   1  |   55.20  112 |   55.33  110 |   55.02  120 |   54.08  129  MAC                 (A)
+ 115  Northern Arizona     AA =  54.72   10   4   47.99( 155)    0   0  |    0   1  |   54.64  114 |   54.61  115 |   55.57  119 |   56.63  114  BIG SKY             (AA)
+ 116  North Dakota         AA =  54.66    9   5   48.43( 152)    0   0  |    0   1  |   53.33  122 |   55.56  109 |   53.39  132 |   53.54  132  MISSOURI VALLEY     (AA)
+ 117  Appalachian State    A  =  53.94    7   5   55.04( 118)    0   0  |    0   0  |   53.46  121 |   53.38  120 |   55.87  116 |   55.34  120  SUN BELT EAST       (A)
+ 118  Montana              AA =  53.79    9   5   47.72( 159)    0   0  |    0   0  |   52.51  125 |   54.85  114 |   52.13  136 |   51.68  137  BIG SKY             (AA)
+ 119  Central Michigan     A  =  53.57    6   6   53.72( 127)    0   1  |    0   1  |   52.95  123 |   53.40  119 |   54.98  121 |   54.82  124  MAC                 (A)
+ 120  San Jose State       A  =  53.43    5   8   57.48(  98)    0   0  |    0   1  |   53.99  116 |   51.53  125 |   55.79  118 |   55.96  117  MOUNTAIN WEST       (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 121  Mercer               AA =  53.32   11   3   44.14( 170)    0   0  |    0   0  |   53.48  120 |   54.97  112 |   51.20  139 |   50.78  141  SOUTHERN            (AA)
+ 122  Hawai'i              A  =  53.27    4   8   56.99( 101)    0   0  |    0   0  |   52.28  127 |   52.46  123 |   54.55  129 |   52.44  136  MOUNTAIN WEST       (A)
+ 123  Incarnate Word       AA =  53.24    8   5   42.85( 181)    0   0  |    0   0  |   54.38  115 |   50.44  133 |   56.13  114 |   57.10  112  SOUTHLAND           (AA)
+ 124  Marshall             A  =  53.09    7   5   54.37( 124)    0   0  |    0   0  |   49.82  138 |   54.16  117 |   55.90  115 |   55.42  119  SUN BELT EAST       (A)
+ 125  Middle Tennessee     A  =  53.05    7   5   54.21( 126)    0   0  |    0   0  |   52.45  126 |   51.49  126 |   57.65  110 |   59.90  104  CONF-USA            (A)
+ 126  Idaho State          AA =  52.54    7   6   47.91( 156)    0   0  |    0   0  |   53.62  118 |   50.61  132 |   54.63  128 |   56.07  116  BIG SKY             (AA)
+ 127  Weber State          AA =  52.20    9   5   47.51( 160)    0   0  |    0   0  |   52.68  124 |   51.44  127 |   54.01  131 |   54.68  126  BIG SKY             (AA)
+ 128  Temple               A  =  52.16    3   9   58.95(  90)    0   0  |    0   0  |   52.00  128 |   49.72  138 |   54.27  130 |   54.24  128  AMERICAN            (A)
+ 129  Tennessee Tech       AA =  52.15   10   4   43.60( 175)    0   0  |    0   0  |   53.49  119 |   50.93  130 |   51.30  138 |   53.39  133  SOUTHERN            (AA)
+ 130  Arkansas State       A  =  51.97    5   7   55.27( 116)    0   0  |    0   0  |   50.34  134 |   51.25  128 |   54.93  122 |   55.27  121  SUN BELT WEST       (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 131  Western Kentucky     A  =  51.72    4   8   56.40( 106)    0   1  |    0   2  |   50.15  135 |   50.28  135 |   54.81  125 |   53.82  130  CONF-USA            (A)
+ 132  Colorado State       A  =  51.71    3   9   66.59(  70)    0   0  |    0   1  |   48.62  144 |   52.69  122 |   54.77  126 |   54.71  125  PAC-12              (A)
+ 133  Illinois State       AA =  51.63    8   5   50.07( 142)    0   0  |    0   0  |   51.62  129 |   51.92  124 |   50.65  142 |   50.17  143  MISSOURI VALLEY     (AA)
+ 134  Fla. International   A  =  51.63    5   7   55.02( 119)    0   0  |    0   0  |   50.69  132 |   50.87  131 |   54.63  127 |   54.42  127  CONF-USA            (A)
+ 135  Austin Peay          AA =  51.08   10   5   43.60( 176)    0   0  |    0   0  |   51.06  130 |   51.00  129 |   51.06  141 |   51.25  140  UAC                 (AA)
+ 136  Coastal Carolina     A  =  50.68    4   8   59.08(  88)    0   0  |    0   0  |   49.61  140 |   49.99  136 |   53.32  133 |   53.68  131  SUN BELT EAST       (A)
+ 137  Old Dominion         A  =  50.04    3   9   58.76(  94)    0   0  |    0   0  |   47.36  151 |   49.57  139 |   52.16  135 |   51.29  139  SUN BELT EAST       (A)
+ 138  Rice                 A  =  49.99    2  10   62.00(  79)    0   1  |    0   1  |   50.55  133 |   48.03  143 |   51.99  137 |   51.64  138  AMERICAN            (A)
+ 139  Missouri State       A  =  49.94    4   8   56.12( 109)    0   0  |    0   0  |   49.98  137 |   47.09  148 |   54.89  123 |   55.21  122  CONF-USA            (A)
+ 140  Southern Miss        A  =  49.92    4   8   57.00( 100)    0   0  |    0   1  |   49.61  141 |   47.88  144 |   54.82  124 |   55.07  123  SUN BELT WEST       (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 141  Lamar                AA =  49.76   10   3   43.32( 177)    0   0  |    0   0  |   51.01  131 |   50.32  134 |   50.36  144 |   50.73  142  SOUTHLAND           (AA)
+ 142  Idaho                AA =  49.34    5   7   49.39( 149)    0   0  |    0   1  |   50.00  136 |   48.11  142 |   49.35  145 |   48.74  148  BIG SKY             (AA)
+ 143  Harvard              AA =  49.10    9   3   40.60( 194)    0   0  |    0   0  |   49.72  139 |   49.81  137 |   45.92  157 |   46.41  161  IVY LEAGUE          (AA)
+ 144  Abilene Christian    AA =  48.76    6   6   49.86( 144)    0   0  |    0   1  |   49.49  142 |   47.39  146 |   48.41  150 |   48.55  149  UAC                 (AA)
+ 145  Troy                 A  =  48.38    4   8   58.74(  96)    0   0  |    0   1  |   47.39  150 |   48.99  140 |   49.07  146 |   45.92  164  SUN BELT WEST       (A)
+ 146  Eastern Michigan     A  =  48.22    5   7   52.70( 132)    0   0  |    0   1  |   47.44  148 |   48.22  141 |   49.01  147 |   48.82  147  MAC                 (A)
+ 147  Southern Utah        AA =  47.97    6   6   45.24( 164)    0   0  |    0   0  |   48.24  146 |   46.56  149 |   48.65  148 |   49.27  145  BIG SKY             (AA)
+ 148  Southern Illinois    AA =  47.44    5   7   49.85( 145)    0   0  |    0   0  |   45.86  155 |   47.87  145 |   47.88  153 |   46.32  162  MISSOURI VALLEY     (AA)
+ 149  Western Illinois     AA =  47.09    8   5   41.30( 191)    0   0  |    0   1  |   49.10  143 |   42.61  161 |   53.25  134 |   55.57  118  OVC-BIG SOUTH       (AA)
+ 150  Chattanooga          AA =  46.76    7   5   43.06( 180)    0   1  |    0   1  |   47.93  147 |   46.16  150 |   46.35  156 |   46.94  159  SOUTHERN            (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 151  Bowling Green        A  =  46.71    3   9   56.80( 104)    0   0  |    0   1  |   46.73  153 |   46.04  151 |   47.71  154 |   47.00  157  MAC                 (A)
+ 152  New Mexico State     A  =  46.66    3   9   55.74( 112)    0   0  |    0   0  |   46.48  154 |   45.09  155 |   50.50  143 |   49.22  146  CONF-USA            (A)
+ 153  Massachusetts        A  =  46.34    6   6   49.46( 148)    0   0  |    0   0  |   48.50  145 |   45.19  153 |   48.44  149 |   49.60  144  MAC                 (A)
+ 154  East Tennessee State AA =  46.11    7   5   42.05( 186)    0   0  |    0   0  |   47.41  149 |   44.84  157 |   45.51  159 |   47.06  156  SOUTHERN            (AA)
+ 155  Western Carolina     AA =  45.25    7   5   43.98( 173)    0   0  |    0   0  |   45.31  157 |   45.18  154 |   44.26  166 |   45.72  166  SOUTHERN            (AA)
+ 156  North Alabama        AA =  45.07    7   5   44.03( 171)    0   0  |    0   0  |   46.90  152 |   43.81  158 |   45.18  162 |   46.99  158  UAC                 (AA)
+ 157  Charlotte            A  =  45.05    1  11   59.59(  85)    0   0  |    0   1  |   44.60  158 |   41.23  169 |   51.17  140 |   53.10  134  AMERICAN            (A)
+ 158  UC Davis             AA =  44.51    8   4   42.54( 182)    0   0  |    0   0  |   42.18  172 |   47.22  147 |   41.33  178 |   40.28  185  BIG SKY             (AA)
+ 159  Yale                 AA =  44.58    6   4   38.02( 210)    0   0  |    0   0  |   44.42  160 |   43.58  159 |   42.87  172 |   44.15  169  IVY LEAGUE          (AA)
+ 160  Northern Illinois    A  =  44.46    1  11   59.97(  84)    0   1  |    0   2  |   44.47  159 |   41.28  168 |   48.11  151 |   48.23  151  MOUNTAIN WEST       (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 161  Ball State           A  =  44.46    3   9   54.32( 125)    0   1  |    0   2  |   45.35  156 |   41.82  165 |   47.35  155 |   48.37  150  MAC                 (A)
+ 162  LouisianaMonroe(ULM) A  =  43.86    2  10   56.63( 105)    0   0  |    0   0  |   43.17  163 |   42.01  163 |   48.08  152 |   47.73  152  SUN BELT WEST       (A)
+ 163  Northern Iowa        AA =  43.82    4   7   51.08( 141)    0   1  |    0   1  |   43.09  166 |   42.44  162 |   44.81  164 |   46.49  160  MISSOURI VALLEY     (AA)
+ 164  Villanova            AA =  43.24    7   5   33.87( 244)    0   0  |    0   1  |   42.46  171 |   42.87  160 |   41.18  179 |   41.72  179  PATRIOT             (AA)
+ 165  Albany-NY            AA =  43.16    8   5   37.69( 211)    0   0  |    0   0  |   44.31  161 |   40.88  173 |   44.14  167 |   47.45  154  COASTAL ATHLETIC    (AA)
+ 166  SE Missouri State    AA =  42.96    7   5   39.95( 197)    0   0  |    0   0  |   42.85  169 |   41.55  167 |   44.38  165 |   45.93  163  OVC-BIG SOUTH       (AA)
+ 167  Lehigh               AA =  42.80   11   3   37.24( 216)    0   0  |    0   0  |   42.86  168 |   45.57  152 |   38.35  192 |   37.83  197  PATRIOT             (AA)
+ 168  Prairie View A&M     AA =  42.65    9   5   36.70( 220)    0   0  |    0   0  |   43.15  164 |   40.83  174 |   45.42  160 |   47.33  155  SWAC-WEST           (AA)
+ 169  Monmouth-NJ          AA =  42.62    9   4   38.90( 205)    0   0  |    0   0  |   41.82  177 |   45.08  156 |   38.90  188 |   39.19  190  COASTAL ATHLETIC    (AA)
+ 170  Akron                A  =  42.54    2  10   55.33( 114)    0   1  |    0   1  |   42.57  170 |   40.88  172 |   44.84  163 |   43.61  172  MAC                 (A)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 171  Kent State           A  =  42.01    3   9   53.33( 130)    0   1  |    0   1  |   41.77  179 |   41.15  170 |   43.62  168 |   43.95  170  MAC                 (A)
+ 172  Central Arkansas     AA =  41.93    5   7   45.15( 165)    0   0  |    0   0  |   41.87  176 |   39.94  178 |   42.55  173 |   44.28  167  UAC                 (AA)
+ 173  Sam Houston State    A  =  41.61    1  11   55.13( 117)    0   0  |    0   1  |   42.95  167 |   38.26  189 |   45.87  158 |   44.18  168  CONF-USA            (A)
+ 174  SE Louisiana         AA =  41.42    6   6   41.49( 189)    0   0  |    0   0  |   40.19  185 |   40.62  175 |   43.03  171 |   43.39  173  SOUTHLAND           (AA)
+ 175  Northern Colorado    AA =  41.46    3   9   51.24( 139)    0   0  |    0   0  |   43.10  165 |   37.21  197 |   45.34  161 |   47.64  153  BIG SKY             (AA)
+ 176  Campbell             AA =  41.36    8   4   38.15( 209)    0   0  |    0   1  |   43.75  162 |   42.00  164 |   38.35  191 |   39.02  192  COASTAL ATHLETIC    (AA)
+ 177  Dartmouth            AA =  40.99    5   5   39.99( 196)    0   0  |    0   0  |   40.79  183 |   41.62  166 |   39.10  187 |   39.12  191  IVY LEAGUE          (AA)
+ 178  Wofford              AA =  40.59    5   7   43.10( 179)    0   0  |    0   1  |   41.36  182 |   39.29  181 |   40.36  181 |   42.15  178  SOUTHERN            (AA)
+ 179  Samford              AA =  40.52    4   8   47.84( 157)    0   0  |    0   1  |   41.76  180 |   38.60  184 |   41.66  176 |   43.16  174  SOUTHERN            (AA)
+ 180  Eastern Kentucky     AA =  40.39    4   8   46.56( 162)    0   0  |    0   0  |   39.87  187 |   40.93  171 |   40.22  183 |   39.44  189  UAC                 (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 181  Furman               AA =  40.14    4   8   42.16( 185)    0   1  |    0   1  |   42.06  173 |   37.50  195 |   40.41  180 |   41.43  180  SOUTHERN            (AA)
+ 182  UTEP                 A  =  39.94    1  11   60.92(  82)    0   0  |    0   1  |   38.82  192 |   38.11  192 |   43.34  169 |   43.01  175  MOUNTAIN WEST       (A)
+ 183  Brown                AA =  39.91    6   4   38.22( 207)    0   0  |    0   0  |   41.53  181 |   40.13  177 |   37.67  195 |   39.00  193  IVY LEAGUE          (AA)
+ 184  Sacramento State     A  =  39.61    2  10   51.71( 136)    0   0  |    0   0  |   38.28  196 |   37.59  194 |   43.16  170 |   43.80  171  MAC                 (A)
+ 185  Alabama A&M          AA =  39.50    9   4   29.93( 259)    0   0  |    0   0  |   41.81  178 |   35.34  210 |   42.32  174 |   45.90  165  SWAC-EAST           (AA)
+ 186  Eastern Washington   AA =  38.95    3   9   49.28( 151)    0   0  |    0   1  |   38.78  193 |   39.12  182 |   37.85  193 |   36.79  202  BIG SKY             (AA)
+ 187  UTRGV                AA =  39.01    6   6   41.40( 190)    0   0  |    0   0  |   36.84  199 |   39.72  179 |   39.12  186 |   39.47  188  SOUTHLAND           (AA)
+ 188  SC State             AA =  38.99   10   3   32.17( 254)    0   0  |    0   0  |   39.40  191 |   39.54  180 |   37.38  197 |   36.87  200  MEAC                (AA)
+ 189  Tennessee-Martin     AA =  38.99    6   6   41.65( 188)    0   0  |    0   0  |   36.05  204 |   38.45  187 |   41.34  177 |   42.84  176  OVC-BIG SOUTH       (AA)
+ 190  Butler               AA =  39.07   10   2   27.91( 263)    0   0  |    0   0  |   41.99  175 |   38.60  185 |   36.20  201 |   38.71  195  PIONEER             (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 191  Holy Cross           AA =  38.80    7   5   37.39( 215)    0   0  |    0   0  |   38.55  195 |   39.12  183 |   36.59  199 |   37.49  198  PATRIOT             (AA)
+ 192  Bryant               AA =  38.42    8   4   35.67( 231)    0   0  |    0   0  |   39.47  190 |   38.58  186 |   37.57  196 |   39.51  187  COASTAL ATHLETIC    (AA)
+ 193  West Florida         AA =  38.38    5   5   46.44( 163)    0   0  |    0   0  |   40.56  184 |   38.11  191 |   38.67  190 |   40.85  183  UAC                 (AA)
+ 194  Cornell              AA =  38.24    4   6   39.49( 199)    0   0  |    0   0  |   40.12  186 |   38.18  190 |   36.17  202 |   37.05  199  IVY LEAGUE          (AA)
+ 195  Murray State         AA =  37.94    3   9   51.50( 138)    0   0  |    0   1  |   38.61  194 |   36.42  201 |   41.80  175 |   41.39  181  MISSOURI VALLEY     (AA)
+ 196  Princeton            AA =  37.96    6   4   39.00( 204)    0   0  |    0   0  |   38.20  197 |   40.27  176 |   33.69  213 |   32.73  218  IVY LEAGUE          (AA)
+ 197  Central Connecticut  AA =  37.93    6   5   34.95( 238)    0   0  |    0   0  |   39.63  189 |   35.84  205 |   39.66  185 |   40.29  184  NORTHEAST           (AA)
+ 198  Colgate              AA =  37.69    7   5   36.96( 218)    0   0  |    0   0  |   39.77  188 |   38.34  188 |   33.86  211 |   34.68  210  PATRIOT             (AA)
+ 199  Ark.-Pine Bluff      AA =  37.77    7   4   33.00( 249)    0   0  |    0   1  |   42.00  174 |   34.18  215 |   40.24  182 |   42.81  177  SWAC-WEST           (AA)
+ 200  McNeese State        AA =  37.41    5   7   44.30( 167)    0   0  |    0   1  |   37.00  198 |   35.76  208 |   40.03  184 |   41.23  182  SOUTHLAND           (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 201  Pennsylvania         AA =  37.01    5   5   38.79( 206)    0   0  |    0   0  |   36.27  203 |   37.83  193 |   35.24  207 |   35.69  206  IVY LEAGUE          (AA)
+ 202  Jackson State        AA =  36.90    8   3   30.82( 256)    0   0  |    0   0  |   35.48  210 |   37.48  196 |   35.21  208 |   35.44  208  SWAC-EAST           (AA)
+ 203  Portland State       AA =  36.29    3   9   52.08( 133)    0   1  |    0   1  |   35.59  209 |   36.79  199 |   36.41  200 |   36.84  201  BIG SKY             (AA)
+ 204  Utah Tech            AA =  36.15    1  11   49.74( 146)    0   0  |    0   1  |   36.55  200 |   33.32  220 |   38.76  189 |   40.24  186  BIG SKY             (AA)
+ 205  Duquesne             AA =  36.21    6   5   35.23( 236)    0   0  |    0   0  |   35.11  214 |   35.83  206 |   37.73  194 |   38.80  194  NORTHEAST           (AA)
+ 206  Lindenwood           AA =  36.06    5   6   39.37( 201)    0   0  |    0   0  |   35.34  212 |   35.78  207 |   37.16  198 |   38.01  196  OVC-BIG SOUTH       (AA)
+ 207  Cal Poly-SLO         AA =  35.78    4   8   48.09( 154)    0   0  |    0   0  |   35.84  206 |   35.36  209 |   35.67  205 |   35.52  207  BIG SKY             (AA)
+ 208  Gardner-Webb         AA =  35.65    3   9   43.14( 178)    0   0  |    0   0  |   36.35  201 |   35.15  211 |   35.63  206 |   33.60  215  OVC-BIG SOUTH       (AA)
+ 209  Towson               AA =  35.58    4   8   36.64( 221)    0   0  |    0   0  |   36.04  205 |   33.25  221 |   34.58  209 |   36.06  204  COASTAL ATHLETIC    (AA)
+ 210  Eastern Illinois     AA =  35.49    4   8   42.19( 184)    0   0  |    0   0  |   36.28  202 |   35.87  204 |   35.76  204 |   34.63  211  OVC-BIG SOUTH       (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 211  Elon                 AA =  35.26    6   6   33.83( 245)    0   0  |    0   0  |   35.34  213 |   34.79  212 |   32.44  215 |   32.29  224  COASTAL ATHLETIC    (AA)
+ 212  Stony Brook          AA =  35.04    6   6   36.17( 223)    0   0  |    0   0  |   35.69  208 |   36.67  200 |   31.01  226 |   30.10  232  COASTAL ATHLETIC    (AA)
+ 213  Charleston Southern  AA =  34.98    4   8   40.80( 192)    0   0  |    0   0  |   35.41  211 |   33.64  218 |   36.17  203 |   36.70  203  OVC-BIG SOUTH       (AA)
+ 214  Dayton               AA =  35.08   10   2   26.95( 264)    0   0  |    0   0  |   35.75  207 |   36.27  203 |   31.59  221 |   34.75  209  PIONEER             (AA)
+ 215  Rhode Island         AA =  34.43    5   7   37.51( 213)    0   0  |    0   0  |   33.45  219 |   37.05  198 |   28.77  234 |   26.33  243  COASTAL ATHLETIC    (AA)
+ 216  NC Central           AA =  34.22    6   6   33.45( 246)    0   0  |    0   0  |   33.82  218 |   33.95  217 |   32.97  214 |   32.70  219  MEAC                (AA)
+ 217  Southern U.          AA =  34.21    7   5   33.90( 243)    0   0  |    0   0  |   34.14  216 |   33.48  219 |   34.38  210 |   35.75  205  SWAC-WEST           (AA)
+ 218  St. Thomas-Mn.       AA =  34.20    9   3   28.68( 261)    0   0  |    0   0  |   34.62  215 |   34.31  213 |   30.22  230 |   32.75  217  PIONEER             (AA)
+ 219  Indiana State        AA =  33.19    2  10   49.88( 143)    0   0  |    0   0  |   33.00  221 |   32.64  224 |   33.72  212 |   33.19  216  MISSOURI VALLEY     (AA)
+ 220  Richmond             AA =  32.82    7   5   35.86( 226)    0   0  |    0   0  |   30.82  229 |   36.28  202 |   27.31  239 |   26.61  241  PATRIOT             (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 221  San Diego            AA =  32.94    6   5   32.33( 253)    0   0  |    0   0  |   32.70  222 |   32.54  225 |   31.55  222 |   33.91  212  PIONEER             (AA)
+ 222  Sacred Heart         AA =  32.77    5   6   34.26( 241)    0   0  |    0   0  |   33.94  217 |   31.42  227 |   32.37  216 |   33.88  213  COASTAL ATHLETIC    (AA)
+ 223  The Citadel          AA =  32.64    3   9   44.91( 166)    0   0  |    0   0  |   33.29  220 |   31.81  226 |   32.32  217 |   32.39  222  SOUTHERN            (AA)
+ 224  Alabama State        AA =  32.69    7   5   33.15( 248)    0   0  |    0   0  |   30.43  231 |   34.29  214 |   30.26  229 |   30.54  230  SWAC-EAST           (AA)
+ 225  New Hampshire        AA =  32.27    5   7   36.51( 222)    0   0  |    0   0  |   30.41  232 |   34.05  216 |   28.67  236 |   27.90  237  COASTAL ATHLETIC    (AA)
+ 226  Lafayette            AA =  32.05    4   7   35.65( 232)    0   0  |    0   0  |   31.67  226 |   32.70  223 |   28.73  235 |   28.73  234  PATRIOT             (AA)
+ 227  LIU Post             AA =  30.98    5   8   39.45( 200)    0   0  |    0   0  |   30.57  230 |   30.62  232 |   32.02  218 |   32.66  220  NORTHEAST           (AA)
+ 228  Columbia             AA =  31.28    5   5   37.53( 212)    0   0  |    0   0  |   30.02  235 |   33.00  222 |   28.18  237 |   28.49  235  IVY LEAGUE          (AA)
+ 229  Fordham              AA =  30.93    4   8   36.97( 217)    0   0  |    0   0  |   31.58  227 |   30.78  230 |   29.58  232 |   30.16  231  PATRIOT             (AA)
+ 230  Houston Christian    AA =  30.99    5   7   44.14( 169)    0   0  |    0   0  |   31.84  224 |   31.24  228 |   31.02  225 |   30.74  229  SOUTHLAND           (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 231  NC A&T               AA =  30.89    5   7   35.71( 230)    0   0  |    0   0  |   31.75  225 |   29.36  238 |   31.22  224 |   33.71  214  COASTAL ATHLETIC    (AA)
+ 232  Grambling State      AA =  31.10    5   6   35.94( 224)    0   0  |    0   0  |   30.36  233 |   30.58  233 |   31.64  220 |   32.57  221  SWAC-WEST           (AA)
+ 233  Alcorn State         AA =  30.82    6   6   35.59( 234)    0   0  |    0   0  |   31.39  228 |   30.12  234 |   30.42  228 |   30.94  228  SWAC-WEST           (AA)
+ 234  Norfolk State        AA =  30.77    5   7   32.64( 251)    0   0  |    0   0  |   32.68  223 |   28.77  242 |   30.83  227 |   31.64  226  MEAC                (AA)
+ 235  Tennessee State      AA =  30.47    4   8   38.16( 208)    0   1  |    0   1  |   30.24  234 |   29.53  237 |   31.81  219 |   31.99  225  OVC-BIG SOUTH       (AA)
+ 236  Robert Morris        AA =  30.18    6   6   32.57( 252)    0   0  |    0   0  |   29.96  236 |   29.23  239 |   31.45  223 |   32.34  223  NORTHEAST           (AA)
+ 237  Delaware State       AA =  29.63    6   6   35.80( 227)    0   0  |    0   0  |   29.44  237 |   29.74  236 |   29.00  233 |   29.86  233  MEAC                (AA)
+ 238  Merrimack            AA =  29.19    5   7   39.79( 198)    0   1  |    0   1  |   28.75  238 |   30.10  235 |   26.82  242 |   27.02  239  I-AA IND.           (AA)
+ 239  Morgan State         AA =  29.24    6   6   35.57( 235)    0   0  |    0   0  |   28.59  239 |   30.87  229 |   27.13  241 |   26.82  240  MEAC                (AA)
+ 240  William & Mary       AA =  29.09    4   8   35.73( 229)    0   0  |    0   0  |   27.03  243 |   30.63  231 |   24.54  248 |   24.18  248  PATRIOT             (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 241  East Texas A&M       AA =  29.11    3   9   43.73( 174)    0   0  |    0   0  |   27.73  242 |   28.89  241 |   29.95  231 |   31.09  227  SOUTHLAND           (AA)
+ 242  Howard               AA =  28.00    5   7   36.80( 219)    0   0  |    0   1  |   27.00  245 |   29.12  240 |   25.87  244 |   26.45  242  MEAC                (AA)
+ 243  Stonehill College    AA =  27.48    4   8   34.71( 239)    0   0  |    0   0  |   28.27  240 |   27.87  245 |   27.13  240 |   26.28  244  NORTHEAST           (AA)
+ 244  Georgetown           AA =  27.67    3   7   35.60( 233)    0   0  |    0   0  |   27.90  241 |   28.03  243 |   25.61  246 |   26.02  245  PATRIOT             (AA)
+ 245  Maine                AA =  26.81    1  10   39.21( 203)    0   0  |    0   0  |   26.40  247 |   26.81  247 |   23.59  251 |   21.83  253  COASTAL ATHLETIC    (AA)
+ 246  West Georgia         AA =  26.44    1  11   48.27( 153)    0   0  |    0   0  |   23.33  252 |   27.42  246 |   25.12  247 |   23.20  250  UAC                 (AA)
+ 247  Nicholls State       AA =  25.95    4   8   40.65( 193)    0   0  |    0   0  |   21.95  255 |   27.99  244 |   25.65  245 |   24.40  246  SOUTHLAND           (AA)
+ 248  Mercyhurst           AA =  26.02    2  10   39.27( 202)    0   0  |    0   0  |   25.08  248 |   24.20  256 |   28.04  238 |   28.12  236  NORTHEAST           (AA)
+ 249  Florida A&M          AA =  25.45    4   8   34.33( 240)    0   1  |    0   1  |   24.43  249 |   25.70  249 |   23.88  249 |   23.33  249  SWAC-EAST           (AA)
+ 250  Valparaiso           AA =  25.42    5   6   30.15( 257)    0   0  |    0   0  |   27.03  244 |   25.13  254 |   22.79  252 |   24.25  247  PIONEER             (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 251  New Haven            AA =  24.95    3   9   33.93( 242)    0   0  |    0   0  |   23.68  251 |   25.35  251 |   23.79  250 |   22.83  251  NORTHEAST           (AA)
+ 252  Marist               AA =  25.18    6   6   26.43( 265)    0   0  |    0   0  |   26.60  246 |   25.29  252 |   21.60  254 |   22.74  252  PIONEER             (AA)
+ 253  Wagner               AA =  24.58    4   8   35.22( 237)    0   0  |    0   0  |   22.27  254 |   24.04  257 |   25.92  243 |   27.54  238  NORTHEAST           (AA)
+ 254  Drake                AA =  24.54    3   8   31.97( 255)    0   0  |    0   0  |   22.52  253 |   26.57  248 |   18.71  257 |   17.02  258  PIONEER             (AA)
+ 255  Texas Southern       AA =  23.68    3   8   35.87( 225)    0   0  |    0   0  |   21.54  256 |   25.55  250 |   21.86  253 |   20.35  254  SWAC-WEST           (AA)
+ 256  Bucknell             AA =  22.95    1  11   35.79( 228)    0   0  |    0   0  |   23.79  250 |   22.30  258 |   19.29  256 |   18.63  255  PATRIOT             (AA)
+ 257  Bethune-Cookman      AA =  22.90    5   7   33.27( 247)    0   0  |    0   0  |   20.74  257 |   25.19  253 |   19.43  255 |   17.79  257  SWAC-EAST           (AA)
+ 258  Presbyterian College AA =  21.75    4   7   29.95( 258)    0   0  |    0   0  |   19.34  258 |   24.63  255 |   15.07  262 |   12.67  263  PIONEER             (AA)
+ 259  Hampton              AA =  18.60    1  11   37.49( 214)    0   0  |    0   0  |   16.97  259 |   18.73  260 |   16.39  260 |   14.40  261  COASTAL ATHLETIC    (AA)
+ 260  Chicago State        AA =  19.49    3   8   41.92( 187)    0   0  |    0   0  |   14.56  264 |   21.02  259 |   15.01  264 |   10.23  265  I-AA IND.           (AA)
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 261  VMI                  AA =  17.36    0  12   44.24( 168)    0   0  |    0   0  |   16.38  261 |   17.21  263 |   15.82  261 |   13.57  262  SOUTHERN            (AA)
+ 262  Morehead State       AA =  17.92    3   9   28.54( 262)    0   0  |    0   0  |   15.59  262 |   18.02  261 |   15.06  263 |   15.69  259  PIONEER             (AA)
+ 263  Northwestern State   AA =  16.72    0  12   43.99( 172)    0   0  |    0   0  |   14.99  263 |   16.50  265 |   16.86  259 |   15.18  260  SOUTHLAND           (AA)
+ 264  Miss. Valley State   AA =  16.68    3   9   32.99( 250)    0   0  |    0   0  |   14.40  265 |   17.93  262 |   14.48  265 |   12.32  264  SWAC-EAST           (AA)
+ 265  Davidson             AA =  14.86    4   8   25.03( 266)    0   0  |    0   0  |   11.53  266 |   16.98  264 |    8.26  267 |    5.61  267  PIONEER             (AA)
+ 266  Stetson              AA =  12.65    1  11   28.97( 260)    0   0  |    0   0  |   11.50  267 |   12.23  267 |    9.08  266 |    7.71  266  PIONEER             (AA)
+ 267  ***UNRATED***        __ = -90.00    6  63    0.00(   0)    0   0  |    0   0  |  -90.00  260 |   16.26  266 |  -90.00  258 |   18.37  256  ___UNRATED___       (__)
+_________________________________________________________________________________________________________________________________________________
+</pre>
+<pre>
+<h3><font size=+2>Conference Rankings</font></h3>
+<pre>
+There are three group ratings, the <b>"central mean"</b>, the
+<b>"simple average"</b> (also known as the <b>"arithmetic mean"</b>,)
+and the <b>WIN50%</b>.
+The <b>"central mean"</b> gives the most weight to the middle team(s)
+in the group and progressively less weight to teams as you go
+away from the middle in either direction, up or down.
+This tends to smooth out the effect of anomalous teams that are rated
+much higher and lower than the middle team(s) in the group.  The
+<b>"simple average" ("arithmetic mean")</b> weights each team equally
+no matter where they are relative to the middle.
+Here are a few examples of how the <b>"central mean"</b> is computed.
+  4-team group ___ the weights are   1-2-2-1
+  5-team group ___ the weights are   1-2-3-2-1
+  6-team group ___ the weights are   1-2-3-3-2-1
+  7-team group ___ the weights are   1-2-3-4-3-2-1
+  8-team group ___ the weights are   1-2-3-4-4-3-2-1
+  9-team group ___ the weights are   1-2-3-4-5-4-3-2-1
+ 10-team group ___ the weights are   1-2-3-4-5-5-4-3-2-1
+ 11-team group ___ the weights are   1-2-3-4-5-6-5-4-3-2-1
+ 12-team group ___ the weights are   1-2-3-4-5-6-6-5-4-3-2-1
+ 13-team group ___ the weights are   1-2-3-4-5-6-7-6-5-4-3-2-1
+This is an expanded version of the <b>"tri-mean"</b>.
+The <b>WIN50%</b> is the rating required to win 50% of the games if playing an
+infinite number of round-robins in the given group at a neutral location.
+</pre>
+<pre>
+      <b>CONFERENCE          CENTRAL MEAN    SIMPLE AVERAGE  TEAMS      WIN50%         RATING          PREDICTOR         GOLDEN_MEAN         RECENT          STRONG_RECENT</b>
+   1  SEC                 (A) =  84.35      84.41  (  1)     16      84.35  (  1)  84.4143( 7.3689)  84.4107( 7.8876)  85.7835( 6.7217)  81.5058( 8.2371)  80.5455( 9.5924)
+   2  BIG TEN             (A) =  80.56      80.21  (  2)     18      80.40  (  2)  80.2098( 7.6143)  80.0673( 7.8027)  81.2582( 8.0403)  76.8841( 7.7432)  76.0281( 8.2196)
+   3  I-A IND.            (A) =  79.06      79.06  (  3)      2      79.06  (  3)  79.0638(21.1836)  79.6485(20.1342)  78.9486(23.6812)  78.8174(16.9643)  78.6964(16.8871)
+   4  BIG 12              (A) =  77.24      77.82  (  4)     16      77.58  (  4)  77.8199( 6.1954)  77.0847( 6.4103)  77.4646( 6.4167)  78.5941( 6.3780)  78.0585( 7.1194)
+   5  ACC                 (A) =  73.35      74.21  (  5)     17      73.64  (  5)  74.2140( 8.3428)  74.0336( 9.3504)  75.2669( 7.4938)  71.0324( 9.6600)  70.3477(10.9671)
+   6  PAC-12              (A) =  64.96      64.94  (  6)      8      65.09  (  6)  64.9370( 7.1761)  64.6292( 8.4289)  63.0363( 6.8232)  69.2208( 7.5095)  69.2021( 7.7935)
+   7  AMERICAN            (A) =  60.33      59.66  (  7)     14      60.01  (  7)  59.6577( 7.0393)  59.1412( 7.2640)  58.6062( 7.7496)  61.8166( 6.7310)  61.8354( 6.7100)
+   8  MOUNTAIN WEST       (A) =  57.37      57.04  (  9)     10      57.38  (  8)  57.0381( 9.8422)  56.5285( 9.8917)  55.7659(10.5738)  59.3748( 9.2338)  59.4292( 9.5657)
+   9  SUN BELT EAST       (A) =  56.74      58.05  (  8)      7      56.95  (  9)  58.0527( 9.2646)  57.7217(11.0124)  56.3277( 7.5657)  62.1055(11.5266)  62.4103(12.5659)
+  10  SUN BELT WEST       (A) =  53.73      54.18  ( 10)      7      53.92  ( 10)  54.1820( 7.8788)  53.6402( 8.3380)  52.9183( 7.6133)  57.6256( 8.4237)  57.5575( 9.4523)
+  11  CONF-USA            (A) =  53.48      53.88  ( 11)     10      53.61  ( 11)  53.8787( 7.6998)  53.5238( 7.4658)  51.9497( 7.9373)  57.9631( 7.9836)  58.2126( 8.9843)
+  12  MISSOURI VALLEY     (AA)=  51.05      50.94  ( 12)      9      51.02  ( 12)  50.9393(11.6279)  50.5956(11.6322)  50.6027(11.8879)  51.2908(10.8266)  51.3488(11.2020)
+  13  MAC                 (A) =  50.22      50.47  ( 13)     13      50.35  ( 13)  50.4666( 7.5738)  50.3356( 7.4761)  49.8206( 8.3965)  51.9745( 6.8595)  52.2034( 7.1330)
+  14  BIG SKY             (AA)=  46.75      47.20  ( 14)     13      46.73  ( 14)  47.2007( 9.8102)  47.1630( 9.7722)  46.5272(10.1986)  47.6223( 9.7378)  48.0409(10.0685)
+  15  UAC                 (AA)=  43.93      43.72  ( 15)      8      44.00  ( 15)  43.7239( 9.4060)  43.7871(10.1644)  43.4787( 9.4505)  43.4913( 9.5014)  43.8417( 9.9528)
+  16  SOUTHERN            (AA)=  42.56      41.48  ( 16)     10      42.60  ( 16)  41.4835(10.4425)  42.2485(10.9102)  40.6498(10.6615)  40.9180(10.4367)  41.6587(11.4090)
+  17  IVY LEAGUE          (AA)=  39.65      39.88  ( 17)      8      39.81  ( 17)  39.8840( 5.3057)  40.1346( 5.7768)  40.5536( 4.8741)  37.3560( 5.4810)  37.8283( 5.7940)
+  18  SOUTHLAND           (AA)=  38.29      38.87  ( 18)     10      38.11  ( 18)  38.8722(14.2876)  38.3296(15.7644)  38.2664(13.1192)  40.0642(15.3218)  40.4730(16.4291)
+  19  OVC-BIG SOUTH       (AA)=  37.19      37.71  ( 19)      8      37.54  ( 19)  37.7101( 5.1952)  37.7027( 5.7265)  36.5737( 4.2433)  39.4362( 6.7712)  39.9080( 7.8778)
+  20  COASTAL ATHLETIC    (AA)=  34.80      34.40  ( 20)     13      34.69  ( 20)  34.4010( 6.6967)  34.5651( 7.4335)  34.5144( 6.9658)  32.1537( 7.1345)  32.4360( 8.5752)
+  21  PATRIOT             (AA)=  33.65      33.80  ( 21)     10      33.74  ( 21)  33.8026( 6.6665)  33.6417( 6.7822)  34.6615( 7.1055)  30.5045( 6.8576)  30.6050( 7.1894)
+  22  SWAC-WEST           (AA)=  33.29      33.37  ( 22)      6      33.38  ( 22)  33.3726( 6.5062)  33.7639( 8.0351)  32.4550( 5.1147)  33.9924( 8.1885)  34.9579( 9.4921)
+  23  MEAC                (AA)=  31.26      31.81  ( 23)      6      31.67  ( 23)  31.8092( 4.1090)  31.8194( 4.5047)  31.9961( 4.1406)  30.5297( 4.2082)  30.7230( 3.9179)
+  24  NORTHEAST           (AA)=  29.32      29.79  ( 24)      8      29.63  ( 24)  29.7907( 5.0588)  29.3217( 5.8848)  29.1235( 4.7538)  30.7179( 5.6347)  31.1076( 6.1046)
+  25  SWAC-EAST           (AA)=  29.18      29.02  ( 25)      6      29.14  ( 25)  29.0203( 8.8081)  27.8816(10.0291)  29.3224( 7.5823)  27.5948(10.3359)  27.5539(12.2722)
+  26  PIONEER             (AA)=  25.77      25.78  ( 26)     11      25.75  ( 26)  25.7826( 8.6999)  25.3777(10.2541)  26.4159( 8.4406)  21.8278( 9.5684)  22.3469(11.5228)
+  27  I-AA IND.           (AA)=  24.34      24.34  ( 27)      2      24.34  ( 27)  24.3409( 6.8642)  21.6583(10.0340)  25.5596( 6.4157)  20.9183( 8.3495)  18.6246(11.8660)
+  28  ___UNRATED___       (__)= -90.00     -90.00  ( 28)      1     -90.00  ( 28) -90.0000( 0.0000) -90.0000( 0.0000)  16.2585( 0.0000) -90.0000( 0.0000)  18.3733( 0.0000)
+       OVERALL                                                                     52.5922(21.7342)  52.3719(21.9195)  52.7698(20.2239)  52.3719(21.9195)  52.7778(20.2100)
+      <b>CONFERENCE          CENTRAL MEAN    SIMPLE AVERAGE  TEAMS      WIN50%         RATING          PREDICTOR         GOLDEN_MEAN         RECENT          STRONG_RECENT</b>
+   7  AMERICAN            (A) =  60.33      59.66  (  7)     14      60.01  (  7)  59.6577( 7.0393)  59.1412( 7.2640)  58.6062( 7.7496)  61.8166( 6.7310)  61.8354( 6.7100)
+   5  ACC                 (A) =  73.35      74.21  (  5)     17      73.64  (  5)  74.2140( 8.3428)  74.0336( 9.3504)  75.2669( 7.4938)  71.0324( 9.6600)  70.3477(10.9671)
+   2  BIG TEN             (A) =  80.56      80.21  (  2)     18      80.40  (  2)  80.2098( 7.6143)  80.0673( 7.8027)  81.2582( 8.0403)  76.8841( 7.7432)  76.0281( 8.2196)
+   4  BIG 12              (A) =  77.24      77.82  (  4)     16      77.58  (  4)  77.8199( 6.1954)  77.0847( 6.4103)  77.4646( 6.4167)  78.5941( 6.3780)  78.0585( 7.1194)
+  11  CONF-USA            (A) =  53.48      53.88  ( 11)     10      53.61  ( 11)  53.8787( 7.6998)  53.5238( 7.4658)  51.9497( 7.9373)  57.9631( 7.9836)  58.2126( 8.9843)
+  13  MAC                 (A) =  50.22      50.47  ( 13)     13      50.35  ( 13)  50.4666( 7.5738)  50.3356( 7.4761)  49.8206( 8.3965)  51.9745( 6.8595)  52.2034( 7.1330)
+   8  MOUNTAIN WEST       (A) =  57.37      57.04  (  9)     10      57.38  (  8)  57.0381( 9.8422)  56.5285( 9.8917)  55.7659(10.5738)  59.3748( 9.2338)  59.4292( 9.5657)
+   6  PAC-12              (A) =  64.96      64.94  (  6)      8      65.09  (  6)  64.9370( 7.1761)  64.6292( 8.4289)  63.0363( 6.8232)  69.2208( 7.5095)  69.2021( 7.7935)
+   1  SEC                 (A) =  84.35      84.41  (  1)     16      84.35  (  1)  84.4143( 7.3689)  84.4107( 7.8876)  85.7835( 6.7217)  81.5058( 8.2371)  80.5455( 9.5924)
+   9  SUN BELT EAST       (A) =  56.74      58.05  (  8)      7      56.95  (  9)  58.0527( 9.2646)  57.7217(11.0124)  56.3277( 7.5657)  62.1055(11.5266)  62.4103(12.5659)
+  10  SUN BELT WEST       (A) =  53.73      54.18  ( 10)      7      53.92  ( 10)  54.1820( 7.8788)  53.6402( 8.3380)  52.9183( 7.6133)  57.6256( 8.4237)  57.5575( 9.4523)
+   3  I-A IND.            (A) =  79.06      79.06  (  3)      2      79.06  (  3)  79.0638(21.1836)  79.6485(20.1342)  78.9486(23.6812)  78.8174(16.9643)  78.6964(16.8871)
+  14  BIG SKY             (AA)=  46.75      47.20  ( 14)     13      46.73  ( 14)  47.2007( 9.8102)  47.1630( 9.7722)  46.5272(10.1986)  47.6223( 9.7378)  48.0409(10.0685)
+  20  COASTAL ATHLETIC    (AA)=  34.80      34.40  ( 20)     13      34.69  ( 20)  34.4010( 6.6967)  34.5651( 7.4335)  34.5144( 6.9658)  32.1537( 7.1345)  32.4360( 8.5752)
+  17  IVY LEAGUE          (AA)=  39.65      39.88  ( 17)      8      39.81  ( 17)  39.8840( 5.3057)  40.1346( 5.7768)  40.5536( 4.8741)  37.3560( 5.4810)  37.8283( 5.7940)
+  23  MEAC                (AA)=  31.26      31.81  ( 23)      6      31.67  ( 23)  31.8092( 4.1090)  31.8194( 4.5047)  31.9961( 4.1406)  30.5297( 4.2082)  30.7230( 3.9179)
+  12  MISSOURI VALLEY     (AA)=  51.05      50.94  ( 12)      9      51.02  ( 12)  50.9393(11.6279)  50.5956(11.6322)  50.6027(11.8879)  51.2908(10.8266)  51.3488(11.2020)
+  24  NORTHEAST           (AA)=  29.32      29.79  ( 24)      8      29.63  ( 24)  29.7907( 5.0588)  29.3217( 5.8848)  29.1235( 4.7538)  30.7179( 5.6347)  31.1076( 6.1046)
+  19  OVC-BIG SOUTH       (AA)=  37.19      37.71  ( 19)      8      37.54  ( 19)  37.7101( 5.1952)  37.7027( 5.7265)  36.5737( 4.2433)  39.4362( 6.7712)  39.9080( 7.8778)
+  21  PATRIOT             (AA)=  33.65      33.80  ( 21)     10      33.74  ( 21)  33.8026( 6.6665)  33.6417( 6.7822)  34.6615( 7.1055)  30.5045( 6.8576)  30.6050( 7.1894)
+  26  PIONEER             (AA)=  25.77      25.78  ( 26)     11      25.75  ( 26)  25.7826( 8.6999)  25.3777(10.2541)  26.4159( 8.4406)  21.8278( 9.5684)  22.3469(11.5228)
+  16  SOUTHERN            (AA)=  42.56      41.48  ( 16)     10      42.60  ( 16)  41.4835(10.4425)  42.2485(10.9102)  40.6498(10.6615)  40.9180(10.4367)  41.6587(11.4090)
+  18  SOUTHLAND           (AA)=  38.29      38.87  ( 18)     10      38.11  ( 18)  38.8722(14.2876)  38.3296(15.7644)  38.2664(13.1192)  40.0642(15.3218)  40.4730(16.4291)
+  25  SWAC-EAST           (AA)=  29.18      29.02  ( 25)      6      29.14  ( 25)  29.0203( 8.8081)  27.8816(10.0291)  29.3224( 7.5823)  27.5948(10.3359)  27.5539(12.2722)
+  22  SWAC-WEST           (AA)=  33.29      33.37  ( 22)      6      33.38  ( 22)  33.3726( 6.5062)  33.7639( 8.0351)  32.4550( 5.1147)  33.9924( 8.1885)  34.9579( 9.4921)
+  15  UAC                 (AA)=  43.93      43.72  ( 15)      8      44.00  ( 15)  43.7239( 9.4060)  43.7871(10.1644)  43.4787( 9.4505)  43.4913( 9.5014)  43.8417( 9.9528)
+  27  I-AA IND.           (AA)=  24.34      24.34  ( 27)      2      24.34  ( 27)  24.3409( 6.8642)  21.6583(10.0340)  25.5596( 6.4157)  20.9183( 8.3495)  18.6246(11.8660)
+  28  ___UNRATED___       (__)= -90.00     -90.00  ( 28)      1     -90.00  ( 28) -90.0000( 0.0000) -90.0000( 0.0000)  16.2585( 0.0000) -90.0000( 0.0000)  18.3733( 0.0000)
+       OVERALL                                                                     52.5922(21.7342)  52.3719(21.9195)  52.7698(20.2239)  52.3719(21.9195)  52.7778(20.2100)
+__________________________________________________________________________________________________
+</pre>
+<h3><font size=+2>By Conference</font></h3>
+_________________________________________________________________________________________________________________________________________________
+   7  AMERICAN            (A) =  60.33
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  74  Tulsa                A  =  67.53    7   5   60.17(  83)    0   0  |    1   0  |   69.06   68 |   65.49   79 |   70.89   58 |   70.82   61  AMERICAN            (A)
+  75  UTSA                 A  =  67.40   11   2   60.98(  81)    0   1  |    0   1  |   65.23   82 |   68.64   69 |   69.06   68 |   69.13   69  AMERICAN            (A)
+  76  North Texas          A  =  66.53    8   5   62.01(  78)    0   0  |    0   1  |   67.40   73 |   64.89   81 |   68.84   70 |   69.55   66  AMERICAN            (A)
+  82  Florida Atlantic     A  =  65.62    8   4   59.04(  89)    0   0  |    0   1  |   65.32   81 |   63.95   83 |   69.72   63 |   71.12   59  AMERICAN            (A)
+  83  Memphis              A  =  65.23    8   4   56.85( 103)    0   0  |    0   0  |   65.36   80 |   64.25   82 |   66.18   80 |   65.23   80  AMERICAN            (A)
+  88  Army West Point      A  =  63.62    7   5   59.09(  87)    0   0  |    0   0  |   63.13   88 |   62.81   88 |   64.95   86 |   64.15   85  AMERICAN            (A)
+  96  Navy                 A  =  61.73    5   7   62.19(  77)    0   1  |    0   1  |   60.77   97 |   60.85   96 |   63.10   94 |   61.95   97  AMERICAN            (A)
+ 100  South Florida        A  =  60.02    7   5   54.96( 120)    0   0  |    0   0  |   58.75  101 |   59.80   98 |   60.71  101 |   59.81  105  AMERICAN            (A)
+ 105  Tulane               A  =  57.19    6   6   61.58(  80)    0   0  |    0   0  |   53.81  117 |   58.86  102 |   57.47  111 |   57.32  111  AMERICAN            (A)
+ 107  East Carolina        A  =  56.67    7   5   56.10( 110)    0   1  |    0   1  |   54.87  113 |   57.04  105 |   57.24  112 |   56.81  113  AMERICAN            (A)
+ 110  UAB                  A  =  56.47    6   6   58.92(  92)    0   0  |    0   0  |   57.14  105 |   54.93  113 |   59.84  103 |   60.82  101  AMERICAN            (A)
+ 128  Temple               A  =  52.16    3   9   58.95(  90)    0   0  |    0   0  |   52.00  128 |   49.72  138 |   54.27  130 |   54.24  128  AMERICAN            (A)
+ 138  Rice                 A  =  49.99    2  10   62.00(  79)    0   1  |    0   1  |   50.55  133 |   48.03  143 |   51.99  137 |   51.64  138  AMERICAN            (A)
+ 157  Charlotte            A  =  45.05    1  11   59.59(  85)    0   0  |    0   1  |   44.60  158 |   41.23  169 |   51.17  140 |   53.10  134  AMERICAN            (A)
+_________________________________________________________________________________________________________________________________________________
+   5  ACC                 (A) =  73.35
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+   6  Wake Forest          A  =  90.85   12   1   72.27(  57)    1   1  |    2   1  |   94.52    2 |   88.66   14 |   91.55    2 |   95.30    2  ACC                 (A)
+   7  Miami-Florida        A  =  90.41   11   2   72.67(  54)    1   2  |    1   2  |   89.76    9 |   93.08    4 |   87.26    9 |   85.87   10  ACC                 (A)
+  20  Louisville           A  =  84.14    8   4   72.81(  52)    0   1  |    0   3  |   85.17   16 |   83.52   25 |   81.55   23 |   82.41   19  ACC                 (A)
+  36  Duke                 A  =  78.47    7   5   72.04(  58)    0   2  |    0   2  |   80.63   31 |   77.45   40 |   77.28   35 |   76.51   39  ACC                 (A)
+  37  North Carolina       A  =  77.63    6   6   75.35(  37)    0   2  |    0   3  |   79.06   36 |   75.98   43 |   77.17   36 |   78.14   33  ACC                 (A)
+  39  Virginia             A  =  77.08    7   5   70.01(  66)    0   1  |    0   1  |   77.09   39 |   75.85   44 |   75.15   45 |   76.15   41  ACC                 (A)
+  40  Clemson              A  =  76.68    8   4   72.45(  56)    0   1  |    0   2  |   74.11   45 |   78.42   36 |   74.16   48 |   74.11   45  ACC                 (A)
+  42  SMU                  A  =  76.10    7   5   70.21(  65)    0   2  |    0   3  |   75.04   42 |   78.23   38 |   71.79   57 |   70.14   64  ACC                 (A)
+  56  Florida State        A  =  71.69    5   7   73.83(  49)    0   2  |    0   4  |   71.59   59 |   73.27   50 |   67.39   75 |   65.09   82  ACC                 (A)
+  66  NC State             A  =  69.46    5   7   72.03(  59)    0   1  |    1   1  |   69.05   69 |   71.11   61 |   65.09   85 |   63.22   88  ACC                 (A)
+  69  Virginia Tech        A  =  69.08    6   6   68.52(  67)    0   1  |    0   1  |   67.93   72 |   70.92   62 |   64.29   89 |   62.77   90  ACC                 (A)
+  70  Pittsburgh           A  =  68.94    6   6   68.49(  68)    0   1  |    0   2  |   68.35   71 |   71.30   59 |   63.19   93 |   60.74  102  ACC                 (A)
+  71  Syracuse             A  =  68.84    5   7   72.55(  55)    0   1  |    0   2  |   69.85   64 |   68.68   68 |   65.77   84 |   64.76   84  ACC                 (A)
+  73  Stanford             A  =  68.21    7   5   73.74(  51)    0   3  |    0   4  |   66.63   76 |   71.30   60 |   64.57   87 |   65.21   81  ACC                 (A)
+  79  Georgia Tech         A  =  65.96    3   9   75.70(  33)    0   3  |    0   4  |   64.36   86 |   68.15   71 |   61.97   96 |   59.20  108  ACC                 (A)
+  81  Boston College       A  =  65.74    5   7   71.29(  64)    0   2  |    0   2  |   64.50   85 |   67.27   72 |   63.51   92 |   63.69   87  ACC                 (A)
+  93  California           A  =  62.37    4   8   71.40(  63)    0   1  |    0   2  |   60.93   95 |   66.36   76 |   55.86  117 |   52.61  135  ACC                 (A)
+_________________________________________________________________________________________________________________________________________________
+   2  BIG TEN             (A) =  80.56
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+   4  Ohio State           A  =  91.32    8   4   80.55(  10)    1   2  |    3   4  |   91.91    5 |   92.90    5 |   87.19   10 |   85.50   12  BIG TEN             (A)
+   9  Oregon               A  =  89.74    8   4   78.72(  17)    1   0  |    4   3  |   89.36   10 |   90.79    9 |   86.24   13 |   84.78   14  BIG TEN             (A)
+  10  Iowa                 A  =  89.49   10   2   76.35(  27)    0   1  |    4   1  |   89.83    8 |   89.20   11 |   88.46    7 |   90.40    5  BIG TEN             (A)
+  12  Indiana              A  =  88.87   11   2   74.49(  44)    0   1  |    4   2  |   87.94   13 |   92.44    6 |   84.06   17 |   82.24   20  BIG TEN             (A)
+  17  Southern California  A  =  86.38    9   3   77.56(  23)    1   1  |    3   3  |   86.09   15 |   88.66   15 |   82.75   19 |   81.11   23  BIG TEN             (A)
+  22  Wisconsin            A  =  83.94    8   4   74.46(  45)    0   2  |    1   3  |   83.92   22 |   84.02   23 |   81.86   21 |   82.55   18  BIG TEN             (A)
+  24  Washington           A  =  83.20    8   4   76.25(  28)    1   1  |    3   2  |   81.24   29 |   84.70   22 |   80.86   26 |   80.68   24  BIG TEN             (A)
+  26  Nebraska             A  =  82.29    7   5   75.54(  36)    1   2  |    1   4  |   83.68   25 |   81.74   30 |   79.53   30 |   79.60   28  BIG TEN             (A)
+  27  Northwestern         A  =  82.05    7   5   76.51(  25)    0   3  |    0   4  |   83.83   23 |   81.78   29 |   79.04   32 |   79.38   29  BIG TEN             (A)
+  28  UCLA                 A  =  81.95   10   3   74.36(  46)    1   0  |    2   2  |   82.58   27 |   83.85   24 |   77.89   33 |   77.42   35  BIG TEN             (A)
+  33  Penn State           A  =  79.60    7   5   71.46(  62)    0   0  |    1   3  |   79.27   35 |   80.91   33 |   75.54   43 |   73.61   49  BIG TEN             (A)
+  38  Illinois             A  =  77.37    6   6   77.65(  22)    1   2  |    2   4  |   77.40   38 |   79.02   35 |   73.85   50 |   71.65   55  BIG TEN             (A)
+  45  Michigan             A  =  75.18    5   7   78.19(  21)    0   3  |    2   4  |   73.04   49 |   78.40   37 |   69.56   65 |   66.57   76  BIG TEN             (A)
+  50  Minnesota            A  =  73.56    6   6   77.46(  24)    1   0  |    3   3  |   72.20   55 |   74.72   48 |   70.41   60 |   69.35   68  BIG TEN             (A)
+  57  Maryland             A  =  71.75    4   8   75.22(  39)    0   1  |    1   4  |   71.11   61 |   70.76   63 |   69.80   62 |   70.67   62  BIG TEN             (A)
+  58  Michigan State       A  =  71.56    4   8   78.54(  18)    0   2  |    0   7  |   71.42   60 |   72.13   55 |   68.87   69 |   68.19   73  BIG TEN             (A)
+  68  Purdue               A  =  69.25    3   9   81.97(   5)    0   3  |    0   7  |   70.35   63 |   71.37   58 |   64.11   90 |   61.97   96  BIG TEN             (A)
+  77  Rutgers              A  =  66.28    3   9   75.63(  35)    0   0  |    0   5  |   66.04   78 |   65.27   80 |   63.90   91 |   62.82   89  BIG TEN             (A)
+_________________________________________________________________________________________________________________________________________________
+   4  BIG 12              (A) =  77.24
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  11  Utah                 A  =  89.42   13   0   74.91(  40)    0   0  |    3   0  |   89.00   12 |   89.89   10 |   90.18    5 |   91.77    3  BIG 12              (A)
+  14  Texas Tech           A  =  87.63   11   2   74.07(  47)    0   0  |    2   1  |   84.99   18 |   88.28   16 |   88.13    8 |   87.88    8  BIG 12              (A)
+  18  BYU                  A  =  85.80   10   2   74.79(  42)    1   0  |    2   1  |   84.58   19 |   86.11   18 |   86.53   12 |   86.68    9  BIG 12              (A)
+  25  Arizona              A  =  83.17    9   3   71.92(  61)    0   0  |    0   3  |   83.12   26 |   82.61   27 |   84.20   15 |   84.50   15  BIG 12              (A)
+  30  Oklahoma State       A  =  80.83    8   4   74.52(  43)    1   0  |    1   1  |   81.75   28 |   79.41   34 |   82.27   20 |   81.84   22  BIG 12              (A)
+  31  Houston              A  =  80.45    9   3   73.94(  48)    0   0  |    1   2  |   79.78   33 |   80.99   32 |   80.07   28 |   79.23   30  BIG 12              (A)
+  35  Baylor               A  =  79.27    6   6   75.77(  31)    0   0  |    0   3  |   80.20   32 |   78.23   39 |   79.96   29 |   78.76   32  BIG 12              (A)
+  41  Kansas               A  =  76.39    4   8   75.25(  38)    0   0  |    0   4  |   77.08   40 |   73.11   51 |   79.52   31 |   79.15   31  BIG 12              (A)
+  44  TCU                  A  =  75.38    5   7   75.80(  29)    0   0  |    0   4  |   74.82   43 |   74.97   45 |   75.33   44 |   73.64   48  BIG 12              (A)
+  46  Arizona State        A  =  74.73    6   6   75.65(  34)    0   0  |    0   4  |   72.61   51 |   74.78   47 |   75.00   47 |   74.74   43  BIG 12              (A)
+  49  Iowa State           A  =  74.16    6   6   75.71(  32)    0   1  |    1   4  |   73.72   46 |   72.66   52 |   76.74   39 |   77.41   36  BIG 12              (A)
+  51  Central Florida(UCF) A  =  72.93    6   6   73.81(  50)    0   0  |    1   1  |   72.33   54 |   72.49   54 |   73.61   51 |   72.50   51  BIG 12              (A)
+  52  Colorado             A  =  72.75    5   7   76.48(  26)    0   0  |    0   4  |   71.92   57 |   72.11   56 |   74.15   49 |   73.98   46  BIG 12              (A)
+  54  West Virginia        A  =  71.98    5   7   75.80(  30)    0   0  |    0   4  |   70.62   62 |   71.62   57 |   72.86   55 |   71.86   53  BIG 12              (A)
+  61  Cincinnati           A  =  70.83    6   6   74.84(  41)    0   0  |    1   3  |   69.51   66 |   72.50   53 |   70.22   61 |   68.57   71  BIG 12              (A)
+  67  Kansas State         A  =  69.40    4   8   72.75(  53)    0   0  |    0   2  |   67.31   75 |   69.68   65 |   68.72   71 |   66.42   78  BIG 12              (A)
+_________________________________________________________________________________________________________________________________________________
+  11  CONF-USA            (A) =  53.48
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  72  Liberty              A  =  68.45   11   2   51.59( 137)    0   0  |    0   0  |   68.54   70 |   66.26   77 |   73.24   52 |   74.59   44  CONF-USA            (A)
+  90  Jacksonville State   A  =  62.80   10   3   54.75( 121)    0   0  |    0   0  |   61.80   92 |   61.25   92 |   67.85   74 |   69.08   70  CONF-USA            (A)
+ 109  Delaware             A  =  56.49    6   6   55.75( 111)    0   0  |    0   0  |   56.18  109 |   55.10  111 |   59.41  106 |   59.64  106  CONF-USA            (A)
+ 111  Kennesaw State       A  =  56.42    6   6   54.42( 123)    0   1  |    0   1  |   56.02  110 |   53.82  118 |   60.78   99 |   62.07   93  CONF-USA            (A)
+ 125  Middle Tennessee     A  =  53.05    7   5   54.21( 126)    0   0  |    0   0  |   52.45  126 |   51.49  126 |   57.65  110 |   59.90  104  CONF-USA            (A)
+ 131  Western Kentucky     A  =  51.72    4   8   56.40( 106)    0   1  |    0   2  |   50.15  135 |   50.28  135 |   54.81  125 |   53.82  130  CONF-USA            (A)
+ 134  Fla. International   A  =  51.63    5   7   55.02( 119)    0   0  |    0   0  |   50.69  132 |   50.87  131 |   54.63  127 |   54.42  127  CONF-USA            (A)
+ 139  Missouri State       A  =  49.94    4   8   56.12( 109)    0   0  |    0   0  |   49.98  137 |   47.09  148 |   54.89  123 |   55.21  122  CONF-USA            (A)
+ 152  New Mexico State     A  =  46.66    3   9   55.74( 112)    0   0  |    0   0  |   46.48  154 |   45.09  155 |   50.50  143 |   49.22  146  CONF-USA            (A)
+ 173  Sam Houston State    A  =  41.61    1  11   55.13( 117)    0   0  |    0   1  |   42.95  167 |   38.26  189 |   45.87  158 |   44.18  168  CONF-USA            (A)
+_________________________________________________________________________________________________________________________________________________
+  13  MAC                 (A) =  50.22
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  97  Toledo               A  =  61.41   11   2   51.75( 135)    0   0  |    0   0  |   61.01   94 |   61.56   91 |   62.07   95 |   62.51   91  MAC                 (A)
+  98  Western Michigan     A  =  60.70    9   3   53.66( 128)    0   0  |    0   0  |   60.82   96 |   61.74   90 |   59.65  105 |   58.87  110  MAC                 (A)
+ 102  Miami-Ohio           A  =  58.98    8   4   53.52( 129)    0   0  |    0   0  |   57.93  102 |   58.37  104 |   60.48  102 |   62.05   94  MAC                 (A)
+ 108  Buffalo              A  =  56.58    9   4   51.88( 134)    0   0  |    0   0  |   55.81  111 |   56.37  106 |   59.32  107 |   61.16   99  MAC                 (A)
+ 114  Ohio                 A  =  54.94    8   4   51.11( 140)    0   0  |    0   1  |   55.20  112 |   55.33  110 |   55.02  120 |   54.08  129  MAC                 (A)
+ 119  Central Michigan     A  =  53.57    6   6   53.72( 127)    0   1  |    0   1  |   52.95  123 |   53.40  119 |   54.98  121 |   54.82  124  MAC                 (A)
+ 146  Eastern Michigan     A  =  48.22    5   7   52.70( 132)    0   0  |    0   1  |   47.44  148 |   48.22  141 |   49.01  147 |   48.82  147  MAC                 (A)
+ 151  Bowling Green        A  =  46.71    3   9   56.80( 104)    0   0  |    0   1  |   46.73  153 |   46.04  151 |   47.71  154 |   47.00  157  MAC                 (A)
+ 153  Massachusetts        A  =  46.34    6   6   49.46( 148)    0   0  |    0   0  |   48.50  145 |   45.19  153 |   48.44  149 |   49.60  144  MAC                 (A)
+ 161  Ball State           A  =  44.46    3   9   54.32( 125)    0   1  |    0   2  |   45.35  156 |   41.82  165 |   47.35  155 |   48.37  150  MAC                 (A)
+ 170  Akron                A  =  42.54    2  10   55.33( 114)    0   1  |    0   1  |   42.57  170 |   40.88  172 |   44.84  163 |   43.61  172  MAC                 (A)
+ 171  Kent State           A  =  42.01    3   9   53.33( 130)    0   1  |    0   1  |   41.77  179 |   41.15  170 |   43.62  168 |   43.95  170  MAC                 (A)
+ 184  Sacramento State     A  =  39.61    2  10   51.71( 136)    0   0  |    0   0  |   38.28  196 |   37.59  194 |   43.16  170 |   43.80  171  MAC                 (A)
+_________________________________________________________________________________________________________________________________________________
+   8  MOUNTAIN WEST       (A) =  57.37
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  59  New Mexico           A  =  71.49   11   2   56.94( 102)    0   0  |    0   1  |   72.06   56 |   70.59   64 |   72.94   54 |   72.84   50  MOUNTAIN WEST       (A)
+  78  North Dakota State   A  =  66.11   10   3   55.52( 113)    0   0  |    0   0  |   64.67   84 |   66.76   75 |   66.77   78 |   66.68   75  MOUNTAIN WEST       (A)
+  85  Air Force            A  =  64.99    9   3   57.25(  99)    0   0  |    0   0  |   64.72   83 |   63.28   85 |   68.29   73 |   69.38   67  MOUNTAIN WEST       (A)
+  89  UNLV                 A  =  63.26    8   4   58.75(  95)    0   0  |    0   0  |   61.28   93 |   63.27   86 |   64.55   88 |   64.82   83  MOUNTAIN WEST       (A)
+ 104  Wyoming              A  =  57.39    7   5   56.18( 108)    0   0  |    0   0  |   56.57  106 |   56.02  107 |   60.78  100 |   62.03   95  MOUNTAIN WEST       (A)
+ 113  Nevada               A  =  56.02    5   7   58.86(  93)    0   0  |    0   1  |   56.43  108 |   54.35  116 |   58.65  109 |   58.90  109  MOUNTAIN WEST       (A)
+ 120  San Jose State       A  =  53.43    5   8   57.48(  98)    0   0  |    0   1  |   53.99  116 |   51.53  125 |   55.79  118 |   55.96  117  MOUNTAIN WEST       (A)
+ 122  Hawai'i              A  =  53.27    4   8   56.99( 101)    0   0  |    0   0  |   52.28  127 |   52.46  123 |   54.55  129 |   52.44  136  MOUNTAIN WEST       (A)
+ 160  Northern Illinois    A  =  44.46    1  11   59.97(  84)    0   1  |    0   2  |   44.47  159 |   41.28  168 |   48.11  151 |   48.23  151  MOUNTAIN WEST       (A)
+ 182  UTEP                 A  =  39.94    1  11   60.92(  82)    0   0  |    0   1  |   38.82  192 |   38.11  192 |   43.34  169 |   43.01  175  MOUNTAIN WEST       (A)
+_________________________________________________________________________________________________________________________________________________
+   6  PAC-12              (A) =  64.96
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  47  Boise State          A  =  74.54   11   2   62.70(  76)    0   1  |    0   1  |   73.47   47 |   74.87   46 |   75.93   41 |   75.34   42  PAC-12              (A)
+  60  Texas State          A  =  71.41    7   5   63.98(  73)    0   1  |    0   1  |   72.38   53 |   68.55   70 |   76.86   38 |   76.79   38  PAC-12              (A)
+  63  Oregon State         A  =  70.57    7   5   63.92(  74)    0   0  |    0   1  |   73.26   48 |   66.25   78 |   77.00   37 |   77.93   34  PAC-12              (A)
+  87  Fresno State         A  =  63.84    6   6   63.60(  75)    0   0  |    0   1  |   63.63   87 |   62.98   87 |   66.48   79 |   65.58   79  PAC-12              (A)
+  91  San Diego State      A  =  62.78    6   7   65.65(  72)    0   0  |    0   1  |   60.11   99 |   61.20   93 |   66.99   76 |   68.30   72  PAC-12              (A)
+  92  Utah State           A  =  62.57    5   7   66.49(  71)    0   0  |    0   2  |   62.62   90 |   58.94  101 |   69.59   64 |   70.94   60  PAC-12              (A)
+  95  Washington State     A  =  62.08    3   9   67.31(  69)    0   0  |    0   2  |   62.95   89 |   58.81  103 |   66.14   81 |   64.03   86  PAC-12              (A)
+ 132  Colorado State       A  =  51.71    3   9   66.59(  70)    0   0  |    0   1  |   48.62  144 |   52.69  122 |   54.77  126 |   54.71  125  PAC-12              (A)
+_________________________________________________________________________________________________________________________________________________
+   1  SEC                 (A) =  84.35
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+   1  Georgia              A  = 100.23   12   1   79.48(  16)    2   0  |    6   1  |  101.68    1 |   99.48    1 |  100.23    1 |  103.34    1  SEC                 (A)
+   3  Texas                A  =  93.06   10   3   83.39(   1)    2   1  |    5   3  |   93.16    4 |   94.30    3 |   90.71    4 |   89.50    7  SEC                 (A)
+   5  Tennessee            A  =  90.79   10   2   78.54(  19)    1   1  |    4   1  |   91.05    7 |   91.42    8 |   89.03    6 |   90.32    6  SEC                 (A)
+   8  Alabama              A  =  89.85    9   3   78.37(  20)    0   2  |    2   3  |   91.19    6 |   91.47    7 |   85.96   14 |   85.15   13  SEC                 (A)
+  13  LSU                  A  =  88.68    7   5   80.26(  14)    0   3  |    1   5  |   89.22   11 |   88.85   12 |   86.66   11 |   85.60   11  SEC                 (A)
+  15  Mississippi          A  =  87.14    8   4   81.99(   4)    0   2  |    4   4  |   87.86   14 |   88.84   13 |   82.93   18 |   81.91   21  SEC                 (A)
+  16  Oklahoma             A  =  86.53    8   4   80.40(  12)    1   1  |    4   2  |   85.07   17 |   87.25   17 |   84.14   16 |   84.14   16  SEC                 (A)
+  19  Florida              A  =  84.28    8   4   81.27(   8)    1   1  |    4   3  |   84.01   20 |   85.83   19 |   80.37   27 |   79.87   27  SEC                 (A)
+  21  Auburn               A  =  84.03    8   4   80.61(   9)    2   1  |    2   4  |   83.94   21 |   85.47   20 |   81.63   22 |   80.51   25  SEC                 (A)
+  23  Missouri             A  =  83.81    7   5   79.69(  15)    0   2  |    2   4  |   83.82   24 |   85.00   21 |   81.24   25 |   80.12   26  SEC                 (A)
+  29  Kentucky             A  =  81.12    8   4   81.87(   6)    0   2  |    3   4  |   81.18   30 |   83.09   26 |   77.66   34 |   77.12   37  SEC                 (A)
+  32  South Carolina       A  =  79.80    6   6   80.29(  13)    1   2  |    3   3  |   79.43   34 |   82.30   28 |   75.88   42 |   73.81   47  SEC                 (A)
+  34  Texas A&M            A  =  79.33    4   8   82.11(   3)    0   3  |    0   7  |   78.41   37 |   81.23   31 |   75.99   40 |   71.95   52  SEC                 (A)
+  43  Arkansas             A  =  75.43    4   8   83.30(   2)    0   3  |    0   7  |   75.30   41 |   76.44   42 |   72.99   53 |   71.65   56  SEC                 (A)
+  48  Vanderbilt           A  =  74.17    4   8   80.46(  11)    0   3  |    0   7  |   72.81   50 |   74.29   49 |   72.74   56 |   71.21   58  SEC                 (A)
+  53  Mississippi State    A  =  72.37    5   7   81.30(   7)    0   2  |    1   6  |   72.43   52 |   77.28   41 |   65.91   83 |   62.51   92  SEC                 (A)
+_________________________________________________________________________________________________________________________________________________
+   9  SUN BELT EAST       (A) =  56.74
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  55  Georgia Southern     A  =  71.89    9   4   58.93(  91)    0   0  |    0   0  |   74.27   44 |   67.22   73 |   81.43   24 |   83.77   17  SUN BELT EAST       (A)
+  62  James Madison        A  =  70.68    9   3   55.30( 115)    0   0  |    0   0  |   71.86   58 |   67.02   74 |   75.11   46 |   76.23   40  SUN BELT EAST       (A)
+ 112  Georgia State        A  =  56.04    5   7   56.20( 107)    0   0  |    0   0  |   57.66  103 |   52.96  121 |   60.95   97 |   61.14  100  SUN BELT EAST       (A)
+ 117  Appalachian State    A  =  53.94    7   5   55.04( 118)    0   0  |    0   0  |   53.46  121 |   53.38  120 |   55.87  116 |   55.34  120  SUN BELT EAST       (A)
+ 124  Marshall             A  =  53.09    7   5   54.37( 124)    0   0  |    0   0  |   49.82  138 |   54.16  117 |   55.90  115 |   55.42  119  SUN BELT EAST       (A)
+ 136  Coastal Carolina     A  =  50.68    4   8   59.08(  88)    0   0  |    0   0  |   49.61  140 |   49.99  136 |   53.32  133 |   53.68  131  SUN BELT EAST       (A)
+ 137  Old Dominion         A  =  50.04    3   9   58.76(  94)    0   0  |    0   0  |   47.36  151 |   49.57  139 |   52.16  135 |   51.29  139  SUN BELT EAST       (A)
+_________________________________________________________________________________________________________________________________________________
+  10  SUN BELT WEST       (A) =  53.73
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  80  Louisiana Tech       A  =  65.82    9   4   57.99(  97)    0   0  |    0   1  |   66.26   77 |   63.54   84 |   70.77   59 |   71.78   54  SUN BELT WEST       (A)
+  94  Louisiana-Lafayette  A  =  62.30    9   3   53.03( 131)    0   0  |    0   1  |   62.24   91 |   60.91   95 |   65.93   82 |   66.55   77  SUN BELT WEST       (A)
+ 106  South Alabama        A  =  57.02    7   5   54.57( 122)    0   0  |    0   1  |   56.48  107 |   55.86  108 |   59.78  104 |   60.59  103  SUN BELT WEST       (A)
+ 130  Arkansas State       A  =  51.97    5   7   55.27( 116)    0   0  |    0   0  |   50.34  134 |   51.25  128 |   54.93  122 |   55.27  121  SUN BELT WEST       (A)
+ 140  Southern Miss        A  =  49.92    4   8   57.00( 100)    0   0  |    0   1  |   49.61  141 |   47.88  144 |   54.82  124 |   55.07  123  SUN BELT WEST       (A)
+ 145  Troy                 A  =  48.38    4   8   58.74(  96)    0   0  |    0   1  |   47.39  150 |   48.99  140 |   49.07  146 |   45.92  164  SUN BELT WEST       (A)
+ 162  LouisianaMonroe(ULM) A  =  43.86    2  10   56.63( 105)    0   0  |    0   0  |   43.17  163 |   42.01  163 |   48.08  152 |   47.73  152  SUN BELT WEST       (A)
+_________________________________________________________________________________________________________________________________________________
+   3  I-A IND.            (A) =  79.06
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+   2  Notre Dame           A  =  94.04   11   1   71.99(  60)    1   0  |    2   1  |   93.89    3 |   95.69    2 |   90.81    3 |   90.64    4  I-A IND.            (A)
+  86  Connecticut          A  =  64.08    7   5   59.30(  86)    0   0  |    0   0  |   65.41   79 |   62.20   89 |   66.82   77 |   66.76   74  I-A IND.            (A)
+_________________________________________________________________________________________________________________________________________________
+  14  BIG SKY             (AA)=  46.75
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  64  Montana State        AA =  69.93   13   1   46.67( 161)    0   0  |    0   0  |   69.39   67 |   69.64   66 |   69.38   67 |   70.15   63  BIG SKY             (AA)
+ 115  Northern Arizona     AA =  54.72   10   4   47.99( 155)    0   0  |    0   1  |   54.64  114 |   54.61  115 |   55.57  119 |   56.63  114  BIG SKY             (AA)
+ 118  Montana              AA =  53.79    9   5   47.72( 159)    0   0  |    0   0  |   52.51  125 |   54.85  114 |   52.13  136 |   51.68  137  BIG SKY             (AA)
+ 126  Idaho State          AA =  52.54    7   6   47.91( 156)    0   0  |    0   0  |   53.62  118 |   50.61  132 |   54.63  128 |   56.07  116  BIG SKY             (AA)
+ 127  Weber State          AA =  52.20    9   5   47.51( 160)    0   0  |    0   0  |   52.68  124 |   51.44  127 |   54.01  131 |   54.68  126  BIG SKY             (AA)
+ 142  Idaho                AA =  49.34    5   7   49.39( 149)    0   0  |    0   1  |   50.00  136 |   48.11  142 |   49.35  145 |   48.74  148  BIG SKY             (AA)
+ 147  Southern Utah        AA =  47.97    6   6   45.24( 164)    0   0  |    0   0  |   48.24  146 |   46.56  149 |   48.65  148 |   49.27  145  BIG SKY             (AA)
+ 158  UC Davis             AA =  44.51    8   4   42.54( 182)    0   0  |    0   0  |   42.18  172 |   47.22  147 |   41.33  178 |   40.28  185  BIG SKY             (AA)
+ 175  Northern Colorado    AA =  41.46    3   9   51.24( 139)    0   0  |    0   0  |   43.10  165 |   37.21  197 |   45.34  161 |   47.64  153  BIG SKY             (AA)
+ 186  Eastern Washington   AA =  38.95    3   9   49.28( 151)    0   0  |    0   1  |   38.78  193 |   39.12  182 |   37.85  193 |   36.79  202  BIG SKY             (AA)
+ 203  Portland State       AA =  36.29    3   9   52.08( 133)    0   1  |    0   1  |   35.59  209 |   36.79  199 |   36.41  200 |   36.84  201  BIG SKY             (AA)
+ 204  Utah Tech            AA =  36.15    1  11   49.74( 146)    0   0  |    0   1  |   36.55  200 |   33.32  220 |   38.76  189 |   40.24  186  BIG SKY             (AA)
+ 207  Cal Poly-SLO         AA =  35.78    4   8   48.09( 154)    0   0  |    0   0  |   35.84  206 |   35.36  209 |   35.67  205 |   35.52  207  BIG SKY             (AA)
+_________________________________________________________________________________________________________________________________________________
+  20  COASTAL ATHLETIC    (AA)=  34.80
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 165  Albany-NY            AA =  43.16    8   5   37.69( 211)    0   0  |    0   0  |   44.31  161 |   40.88  173 |   44.14  167 |   47.45  154  COASTAL ATHLETIC    (AA)
+ 169  Monmouth-NJ          AA =  42.62    9   4   38.90( 205)    0   0  |    0   0  |   41.82  177 |   45.08  156 |   38.90  188 |   39.19  190  COASTAL ATHLETIC    (AA)
+ 176  Campbell             AA =  41.36    8   4   38.15( 209)    0   0  |    0   1  |   43.75  162 |   42.00  164 |   38.35  191 |   39.02  192  COASTAL ATHLETIC    (AA)
+ 192  Bryant               AA =  38.42    8   4   35.67( 231)    0   0  |    0   0  |   39.47  190 |   38.58  186 |   37.57  196 |   39.51  187  COASTAL ATHLETIC    (AA)
+ 209  Towson               AA =  35.58    4   8   36.64( 221)    0   0  |    0   0  |   36.04  205 |   33.25  221 |   34.58  209 |   36.06  204  COASTAL ATHLETIC    (AA)
+ 211  Elon                 AA =  35.26    6   6   33.83( 245)    0   0  |    0   0  |   35.34  213 |   34.79  212 |   32.44  215 |   32.29  224  COASTAL ATHLETIC    (AA)
+ 212  Stony Brook          AA =  35.04    6   6   36.17( 223)    0   0  |    0   0  |   35.69  208 |   36.67  200 |   31.01  226 |   30.10  232  COASTAL ATHLETIC    (AA)
+ 215  Rhode Island         AA =  34.43    5   7   37.51( 213)    0   0  |    0   0  |   33.45  219 |   37.05  198 |   28.77  234 |   26.33  243  COASTAL ATHLETIC    (AA)
+ 222  Sacred Heart         AA =  32.77    5   6   34.26( 241)    0   0  |    0   0  |   33.94  217 |   31.42  227 |   32.37  216 |   33.88  213  COASTAL ATHLETIC    (AA)
+ 225  New Hampshire        AA =  32.27    5   7   36.51( 222)    0   0  |    0   0  |   30.41  232 |   34.05  216 |   28.67  236 |   27.90  237  COASTAL ATHLETIC    (AA)
+ 231  NC A&T               AA =  30.89    5   7   35.71( 230)    0   0  |    0   0  |   31.75  225 |   29.36  238 |   31.22  224 |   33.71  214  COASTAL ATHLETIC    (AA)
+ 245  Maine                AA =  26.81    1  10   39.21( 203)    0   0  |    0   0  |   26.40  247 |   26.81  247 |   23.59  251 |   21.83  253  COASTAL ATHLETIC    (AA)
+ 259  Hampton              AA =  18.60    1  11   37.49( 214)    0   0  |    0   0  |   16.97  259 |   18.73  260 |   16.39  260 |   14.40  261  COASTAL ATHLETIC    (AA)
+_________________________________________________________________________________________________________________________________________________
+  17  IVY LEAGUE          (AA)=  39.65
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 143  Harvard              AA =  49.10    9   3   40.60( 194)    0   0  |    0   0  |   49.72  139 |   49.81  137 |   45.92  157 |   46.41  161  IVY LEAGUE          (AA)
+ 159  Yale                 AA =  44.58    6   4   38.02( 210)    0   0  |    0   0  |   44.42  160 |   43.58  159 |   42.87  172 |   44.15  169  IVY LEAGUE          (AA)
+ 177  Dartmouth            AA =  40.99    5   5   39.99( 196)    0   0  |    0   0  |   40.79  183 |   41.62  166 |   39.10  187 |   39.12  191  IVY LEAGUE          (AA)
+ 183  Brown                AA =  39.91    6   4   38.22( 207)    0   0  |    0   0  |   41.53  181 |   40.13  177 |   37.67  195 |   39.00  193  IVY LEAGUE          (AA)
+ 194  Cornell              AA =  38.24    4   6   39.49( 199)    0   0  |    0   0  |   40.12  186 |   38.18  190 |   36.17  202 |   37.05  199  IVY LEAGUE          (AA)
+ 196  Princeton            AA =  37.96    6   4   39.00( 204)    0   0  |    0   0  |   38.20  197 |   40.27  176 |   33.69  213 |   32.73  218  IVY LEAGUE          (AA)
+ 201  Pennsylvania         AA =  37.01    5   5   38.79( 206)    0   0  |    0   0  |   36.27  203 |   37.83  193 |   35.24  207 |   35.69  206  IVY LEAGUE          (AA)
+ 228  Columbia             AA =  31.28    5   5   37.53( 212)    0   0  |    0   0  |   30.02  235 |   33.00  222 |   28.18  237 |   28.49  235  IVY LEAGUE          (AA)
+_________________________________________________________________________________________________________________________________________________
+  23  MEAC                (AA)=  31.26
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 188  SC State             AA =  38.99   10   3   32.17( 254)    0   0  |    0   0  |   39.40  191 |   39.54  180 |   37.38  197 |   36.87  200  MEAC                (AA)
+ 216  NC Central           AA =  34.22    6   6   33.45( 246)    0   0  |    0   0  |   33.82  218 |   33.95  217 |   32.97  214 |   32.70  219  MEAC                (AA)
+ 234  Norfolk State        AA =  30.77    5   7   32.64( 251)    0   0  |    0   0  |   32.68  223 |   28.77  242 |   30.83  227 |   31.64  226  MEAC                (AA)
+ 237  Delaware State       AA =  29.63    6   6   35.80( 227)    0   0  |    0   0  |   29.44  237 |   29.74  236 |   29.00  233 |   29.86  233  MEAC                (AA)
+ 239  Morgan State         AA =  29.24    6   6   35.57( 235)    0   0  |    0   0  |   28.59  239 |   30.87  229 |   27.13  241 |   26.82  240  MEAC                (AA)
+ 242  Howard               AA =  28.00    5   7   36.80( 219)    0   0  |    0   1  |   27.00  245 |   29.12  240 |   25.87  244 |   26.45  242  MEAC                (AA)
+_________________________________________________________________________________________________________________________________________________
+  12  MISSOURI VALLEY     (AA)=  51.05
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  65  South Dakota State   AA =  69.84   12   2   47.75( 158)    0   0  |    0   1  |   69.51   65 |   68.88   67 |   69.41   66 |   70.05   65  MISSOURI VALLEY     (AA)
+  99  South Dakota         AA =  60.45   11   3   49.33( 150)    0   0  |    0   0  |   59.69  100 |   60.56   97 |   60.81   98 |   61.66   98  MISSOURI VALLEY     (AA)
+ 101  Youngstown State     AA =  59.47    9   4   49.57( 147)    0   0  |    0   1  |   60.65   98 |   59.13  100 |   59.15  108 |   59.33  107  MISSOURI VALLEY     (AA)
+ 116  North Dakota         AA =  54.66    9   5   48.43( 152)    0   0  |    0   1  |   53.33  122 |   55.56  109 |   53.39  132 |   53.54  132  MISSOURI VALLEY     (AA)
+ 133  Illinois State       AA =  51.63    8   5   50.07( 142)    0   0  |    0   0  |   51.62  129 |   51.92  124 |   50.65  142 |   50.17  143  MISSOURI VALLEY     (AA)
+ 148  Southern Illinois    AA =  47.44    5   7   49.85( 145)    0   0  |    0   0  |   45.86  155 |   47.87  145 |   47.88  153 |   46.32  162  MISSOURI VALLEY     (AA)
+ 163  Northern Iowa        AA =  43.82    4   7   51.08( 141)    0   1  |    0   1  |   43.09  166 |   42.44  162 |   44.81  164 |   46.49  160  MISSOURI VALLEY     (AA)
+ 195  Murray State         AA =  37.94    3   9   51.50( 138)    0   0  |    0   1  |   38.61  194 |   36.42  201 |   41.80  175 |   41.39  181  MISSOURI VALLEY     (AA)
+ 219  Indiana State        AA =  33.19    2  10   49.88( 143)    0   0  |    0   0  |   33.00  221 |   32.64  224 |   33.72  212 |   33.19  216  MISSOURI VALLEY     (AA)
+_________________________________________________________________________________________________________________________________________________
+  24  NORTHEAST           (AA)=  29.32
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 197  Central Connecticut  AA =  37.93    6   5   34.95( 238)    0   0  |    0   0  |   39.63  189 |   35.84  205 |   39.66  185 |   40.29  184  NORTHEAST           (AA)
+ 205  Duquesne             AA =  36.21    6   5   35.23( 236)    0   0  |    0   0  |   35.11  214 |   35.83  206 |   37.73  194 |   38.80  194  NORTHEAST           (AA)
+ 227  LIU Post             AA =  30.98    5   8   39.45( 200)    0   0  |    0   0  |   30.57  230 |   30.62  232 |   32.02  218 |   32.66  220  NORTHEAST           (AA)
+ 236  Robert Morris        AA =  30.18    6   6   32.57( 252)    0   0  |    0   0  |   29.96  236 |   29.23  239 |   31.45  223 |   32.34  223  NORTHEAST           (AA)
+ 243  Stonehill College    AA =  27.48    4   8   34.71( 239)    0   0  |    0   0  |   28.27  240 |   27.87  245 |   27.13  240 |   26.28  244  NORTHEAST           (AA)
+ 248  Mercyhurst           AA =  26.02    2  10   39.27( 202)    0   0  |    0   0  |   25.08  248 |   24.20  256 |   28.04  238 |   28.12  236  NORTHEAST           (AA)
+ 251  New Haven            AA =  24.95    3   9   33.93( 242)    0   0  |    0   0  |   23.68  251 |   25.35  251 |   23.79  250 |   22.83  251  NORTHEAST           (AA)
+ 253  Wagner               AA =  24.58    4   8   35.22( 237)    0   0  |    0   0  |   22.27  254 |   24.04  257 |   25.92  243 |   27.54  238  NORTHEAST           (AA)
+_________________________________________________________________________________________________________________________________________________
+  19  OVC-BIG SOUTH       (AA)=  37.19
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 149  Western Illinois     AA =  47.09    8   5   41.30( 191)    0   0  |    0   1  |   49.10  143 |   42.61  161 |   53.25  134 |   55.57  118  OVC-BIG SOUTH       (AA)
+ 166  SE Missouri State    AA =  42.96    7   5   39.95( 197)    0   0  |    0   0  |   42.85  169 |   41.55  167 |   44.38  165 |   45.93  163  OVC-BIG SOUTH       (AA)
+ 189  Tennessee-Martin     AA =  38.99    6   6   41.65( 188)    0   0  |    0   0  |   36.05  204 |   38.45  187 |   41.34  177 |   42.84  176  OVC-BIG SOUTH       (AA)
+ 206  Lindenwood           AA =  36.06    5   6   39.37( 201)    0   0  |    0   0  |   35.34  212 |   35.78  207 |   37.16  198 |   38.01  196  OVC-BIG SOUTH       (AA)
+ 208  Gardner-Webb         AA =  35.65    3   9   43.14( 178)    0   0  |    0   0  |   36.35  201 |   35.15  211 |   35.63  206 |   33.60  215  OVC-BIG SOUTH       (AA)
+ 210  Eastern Illinois     AA =  35.49    4   8   42.19( 184)    0   0  |    0   0  |   36.28  202 |   35.87  204 |   35.76  204 |   34.63  211  OVC-BIG SOUTH       (AA)
+ 213  Charleston Southern  AA =  34.98    4   8   40.80( 192)    0   0  |    0   0  |   35.41  211 |   33.64  218 |   36.17  203 |   36.70  203  OVC-BIG SOUTH       (AA)
+ 235  Tennessee State      AA =  30.47    4   8   38.16( 208)    0   1  |    0   1  |   30.24  234 |   29.53  237 |   31.81  219 |   31.99  225  OVC-BIG SOUTH       (AA)
+_________________________________________________________________________________________________________________________________________________
+  21  PATRIOT             (AA)=  33.65
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 164  Villanova            AA =  43.24    7   5   33.87( 244)    0   0  |    0   1  |   42.46  171 |   42.87  160 |   41.18  179 |   41.72  179  PATRIOT             (AA)
+ 167  Lehigh               AA =  42.80   11   3   37.24( 216)    0   0  |    0   0  |   42.86  168 |   45.57  152 |   38.35  192 |   37.83  197  PATRIOT             (AA)
+ 191  Holy Cross           AA =  38.80    7   5   37.39( 215)    0   0  |    0   0  |   38.55  195 |   39.12  183 |   36.59  199 |   37.49  198  PATRIOT             (AA)
+ 198  Colgate              AA =  37.69    7   5   36.96( 218)    0   0  |    0   0  |   39.77  188 |   38.34  188 |   33.86  211 |   34.68  210  PATRIOT             (AA)
+ 220  Richmond             AA =  32.82    7   5   35.86( 226)    0   0  |    0   0  |   30.82  229 |   36.28  202 |   27.31  239 |   26.61  241  PATRIOT             (AA)
+ 226  Lafayette            AA =  32.05    4   7   35.65( 232)    0   0  |    0   0  |   31.67  226 |   32.70  223 |   28.73  235 |   28.73  234  PATRIOT             (AA)
+ 229  Fordham              AA =  30.93    4   8   36.97( 217)    0   0  |    0   0  |   31.58  227 |   30.78  230 |   29.58  232 |   30.16  231  PATRIOT             (AA)
+ 240  William & Mary       AA =  29.09    4   8   35.73( 229)    0   0  |    0   0  |   27.03  243 |   30.63  231 |   24.54  248 |   24.18  248  PATRIOT             (AA)
+ 244  Georgetown           AA =  27.67    3   7   35.60( 233)    0   0  |    0   0  |   27.90  241 |   28.03  243 |   25.61  246 |   26.02  245  PATRIOT             (AA)
+ 256  Bucknell             AA =  22.95    1  11   35.79( 228)    0   0  |    0   0  |   23.79  250 |   22.30  258 |   19.29  256 |   18.63  255  PATRIOT             (AA)
+_________________________________________________________________________________________________________________________________________________
+  26  PIONEER             (AA)=  25.77
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 190  Butler               AA =  39.07   10   2   27.91( 263)    0   0  |    0   0  |   41.99  175 |   38.60  185 |   36.20  201 |   38.71  195  PIONEER             (AA)
+ 214  Dayton               AA =  35.08   10   2   26.95( 264)    0   0  |    0   0  |   35.75  207 |   36.27  203 |   31.59  221 |   34.75  209  PIONEER             (AA)
+ 218  St. Thomas-Mn.       AA =  34.20    9   3   28.68( 261)    0   0  |    0   0  |   34.62  215 |   34.31  213 |   30.22  230 |   32.75  217  PIONEER             (AA)
+ 221  San Diego            AA =  32.94    6   5   32.33( 253)    0   0  |    0   0  |   32.70  222 |   32.54  225 |   31.55  222 |   33.91  212  PIONEER             (AA)
+ 250  Valparaiso           AA =  25.42    5   6   30.15( 257)    0   0  |    0   0  |   27.03  244 |   25.13  254 |   22.79  252 |   24.25  247  PIONEER             (AA)
+ 252  Marist               AA =  25.18    6   6   26.43( 265)    0   0  |    0   0  |   26.60  246 |   25.29  252 |   21.60  254 |   22.74  252  PIONEER             (AA)
+ 254  Drake                AA =  24.54    3   8   31.97( 255)    0   0  |    0   0  |   22.52  253 |   26.57  248 |   18.71  257 |   17.02  258  PIONEER             (AA)
+ 258  Presbyterian College AA =  21.75    4   7   29.95( 258)    0   0  |    0   0  |   19.34  258 |   24.63  255 |   15.07  262 |   12.67  263  PIONEER             (AA)
+ 262  Morehead State       AA =  17.92    3   9   28.54( 262)    0   0  |    0   0  |   15.59  262 |   18.02  261 |   15.06  263 |   15.69  259  PIONEER             (AA)
+ 265  Davidson             AA =  14.86    4   8   25.03( 266)    0   0  |    0   0  |   11.53  266 |   16.98  264 |    8.26  267 |    5.61  267  PIONEER             (AA)
+ 266  Stetson              AA =  12.65    1  11   28.97( 260)    0   0  |    0   0  |   11.50  267 |   12.23  267 |    9.08  266 |    7.71  266  PIONEER             (AA)
+_________________________________________________________________________________________________________________________________________________
+  16  SOUTHERN            (AA)=  42.56
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 121  Mercer               AA =  53.32   11   3   44.14( 170)    0   0  |    0   0  |   53.48  120 |   54.97  112 |   51.20  139 |   50.78  141  SOUTHERN            (AA)
+ 129  Tennessee Tech       AA =  52.15   10   4   43.60( 175)    0   0  |    0   0  |   53.49  119 |   50.93  130 |   51.30  138 |   53.39  133  SOUTHERN            (AA)
+ 150  Chattanooga          AA =  46.76    7   5   43.06( 180)    0   1  |    0   1  |   47.93  147 |   46.16  150 |   46.35  156 |   46.94  159  SOUTHERN            (AA)
+ 154  East Tennessee State AA =  46.11    7   5   42.05( 186)    0   0  |    0   0  |   47.41  149 |   44.84  157 |   45.51  159 |   47.06  156  SOUTHERN            (AA)
+ 155  Western Carolina     AA =  45.25    7   5   43.98( 173)    0   0  |    0   0  |   45.31  157 |   45.18  154 |   44.26  166 |   45.72  166  SOUTHERN            (AA)
+ 178  Wofford              AA =  40.59    5   7   43.10( 179)    0   0  |    0   1  |   41.36  182 |   39.29  181 |   40.36  181 |   42.15  178  SOUTHERN            (AA)
+ 179  Samford              AA =  40.52    4   8   47.84( 157)    0   0  |    0   1  |   41.76  180 |   38.60  184 |   41.66  176 |   43.16  174  SOUTHERN            (AA)
+ 181  Furman               AA =  40.14    4   8   42.16( 185)    0   1  |    0   1  |   42.06  173 |   37.50  195 |   40.41  180 |   41.43  180  SOUTHERN            (AA)
+ 223  The Citadel          AA =  32.64    3   9   44.91( 166)    0   0  |    0   0  |   33.29  220 |   31.81  226 |   32.32  217 |   32.39  222  SOUTHERN            (AA)
+ 261  VMI                  AA =  17.36    0  12   44.24( 168)    0   0  |    0   0  |   16.38  261 |   17.21  263 |   15.82  261 |   13.57  262  SOUTHERN            (AA)
+_________________________________________________________________________________________________________________________________________________
+  18  SOUTHLAND           (AA)=  38.29
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+  84  Stephen F. Austin    AA =  65.11   13   1   40.51( 195)    0   0  |    0   0  |   67.37   74 |   61.18   94 |   68.50   72 |   71.40   57  SOUTHLAND           (AA)
+ 123  Incarnate Word       AA =  53.24    8   5   42.85( 181)    0   0  |    0   0  |   54.38  115 |   50.44  133 |   56.13  114 |   57.10  112  SOUTHLAND           (AA)
+ 141  Lamar                AA =  49.76   10   3   43.32( 177)    0   0  |    0   0  |   51.01  131 |   50.32  134 |   50.36  144 |   50.73  142  SOUTHLAND           (AA)
+ 174  SE Louisiana         AA =  41.42    6   6   41.49( 189)    0   0  |    0   0  |   40.19  185 |   40.62  175 |   43.03  171 |   43.39  173  SOUTHLAND           (AA)
+ 187  UTRGV                AA =  39.01    6   6   41.40( 190)    0   0  |    0   0  |   36.84  199 |   39.72  179 |   39.12  186 |   39.47  188  SOUTHLAND           (AA)
+ 200  McNeese State        AA =  37.41    5   7   44.30( 167)    0   0  |    0   1  |   37.00  198 |   35.76  208 |   40.03  184 |   41.23  182  SOUTHLAND           (AA)
+ 230  Houston Christian    AA =  30.99    5   7   44.14( 169)    0   0  |    0   0  |   31.84  224 |   31.24  228 |   31.02  225 |   30.74  229  SOUTHLAND           (AA)
+ 241  East Texas A&M       AA =  29.11    3   9   43.73( 174)    0   0  |    0   0  |   27.73  242 |   28.89  241 |   29.95  231 |   31.09  227  SOUTHLAND           (AA)
+ 247  Nicholls State       AA =  25.95    4   8   40.65( 193)    0   0  |    0   0  |   21.95  255 |   27.99  244 |   25.65  245 |   24.40  246  SOUTHLAND           (AA)
+ 263  Northwestern State   AA =  16.72    0  12   43.99( 172)    0   0  |    0   0  |   14.99  263 |   16.50  265 |   16.86  259 |   15.18  260  SOUTHLAND           (AA)
+_________________________________________________________________________________________________________________________________________________
+  25  SWAC-EAST           (AA)=  29.18
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 185  Alabama A&M          AA =  39.50    9   4   29.93( 259)    0   0  |    0   0  |   41.81  178 |   35.34  210 |   42.32  174 |   45.90  165  SWAC-EAST           (AA)
+ 202  Jackson State        AA =  36.90    8   3   30.82( 256)    0   0  |    0   0  |   35.48  210 |   37.48  196 |   35.21  208 |   35.44  208  SWAC-EAST           (AA)
+ 224  Alabama State        AA =  32.69    7   5   33.15( 248)    0   0  |    0   0  |   30.43  231 |   34.29  214 |   30.26  229 |   30.54  230  SWAC-EAST           (AA)
+ 249  Florida A&M          AA =  25.45    4   8   34.33( 240)    0   1  |    0   1  |   24.43  249 |   25.70  249 |   23.88  249 |   23.33  249  SWAC-EAST           (AA)
+ 257  Bethune-Cookman      AA =  22.90    5   7   33.27( 247)    0   0  |    0   0  |   20.74  257 |   25.19  253 |   19.43  255 |   17.79  257  SWAC-EAST           (AA)
+ 264  Miss. Valley State   AA =  16.68    3   9   32.99( 250)    0   0  |    0   0  |   14.40  265 |   17.93  262 |   14.48  265 |   12.32  264  SWAC-EAST           (AA)
+_________________________________________________________________________________________________________________________________________________
+  22  SWAC-WEST           (AA)=  33.29
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 168  Prairie View A&M     AA =  42.65    9   5   36.70( 220)    0   0  |    0   0  |   43.15  164 |   40.83  174 |   45.42  160 |   47.33  155  SWAC-WEST           (AA)
+ 199  Ark.-Pine Bluff      AA =  37.77    7   4   33.00( 249)    0   0  |    0   1  |   42.00  174 |   34.18  215 |   40.24  182 |   42.81  177  SWAC-WEST           (AA)
+ 217  Southern U.          AA =  34.21    7   5   33.90( 243)    0   0  |    0   0  |   34.14  216 |   33.48  219 |   34.38  210 |   35.75  205  SWAC-WEST           (AA)
+ 232  Grambling State      AA =  31.10    5   6   35.94( 224)    0   0  |    0   0  |   30.36  233 |   30.58  233 |   31.64  220 |   32.57  221  SWAC-WEST           (AA)
+ 233  Alcorn State         AA =  30.82    6   6   35.59( 234)    0   0  |    0   0  |   31.39  228 |   30.12  234 |   30.42  228 |   30.94  228  SWAC-WEST           (AA)
+ 255  Texas Southern       AA =  23.68    3   8   35.87( 225)    0   0  |    0   0  |   21.54  256 |   25.55  250 |   21.86  253 |   20.35  254  SWAC-WEST           (AA)
+_________________________________________________________________________________________________________________________________________________
+  15  UAC                 (AA)=  43.93
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 103  Tarleton State       AA =  57.74   13   1   42.37( 183)    0   0  |    0   0  |   57.21  104 |   59.21   99 |   56.73  113 |   56.17  115  UAC                 (AA)
+ 135  Austin Peay          AA =  51.08   10   5   43.60( 176)    0   0  |    0   0  |   51.06  130 |   51.00  129 |   51.06  141 |   51.25  140  UAC                 (AA)
+ 144  Abilene Christian    AA =  48.76    6   6   49.86( 144)    0   0  |    0   1  |   49.49  142 |   47.39  146 |   48.41  150 |   48.55  149  UAC                 (AA)
+ 156  North Alabama        AA =  45.07    7   5   44.03( 171)    0   0  |    0   0  |   46.90  152 |   43.81  158 |   45.18  162 |   46.99  158  UAC                 (AA)
+ 172  Central Arkansas     AA =  41.93    5   7   45.15( 165)    0   0  |    0   0  |   41.87  176 |   39.94  178 |   42.55  173 |   44.28  167  UAC                 (AA)
+ 180  Eastern Kentucky     AA =  40.39    4   8   46.56( 162)    0   0  |    0   0  |   39.87  187 |   40.93  171 |   40.22  183 |   39.44  189  UAC                 (AA)
+ 193  West Florida         AA =  38.38    5   5   46.44( 163)    0   0  |    0   0  |   40.56  184 |   38.11  191 |   38.67  190 |   40.85  183  UAC                 (AA)
+ 246  West Georgia         AA =  26.44    1  11   48.27( 153)    0   0  |    0   0  |   23.33  252 |   27.42  246 |   25.12  247 |   23.20  250  UAC                 (AA)
+_________________________________________________________________________________________________________________________________________________
+  27  I-AA IND.           (AA)=  24.34
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 238  Merrimack            AA =  29.19    5   7   39.79( 198)    0   1  |    0   1  |   28.75  238 |   30.10  235 |   26.82  242 |   27.02  239  I-AA IND.           (AA)
+ 260  Chicago State        AA =  19.49    3   8   41.92( 187)    0   0  |    0   0  |   14.56  264 |   21.02  259 |   15.01  264 |   10.23  265  I-AA IND.           (AA)
+_________________________________________________________________________________________________________________________________________________
+  28  ___UNRATED___       (__)= -90.00
+2026 College Football through games of December 12 Saturday - Week 15
+                                RATING    W   L  SCHEDL(RANK) VS top 10 | VS top 30 |  PREDICTOR   | GOLDEN_MEAN  |  RECENT      | STRONG_RECENT
+                HOME ADVANTAGE=[  2.61]                                               [  2.61]       [  2.61]       [  2.61]       [  2.61]
+ 267  ***UNRATED***        __ = -90.00    6  63    0.00(   0)    0   0  |    0   0  |  -90.00  260 |   16.26  266 |  -90.00  258 |   18.37  256  ___UNRATED___       (__)
+_________________________________________________________________________________________________________________________________________________
+                                      These are the "regular method".                                                           _
+HOME or CLOSEBY (c) is denoted                                                                                                  _
+by an "@" next to the HOME or CLOSER team                                                                                       _
+An "n" for NEUTRAL location will appear if a neutral game                               Rating Favorite                         _
+                                                            Strong                   MONEYLINE=odds to 100                      _
+          FAVORITE             Rating Predict Golden Recent Recent  UNDERDOG                ODDS   PCT%                 TOTAL   _
+====================================================================================================================================</pre></pre>
+<pre><b>
+<h2><font size=+2><a name="Predictions_with_Totals_and_Moneylines"><b>Predictions_with_Totals_and_Moneylines</b></a></h2></font>
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+    1 N   Tulsa                 11.10  13.04  11.67  10.12   8.75 @ Kennesaw State           521    84%   21.70  32.01  53.71 -10.30  18%  -468
+    2 C @ North Texas           11.26  12.89   9.82  10.82   9.70   Buffalo                  532    84%   41.08  24.89  65.96  16.19  91%  1002
+    3 N   Fresno State           6.82   7.15   7.12   6.71   4.99 @ South Alabama            287    74%   24.84  34.20  59.05  -9.36  20%  -411
+    4   @ Florida Atlantic       4.15   2.52   4.36   5.51   6.98   Connecticut              193    66%   37.17  34.12  71.29   3.06  62%   163
+    5 N @ Alabama               19.02  21.68  18.97  15.75  16.58   Cincinnati              1393    93%   41.41  22.62  64.03  18.79  93%  1358
+    6     Indiana                0.46   0.74   3.71  -5.09  -7.05 @ BYU                      108    52%   21.76  19.02  40.78   2.75  61%   156
+    7   @ Tennessee              3.92   3.84   4.83   3.18   2.53   Iowa                     187    65%   21.63  17.16  38.79   4.46  67%   203
+    8   @ Texas                 21.13  22.30  22.04  17.39  16.77   Boise State             1744    95%   35.14  17.41  52.54  17.73  92%  1203
+    9   @ Miami-Florida          5.40   7.38   7.41   1.75   0.60   Texas Tech               233    70%   37.32  31.59  68.91   5.74  71%   245
+   10   @ South Dakota State    12.00  12.44  10.93  11.21  11.01   South Dakota             587    85%   34.16  22.50  56.67  11.66  85%   561
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   11   @ Montana State          7.43   4.63  11.07   3.49   1.36   Stephen F. Austin        313    76%   31.59  28.69  60.29   2.90  61%   159
+   12 N @ Appalachian State      0.89   1.01   1.89  -1.78  -4.56   Middle Tennessee         116    54%   28.57  26.50  55.07   2.08  58%   140
+   13 N @ Texas State           10.71  11.56   6.81  17.22  17.92   Western Michigan         494    83%   37.58  24.35  61.93  13.22  87%   689
+   14 N   Miami-Ohio             2.49   1.75   3.26   1.08   2.41 @ Delaware                 150    60%   26.79  29.72  56.51  -2.92  38%  -160
+   15 N @ Georgia Southern      10.48  13.26   5.66  19.36  21.25   Toledo                   479    83%   29.95  20.33  50.28   9.62  81%   426
+   16 N   Washington             8.47   8.63   9.92   5.86   5.94 @ Arizona State            363    78%   23.83  27.33  51.16  -3.50  36%  -175
+   17 C @ Louisiana-Lafayette    0.81   1.75   0.96  -0.61  -1.22   Jacksonville State       114    53%   26.77  22.19  48.96   4.58  67%   207
+   18 N @ UTSA                   2.41   0.50   5.35   0.77  -0.25   Air Force                148    60%   28.35  25.74  54.08   2.61  60%   152
+   19 N   Oregon State           2.36   6.63  -5.04  12.44  12.72 @ Stanford                 146    59%   25.91  40.52  66.44 -14.61  11%  -823
+   20 N @ New Mexico             3.04   3.52   4.34  -0.30  -1.75   Liberty                  163    62%   24.83  22.32  47.15   2.51  60%   150
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   21 N @ Wyoming                0.20   2.76  -2.84   3.31   4.71   Tulane                   103    51%   15.97  19.05  35.02  -3.08  38%  -164
+   22 N   UNLV                   0.48   1.17   2.07  -2.44  -3.48 @ San Diego State          108    52%   24.56  22.80  47.36   1.75  57%   133
+   23 N   Northwestern           4.97   6.74   5.93   3.89   3.23 @ Virginia                 219    69%   18.86  26.32  45.18  -7.46  24%  -315
+   24 N   James Madison          1.74   3.51  -4.28  11.91  15.49 @ Pittsburgh               133    57%   25.10  31.32  56.42  -6.23  28%  -264
+   25 C @ North Carolina         1.57   2.97  -1.74   4.63   7.79   Illinois                 129    56%   27.21  24.26  51.47   2.95  62%   161
+   26 N   Central Michigan       0.48   3.13  -0.76  -0.92  -0.60 @ Marshall                 108    52%   20.68  22.05  42.72  -1.37  44%  -125
+   27 N @ Minnesota              0.63  -0.14   2.23  -3.20  -3.15   Central Florida(UCF)     111    53%   24.85  29.04  53.90  -4.19  34%  -195
+   28 N   Virginia Tech          5.46   4.80   8.11  -0.66  -1.38 @ Army West Point          236    70%   27.50  28.14  55.63  -0.64  47%  -111
+   29 N @ Arizona                4.70   2.50   5.16   6.92   7.99   Duke                     210    68%   27.60  22.29  49.88   5.31  70%   230
+   30 N @ South Carolina        23.14  24.56  25.27  18.65  17.00   East Carolina           2116    95%   35.59  13.11  48.70  22.48  95%  1991
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   31 N   Oklahoma State         4.14   7.65   0.98   8.12   7.73 @ Clemson                  193    66%   21.65  32.52  54.17 -10.87  17%  -505
+   32 C   Oregon                 7.98   8.28   8.50   4.86   4.25 @ Houston                  339    77%   25.17  29.14  54.31  -3.97  35%  -188
+   33 N   Louisville             0.10   1.23  -1.95  -0.08   1.89 @ Auburn                   102    50%   28.98  28.63  57.61   0.35  51%   106
+   34 N @ Kentucky               1.52   1.92   2.18   2.12   3.51   Penn State               128    56%   26.76  23.05  49.81   3.71  64%   181
+   35 C @ Florida                3.29   1.63   5.40   2.15   1.58   Nebraska                 170    63%   23.66  21.43  45.09   2.23  59%   143
+   36 C   UCLA                   4.55   6.23   4.31   4.79   5.98 @ SMU                      205    67%   21.10  30.21  51.30  -9.11  20%  -397
+   37 N   Mississippi            0.76   1.77   0.18   0.18   0.81 @ Southern California      113    53%   29.64  33.92  63.55  -4.28  34%  -197
+   38 C   Missouri               3.23   2.32   5.47  -0.03   0.05 @ Baylor                   168    63%   24.23  24.64  48.87  -0.40  48%  -107
+   39 N @ Oklahoma               2.60   1.15   3.23   2.28   1.59   Wisconsin                152    60%   18.73  16.26  34.99   2.46  60%   149
+   40 N @ Louisiana Tech         0.59   0.90  -0.71   4.59   6.55   Memphis                  110    52%   36.32  35.01  71.33   1.31  55%   124
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   41 N @ North Dakota State    11.18   9.47  11.43  11.74  12.60   Ohio                     526    84%   31.30  21.82  53.12   9.49  81%   418
+   42 N @ LSU                   14.52  15.49  16.18   9.92   8.19   Iowa State               814    89%   34.73  21.44  56.17  13.29  87%   695
+EXPERIMENTAL NUMBERS INVOLVING HOME-AWAY ADJUSTMENTS FOR EACH TEAM
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+    1 N   Tulsa                  9.99  11.93  10.55   9.00   7.64 @ Kennesaw State           448    82%   22.26  31.45  53.71  -9.19  20%  -401
+    2 C @ North Texas            8.92  10.55   7.48   8.48   7.36   Buffalo                  387    79%   39.91  26.06  65.96  13.85  88%   748
+    3 N   Fresno State           5.24   5.56   5.54   5.12   3.40 @ South Alabama            228    70%   25.64  33.41  59.05  -7.78  23%  -329
+    4   @ Florida Atlantic       8.62   6.99   8.83   9.98  11.45   Connecticut              371    79%   39.41  31.88  71.29   7.53  76%   318
+    5 N @ Alabama               20.35  23.01  20.30  17.08  17.92   Cincinnati              1609    94%   42.08  21.96  64.03  20.12  94%  1571
+    6   @ BYU                    8.72   8.44   5.47  14.27  16.23   Indiana                  376    79%   26.35  14.43  40.78  11.93  85%   581
+    7   @ Tennessee              5.30   5.22   6.21   4.57   3.92   Iowa                     230    70%   22.32  16.47  38.79   5.85  71%   249
+    8   @ Texas                 17.14  18.31  18.04  13.40  12.78   Boise State             1122    92%   33.14  19.41  52.54  13.73  88%   736
+    9   @ Miami-Florida          0.64   2.63   2.66  -3.01  -4.15   Texas Tech               111    53%   34.95  33.96  68.91   0.98  54%   117
+   10   @ South Dakota State     9.83  10.26   8.76   9.04   8.83   South Dakota             438    81%   33.08  23.59  56.67   9.49  81%   418
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   11   @ Montana State          6.09   3.30   9.74   2.16   0.03   Stephen F. Austin        259    72%   30.93  29.36  60.29   1.57  56%   129
+   12 N   Middle Tennessee       2.04   1.92   1.04   4.71   7.48 @ Appalachian State        139    58%   27.11  27.96  55.07  -0.85  47%  -115
+   13 N @ Texas State           11.95  12.80   8.05  18.46  19.16   Western Michigan         583    85%   38.19  23.74  61.93  14.46  89%   808
+   14 N   Miami-Ohio             3.90   3.16   4.68   2.49   3.82 @ Delaware                 186    65%   26.09  30.42  56.51  -4.33  33%  -199
+   15 N @ Georgia Southern      13.02  15.80   8.20  21.90  23.79   Toledo                   671    87%   31.22  19.06  50.28  12.17  86%   600
+   16 N   Washington             8.72   8.88  10.18   6.11   6.19 @ Arizona State            376    79%   23.71  27.46  51.16  -3.75  35%  -182
+   17 C @ Louisiana-Lafayette    0.12   1.06   0.28  -1.30  -1.91   Jacksonville State       102    50%   26.43  22.54  48.96   3.89  65%   186
+   18 N @ UTSA                   1.38  -0.53   4.32  -0.26  -1.28   Air Force                125    56%   27.83  26.25  54.08   1.58  56%   129
+   19 N   Oregon State           3.02   7.29  -4.39  13.10  13.38 @ Stanford                 162    62%   25.58  40.85  66.44 -15.27  10%  -894
+   20 N @ New Mexico             1.54   2.01   2.83  -1.81  -3.25   Liberty                  128    56%   24.08  23.07  47.15   1.01  54%   118
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   21 N @ Wyoming                1.76   4.32  -1.29   4.86   6.26   Tulane                   133    57%   16.75  18.27  35.02  -1.53  44%  -128
+   22 N @ San Diego State        0.67  -0.02  -0.92   3.59   4.63   UNLV                     112    53%   25.13  22.23  47.36   2.90  61%   160
+   23 N   Northwestern           4.40   6.17   5.35   3.32   2.65 @ Virginia                 201    67%   19.15  26.03  45.18  -6.88  26%  -290
+   24 N   James Madison          5.80   7.57  -0.22  15.98  19.55 @ Pittsburgh               248    71%   23.07  33.36  56.42 -10.29  18%  -467
+   25 C @ North Carolina         6.14   7.54   2.83   9.20  12.37   Illinois                 260    72%   29.50  21.97  51.47   7.53  76%   318
+   26 N   Central Michigan       0.78   3.43  -0.45  -0.62  -0.30 @ Marshall                 114    53%   20.52  22.20  42.72  -1.67  43%  -131
+   27 N @ Minnesota              0.59  -0.17   2.20  -3.24  -3.19   Central Florida(UCF)     110    52%   24.84  29.06  53.90  -4.23  34%  -196
+   28 N   Virginia Tech          4.70   4.04   7.35  -1.42  -2.14 @ Army West Point          210    68%   27.88  27.76  55.63   0.12  50%   102
+   29 N @ Arizona                6.02   3.82   6.49   8.24   9.32   Duke                     256    72%   28.26  21.62  49.88   6.63  74%   280
+   30 N @ South Carolina        21.99  23.40  24.12  17.50  15.85   East Carolina           1898    95%   35.01  13.68  48.70  21.33  95%  1779
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   31 N   Oklahoma State         3.98   7.48   0.82   7.96   7.57 @ Clemson                  189    65%   21.73  32.44  54.17 -10.70  17%  -494
+   32 C   Oregon                 7.53   7.83   8.04   4.41   3.80 @ Houston                  318    76%   25.40  28.92  54.31  -3.52  36%  -176
+   33 N   Louisville             2.14   3.27   0.09   1.96   3.93 @ Auburn                   141    59%   27.96  29.65  57.61  -1.69  43%  -131
+   34 N @ Kentucky               3.02   3.42   3.68   3.62   5.00   Penn State               162    62%   27.51  22.30  49.81   5.20  69%   227
+   35 C @ Florida                2.19   0.53   4.30   1.04   0.47   Nebraska                 142    59%   23.11  21.98  45.09   1.12  55%   120
+   36 C   UCLA                   3.55   5.24   3.31   3.80   4.98 @ SMU                      177    64%   21.59  29.71  51.30  -8.12  22%  -346
+   37 N   Mississippi            1.42   2.43   0.83   0.84   1.46 @ Southern California      126    56%   29.31  34.24  63.55  -4.93  31%  -218
+   38 C   Missouri               1.67   0.75   3.90  -1.59  -1.52 @ Baylor                   131    57%   25.01  23.85  48.87   1.16  55%   121
+   39 N @ Oklahoma               1.95   0.50   2.58   1.63   0.94   Wisconsin                137    58%   18.40  16.59  34.99   1.81  57%   134
+   40 N @ Louisiana Tech         2.76   3.07   1.46   6.76   8.72   Memphis                  156    61%   37.41  33.93  71.33   3.48  64%   175
+2026 College Football through games of December 12 Saturday - Week 15
+HOME ADVANTAGE=                  2.61   2.61   2.61   2.61   2.61
+
+          FAVORITE             Rating   Pred  Golden Recent Strong  UNDERDOG                MONEY  WIN%    home   away  TOTAL  HMARG WIN% MONEY
+   41 N @ North Dakota State    12.42  10.71  12.67  12.98  13.84   Ohio                     620    86%   31.92  21.20  53.12  10.73  83%   495
+   42 N @ LSU                   13.02  14.00  14.69   8.42   6.70   Iowa State               672    87%   33.98  22.19  56.17  11.79  85%   571
+<pre>
+EIGENVECTOR Analysis            eigen MONEY=odds to 100  EPCT%=confidence
+          EFAVORITE           ESPREAD EODDS EPCT%    EUNDERDOG
+    1 N  Tulsa                  9.92   287   74%  @ Kennesaw State
+    2 C@ North Texas            3.08   141   58%    Buffalo
+    3 N@ South Alabama          0.28   103   51%    Fresno State
+    4  @ Florida Atlantic       4.13   158   61%    Connecticut
+    5 N@ Alabama               17.00   564   85%    Cincinnati
+    6    Indiana                1.26   115   54%  @ BYU
+    7  @ Tennessee              5.49   183   65%    Iowa
+    8  @ Texas                  9.81   284   74%    Boise State
+    9  @ Miami-Florida          2.15   127   56%    Texas Tech
+   10  @ South Dakota State     6.55   204   67%    South Dakota
+   11  @ Montana State         12.25   361   78%    Stephen F. Austin
+   12 N@ Appalachian State      0.56   106   52%    Middle Tennessee
+   13 N@ Texas State            2.43   131   57%    Western Michigan
+   14 N  Miami-Ohio             7.70   230   70%  @ Delaware
+   15 N@ Georgia Southern       1.46   118   54%    Toledo
+   16 N  Washington            10.10   293   75%  @ Arizona State
+   17 C  Jacksonville State     1.33   116   54%  @ Louisiana-Lafayette
+   18 N@ UTSA                   8.94   261   72%    Air Force
+   19 N  Oregon State          11.10   323   76%  @ Stanford
+   20 N@ New Mexico             1.76   122   55%    Liberty
+   21 N  Tulane                 0.42   105   51%  @ Wyoming
+   22 N  UNLV                   1.18   114   53%  @ San Diego State
+   23 N  Northwestern           8.65   253   72%  @ Virginia
+   24 N  James Madison         10.41   302   75%  @ Pittsburgh
+   25 C@ North Carolina         4.53   165   62%    Illinois
+   26 N  Central Michigan       0.61   107   52%  @ Marshall
+   27 N  Central Florida(UCF)   2.03   126   56%  @ Minnesota
+   28 N@ Army West Point        7.77   231   70%    Virginia Tech
+   29 N@ Arizona                9.49   276   73%    Duke
+   30 N@ South Carolina         7.42   223   69%    East Carolina
+   31 N  Oklahoma State         3.82   153   60%  @ Clemson
+   32 C@ Houston                0.24   103   51%    Oregon
+   33 N  Louisville             2.36   130   57%  @ Auburn
+   34 N@ Kentucky               3.27   144   59%    Penn State
+   35 C@ Florida                7.38   223   69%    Nebraska
+   36 C  UCLA                  13.29   399   80%  @ SMU
+   37 N@ Southern California    2.51   132   57%    Mississippi
+   38 C@ Baylor                 2.30   129   56%    Missouri
+   39 N@ Oklahoma               3.07   141   58%    Wisconsin
+   40 N  Memphis                2.98   139   58%  @ Louisiana Tech
+   41 N@ North Dakota State    11.63   340   77%    Ohio
+   42 N@ LSU                   12.19   359   78%    Iowa State
+endfile
+<h2><font size=+2><a href="#Top_of_Page"><b>Top_of_Page</b></a></h2></font>
+</pre>

@@ -1,0 +1,150 @@
+<!DOCTYPE html> 
+<html> 
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1HTTQF9VWD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1HTTQF9VWD');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Radio+Canada&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="/inc/stamp-site.css?v=20260911">
+<link rel="stylesheet" type="text/css" href="/inc/stamp.css?v=20261111">
+
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="Massey" />
+<link rel="manifest" href="/site.webmanifest" />
+
+<title>Massey Ratings - College Football : FBS Ratings</title>
+<meta name="keywords" content="CF College Football ranking rating polls sports predictions scores schedules">
+<meta name="description" content="Computer ratings and rankings for CF (College Football), with links to team predictions, scores, and schedules.">
+<link rel="canonical" href="https://masseyratings.com/cf/fbs/ratings"/>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+<script data-cfasync="false">
+  window.ramp = window.ramp || {};
+  window.ramp.que = window.ramp.que || [];
+</script><script type="text/javascript" src="/inc/stamp.js?v=20260911"></script>
+<script type="text/javascript">
+ stamp.jsoptions = 4;
+ stamp.obfu = "5e6056a8b3e22c7a136e75087663be3f941";
+ stamp.baseURL = "/cf/fbs/ratings";
+ stamp.jsonURL = "flOmHEVgrdbT3nGtTzGKZuFwyQpqvdMB2Quwx3xLzlzVeOkeY6HQL9Xqu_aWd-qnE3b_PpsL5QIIHPQHum33lka5IZW5HTBHKnMONpepHsdZtjqjqgocYziHGUzKsSHSXBhUweYyS35pnGtf79WAEZAAXv3_VH2dp7CGUTroohN1XZQgQm6l6M7n";
+ stamp.cacheHash = "15e5f58c9db98428a37e43b2c2b72463";
+ stamp.runwhenready = "rateready";
+ stamp.diagnose = 1;
+</script>
+<script type="text/javascript" src="/inc/stamp-site.js?v=20260911"></script><script type="text/javascript" src="/inc/stamp-getjson.js?v=20261111"></script>
+</head>
+
+
+
+
+<body>
+<div id='SHCfullpagewrapper' tabindex="-1">
+
+<div id='SHCverytop'>
+  
+<div style="max-width: 800px; padding-top:2px; padding-bottom:0px;">
+<span class='ribbon'><a href="/">Massey Ratings</a></span>
+| <span class='ribbon'><a href="/faves">Favorites</a></span><span id='ribbon-whoami'></span>
+</div>
+
+<div class='myhead'>
+<table border=0>
+<tr>
+<td class='headtd'>
+ <a href="/"><img height=48 src="/img/m.png"></a>
+<td><button id='myfave' onClick="myfave('mr','Massey Ratings','ratings')"><img src='/img/foam-finger.png' width=24px></img></button><td class='headlogo' rowspan=2><a href="/cf/fbs"><img class='headimg' src="/img/football.jpg"></a><a href=""><img class='headimg' src="/img/fbs.jpg"></a><td rowspan=2><div id='SHCpw2'></div> <tr><td class='headtd' colspan=2 style='max-width: 250px;'>
+ <span id='title0'>College Football : FBS<div id='rdate'></div></span>
+ </table>
+ <div class='leftpad'>
+  <span id='moreinfo' class='leftpad'></span>
+  <span id='develinfo' class='leftpad'></span>
+  <span id='tblinfo' class='leftpad'></span>
+ </div></div>
+
+
+<div id='grid-keys' class='myhead'>
+ <div id='formdiv' class='headslot'></div>
+ <div id='statsdiv' class='headslot'><select class='mopulldown' id='sublist' style='width:120px;'></select><select class='mopulldown' id='pulldownlinks'><option value=''>More<option value='cf/fbs/ratings?c=1'>Conferences<option value='/map.php?s=668228&t=11604'>Map<option value='/scores.php?s=cf2026&sub=11604'>Scores/Schedule Data<option value='/sched?s=cf2026&t=11604'>Pretty Schedule<option value='/cf2025/fbs/ratings'>cf2025
+<option value='/cf/fbs/archive'>Rating Archive
+<option value='/scoredist?s=cf2026&sub=11604&x=s'>Score Distribution
+<option value='/extgms?s=cf2026&sub=11604'>Extreme Games
+<option value='/path?s=cf2026'>Transitive Path
+<option value='exportCSV'>Export
+</select><p><a id='togglekey'>Key</a>
+| <a href="/cf/fbs/games">Games</a>
+| <a href="/game.php?s=cf2026&sub=11604">Matchup</a>
+| <a href="/cf/fbs">Landing</a>
+ | <a href="/tourn?t=2280">Bracket</a><span id='prevpage'> | <a href="/cf/fbs/ratings?page=-1">Prev</a></span><span id='nextpage'> | <a href="/cf/fbs/ratings?page=1">Next</a></span></div>
+ <div id='pulldownlinksdiv' class='headslot'></div>
+ <div id='crumbdiv' class='headslot teaminfo'></div>
+ <div id='navbuttonsdiv' class='headslot'></div>
+ <div id='extradiv' class='headslot'></div>
+ <div id='infodiv' class='headslot leftpad'></div>
+ <div id='keydiv' class='headslot leftpad'></div>
+</div>        
+</div> <!-- end SHCverytop -->
+  
+        
+<div id='SHCtabletop'>
+<div id='SHCpw1'>
+</div>
+
+<div id='filterdiv' style='display:flex; flex-wrap:wrap; gap:10px;'>
+</div>
+
+</div>  <!-- end SHCtabletop -->
+
+
+  
+<div id='SHCtableflex'>
+  <div id='SHCtableleft'>
+    Please wait while the data loads.
+  </div>
+
+  <div id='SHCadright'>
+<div></div>  </div>
+</div>  <!-- end SHCtableflex -->
+
+
+
+<div id='SHCtablebot'>
+</div>  <!-- end SHCtablebot -->
+  
+
+<div id='SHCverybot'>
+
+<footer>
+<script data-cfasync="false" async src="//cdn.intergient.com/1025544/75888/ramp.js"></script><table border=0><tr>
+<td><a href="/"><img align=bottom height=35 src="img/m.png"></a>
+<td><a href="https://x.com/masseyratings" target="_blank"><img height=25 src="/img/Xlogo.png"></a>
+<td>&nbsp;
+<a href="info.php#privacy">Privacy</a> |
+<a href="info.php#terms">Terms</a> |
+<a href="info.php#copyright">Copyright &copy</a> |
+<a href="info.php#contact">Contact</a>
+</table><span id='timestamp'></span>
+</footer>
+
+</div>  <!-- end SHCverybot -->
+
+
+
+   
+</div>  <!-- end SHCfullpagewrapper -->
+
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d3b1c1584d4cec',t:'MTc5NzgyMjYzMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d3b1c1584d4cec',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
