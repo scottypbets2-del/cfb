@@ -108,6 +108,93 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T17:55:36+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -23.5,
+        -115
+       ],
+       "South Carolina Upstate Spartans": [
+        23.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T17:55:36Z",
+      "total": {
+       "Over": [
+        72.0,
+        -108
+       ],
+       "Under": [
+        72.0,
+        -112
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T17:57:37+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -23.5,
+        -115
+       ],
+       "South Carolina Upstate Spartans": [
+        23.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T17:56:46Z",
+      "total": {
+       "Over": [
+        72.0,
+        -108
+       ],
+       "Under": [
+        72.0,
+        -112
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T17:59:39+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -23.5,
+        -110
+       ],
+       "South Carolina Upstate Spartans": [
+        23.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T17:59:24Z",
+      "total": {
+       "Over": [
+        72.0,
+        -108
+       ],
+       "Under": [
+        72.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
