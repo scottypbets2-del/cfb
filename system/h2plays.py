@@ -22,7 +22,7 @@ from espn import get, BASE
 import build as b
 
 TH = 8.0
-H1_ORDER = ("betonlineag", "pinnacle", "betus")     # 1st-half closers for the 2nd Half System: BetOnline first
+H1_ORDER = ("betonlineag", "betus", "pinnacle")     # 1st-half closers for the 2nd Half System: BetOnline, BetUS, Pinnacle
 GAP = 2
 PLAYS = os.path.join(ROOT, "docs", "data", "plays.json")
 NOW = dt.datetime.now(dt.timezone.utc)
