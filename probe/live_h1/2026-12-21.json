@@ -5043,6 +5043,11 @@
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
     "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {}
    }
   ]
  },
@@ -5123,6 +5128,81 @@
        "Under": [
         73.0,
         -117
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -1.0,
+        -110
+       ],
+       "Iowa Hawkeyes": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:55:14Z",
+      "total": {
+       "Over": [
+        72.5,
+        -115
+       ],
+       "Under": [
+        72.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -1.0,
+        -110
+       ],
+       "Iowa Hawkeyes": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:56:27Z",
+      "total": {
+       "Over": [
+        72.5,
+        -115
+       ],
+       "Under": [
+        72.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -0.5,
+        -112
+       ],
+       "Iowa Hawkeyes": [
+        0.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-21T23:55:29Z",
+      "total": {
+       "Over": [
+        73.0,
+        -104
+       ],
+       "Under": [
+        73.0,
+        -116
        ]
       }
      }
@@ -5211,6 +5291,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Bradley Braves": [
+        1.5,
+        -110
+       ],
+       "Northern Iowa Panthers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:55:52Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Bradley Braves": [
+        1.5,
+        -110
+       ],
+       "Northern Iowa Panthers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:56:27Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Bradley Braves": [
+        2.0,
+        -113
+       ],
+       "Northern Iowa Panthers": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:55:29Z",
+      "total": {
+       "Over": [
+        64.5,
+        -117
+       ],
+       "Under": [
+        64.5,
+        -104
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5224,6 +5379,11 @@
    {
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
     "books": {}
    }
   ]
@@ -5305,6 +5465,81 @@
        "Under": [
         71.0,
         -120
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cleveland St Vikings": [
+        14.5,
+        -110
+       ],
+       "Pittsburgh Panthers": [
+        -14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:55:48Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cleveland St Vikings": [
+        14.5,
+        -110
+       ],
+       "Pittsburgh Panthers": [
+        -14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:56:27Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cleveland St Vikings": [
+        14.5,
+        -108
+       ],
+       "Pittsburgh Panthers": [
+        -14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:55:30Z",
+      "total": {
+       "Over": [
+        70.5,
+        -108
+       ],
+       "Under": [
+        70.5,
+        -112
        ]
       }
      }
@@ -5393,6 +5628,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cornell Big Red": [
+        0.0,
+        -105
+       ],
+       "Monmouth Hawks": [
+        0.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T23:56:29Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cornell Big Red": [
+        0.0,
+        -105
+       ],
+       "Monmouth Hawks": [
+        0.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T23:56:27Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cornell Big Red": [
+        -0.5,
+        -102
+       ],
+       "Monmouth Hawks": [
+        0.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-21T23:55:29Z",
+      "total": {
+       "Over": [
+        74.0,
+        -108
+       ],
+       "Under": [
+        74.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5477,6 +5787,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Duke Blue Devils": [
+        -2.0,
+        -115
+       ],
+       "Texas Tech Red Raiders": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:55:58Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Duke Blue Devils": [
+        -2.0,
+        -115
+       ],
+       "Texas Tech Red Raiders": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:56:27Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Duke Blue Devils": [
+        -2.0,
+        -113
+       ],
+       "Texas Tech Red Raiders": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:55:30Z",
+      "total": {
+       "Over": [
+        65.5,
+        -101
+       ],
+       "Under": [
+        65.5,
+        -120
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5491,6 +5876,11 @@
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
     "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {}
    }
   ]
  },
@@ -5504,6 +5894,11 @@
    {
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
     "books": {}
    }
   ]
@@ -5589,6 +5984,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Jacksonville St Gamecocks": [
+        8.5,
+        -110
+       ],
+       "Wichita St Shockers": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:56:29Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Jacksonville St Gamecocks": [
+        8.5,
+        -110
+       ],
+       "Wichita St Shockers": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:56:27Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Jacksonville St Gamecocks": [
+        8.5,
+        -118
+       ],
+       "Wichita St Shockers": [
+        -8.5,
+        100
+       ]
+      },
+      "updated": "2026-12-21T23:55:29Z",
+      "total": {
+       "Over": [
+        68.0,
+        -106
+       ],
+       "Under": [
+        68.0,
+        -114
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5603,6 +6073,11 @@
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
     "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {}
    }
   ]
  },
@@ -5616,6 +6091,11 @@
    {
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
     "books": {}
    }
   ]
@@ -5701,6 +6181,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Pepperdine Waves": [
+        -8.0,
+        -115
+       ],
+       "Quinnipiac Bobcats": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:56:35Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Pepperdine Waves": [
+        -8.0,
+        -115
+       ],
+       "Quinnipiac Bobcats": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:56:27Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Pepperdine Waves": [
+        -8.5,
+        -106
+       ],
+       "Quinnipiac Bobcats": [
+        8.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T23:55:29Z",
+      "total": {
+       "Over": [
+        69.5,
+        -118
+       ],
+       "Under": [
+        69.5,
+        -103
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5714,6 +6269,11 @@
    {
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
     "books": {}
    }
   ]
@@ -5729,6 +6289,11 @@
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
     "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
+    "books": {}
    }
   ]
  },
@@ -5742,6 +6307,11 @@
    {
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
     "books": {}
    }
   ]
@@ -5852,6 +6422,11 @@
    {
     "at": "2026-12-21T23:30:21+00:00",
     "mins_to_ko": 29.6,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T23:56:42+00:00",
+    "mins_to_ko": 3.3,
     "books": {}
    }
   ]
