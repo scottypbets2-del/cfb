@@ -19,10 +19,11 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   before=$(sig)
   python system/h2plays.py || true
   after=$(sig)
+  if [ $((i % 15)) -eq 0 ]; then ONLY_IF_SOON=1 python system/projections.py | tail -1 || true; fi   # market lines ~every 30 min before kickoffs
   python system/schedule.py >/dev/null 2>&1 || true
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
-    git add probe/live_h1 data/lines/h1_live_cfb.json docs/data/plays.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
+    git add probe/live_h1 data/lines/h1_live_cfb.json docs/data/plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
     if ! git diff --cached --quiet; then
       git commit -qm "Live update" && (git pull --rebase -X theirs -q && git push -q || (sleep 5; git pull --rebase -X theirs -q && git push -q)) || true
     fi
