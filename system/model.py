@@ -24,11 +24,48 @@ def latest_sources():
     return json.load(open(f)), f
 
 
-def score_ratings(season, teams):
+PRIOR_GAMES = 4.0          # a preseason rating counts like this many games, then fades as real games pile up
+
+
+def load_prior(season, teams):
+    """Preseason starting point for each team, in points vs the average FBS team: {tid: (O, A)}.
+    1st choice: Massey preseason exports dropped in data/ratings/preseason/<season>_fbs.csv and <season>_fcs.csv
+    (Massey Off/Def are already points above/below average). Otherwise: last season's final score ratings,
+    pulled halfway back to the division average (automatic, no files needed)."""
+    import csv
+    sys.path.insert(0, os.path.dirname(__file__))
+    import sources as S
+    base = os.path.join(ROOT, "data", "ratings", "preseason", f"{season}")
+    if os.path.exists(base + "_fbs.csv"):
+        T = S.Teams(); rows = {}
+        for lv in ("fbs", "fcs"):
+            f = f"{base}_{lv}.csv"
+            if not os.path.exists(f): continue
+            for r in csv.reader(open(f, encoding="utf-8-sig")):
+                if not r or r[0] == "Team" or len(r) < 13: continue
+                tid = T.find(r[0], lv.upper()) or T.find(r[0])
+                if tid: rows[tid] = (float(r[10]), float(r[12]), lv.upper())
+        fb = [v for v in rows.values() if v[2] == "FBS"]
+        mo, md = st.mean(v[0] for v in fb), st.mean(v[1] for v in fb)
+        return {t: (o - mo, -(d - md)) for t, (o, d, _) in rows.items()}, "Massey preseason"
+    if os.path.exists(os.path.join(ROOT, "data", "history", f"cfb_{season - 1}.json")):
+        last, _ = score_ratings(season - 1, teams, prior=False)
+        grp = collections.defaultdict(list)
+        for t, v in last.items(): grp[teams[t]["level"]].append(v)
+        dm = {g: (st.mean(x["off"] for x in v), st.mean(x["def"] for x in v)) for g, v in grp.items()}
+        mu = st.mean(x["off"] for x in grp["FBS"])
+        return {t: (0.5 * (v["off"] - mu) + 0.5 * (dm[teams[t]["level"]][0] - mu),
+                    0.5 * (v["def"] - mu) + 0.5 * (dm[teams[t]["level"]][1] - mu)) for t, v in last.items()}, "last season"
+    return {}, None
+
+
+def score_ratings(season, teams, prior=True, through=None):
     """Massey-style ratings from this season's scores: points = mu + O[team] + A[opp] (+/- home), ridge-shrunk.
     O = points scored above average, A = points allowed above average. Solved by alternating least squares."""
     games = [e for e in json.load(open(os.path.join(ROOT, "data", "history", f"cfb_{season}.json")))
-             if e.get("completed") and len(e["comps"]) == 2 and all(c.get("score") is not None for c in e["comps"])]
+             if e.get("completed") and len(e["comps"]) == 2 and all(c.get("score") is not None for c in e["comps"])
+             and (through is None or (e.get("date") or "") < through)]
+    P, prior_src = load_prior(season, teams) if prior else ({}, None)
     rows = []
     for e in games:
         a, h = (e["comps"] if e["comps"][0]["ha"] == "away" else e["comps"][::-1])
@@ -46,9 +83,13 @@ def score_ratings(season, teams):
     for _ in range(80):
         # each team is shrunk toward its own division's average (not toward 0), so the FBS-FCS gap is not squeezed
         for t in ids:
-            rs = by_off[t]; O[t] = (sum(p - mu - A[d] - hfa * hv for _, d, p, hv in rs) + lam * gm["O"][grp[t]]) / (len(rs) + lam)
+            rs = by_off[t]
+            tgt, w = ((P[t][0], PRIOR_GAMES) if t in P else (gm["O"][grp[t]], lam))
+            O[t] = (sum(p - mu - A[d] - hfa * hv for _, d, p, hv in rs) + w * tgt) / (len(rs) + w)
         for t in ids:
-            rs = by_def[t]; A[t] = (sum(p - mu - O[o] - hfa * hv for o, _, p, hv in rs) + lam * gm["A"][grp[t]]) / (len(rs) + lam)
+            rs = by_def[t]
+            tgt, w = ((P[t][1], PRIOR_GAMES) if t in P else (gm["A"][grp[t]], lam))
+            A[t] = (sum(p - mu - O[o] - hfa * hv for o, _, p, hv in rs) + w * tgt) / (len(rs) + w)
         for k, D in (("O", O), ("A", A)):
             acc = collections.defaultdict(list)
             for t in ids: acc[grp[t]].append(D[t])
@@ -60,7 +101,7 @@ def score_ratings(season, teams):
         for t in ids: A[t] -= shift
         for g2 in gm["A"]: gm["A"][g2] -= shift
     out = {t: {"off": mu + O[t], "def": mu + A[t], "power": O[t] - A[t]} for t in ids if t in teams}
-    return out, {"mu": mu, "hfa_half": hfa, "games": len(games), "fcs_gap": gm["O"]["FBS"] - gm["A"]["FBS"] - (gm["O"]["FCS"] - gm["A"]["FCS"])}
+    return out, {"mu": mu, "hfa_half": hfa, "games": len(games), "prior": prior_src, "fcs_gap": gm["O"]["FBS"] - gm["A"]["FBS"] - (gm["O"]["FCS"] - gm["A"]["FCS"])}
 
 
 def z_against(values, ref_ids):
