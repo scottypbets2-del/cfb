@@ -4879,6 +4879,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:28:19+00:00",
+    "mins_to_ko": 1.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:27:39Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:27:59Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -113
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:27:50Z",
+      "total": {
+       "Over": [
+        74.0,
+        -106
+       ],
+       "Under": [
+        74.0,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": -0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:28:53Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -112
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-21T23:30:09Z",
+      "total": {
+       "Over": [
+        73.5,
+        -120
+       ],
+       "Under": [
+        73.5,
+        -101
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4888,7 +5038,13 @@
   "away": "Abilene Christian Wildcats",
   "home": "Florida Gulf Coast Eagles",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "9b885e3935cc0c95c3bef4e948526e90": {
   "sport": "basketball_ncaab",
@@ -4896,7 +5052,83 @@
   "away": "Alabama Crimson Tide",
   "home": "Iowa Hawkeyes",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -1.0,
+        100
+       ],
+       "Iowa Hawkeyes": [
+        1.0,
+        -120
+       ]
+      },
+      "updated": "2026-12-21T23:28:57Z",
+      "total": {
+       "Over": [
+        72.5,
+        -105
+       ],
+       "Under": [
+        72.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -1.0,
+        100
+       ],
+       "Iowa Hawkeyes": [
+        1.0,
+        -120
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        72.5,
+        -105
+       ],
+       "Under": [
+        72.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -0.5,
+        -106
+       ],
+       "Iowa Hawkeyes": [
+        0.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T23:30:10Z",
+      "total": {
+       "Over": [
+        73.0,
+        -103
+       ],
+       "Under": [
+        73.0,
+        -117
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "f64326ab2b93d5404720166b03d1e117": {
   "sport": "basketball_ncaab",
@@ -4904,7 +5136,83 @@
   "away": "Bradley Braves",
   "home": "Northern Iowa Panthers",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Bradley Braves": [
+        1.5,
+        -110
+       ],
+       "Northern Iowa Panthers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:39Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Bradley Braves": [
+        1.5,
+        -110
+       ],
+       "Northern Iowa Panthers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Bradley Braves": [
+        2.0,
+        -113
+       ],
+       "Northern Iowa Panthers": [
+        -2.0,
+        -106
+       ]
+      },
+      "updated": "2026-12-21T23:30:09Z",
+      "total": {
+       "Over": [
+        64.5,
+        -103
+       ],
+       "Under": [
+        64.5,
+        -117
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8a2e0d350244f7edb9fe1c082392d5df": {
   "sport": "basketball_ncaab",
@@ -4912,7 +5220,13 @@
   "away": "Bucknell Bison",
   "home": "Hofstra Pride",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "f19ec0de03432a43792dce9340cf33cf": {
   "sport": "basketball_ncaab",
@@ -4920,7 +5234,83 @@
   "away": "Cleveland St Vikings",
   "home": "Pittsburgh Panthers",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cleveland St Vikings": [
+        14.5,
+        -110
+       ],
+       "Pittsburgh Panthers": [
+        -14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:30:03Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cleveland St Vikings": [
+        14.5,
+        -110
+       ],
+       "Pittsburgh Panthers": [
+        -14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cleveland St Vikings": [
+        14.5,
+        -106
+       ],
+       "Pittsburgh Panthers": [
+        -14.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T23:30:09Z",
+      "total": {
+       "Over": [
+        71.0,
+        -101
+       ],
+       "Under": [
+        71.0,
+        -120
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "28488d16b1674ab19c39bfce6065db83": {
   "sport": "basketball_ncaab",
@@ -4928,7 +5318,83 @@
   "away": "Cornell Big Red",
   "home": "Monmouth Hawks",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cornell Big Red": [
+        0.0,
+        -105
+       ],
+       "Monmouth Hawks": [
+        0.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T23:28:54Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cornell Big Red": [
+        0.0,
+        -105
+       ],
+       "Monmouth Hawks": [
+        0.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cornell Big Red": [
+        -0.5,
+        -103
+       ],
+       "Monmouth Hawks": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T23:30:09Z",
+      "total": {
+       "Over": [
+        74.5,
+        -101
+       ],
+       "Under": [
+        74.5,
+        -120
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "95cd14895fb91be87f374291c358dd6d": {
   "sport": "basketball_ncaab",
@@ -4936,7 +5402,83 @@
   "away": "Duke Blue Devils",
   "home": "Texas Tech Red Raiders",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Duke Blue Devils": [
+        -2.0,
+        -110
+       ],
+       "Texas Tech Red Raiders": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:18Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Duke Blue Devils": [
+        -2.0,
+        -110
+       ],
+       "Texas Tech Red Raiders": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Duke Blue Devils": [
+        -1.5,
+        -107
+       ],
+       "Texas Tech Red Raiders": [
+        1.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-21T23:30:10Z",
+      "total": {
+       "Over": [
+        64.5,
+        -109
+       ],
+       "Under": [
+        64.5,
+        -111
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "a137f026d39febc9fc608fcc12b9d884": {
   "sport": "basketball_ncaab",
@@ -4944,7 +5486,13 @@
   "away": "Florida A&M Rattlers",
   "home": "Florida Gators",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "6797caf6d15f169ea61a5dcc10a1f652": {
   "sport": "basketball_ncaab",
@@ -4952,7 +5500,13 @@
   "away": "Loyola (MD) Greyhounds",
   "home": "High Point Panthers",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "8386cb3e16e16e4eb02d7538f7b4f499": {
   "sport": "basketball_ncaab",
@@ -4960,7 +5514,83 @@
   "away": "Jacksonville St Gamecocks",
   "home": "Wichita St Shockers",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Jacksonville St Gamecocks": [
+        8.5,
+        -110
+       ],
+       "Wichita St Shockers": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:21Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Jacksonville St Gamecocks": [
+        8.5,
+        -110
+       ],
+       "Wichita St Shockers": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Jacksonville St Gamecocks": [
+        8.5,
+        -107
+       ],
+       "Wichita St Shockers": [
+        -8.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-21T23:29:45Z",
+      "total": {
+       "Over": [
+        68.0,
+        -108
+       ],
+       "Under": [
+        68.0,
+        -112
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "409063543765398c8f1909f69503c4fe": {
   "sport": "basketball_ncaab",
@@ -4968,7 +5598,13 @@
   "away": "Lafayette Leopards",
   "home": "Richmond Spiders",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "ee1c8f9dd1665d656d39bfee07894393": {
   "sport": "basketball_ncaab",
@@ -4976,7 +5612,13 @@
   "away": "West Florida Argonauts",
   "home": "North Alabama Lions",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "f05fe87da9ad31c24d662a696c147236": {
   "sport": "basketball_ncaab",
@@ -4984,7 +5626,83 @@
   "away": "Quinnipiac Bobcats",
   "home": "Pepperdine Waves",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Pepperdine Waves": [
+        -8.0,
+        -115
+       ],
+       "Quinnipiac Bobcats": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:29:17Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Pepperdine Waves": [
+        -8.0,
+        -115
+       ],
+       "Quinnipiac Bobcats": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T23:29:54Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Pepperdine Waves": [
+        -8.5,
+        -106
+       ],
+       "Quinnipiac Bobcats": [
+        8.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T23:30:10Z",
+      "total": {
+       "Over": [
+        69.5,
+        -108
+       ],
+       "Under": [
+        69.5,
+        -112
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "9b6a78cbebc92d324066817f437a120d": {
   "sport": "basketball_ncaab",
@@ -4992,7 +5710,13 @@
   "away": "Queens University Royals",
   "home": "West Georgia Wolves",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "9be3f0375e82b40c252b9d02fe3b275f": {
   "sport": "basketball_ncaab",
@@ -5000,7 +5724,13 @@
   "away": "South Carolina St Bulldogs",
   "home": "West Virginia Mountaineers",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "139d27e962f46f1bc909d00e4a4649f1": {
   "sport": "basketball_ncaab",
@@ -5008,7 +5738,13 @@
   "away": "Tarleton State Texans",
   "home": "Stetson Hatters",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "54cb60b92a5804d863119d56d0448c86": {
   "sport": "basketball_ncaab",
@@ -5112,7 +5848,13 @@
   "away": "Omaha Mavericks",
   "home": "Howard Bison",
   "kickoff": "2026-12-22T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T23:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {}
+   }
+  ]
  },
  "7995c71ee81b024ca404c6a59871081e": {
   "sport": "basketball_ncaab",
