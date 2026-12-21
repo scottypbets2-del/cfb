@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/lines/excel_*.json", "data/lines/corrections_cfb.json", "data/lines/manual_cfb.json", "data/lines/oddsapi_cfb.json", "data/lines/donbest_cfb.json"]
+    paths: ["data/lines/excel_*.json", "data/lines/corrections_cfb.json", "data/lines/manual_cfb.json", "data/lines/oddsapi_cfb.json", "data/lines/donbest_cfb.json", "data/lines/h1_live_cfb.json"]
 
 permissions:
   contents: write

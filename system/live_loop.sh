@@ -12,6 +12,8 @@ while [ $SECONDS -lt $END ]; do
   sig() { python -c "
 import json,glob
 p=json.load(open('docs/data/plays.json'))['plays']
+import os
+p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}]
 n=sum(len(g['snaps']) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values())
 print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   before=$(sig)
@@ -20,7 +22,7 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   python system/schedule.py >/dev/null 2>&1 || true
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
-    git add probe/live_h1 docs/data/plays.json docs/data/schedule.json docs/data/schedule_season.json 2>/dev/null || true
+    git add probe/live_h1 data/lines/h1_live_cfb.json docs/data/plays.json docs/data/schedule.json docs/data/schedule_season.json 2>/dev/null || true
     if ! git diff --cached --quiet; then
       git commit -qm "Live update" && (git pull --rebase -X theirs -q && git push -q || (sleep 5; git pull --rebase -X theirs -q && git push -q)) || true
     fi

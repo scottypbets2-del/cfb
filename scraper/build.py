@@ -236,6 +236,8 @@ def main():
     FILL = json.load(open(fp)) if os.path.exists(fp) else {}
     dp = os.path.join(LINES, "donbest_cfb.json")          # DonBest Line History (BetOnline, BetUS)
     FILL_DB = json.load(open(dp)) if os.path.exists(dp) else {}
+    hp = os.path.join(LINES, "h1_live_cfb.json")          # 1st-half closers saved by the 2nd Half System (BetOnline, BetUS, Pinnacle)
+    FILL_H1 = json.load(open(hp)) if os.path.exists(hp) else {}
     summary = []
     for p in hist_files:
         season = int(re.search(r"cfb_(\d{4})", p)[1])
@@ -279,7 +281,7 @@ def main():
                     side = (1 - k) if flip else k
                     L = lines_for(xg, side)
                     if L: g["lines"] = L
-                for src in (FILL_DB, FILL):
+                for src in (FILL_DB, FILL_H1, FILL):
                     if e["id"] in src:
                         L = fill_gaps(g.get("lines"), src[e["id"]], tid)
                         if L: g["lines"] = L

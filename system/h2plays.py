@@ -101,7 +101,7 @@ def h1_closers():
                     sp = (r.get("spread") or {}).get(g["away"], [None])[0]
                     tot = (r.get("total") or {}).get("Over", [None])[0]
                     if sp is not None or tot is not None:
-                        out.append({"away": g["away"], "home": g["home"], "kickoff": g["kickoff"], "spread_away": sp, "total": tot})
+                        out.append({"away": g["away"], "home": g["home"], "kickoff": g["kickoff"], "spread_away": sp, "total": tot, "book": bk})
                         break
                 else:
                     continue
@@ -212,6 +212,9 @@ def main():
     G = site_games()
     tab, rec, season = build_table(G)
     closers = h1_closers()
+    h1_f = os.path.join(ROOT, "data", "lines", "h1_live_cfb.json")      # feeds the 1st-half lines on the team pages
+    h1_saved = json.load(open(h1_f)) if os.path.exists(h1_f) else {}
+    h1_before = json.dumps(h1_saved, sort_keys=True)
     new = []
     for e in live_games().values():
         if e["completed"] or e["period"] < 2: continue
@@ -228,6 +231,8 @@ def main():
         if not ln: print("no 1H line:", a["name"], "@", h["name"]); continue
         h1a, h1h = sum(a["ls"][:2]), sum(h["ls"][:2])
         sp_away = ln["spread_away"] if not ln["flip"] else (-ln["spread_away"] if ln["spread_away"] is not None else None)
+        h1_saved[e["id"]] = {"status": "ok", "book": ln.get("book"), "h1_total": ln["total"],
+                             "teams": {a["id"]: {"h1_spread": sp_away}, h["id"]: {"h1_spread": None if sp_away is None else -sp_away}}}
         game = f'{a["short"]} @ {h["short"]}'
         base = {"id": e["id"], "date": e["date"], "game": game, "away_id": a["id"], "home_id": h["id"],
                 "half": f'{a["short"]} {h1a}, {h["short"]} {h1h}', "posted": NOW.isoformat(timespec="minutes"),
@@ -262,6 +267,8 @@ def main():
                            f'Table "{"Over" if d1 > 0 else "Under"} by {row(d1):g}{"+" if row(d1) == 40 else ""}": O {w} - U {l}, {units(w, l):+.1f}u']
                     new.append(dict(base, market="2H total", pick=f'2H {"Over" if over else "Under"}', side="over" if over else "under",
                                     units=1, rules=["Table"], why=why))
+    if json.dumps(h1_saved, sort_keys=True) != h1_before:
+        json.dump(h1_saved, open(h1_f, "w"), indent=1)
     for p in new:
         print("PLAY", p["pick"], p["units"], p["game"]); notify(p)
     store["plays"] += new
