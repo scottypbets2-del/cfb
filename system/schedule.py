@@ -1,0 +1,74 @@
+"""Homepage schedule feed: docs/data/schedule.json with every FBS/FCS game from 7 days ago to 21 days ahead.
+Finished games carry their closing spread/total from the site data; upcoming games carry the current market
+line from docs/data/projections.json. Today's games get live status and scores from ESPN's scoreboard."""
+import json, os, sys, glob, datetime as dt
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+sys.path.insert(0, os.path.join(ROOT, "scraper"))
+from espn import get, BASE
+
+NOW = dt.datetime.now(dt.timezone.utc)
+
+
+def season_now():
+    d = (NOW - dt.timedelta(hours=5)).date()
+    return d.year if d.month >= 7 else d.year - 1
+
+
+def live_overlay():
+    out = {}
+    day = (NOW - dt.timedelta(hours=5)).strftime("%Y%m%d")
+    for grp in (80, 81):
+        try:
+            d = get(f"{BASE}/site/v2/sports/football/college-football/scoreboard?dates={day}&groups={grp}&limit=400", tries=2)
+        except Exception as e:
+            print("scoreboard error", e); continue
+        for ev in d.get("events") or []:
+            comp = (ev.get("competitions") or [{}])[0]
+            st = ((comp.get("status") or ev.get("status") or {}).get("type") or {})
+            sc = {str(c.get("id")): c.get("score") for c in comp.get("competitors") or []}
+            out[ev["id"]] = {"state": st.get("state"), "completed": st.get("completed"), "detail": st.get("shortDetail") or st.get("detail"), "scores": sc}
+    return out
+
+
+def main():
+    season = season_now()
+    ev = json.load(open(os.path.join(ROOT, "data", "history", f"cfb_{season}.json")))
+    lines = {}
+    for f in glob.glob(os.path.join(ROOT, "docs", "data", "teams", "*.json")):
+        T = json.load(open(f)); tid = os.path.basename(f)[:-5]
+        for s in T["seasons"][:1]:
+            for g in s["games"]:
+                if g.get("ha") == "home" or (g.get("ha") is None and g["id"] not in lines):
+                    L = g.get("lines") or {}
+                    lines[g["id"]] = {"home_spread": (L.get("spread") or {}).get("close") if g.get("ha") == "home" else None,
+                                      "total": (L.get("total") or {}).get("close")}
+    proj = {}
+    p = os.path.join(ROOT, "docs", "data", "projections.json")
+    if os.path.exists(p):
+        proj = {g["id"]: g for g in json.load(open(p)).get("games", [])}
+    live = live_overlay()
+    lo, hi = (NOW - dt.timedelta(days=7)).isoformat(), (NOW + dt.timedelta(days=21)).isoformat()
+    games = []
+    for e in ev:
+        if not e.get("date") or not (lo <= e["date"].replace("Z", "+00:00") <= hi) or len(e["comps"]) != 2: continue
+        a, h = (e["comps"] if e["comps"][0]["ha"] == "away" else e["comps"][::-1])
+        lv = live.get(e["id"], {})
+        side = lambda c: {"id": c["id"], "short": c.get("short"), "logo": c.get("logo"), "rank": c.get("rank"),
+                          "score": lv.get("scores", {}).get(c["id"], c.get("score")), "winner": c.get("winner")}
+        g = {"id": e["id"], "date": e["date"], "neutral": e.get("neutral"), "note": e.get("note"), "tv": e.get("tv"),
+             "state": lv.get("state") or e.get("state"), "completed": lv.get("completed", e.get("completed")),
+             "detail": lv.get("detail") or e.get("detail"), "away": side(a), "home": side(h)}
+        ln = lines.get(e["id"]) or {}
+        if g["state"] == "pre" and e["id"] in proj and proj[e["id"]].get("market"):
+            ln = proj[e["id"]]["market"]
+        if ln.get("home_spread") is not None or ln.get("total") is not None:
+            g["line"] = {"home_spread": ln.get("home_spread"), "total": ln.get("total")}
+        games.append(g)
+    games.sort(key=lambda g: g["date"])
+    json.dump({"updated": NOW.isoformat(timespec="minutes"), "season": season, "games": games},
+              open(os.path.join(ROOT, "docs", "data", "schedule.json"), "w"), indent=0)
+    print(len(games), "games in the schedule feed;", sum("line" in g for g in games), "with lines")
+
+
+if __name__ == "__main__":
+    main()
