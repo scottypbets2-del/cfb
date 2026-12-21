@@ -3118,6 +3118,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T22:25:27+00:00",
+    "mins_to_ko": 4.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.5,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:24:12Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.5,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:24:55Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.0,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        2.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-21T22:19:36Z",
+      "total": {
+       "Over": [
+        79.5,
+        -112
+       ],
+       "Under": [
+        79.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
