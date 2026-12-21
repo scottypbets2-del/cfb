@@ -26,6 +26,9 @@ for sport in ("americanfootball_ncaaf", "basketball_ncaab"):
     for e in evs or []:
         ko = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
         mins = (ko - now).total_seconds() / 60
+        if (ko - dt.timedelta(hours=5)).date().isoformat() == et_day:
+            data.setdefault(e["id"], {"sport": sport, "game": f'{e["away_team"]} @ {e["home_team"]}', "away": e["away_team"],
+                                      "home": e["home_team"], "kickoff": e["commence_time"], "snaps": []})
         if not (-2 < mins <= 40):
             continue
         if left is not None and left < FLOOR:
@@ -42,7 +45,49 @@ for sport in ("americanfootball_ncaaf", "basketball_ncaab"):
                         row.setdefault("total", {})[o["name"]] = [o.get("point"), o.get("price")]
                 row["updated"] = m.get("last_update")
             snap["books"][b["key"]] = row
-        g = data.setdefault(e["id"], {"sport": sport, "game": f'{e["away_team"]} @ {e["home_team"]}', "kickoff": e["commence_time"], "snaps": []})
+        g = data.setdefault(e["id"], {"sport": sport, "game": f'{e["away_team"]} @ {e["home_team"]}', "away": e["away_team"],
+                                      "home": e["home_team"], "kickoff": e["commence_time"], "snaps": []})
         g["snaps"].append(snap)
         print(sport, g["game"], round(mins), list(snap["books"]), "credits", left)
 json.dump(data, open(path, "w"), indent=1)
+
+
+# ---------- Excel sheet of every game of the day ----------
+from openpyxl import Workbook
+from openpyxl.styles import Font, PatternFill, Alignment
+NAMES = {"pinnacle": "Pinnacle", "betonlineag": "BetOnline", "betus": "BetUS"}
+wb = Workbook()
+for sport, title in (("americanfootball_ncaaf", "College Football"), ("basketball_ncaab", "College Basketball")):
+    ws = wb.active if sport.startswith("american") else wb.create_sheet()
+    ws.title = title
+    head = ["Tip/Kick (ET)", "Away", "Home"]
+    for b in BOOKS:
+        head += [f"{NAMES[b]} 1H spread (away)", f"{NAMES[b]} 1H total"]
+    head += ["Closer used", "Close 1H spread (away)", "Close 1H total", "Last check (min before start)", "DonBest 1H spread (away)", "DonBest 1H total"]
+    ws.append(head)
+    for c in ws[1]:
+        c.font = Font(bold=True, color="FFFFFF"); c.fill = PatternFill("solid", fgColor="1F3864"); c.alignment = Alignment(wrap_text=True, vertical="center")
+    games = sorted((g for g in data.values() if g["sport"] == sport), key=lambda g: (g["kickoff"], g["game"]))
+    for g in games:
+        ko = dt.datetime.fromisoformat(g["kickoff"].replace("Z", "+00:00")) - dt.timedelta(hours=5)
+        pre = [s_ for s_ in g["snaps"] if s_["mins_to_ko"] >= -1]
+        last = pre[-1] if pre else None
+        row = [ko.strftime("%-I:%M %p"), g.get("away"), g.get("home")]
+        def vals(bk):
+            r = (last or {}).get("books", {}).get(bk) or {}
+            sp = (r.get("spread") or {}).get(g.get("away"), [None])[0]
+            tot = (r.get("total") or {}).get("Over", [None])[0]
+            return sp, tot
+        close = (None, None, None)
+        for b in BOOKS:
+            sp, tot = vals(b); row += [sp, tot]
+            if close[0] is None and sp is not None and tot is not None:
+                close = (NAMES[b], sp, tot)
+        row += [close[0] or ("no lines" if last else "not checked yet"), close[1], close[2], last["mins_to_ko"] if last else None, None, None]
+        ws.append(row)
+    widths = [10, 26, 26] + [12] * (2 * len(BOOKS)) + [12, 12, 10, 12, 12, 10]
+    for i, w in enumerate(widths):
+        ws.column_dimensions[ws.cell(1, i + 1).column_letter].width = w
+    ws.freeze_panes = "D2"
+    ws.row_dimensions[1].height = 45
+wb.save(f"probe/live_h1/1H lines {et_day}.xlsx")
