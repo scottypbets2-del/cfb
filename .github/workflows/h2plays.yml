@@ -6,6 +6,8 @@ on:
     - cron: "*/5 15-23 * * *"
     - cron: "*/5 0-5 * * *"
   workflow_dispatch:
+    inputs:
+      test_alert: {description: "Send a test alert to the phone", type: boolean, default: false}
 permissions:
   contents: write
 concurrency: {group: h2plays, cancel-in-progress: false}
@@ -25,7 +27,8 @@ jobs:
       - name: Halftime check and grading
         run: python system/h2plays.py
         env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_2HCFB }}
+          NTFY_TEST: ${{ inputs.test_alert && '1' || '' }}
       - name: Save
         run: |
           git config user.name "cfb-updater"

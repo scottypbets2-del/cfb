@@ -155,6 +155,10 @@ def notify(p):
 
 
 def main():
+    if os.environ.get("NTFY_TEST"):
+        notify({"pick": "Test alert", "units": 1, "rules": ["Table"], "game": "2nd Half System Plays",
+                "why": ["If you can read this, phone alerts are working."]})
+        print("test alert sent")
     store = json.load(open(PLAYS)) if os.path.exists(PLAYS) else {"plays": []}
     seen = {(p["id"], p["market"]) for p in store["plays"]}
     G = site_games()
