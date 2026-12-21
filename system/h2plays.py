@@ -149,7 +149,7 @@ def notify(p):
     if not topic: return
     body = (f"{p['pick']} ({p['units']}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body, method="POST",
-                                 headers={"Title": f"{p['units']} UNIT{'S' if p['units'] > 1 else ''} - {p['pick']}", "Priority": "high", "Tags": "football"})
+                                 headers={"Title": f"{'System 3' if p['units'] > 1 else ('System 2' if p['rules'][0] == 'Team records' else 'System 1')} - {p['units']} UNIT{'S' if p['units'] > 1 else ''} - {p['pick']}", "Priority": "high", "Tags": "football"})
     try: urllib.request.urlopen(req, timeout=20).read()
     except Exception as e: print("ntfy error", e)
 
