@@ -8,9 +8,10 @@ i=0
 git config user.name "cfb-updater"; git config user.email "actions@users.noreply.github.com"
 while [ $SECONDS -lt $END ]; do
   python tools/live_h1.py || true
-  before=$(md5sum docs/data/plays.json 2>/dev/null | cut -c1-32)
+  sig() { python -c "import json;print(json.dumps(json.load(open('docs/data/plays.json'))['plays'],sort_keys=True))" 2>/dev/null | md5sum | cut -c1-32; }
+  before=$(sig)
   python system/h2plays.py || true
-  after=$(md5sum docs/data/plays.json 2>/dev/null | cut -c1-32)
+  after=$(sig)
   python system/schedule.py >/dev/null 2>&1 || true
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
