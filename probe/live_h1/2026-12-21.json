@@ -21,7 +21,13 @@
   "away": "New Orleans Privateers",
   "home": "Incarnate Word Cardinals",
   "kickoff": "2026-12-21T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T16:30:09+00:00",
+    "mins_to_ko": 29.8,
+    "books": {}
+   }
+  ]
  },
  "cc75f89143bb8556b49c4a69659182ab": {
   "sport": "basketball_ncaab",
