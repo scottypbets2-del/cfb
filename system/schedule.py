@@ -43,10 +43,21 @@ def main():
                 d = lines.setdefault(g["id"], {})
                 if (L.get("spread") or {}).get("close") is not None: d[tid] = L["spread"]["close"]
                 if (L.get("total") or {}).get("close") is not None: d["total"] = L["total"]["close"]
-    proj = {}
+    proj = {}; proj_updated = None
     p = os.path.join(ROOT, "docs", "data", "projections.json")
     if os.path.exists(p):
-        proj = {g["id"]: g for g in json.load(open(p)).get("games", [])}
+        P = json.load(open(p))
+        proj = {g["id"]: g for g in P.get("games", [])}
+        proj_updated = P.get("updated")
+    # the model's number for each game, kept as of its last projection before kickoff
+    mpath = os.path.join(ROOT, "data", "ratings", f"model_lines_{season}.json")
+    mlines = json.load(open(mpath)) if os.path.exists(mpath) else {}
+    for gid, pg in proj.items():
+        m = pg.get("model") or {}
+        if m.get("home_spread") is not None:
+            mlines[gid] = {"home_spread": m["home_spread"], "total": m.get("total"), "at": proj_updated,
+                           "market": pg.get("market")}
+    json.dump(mlines, open(mpath, "w"), indent=0)
     live = live_overlay()
     games = []
     for e in ev:
@@ -63,6 +74,9 @@ def main():
         ln = {"home_spread": hs, "total": d.get("total")}
         if g["state"] == "pre" and e["id"] in proj and proj[e["id"]].get("market"):
             ln = proj[e["id"]]["market"]
+        if e["id"] in mlines:
+            mm = mlines[e["id"]]
+            g["model"] = {"home_spread": round(mm["home_spread"], 1), "total": None if mm.get("total") is None else round(mm["total"], 1)}
         if ln.get("home_spread") is not None or ln.get("total") is not None:
             g["line"] = {"home_spread": ln.get("home_spread"), "total": ln.get("total")}
         games.append(g)
