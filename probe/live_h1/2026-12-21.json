@@ -204,7 +204,37 @@
   "away": "Appalachian St Mountaineers",
   "home": "Grambling St Tigers",
   "kickoff": "2026-12-21T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T18:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -2.5,
+        -110
+       ],
+       "Grambling St Tigers": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:29:53Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "40df4735baf00831af34766c8073631c": {
   "sport": "basketball_ncaab",
@@ -212,7 +242,37 @@
   "away": "Le Moyne Dolphins",
   "home": "Notre Dame Fighting Irish",
   "kickoff": "2026-12-21T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T18:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Le Moyne Dolphins": [
+        15.0,
+        -105
+       ],
+       "Notre Dame Fighting Irish": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:29:29Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "d12d4fa0476ba95ba7eb18ab2df931fa": {
   "sport": "basketball_ncaab",
@@ -220,7 +280,37 @@
   "away": "Merrimack Warriors",
   "home": "Maine Black Bears",
   "kickoff": "2026-12-21T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T18:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Maine Black Bears": [
+        3.5,
+        -110
+       ],
+       "Merrimack Warriors": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:30:16Z",
+      "total": {
+       "Over": [
+        59.5,
+        -112
+       ],
+       "Under": [
+        59.5,
+        -108
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "aa4accbf52abff860086010c8354c8c1": {
   "sport": "basketball_ncaab",
@@ -228,7 +318,37 @@
   "away": "North Florida Ospreys",
   "home": "Texas A&M Aggies",
   "kickoff": "2026-12-21T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T18:30:21+00:00",
+    "mins_to_ko": 29.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Florida Ospreys": [
+        18.5,
+        -105
+       ],
+       "Texas A&M Aggies": [
+        -18.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:29:33Z",
+      "total": {
+       "Over": [
+        88.0,
+        -115
+       ],
+       "Under": [
+        88.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "20dbaf424b47ec93aa4ec5bcaac01132": {
   "sport": "basketball_ncaab",
