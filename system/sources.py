@@ -45,8 +45,8 @@ ABBR = {"Ill.": "Illinois", "Ark.": "Arkansas", "Caro.": "Carolina", "Wash.": "W
         "Ky.": "Kentucky", "Ala.": "Alabama", "Ga.": "Georgia", "Tenn.": "Tennessee", "La.": "Louisiana", "Fla.": "Florida",
         "Ariz.": "Arizona", "Colo.": "Colorado", "Ind.": "Indiana", "Miss.": "Mississippi", "Mo.": "Missouri", "Va.": "Virginia",
         "N.C.": "North Carolina", "Conn.": "Connecticut", "Ore.": "Oregon", "Ky": "Kentucky", "Okla.": "Oklahoma", "Tex.": "Texas",
-        "N.M.": "New Mexico", "Cal": "California", "So.": "Southern", "Int'l": "International"}
-NAME_FIX.update({"alcorn": "Alcorn State Braves", "alcorn state": "Alcorn State Braves", "lamar university": "Lamar Cardinals", "lamar": "Lamar Cardinals"})
+        "N.M.": "New Mexico", "Cal": "California", "So.": "Southern", "Val.": "Valley", "Int'l": "International"}
+NAME_FIX.update({"southeastern la.": "SE Louisiana Lions", "alcorn": "Alcorn State Braves", "alcorn state": "Alcorn State Braves", "lamar university": "Lamar Cardinals", "lamar": "Lamar Cardinals"})
 
 
 def fetch(url):
