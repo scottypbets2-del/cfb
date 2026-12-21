@@ -1,4 +1,5 @@
-"""Homepage schedule feed: docs/data/schedule.json with every FBS/FCS game from 7 days ago to 21 days ahead.
+"""Schedule feeds: docs/data/schedule_season.json (every FBS/FCS game of the season, for /cfb/schedule/, grouped by
+week with the postseason as "Bowls") and docs/data/schedule.json (the few days around today, for the homepage).
 Finished games carry their closing spread/total from the site data; upcoming games carry the current market
 line from docs/data/projections.json. Today's games get live status and scores from ESPN's scoreboard."""
 import json, os, sys, glob, datetime as dt
@@ -47,15 +48,14 @@ def main():
     if os.path.exists(p):
         proj = {g["id"]: g for g in json.load(open(p)).get("games", [])}
     live = live_overlay()
-    lo, hi = (NOW - dt.timedelta(days=7)).isoformat(), (NOW + dt.timedelta(days=21)).isoformat()
     games = []
     for e in ev:
-        if not e.get("date") or not (lo <= e["date"].replace("Z", "+00:00") <= hi) or len(e["comps"]) != 2: continue
+        if not e.get("date") or len(e["comps"]) != 2: continue
         a, h = (e["comps"] if e["comps"][0]["ha"] == "away" else e["comps"][::-1])
         lv = live.get(e["id"], {})
-        side = lambda c: {"id": c["id"], "short": c.get("short"), "logo": c.get("logo"), "rank": c.get("rank"),
+        side = lambda c: {"id": c["id"], "short": c.get("short"), "rank": c.get("rank"),
                           "score": lv.get("scores", {}).get(c["id"], c.get("score")), "winner": c.get("winner")}
-        g = {"id": e["id"], "date": e["date"], "neutral": e.get("neutral"), "note": e.get("note"), "tv": e.get("tv"),
+        g = {"id": e["id"], "date": e["date"], "wk": "Bowls" if e.get("stype") == 3 else f'Week {e.get("week")}', "neutral": e.get("neutral"), "note": e.get("note"), "tv": e.get("tv"),
              "state": lv.get("state") or e.get("state"), "completed": lv.get("completed", e.get("completed")),
              "detail": lv.get("detail") or e.get("detail"), "away": side(a), "home": side(h)}
         ln = lines.get(e["id"]) or {}
@@ -65,8 +65,13 @@ def main():
             g["line"] = {"home_spread": ln.get("home_spread"), "total": ln.get("total")}
         games.append(g)
     games.sort(key=lambda g: g["date"])
-    json.dump({"updated": NOW.isoformat(timespec="minutes"), "season": season, "games": games},
-              open(os.path.join(ROOT, "docs", "data", "schedule.json"), "w"), indent=0)
+    up = NOW.isoformat(timespec="minutes")
+    json.dump({"updated": up, "season": season, "games": games},
+              open(os.path.join(ROOT, "docs", "data", "schedule_season.json"), "w"), separators=(",", ":"))
+    lo, hi = (NOW - dt.timedelta(days=3)).isoformat(), (NOW + dt.timedelta(days=3)).isoformat()      # homepage: a few days around today
+    near = [g for g in games if lo <= g["date"].replace("Z", "+00:00") <= hi]
+    json.dump({"updated": up, "season": season, "games": near},
+              open(os.path.join(ROOT, "docs", "data", "schedule.json"), "w"), separators=(",", ":"))
     print(len(games), "games in the schedule feed;", sum("line" in g for g in games), "with lines")
 
 

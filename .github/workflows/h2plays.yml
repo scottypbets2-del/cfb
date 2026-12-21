@@ -35,5 +35,5 @@ jobs:
         run: |
           git config user.name "cfb-updater"
           git config user.email "actions@users.noreply.github.com"
-          git add probe/live_h1 docs/data/plays.json docs/data/schedule.json || true
+          git add probe/live_h1 docs/data/plays.json docs/data/schedule.json docs/data/schedule_season.json || true
           git diff --cached --quiet || (git commit -qm "2nd Half System update" && git pull --rebase -X theirs -q && git push)

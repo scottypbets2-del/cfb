@@ -30,5 +30,5 @@ jobs:
         run: |
           git config user.name "cfb-updater"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ratings docs/data/projections.json docs/data/schedule.json || true
+          git add data/ratings docs/data/projections.json docs/data/schedule.json docs/data/schedule_season.json || true
           git diff --cached --quiet || (git commit -qm "Ratings and projections" && git pull --rebase -X theirs -q && git push)
