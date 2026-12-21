@@ -22,6 +22,7 @@ from espn import get, BASE
 import build as b
 
 TH = 8.0
+H1_ORDER = ("betonlineag", "pinnacle", "betus")     # 1st-half closers for the 2nd Half System: BetOnline first
 GAP = 2
 PLAYS = os.path.join(ROOT, "docs", "data", "plays.json")
 NOW = dt.datetime.now(dt.timezone.utc)
@@ -95,7 +96,7 @@ def h1_closers():
             if g.get("sport") != "americanfootball_ncaaf": continue
             pre = [s for s in g["snaps"] if s["mins_to_ko"] >= -1]
             for s in reversed(pre):
-                for bk in ("pinnacle", "betonlineag", "betus"):           # same book for spread and total
+                for bk in H1_ORDER:                                        # same book for spread and total
                     r = s["books"].get(bk) or {}
                     sp = (r.get("spread") or {}).get(g["away"], [None])[0]
                     tot = (r.get("total") or {}).get("Over", [None])[0]
@@ -127,7 +128,7 @@ def historical_closer(away, home, start):
     ev = best[1]
     cache_f = os.path.join(ROOT, "probe", "live_h1", "historical_closers.json")
     cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
-    if ev["id"] in cache:
+    if ev["id"] in cache and (cache[ev["id"]] or {}).get("book", "betonlineag") == H1_ORDER[0]:
         return cache[ev["id"]]
     ko = min(dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00")), start)
     when = (ko - dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -138,7 +139,7 @@ def historical_closer(away, home, start):
     except Exception as e:
         print("historical error", e); return None
     bk = {x["key"]: x for x in d.get("bookmakers") or []}
-    for name in ("pinnacle", "betonlineag", "betus"):
+    for name in H1_ORDER:
         x = bk.get(name)
         if not x: continue
         m = {mm["key"]: mm for mm in x["markets"]}
@@ -146,7 +147,7 @@ def historical_closer(away, home, start):
         tot = next((o["point"] for o in (m.get("totals_h1") or {}).get("outcomes", []) if o["name"] == "Over"), None)
         if sp is not None or tot is not None:
             print("historical 1H closer", ev["away_team"], "@", ev["home_team"], name, sp, tot)
-            cache[ev["id"]] = {"away": ev["away_team"], "home": ev["home_team"], "kickoff": ev["commence_time"], "spread_away": sp, "total": tot, "flip": False}
+            cache[ev["id"]] = {"away": ev["away_team"], "home": ev["home_team"], "kickoff": ev["commence_time"], "spread_away": sp, "total": tot, "flip": False, "book": name}
             break
     else:
         cache[ev["id"]] = None

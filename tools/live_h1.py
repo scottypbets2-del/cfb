@@ -83,6 +83,8 @@ for sport, title in (("americanfootball_ncaaf", "College Football"), ("basketbal
         close = (None, None, None)
         for b in BOOKS:
             sp, tot = vals(b); row += [sp, tot]
+        for b in ("betonlineag", "pinnacle", "betus"):              # closer for the 2nd Half System: BetOnline first
+            sp, tot = vals(b)
             if close[0] is None and sp is not None and tot is not None:
                 close = (NAMES[b], sp, tot)
         row += [close[0] or ("no lines" if last else "not checked yet"), close[1], close[2], last["mins_to_ko"] if last else None, None, None]
