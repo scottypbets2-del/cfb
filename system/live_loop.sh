@@ -8,7 +8,12 @@ i=0
 git config user.name "cfb-updater"; git config user.email "actions@users.noreply.github.com"
 while [ $SECONDS -lt $END ]; do
   python tools/live_h1.py || true
-  sig() { python -c "import json;print(json.dumps(json.load(open('docs/data/plays.json'))['plays'],sort_keys=True))" 2>/dev/null | md5sum | cut -c1-32; }
+  # signature = the plays plus how many 1st-half line snapshots are saved (so a new line or play is pushed at once)
+  sig() { python -c "
+import json,glob
+p=json.load(open('docs/data/plays.json'))['plays']
+n=sum(len(g['snaps']) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values())
+print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   before=$(sig)
   python system/h2plays.py || true
   after=$(sig)
