@@ -7,7 +7,6 @@ END=$((SECONDS + ${LOOP_SECONDS_MIN:-340} * 60))
 i=0
 git config user.name "cfb-updater"; git config user.email "actions@users.noreply.github.com"
 while [ $SECONDS -lt $END ]; do
-  python tools/live_h1.py || true
   # signature = the plays plus how many 1st-half line snapshots are saved (so a new line or play is pushed at once)
   sig() { python -c "
 import json,glob
@@ -17,11 +16,12 @@ p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lin
 n=sum(len(g['snaps']) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values())
 print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   before=$(sig)
+  python tools/live_h1.py || true
   python system/h2plays.py || true
-  after=$(sig)
   if [ $((i % 15)) -eq 0 ]; then ONLY_IF_SOON=1 python system/projections.py | tail -1 || true; fi   # market lines ~every 30 min before kickoffs
   python system/schedule.py >/dev/null 2>&1 || true
   python system/fgplays.py || true                    # Full Game System: alerts in the last hour before kickoff, grading after
+  after=$(sig)
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
     git add probe/live_h1 data/lines/h1_live_cfb.json docs/data/plays.json docs/data/fgplays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
