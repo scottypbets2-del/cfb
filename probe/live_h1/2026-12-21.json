@@ -13,7 +13,83 @@
   "away": "Western Michigan Broncos",
   "home": "Texas State Bobcats",
   "kickoff": "2026-12-21T19:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T19:00:46+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Texas State Bobcats": [
+        -9.5,
+        -115
+       ],
+       "Western Michigan Broncos": [
+        9.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T18:59:43Z",
+      "total": {
+       "Over": [
+        30.5,
+        -110
+       ],
+       "Under": [
+        30.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Texas State Bobcats": [
+        -8.5,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T19:00:39Z",
+      "total": {
+       "Over": [
+        30.5,
+        -115
+       ],
+       "Under": [
+        30.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Texas State Bobcats": [
+        -7.5,
+        -117
+       ],
+       "Western Michigan Broncos": [
+        7.5,
+        100
+       ]
+      },
+      "updated": "2026-12-21T19:00:34Z",
+      "total": {
+       "Over": [
+        30.5,
+        -109
+       ],
+       "Under": [
+        30.5,
+        -111
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "fda9e69560253698754f691f96731520": {
   "sport": "basketball_ncaab",
@@ -233,6 +309,93 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T18:56:43+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -2.5,
+        -110
+       ],
+       "Grambling St Tigers": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:55:33Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T18:58:44+00:00",
+    "mins_to_ko": 1.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -2.5,
+        -110
+       ],
+       "Grambling St Tigers": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:57:55Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:00:46+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -2.5,
+        -110
+       ],
+       "Grambling St Tigers": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:59:09Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -266,6 +429,93 @@
        ],
        "Under": [
         70.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T18:56:43+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Le Moyne Dolphins": [
+        15.0,
+        -105
+       ],
+       "Notre Dame Fighting Irish": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:55:12Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T18:58:44+00:00",
+    "mins_to_ko": 1.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Le Moyne Dolphins": [
+        15.0,
+        -105
+       ],
+       "Notre Dame Fighting Irish": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:55:12Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:00:46+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Le Moyne Dolphins": [
+        15.0,
+        -105
+       ],
+       "Notre Dame Fighting Irish": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:59:58Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
         -110
        ]
       }
@@ -309,6 +559,93 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T18:56:43+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Maine Black Bears": [
+        3.5,
+        -110
+       ],
+       "Merrimack Warriors": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:56:08Z",
+      "total": {
+       "Over": [
+        59.5,
+        -112
+       ],
+       "Under": [
+        59.5,
+        -108
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T18:58:44+00:00",
+    "mins_to_ko": 1.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Maine Black Bears": [
+        3.5,
+        -110
+       ],
+       "Merrimack Warriors": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:58:29Z",
+      "total": {
+       "Over": [
+        59.5,
+        -105
+       ],
+       "Under": [
+        59.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:00:46+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Maine Black Bears": [
+        3.5,
+        -110
+       ],
+       "Merrimack Warriors": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T18:59:43Z",
+      "total": {
+       "Over": [
+        59.5,
+        -105
+       ],
+       "Under": [
+        59.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -335,6 +672,93 @@
        ]
       },
       "updated": "2026-12-21T18:29:33Z",
+      "total": {
+       "Over": [
+        88.0,
+        -115
+       ],
+       "Under": [
+        88.0,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T18:56:43+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Florida Ospreys": [
+        18.5,
+        -105
+       ],
+       "Texas A&M Aggies": [
+        -18.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:56:12Z",
+      "total": {
+       "Over": [
+        88.0,
+        -115
+       ],
+       "Under": [
+        88.0,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T18:58:44+00:00",
+    "mins_to_ko": 1.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Florida Ospreys": [
+        18.5,
+        -105
+       ],
+       "Texas A&M Aggies": [
+        -18.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:58:30Z",
+      "total": {
+       "Over": [
+        88.0,
+        -115
+       ],
+       "Under": [
+        88.0,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:00:46+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Florida Ospreys": [
+        18.5,
+        -105
+       ],
+       "Texas A&M Aggies": [
+        -18.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T18:59:48Z",
       "total": {
        "Over": [
         88.0,
