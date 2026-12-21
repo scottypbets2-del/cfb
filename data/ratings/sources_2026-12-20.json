@@ -1630,6 +1630,841 @@
 "asof": null,
 "count": 138
 },
+"sp": {
+"teams": {
+"61": {
+"sp": 36.0,
+"off": 42.3,
+"def": 7.0,
+"name": "Georgia"
+},
+"87": {
+"sp": 25.4,
+"off": 39.0,
+"def": 15.1,
+"name": "Notre Dame"
+},
+"154": {
+"sp": 25.4,
+"off": 40.4,
+"def": 16.4,
+"name": "Wake Forest"
+},
+"194": {
+"sp": 25.1,
+"off": 38.7,
+"def": 13.8,
+"name": "Ohio State"
+},
+"2390": {
+"sp": 24.7,
+"off": 42.2,
+"def": 18.4,
+"name": "Miami"
+},
+"333": {
+"sp": 23.8,
+"off": 36.7,
+"def": 14.4,
+"name": "Alabama"
+},
+"254": {
+"sp": 23.8,
+"off": 41.4,
+"def": 17.5,
+"name": "Utah"
+},
+"2633": {
+"sp": 23.7,
+"off": 33.0,
+"def": 10.9,
+"name": "Tennessee"
+},
+"251": {
+"sp": 23.0,
+"off": 32.8,
+"def": 11.1,
+"name": "Texas"
+},
+"84": {
+"sp": 22.9,
+"off": 33.9,
+"def": 10.4,
+"name": "Indiana"
+},
+"2641": {
+"sp": 21.1,
+"off": 38.8,
+"def": 19.4,
+"name": "Texas Tech"
+},
+"252": {
+"sp": 20.5,
+"off": 34.4,
+"def": 15.3,
+"name": "BYU"
+},
+"2294": {
+"sp": 20.3,
+"off": 30.8,
+"def": 11.2,
+"name": "Iowa"
+},
+"99": {
+"sp": 20.0,
+"off": 34.1,
+"def": 12.6,
+"name": "LSU"
+},
+"2483": {
+"sp": 19.3,
+"off": 35.0,
+"def": 16.5,
+"name": "Oregon"
+},
+"2335": {
+"sp": 18.6,
+"off": 35.0,
+"def": 17.2,
+"name": "Liberty"
+},
+"12": {
+"sp": 17.8,
+"off": 37.9,
+"def": 21.1,
+"name": "Arizona"
+},
+"30": {
+"sp": 17.7,
+"off": 37.4,
+"def": 19.7,
+"name": "USC"
+},
+"145": {
+"sp": 17.6,
+"off": 36.9,
+"def": 20.7,
+"name": "Ole Miss"
+},
+"97": {
+"sp": 17.2,
+"off": 38.9,
+"def": 20.7,
+"name": "Louisville"
+},
+"26": {
+"sp": 15.5,
+"off": 29.1,
+"def": 14.0,
+"name": "UCLA"
+},
+"68": {
+"sp": 14.7,
+"off": 39.0,
+"def": 25.6,
+"name": "Boise State"
+},
+"167": {
+"sp": 14.5,
+"off": 28.2,
+"def": 13.8,
+"name": "New Mexico"
+},
+"256": {
+"sp": 14.1,
+"off": 34.1,
+"def": 20.9,
+"name": "James Madison"
+},
+"197": {
+"sp": 14.1,
+"off": 40.2,
+"def": 27.0,
+"name": "Oklahoma State"
+},
+"275": {
+"sp": 13.9,
+"off": 26.3,
+"def": 13.6,
+"name": "Wisconsin"
+},
+"248": {
+"sp": 13.2,
+"off": 37.4,
+"def": 25.6,
+"name": "Houston"
+},
+"158": {
+"sp": 12.9,
+"off": 29.9,
+"def": 16.2,
+"name": "Nebraska"
+},
+"213": {
+"sp": 11.1,
+"off": 29.6,
+"def": 18.2,
+"name": "Penn State"
+},
+"2": {
+"sp": 10.6,
+"off": 28.8,
+"def": 19.4,
+"name": "Auburn"
+},
+"77": {
+"sp": 10.5,
+"off": 31.3,
+"def": 20.4,
+"name": "Northwestern"
+},
+"142": {
+"sp": 10.3,
+"off": 30.3,
+"def": 19.3,
+"name": "Missouri"
+},
+"2449": {
+"sp": 10.3,
+"off": 26.5,
+"def": 16.6,
+"name": "North Dakota State"
+},
+"264": {
+"sp": 10.1,
+"off": 29.0,
+"def": 19.1,
+"name": "Washington"
+},
+"57": {
+"sp": 10.0,
+"off": 29.7,
+"def": 21.4,
+"name": "Florida"
+},
+"201": {
+"sp": 10.0,
+"off": 24.3,
+"def": 15.4,
+"name": "Oklahoma"
+},
+"290": {
+"sp": 9.7,
+"off": 31.6,
+"def": 21.0,
+"name": "Georgia Southern"
+},
+"235": {
+"sp": 8.8,
+"off": 37.3,
+"def": 28.3,
+"name": "Memphis"
+},
+"258": {
+"sp": 8.8,
+"off": 28.3,
+"def": 20.4,
+"name": "Virginia"
+},
+"239": {
+"sp": 8.7,
+"off": 27.6,
+"def": 19.1,
+"name": "Baylor"
+},
+"2579": {
+"sp": 8.5,
+"off": 29.1,
+"def": 21.7,
+"name": "South Carolina"
+},
+"2567": {
+"sp": 7.7,
+"off": 32.5,
+"def": 24.6,
+"name": "SMU"
+},
+"326": {
+"sp": 7.5,
+"off": 37.8,
+"def": 28.6,
+"name": "Texas State"
+},
+"204": {
+"sp": 7.4,
+"off": 34.7,
+"def": 27.0,
+"name": "Oregon State"
+},
+"96": {
+"sp": 6.8,
+"off": 30.0,
+"def": 23.0,
+"name": "Kentucky"
+},
+"150": {
+"sp": 6.6,
+"off": 28.1,
+"def": 21.0,
+"name": "Duke"
+},
+"309": {
+"sp": 6.2,
+"off": 32.3,
+"def": 25.8,
+"name": "Louisiana"
+},
+"55": {
+"sp": 5.5,
+"off": 28.4,
+"def": 23.9,
+"name": "Jacksonville State"
+},
+"2649": {
+"sp": 4.7,
+"off": 26.0,
+"def": 21.0,
+"name": "Toledo"
+},
+"245": {
+"sp": 4.1,
+"off": 22.2,
+"def": 19.6,
+"name": "Texas A&M"
+},
+"202": {
+"sp": 4.1,
+"off": 30.1,
+"def": 25.0,
+"name": "Tulsa"
+},
+"356": {
+"sp": 3.7,
+"off": 27.3,
+"def": 24.7,
+"name": "Illinois"
+},
+"221": {
+"sp": 3.6,
+"off": 24.6,
+"def": 21.8,
+"name": "Pittsburgh"
+},
+"2226": {
+"sp": 3.5,
+"off": 33.3,
+"def": 30.8,
+"name": "Florida Atlantic"
+},
+"153": {
+"sp": 3.5,
+"off": 28.7,
+"def": 23.5,
+"name": "North Carolina"
+},
+"2005": {
+"sp": 3.4,
+"off": 28.8,
+"def": 26.0,
+"name": "Air Force"
+},
+"2305": {
+"sp": 3.2,
+"off": 28.7,
+"def": 25.3,
+"name": "Kansas"
+},
+"2636": {
+"sp": 3.1,
+"off": 30.7,
+"def": 27.3,
+"name": "UTSA"
+},
+"249": {
+"sp": 3.0,
+"off": 34.8,
+"def": 31.4,
+"name": "North Texas"
+},
+"2711": {
+"sp": 2.7,
+"off": 25.2,
+"def": 24.0,
+"name": "Western Michigan"
+},
+"228": {
+"sp": 2.6,
+"off": 19.3,
+"def": 17.9,
+"name": "Clemson"
+},
+"2306": {
+"sp": 2.4,
+"off": 28.1,
+"def": 26.7,
+"name": "Kansas State"
+},
+"130": {
+"sp": 2.4,
+"off": 18.8,
+"def": 14.9,
+"name": "Michigan"
+},
+"344": {
+"sp": 2.3,
+"off": 27.0,
+"def": 25.7,
+"name": "Mississippi State"
+},
+"2628": {
+"sp": 2.3,
+"off": 22.4,
+"def": 19.8,
+"name": "TCU"
+},
+"52": {
+"sp": 2.2,
+"off": 27.7,
+"def": 26.3,
+"name": "Florida State"
+},
+"58": {
+"sp": 1.2,
+"off": 25.4,
+"def": 25.5,
+"name": "South Florida"
+},
+"2348": {
+"sp": 1.1,
+"off": 28.2,
+"def": 25.9,
+"name": "Louisiana Tech"
+},
+"278": {
+"sp": 0.9,
+"off": 28.1,
+"def": 27.2,
+"name": "Fresno State"
+},
+"2439": {
+"sp": 0.6,
+"off": 26.0,
+"def": 26.5,
+"name": "UNLV"
+},
+"2116": {
+"sp": 0.5,
+"off": 27.4,
+"def": 27.2,
+"name": "UCF"
+},
+"9": {
+"sp": -0.3,
+"off": 24.9,
+"def": 25.3,
+"name": "Arizona State"
+},
+"41": {
+"sp": -0.4,
+"off": 30.0,
+"def": 29.5,
+"name": "UConn"
+},
+"259": {
+"sp": -0.4,
+"off": 26.3,
+"def": 27.0,
+"name": "Virginia Tech"
+},
+"66": {
+"sp": -1.0,
+"off": 28.6,
+"def": 29.5,
+"name": "Iowa State"
+},
+"195": {
+"sp": -1.6,
+"off": 25.6,
+"def": 27.3,
+"name": "Ohio"
+},
+"349": {
+"sp": -1.8,
+"off": 28.3,
+"def": 30.4,
+"name": "Army"
+},
+"193": {
+"sp": -1.8,
+"off": 24.6,
+"def": 25.6,
+"name": "Miami (OH)"
+},
+"2132": {
+"sp": -2.2,
+"off": 31.5,
+"def": 33.7,
+"name": "Cincinnati"
+},
+"2426": {
+"sp": -2.4,
+"off": 31.1,
+"def": 33.2,
+"name": "Navy"
+},
+"152": {
+"sp": -2.4,
+"off": 27.1,
+"def": 30.0,
+"name": "NC State"
+},
+"38": {
+"sp": -2.7,
+"off": 26.4,
+"def": 27.8,
+"name": "Colorado"
+},
+"120": {
+"sp": -2.9,
+"off": 26.3,
+"def": 28.3,
+"name": "Maryland"
+},
+"135": {
+"sp": -3.0,
+"off": 19.0,
+"def": 23.4,
+"name": "Minnesota"
+},
+"238": {
+"sp": -3.0,
+"off": 22.2,
+"def": 26.9,
+"name": "Vanderbilt"
+},
+"2440": {
+"sp": -3.7,
+"off": 18.3,
+"def": 23.4,
+"name": "Nevada"
+},
+"2751": {
+"sp": -4.1,
+"off": 19.5,
+"def": 24.9,
+"name": "Wyoming"
+},
+"127": {
+"sp": -4.6,
+"off": 19.4,
+"def": 25.3,
+"name": "Michigan State"
+},
+"151": {
+"sp": -4.7,
+"off": 18.5,
+"def": 23.9,
+"name": "East Carolina"
+},
+"2026": {
+"sp": -4.8,
+"off": 20.9,
+"def": 25.6,
+"name": "App State"
+},
+"5": {
+"sp": -5.2,
+"off": 18.1,
+"def": 24.6,
+"name": "UAB"
+},
+"21": {
+"sp": -5.5,
+"off": 21.6,
+"def": 28.6,
+"name": "San Diego State"
+},
+"2084": {
+"sp": -5.7,
+"off": 19.2,
+"def": 25.2,
+"name": "Buffalo"
+},
+"338": {
+"sp": -5.9,
+"off": 24.4,
+"def": 29.6,
+"name": "Kennesaw State"
+},
+"277": {
+"sp": -5.9,
+"off": 31.4,
+"def": 37.3,
+"name": "West Virginia"
+},
+"8": {
+"sp": -6.0,
+"off": 21.9,
+"def": 27.6,
+"name": "Arkansas"
+},
+"24": {
+"sp": -7.1,
+"off": 25.8,
+"def": 31.9,
+"name": "Stanford"
+},
+"328": {
+"sp": -7.1,
+"off": 19.1,
+"def": 24.8,
+"name": "Utah State"
+},
+"183": {
+"sp": -7.2,
+"off": 23.9,
+"def": 29.8,
+"name": "Syracuse"
+},
+"48": {
+"sp": -7.6,
+"off": 27.5,
+"def": 33.9,
+"name": "Delaware"
+},
+"2247": {
+"sp": -8.4,
+"off": 27.2,
+"def": 34.6,
+"name": "Georgia State"
+},
+"2509": {
+"sp": -8.5,
+"off": 24.3,
+"def": 34.1,
+"name": "Purdue"
+},
+"2032": {
+"sp": -9.0,
+"off": 22.5,
+"def": 30.5,
+"name": "Arkansas State"
+},
+"6": {
+"sp": -9.0,
+"off": 26.4,
+"def": 34.9,
+"name": "South Alabama"
+},
+"2655": {
+"sp": -9.1,
+"off": 19.6,
+"def": 29.5,
+"name": "Tulane"
+},
+"2393": {
+"sp": -9.4,
+"off": 24.6,
+"def": 35.0,
+"name": "Middle Tennessee"
+},
+"2229": {
+"sp": -9.8,
+"off": 18.1,
+"def": 26.3,
+"name": "Florida International"
+},
+"276": {
+"sp": -9.8,
+"off": 22.5,
+"def": 32.5,
+"name": "Marshall"
+},
+"113": {
+"sp": -9.9,
+"off": 18.3,
+"def": 28.1,
+"name": "Massachusetts"
+},
+"324": {
+"sp": -10.5,
+"off": 22.0,
+"def": 33.2,
+"name": "Coastal Carolina"
+},
+"218": {
+"sp": -10.7,
+"off": 24.0,
+"def": 35.5,
+"name": "Temple"
+},
+"59": {
+"sp": -11.3,
+"off": 22.7,
+"def": 32.9,
+"name": "Georgia Tech"
+},
+"62": {
+"sp": -11.3,
+"off": 14.9,
+"def": 25.5,
+"name": "Hawai'i"
+},
+"164": {
+"sp": -11.3,
+"off": 22.3,
+"def": 34.7,
+"name": "Rutgers"
+},
+"103": {
+"sp": -11.5,
+"off": 19.4,
+"def": 29.5,
+"name": "Boston College"
+},
+"2117": {
+"sp": -12.2,
+"off": 16.9,
+"def": 27.6,
+"name": "Central Michigan"
+},
+"265": {
+"sp": -13.0,
+"off": 17.3,
+"def": 28.7,
+"name": "Washington State"
+},
+"23": {
+"sp": -13.3,
+"off": 14.9,
+"def": 27.5,
+"name": "San Jos\u00e9 State"
+},
+"25": {
+"sp": -13.9,
+"off": 18.9,
+"def": 31.4,
+"name": "California"
+},
+"36": {
+"sp": -14.6,
+"off": 29.1,
+"def": 43.6,
+"name": "Colorado State"
+},
+"98": {
+"sp": -14.6,
+"off": 20.8,
+"def": 35.3,
+"name": "Western Kentucky"
+},
+"2623": {
+"sp": -15.4,
+"off": 19.2,
+"def": 33.7,
+"name": "Missouri State"
+},
+"2572": {
+"sp": -15.6,
+"off": 21.6,
+"def": 35.6,
+"name": "Southern Miss"
+},
+"242": {
+"sp": -16.8,
+"off": 19.4,
+"def": 34.7,
+"name": "Rice"
+},
+"295": {
+"sp": -17.1,
+"off": 12.7,
+"def": 28.1,
+"name": "Old Dominion"
+},
+"2199": {
+"sp": -17.3,
+"off": 15.0,
+"def": 32.2,
+"name": "Eastern Michigan"
+},
+"189": {
+"sp": -17.9,
+"off": 13.2,
+"def": 30.1,
+"name": "Bowling Green"
+},
+"2653": {
+"sp": -17.9,
+"off": 13.7,
+"def": 30.1,
+"name": "Troy"
+},
+"166": {
+"sp": -18.6,
+"off": 17.5,
+"def": 34.6,
+"name": "New Mexico State"
+},
+"2050": {
+"sp": -21.6,
+"off": 16.1,
+"def": 36.7,
+"name": "Ball State"
+},
+"2534": {
+"sp": -22.8,
+"off": 11.6,
+"def": 32.9,
+"name": "Sam Houston"
+},
+"2309": {
+"sp": -23.2,
+"off": 10.4,
+"def": 31.8,
+"name": "Kent State"
+},
+"2433": {
+"sp": -23.7,
+"off": 14.7,
+"def": 36.6,
+"name": "UL Monroe"
+},
+"2006": {
+"sp": -24.7,
+"off": 14.6,
+"def": 37.6,
+"name": "Akron"
+},
+"2429": {
+"sp": -24.8,
+"off": 15.2,
+"def": 40.3,
+"name": "Charlotte"
+},
+"16": {
+"sp": -26.4,
+"off": 8.8,
+"def": 34.1,
+"name": "Sacramento State"
+},
+"2459": {
+"sp": -27.4,
+"off": 14.2,
+"def": 39.9,
+"name": "Northern Illinois"
+},
+"2638": {
+"sp": -29.6,
+"off": 9.8,
+"def": 37.9,
+"name": "UTEP"
+}
+},
+"unmatched": [],
+"asof": null,
+"count": 138
+},
 "fei": {
 "teams": {
 "61": {
@@ -3238,6 +4073,11 @@
 "plays": 799,
 "name": "Portland St."
 },
+"2545": {
+"games": 12,
+"plays": 745,
+"name": "Southeastern La."
+},
 "2771": {
 "games": 12,
 "plays": 768,
@@ -3465,11 +4305,10 @@
 }
 },
 "unmatched": [
-"Southeastern La.",
 "Mississippi Val."
 ],
 "asof": null,
-"count": 120
+"count": 121
 }
 }
 }
