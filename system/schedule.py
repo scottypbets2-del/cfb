@@ -74,6 +74,8 @@ def main():
         ln = {"home_spread": hs, "total": d.get("total")}
         if g["state"] == "pre" and e["id"] in proj and proj[e["id"]].get("market"):
             ln = proj[e["id"]]["market"]
+        if ln.get("home_spread") is None and ln.get("total") is None and (mlines.get(e["id"]) or {}).get("market"):
+            ln = mlines[e["id"]]["market"]          # until the closing line arrives, show the last market line before kickoff
         if e["id"] in mlines:
             mm = mlines[e["id"]]
             g["model"] = {"home_spread": round(mm["home_spread"], 1), "total": None if mm.get("total") is None else round(mm["total"], 1)}
