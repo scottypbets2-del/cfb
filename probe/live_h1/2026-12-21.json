@@ -2041,7 +2041,83 @@
   "away": "Detroit Mercy Titans",
   "home": "Michigan Wolverines",
   "kickoff": "2026-12-21T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T20:30:51+00:00",
+    "mins_to_ko": 29.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Detroit Mercy Titans": [
+        20.5,
+        -110
+       ],
+       "Michigan Wolverines": [
+        -20.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T20:30:09Z",
+      "total": {
+       "Over": [
+        76.5,
+        -112
+       ],
+       "Under": [
+        76.5,
+        -108
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Detroit Mercy Titans": [
+        20.5,
+        -110
+       ],
+       "Michigan Wolverines": [
+        -20.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T20:30:08Z",
+      "total": {
+       "Over": [
+        76.5,
+        -112
+       ],
+       "Under": [
+        76.5,
+        -108
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Detroit Mercy Titans": [
+        20.5,
+        -116
+       ],
+       "Michigan Wolverines": [
+        -20.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-21T20:30:51Z",
+      "total": {
+       "Over": [
+        77.0,
+        -108
+       ],
+       "Under": [
+        77.0,
+        -112
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "d0b5a707047e2ef7bcce00dced8fc3cc": {
   "sport": "basketball_ncaab",
@@ -2049,7 +2125,83 @@
   "away": "Tulsa Golden Hurricane",
   "home": "San Francisco Dons",
   "kickoff": "2026-12-21T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T20:30:51+00:00",
+    "mins_to_ko": 29.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "San Francisco Dons": [
+        2.0,
+        -109
+       ],
+       "Tulsa Golden Hurricane": [
+        -2.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-21T20:30:43Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Francisco Dons": [
+        2.0,
+        -110
+       ],
+       "Tulsa Golden Hurricane": [
+        -2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T20:30:08Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Francisco Dons": [
+        1.5,
+        -112
+       ],
+       "Tulsa Golden Hurricane": [
+        -1.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-21T20:30:21Z",
+      "total": {
+       "Over": [
+        64.5,
+        -112
+       ],
+       "Under": [
+        64.5,
+        -108
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "42d00afd08ec89349126d5dd99ab4f1c": {
   "sport": "basketball_ncaab",
