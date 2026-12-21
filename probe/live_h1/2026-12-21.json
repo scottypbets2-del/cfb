@@ -3802,6 +3802,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T23:08:03+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T23:06:15Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -110
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:07:59Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.0,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:07:33Z",
+      "total": {
+       "Over": [
+        65.0,
+        -101
+       ],
+       "Under": [
+        65.0,
+        -120
+       ]
+      }
+     }
+    }
    }
   ]
  },
