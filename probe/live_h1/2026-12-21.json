@@ -2809,6 +2809,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T21:57:06+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Milwaukee Panthers": [
+        19.5,
+        -110
+       ],
+       "Vanderbilt Commodores": [
+        -19.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T21:56:44Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Milwaukee Panthers": [
+        18.5,
+        -110
+       ],
+       "Vanderbilt Commodores": [
+        -18.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T21:56:45Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Milwaukee Panthers": [
+        18.5,
+        -103
+       ],
+       "Vanderbilt Commodores": [
+        -18.5,
+        -116
+       ]
+      },
+      "updated": "2026-12-21T21:56:31Z",
+      "total": {
+       "Over": [
+        73.5,
+        -114
+       ],
+       "Under": [
+        73.5,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T21:59:07+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Milwaukee Panthers": [
+        19.5,
+        -110
+       ],
+       "Vanderbilt Commodores": [
+        -19.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T21:58:53Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Milwaukee Panthers": [
+        18.5,
+        -110
+       ],
+       "Vanderbilt Commodores": [
+        -18.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T21:58:35Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Milwaukee Panthers": [
+        18.5,
+        -106
+       ],
+       "Vanderbilt Commodores": [
+        -18.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T21:58:43Z",
+      "total": {
+       "Over": [
+        73.5,
+        -117
+       ],
+       "Under": [
+        73.5,
+        -104
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2818,7 +2968,158 @@
   "away": "Santa Clara Broncos",
   "home": "Boise State Broncos",
   "kickoff": "2026-12-21T22:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T21:59:07+00:00",
+    "mins_to_ko": 30.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.0,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T21:58:27Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.0,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T21:58:35Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.0,
+        -109
+       ],
+       "Santa Clara Broncos": [
+        2.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-21T21:58:43Z",
+      "total": {
+       "Over": [
+        79.5,
+        -111
+       ],
+       "Under": [
+        79.5,
+        -109
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T22:01:09+00:00",
+    "mins_to_ko": 28.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.0,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:00:33Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.0,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:00:28Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Boise State Broncos": [
+        -2.0,
+        -109
+       ],
+       "Santa Clara Broncos": [
+        2.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-21T22:00:53Z",
+      "total": {
+       "Over": [
+        79.5,
+        -111
+       ],
+       "Under": [
+        79.5,
+        -109
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "a916181cac8ca1d981a86903d0852918": {
   "sport": "basketball_ncaab",
