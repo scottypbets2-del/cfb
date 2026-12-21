@@ -1,6 +1,6 @@
 """Project every upcoming college football game and write docs/data/projections.json.
 Also writes data/ratings/model_<date>.json (team ratings snapshot, never overwritten) and adds the current
-market spread/total (Pinnacle > BetOnline > BetUS, same book for both) when THEODDSAPI_KEY is set."""
+market spread/total (BetOnline > BetUS > Pinnacle, same book for both) when THEODDSAPI_KEY is set."""
 import json, os, sys, datetime as dt, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 import model as M
@@ -9,7 +9,7 @@ import build as b
 
 ROOT = M.ROOT
 NOW = dt.datetime.now(dt.timezone.utc)
-BOOKS = ["pinnacle", "betonlineag", "betus"]
+BOOKS = ["betonlineag", "betus", "pinnacle"]          # same order as the 2nd Half System
 
 
 def market_lines():

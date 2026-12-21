@@ -13,7 +13,7 @@ while [ $SECONDS -lt $END ]; do
 import json,glob
 p=json.load(open('docs/data/plays.json'))['plays']
 import os
-p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}]
+p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}, json.load(open('docs/data/fgplays.json'))['plays'] if os.path.exists('docs/data/fgplays.json') else []]
 n=sum(len(g['snaps']) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values())
 print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   before=$(sig)
@@ -21,9 +21,10 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   after=$(sig)
   if [ $((i % 15)) -eq 0 ]; then ONLY_IF_SOON=1 python system/projections.py | tail -1 || true; fi   # market lines ~every 30 min before kickoffs
   python system/schedule.py >/dev/null 2>&1 || true
+  python system/fgplays.py || true                    # Full Game System: alerts in the last hour before kickoff, grading after
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
-    git add probe/live_h1 data/lines/h1_live_cfb.json docs/data/plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
+    git add probe/live_h1 data/lines/h1_live_cfb.json docs/data/plays.json docs/data/fgplays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
     if ! git diff --cached --quiet; then
       git commit -qm "Live update" && (git pull --rebase -X theirs -q && git push -q || (sleep 5; git pull --rebase -X theirs -q && git push -q)) || true
     fi
