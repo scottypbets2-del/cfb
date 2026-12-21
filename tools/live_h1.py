@@ -23,6 +23,8 @@ data = json.load(open(path)) if os.path.exists(path) else {}
 left = None
 for sport in SPORTS:
     evs, _ = get(f"/sports/{sport}/events")          # free
+    soon = sorted(((dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) - now).total_seconds() / 60, e["home_team"]) for e in evs or [])
+    print(sport, len(evs or []), "events; next:", [(round(m, 1), h) for m, h in soon if m > -5][:2])
     for e in evs or []:
         ko = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
         mins = (ko - now).total_seconds() / 60

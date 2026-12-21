@@ -108,6 +108,53 @@ def h1_closers():
     return out
 
 
+def historical_closer(away, home, start):
+    """Fallback when no 1st-half line was saved before kickoff: ask The Odds API for the 1st-half spread/total
+    as they stood 2 minutes before kickoff (historical endpoint, about 20 credits). Same book order and same-book rule."""
+    key = os.environ.get("THEODDSAPI_KEY", "").strip()
+    if not key: return None
+    B = "https://api.the-odds-api.com/v4"
+    try:
+        with urllib.request.urlopen(f"{B}/sports/americanfootball_ncaaf/events?apiKey={key}", timeout=60) as r: evs = json.load(r)
+    except Exception as e:
+        print("events error", e); return None
+    best = (0, None)
+    for ev in evs:
+        if abs((dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00")) - start).total_seconds()) > 4 * 3600: continue
+        sc = min(b.sim(ev["away_team"], away), b.sim(ev["home_team"], home))
+        if sc > best[0]: best = (sc, ev)
+    if best[0] < 0.72: return None
+    ev = best[1]
+    cache_f = os.path.join(ROOT, "probe", "live_h1", "historical_closers.json")
+    cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
+    if ev["id"] in cache:
+        return cache[ev["id"]]
+    ko = min(dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00")), start)
+    when = (ko - dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    url = (f"{B}/historical/sports/americanfootball_ncaaf/events/{ev['id']}/odds?apiKey={key}&date={when}"
+           f"&bookmakers=pinnacle,betonlineag,betus&markets=spreads_h1,totals_h1&oddsFormat=american")
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r: d = json.load(r).get("data") or {}
+    except Exception as e:
+        print("historical error", e); return None
+    bk = {x["key"]: x for x in d.get("bookmakers") or []}
+    for name in ("pinnacle", "betonlineag", "betus"):
+        x = bk.get(name)
+        if not x: continue
+        m = {mm["key"]: mm for mm in x["markets"]}
+        sp = next((o["point"] for o in (m.get("spreads_h1") or {}).get("outcomes", []) if o["name"] == ev["away_team"]), None)
+        tot = next((o["point"] for o in (m.get("totals_h1") or {}).get("outcomes", []) if o["name"] == "Over"), None)
+        if sp is not None or tot is not None:
+            print("historical 1H closer", ev["away_team"], "@", ev["home_team"], name, sp, tot)
+            cache[ev["id"]] = {"away": ev["away_team"], "home": ev["home_team"], "kickoff": ev["commence_time"], "spread_away": sp, "total": tot, "flip": False}
+            break
+    else:
+        cache[ev["id"]] = None
+    os.makedirs(os.path.dirname(cache_f), exist_ok=True)
+    json.dump(cache, open(cache_f, "w"), indent=1)
+    return cache[ev["id"]]
+
+
 def find_line(closers, away, home, start):
     best = (0, None)
     for c in closers:
@@ -174,6 +221,9 @@ def main():
         start = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
         ln = find_line(closers, {"id": a["id"], "name": a["name"], "short": a["short"], "loc": a["loc"], "nick": a["nick"], "abbr": a["abbr"]},
                        {"id": h["id"], "name": h["name"], "short": h["short"], "loc": h["loc"], "nick": h["nick"], "abbr": h["abbr"]}, start)
+        if not ln:
+            ln = historical_closer({"id": a["id"], "name": a["name"], "short": a["short"], "loc": a["loc"], "nick": a["nick"], "abbr": a["abbr"]},
+                                   {"id": h["id"], "name": h["name"], "short": h["short"], "loc": h["loc"], "nick": h["nick"], "abbr": h["abbr"]}, start)
         if not ln: print("no 1H line:", a["name"], "@", h["name"]); continue
         h1a, h1h = sum(a["ls"][:2]), sum(h["ls"][:2])
         sp_away = ln["spread_away"] if not ln["flip"] else (-ln["spread_away"] if ln["spread_away"] is not None else None)
