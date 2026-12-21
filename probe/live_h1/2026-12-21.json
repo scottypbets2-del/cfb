@@ -1080,6 +1080,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T19:57:35+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.0,
+        -115
+       ],
+       "Eastern Kentucky Colonels": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:57:33Z",
+      "total": {
+       "Over": [
+        81.0,
+        -115
+       ],
+       "Under": [
+        81.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.0,
+        -115
+       ],
+       "Eastern Kentucky Colonels": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:56:54Z",
+      "total": {
+       "Over": [
+        81.0,
+        -115
+       ],
+       "Under": [
+        81.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.5,
+        -101
+       ],
+       "Eastern Kentucky Colonels": [
+        3.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-21T19:56:53Z",
+      "total": {
+       "Over": [
+        81.0,
+        -114
+       ],
+       "Under": [
+        81.0,
+        -107
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:59:37+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.0,
+        -115
+       ],
+       "Eastern Kentucky Colonels": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:58:45Z",
+      "total": {
+       "Over": [
+        81.0,
+        -115
+       ],
+       "Under": [
+        81.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.0,
+        -115
+       ],
+       "Eastern Kentucky Colonels": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:59:37Z",
+      "total": {
+       "Over": [
+        81.0,
+        -115
+       ],
+       "Under": [
+        81.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Air Force Falcons": [
+        -3.5,
+        -102
+       ],
+       "Eastern Kentucky Colonels": [
+        3.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-21T19:59:17Z",
+      "total": {
+       "Over": [
+        81.5,
+        -110
+       ],
+       "Under": [
+        81.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1302,6 +1452,156 @@
        ]
       },
       "updated": "2026-12-21T19:55:06Z",
+      "total": {
+       "Over": [
+        63.0,
+        -114
+       ],
+       "Under": [
+        63.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:57:35+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T19:56:26Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T19:56:54Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-21T19:57:21Z",
+      "total": {
+       "Over": [
+        63.0,
+        -114
+       ],
+       "Under": [
+        63.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:59:37+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T19:58:45Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-21T19:59:37Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Missouri St Bears": [
+        5.0,
+        -105
+       ],
+       "UIC Flames": [
+        -5.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-21T19:58:35Z",
       "total": {
        "Over": [
         63.0,
@@ -1548,6 +1848,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T19:57:35+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -108
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T19:57:03Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -110
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T19:56:54Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -113
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:57:20Z",
+      "total": {
+       "Over": [
+        66.5,
+        -115
+       ],
+       "Under": [
+        66.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T19:59:37+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -108
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T19:59:26Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -110
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T19:59:37Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "SIU-Edwardsville Cougars": [
+        1.5,
+        -113
+       ],
+       "UMKC Kangaroos": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T19:58:34Z",
+      "total": {
+       "Over": [
+        66.5,
+        -115
+       ],
+       "Under": [
+        66.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1571,6 +2021,16 @@
    {
     "at": "2026-12-21T19:55:32+00:00",
     "mins_to_ko": 4.5,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T19:57:35+00:00",
+    "mins_to_ko": 2.4,
+    "books": {}
+   },
+   {
+    "at": "2026-12-21T19:59:37+00:00",
+    "mins_to_ko": 0.4,
     "books": {}
    }
   ]
