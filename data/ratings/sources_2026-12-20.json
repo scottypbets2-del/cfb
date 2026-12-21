@@ -908,6 +908,10 @@
 "predictor": 31.67,
 "name": "Lafayette"
 },
+"2341": {
+"predictor": 30.57,
+"name": "LIU Post"
+},
 "171": {
 "predictor": 30.02,
 "name": "Columbia"
@@ -1065,11 +1069,9 @@
 "name": "Stetson"
 }
 },
-"unmatched": [
-"LIU Post"
-],
+"unmatched": [],
 "asof": "December 12 Saturday - Week 15",
-"count": 265
+"count": 266
 },
 "fpi": {
 "teams": {
