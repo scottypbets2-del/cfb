@@ -79,6 +79,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T17:31:15+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -23.5,
+        -110
+       ],
+       "South Carolina Upstate Spartans": [
+        23.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T17:30:43Z",
+      "total": {
+       "Over": [
+        72.5,
+        -105
+       ],
+       "Under": [
+        72.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
