@@ -3577,6 +3577,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T22:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T22:56:50Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -110
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:57:09Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.0,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:56:52Z",
+      "total": {
+       "Over": [
+        65.0,
+        -101
+       ],
+       "Under": [
+        65.0,
+        -120
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T22:59:56+00:00",
+    "mins_to_ko": 0.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T22:59:02Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -110
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:59:54Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.0,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:59:06Z",
+      "total": {
+       "Over": [
+        65.0,
+        -101
+       ],
+       "Under": [
+        65.0,
+        -120
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T23:06:00+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T23:05:05Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.5,
+        -110
+       ],
+       "Purdue Boilermakers": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:05:15Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cal Baptist Lancers": [
+        13.0,
+        -108
+       ],
+       "Purdue Boilermakers": [
+        -13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:05:07Z",
+      "total": {
+       "Over": [
+        65.0,
+        -101
+       ],
+       "Under": [
+        65.0,
+        -120
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -3799,6 +4024,156 @@
        ]
       },
       "updated": "2026-12-21T22:54:55Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T22:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Iowa State Cyclones": [
+        -15.5,
+        -115
+       ],
+       "Northern Arizona Lumberjacks": [
+        15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T22:57:40Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Iowa State Cyclones": [
+        -15.5,
+        -115
+       ],
+       "Northern Arizona Lumberjacks": [
+        15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T22:57:09Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Iowa State Cyclones": [
+        -16.0,
+        -107
+       ],
+       "Northern Arizona Lumberjacks": [
+        16.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-21T22:57:09Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T22:59:56+00:00",
+    "mins_to_ko": 0.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Iowa State Cyclones": [
+        -16.0,
+        -115
+       ],
+       "Northern Arizona Lumberjacks": [
+        16.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T22:59:55Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Iowa State Cyclones": [
+        -15.5,
+        -115
+       ],
+       "Northern Arizona Lumberjacks": [
+        15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-21T22:59:54Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Iowa State Cyclones": [
+        -16.0,
+        -107
+       ],
+       "Northern Arizona Lumberjacks": [
+        16.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-21T22:59:25Z",
       "total": {
        "Over": [
         65.0,
@@ -4045,6 +4420,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-21T22:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Virginia Tech Hokies": [
+        -15.5,
+        -110
+       ],
+       "VMI Keydets": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:57:53Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Virginia Tech Hokies": [
+        -15.5,
+        -110
+       ],
+       "VMI Keydets": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:57:09Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Virginia Tech Hokies": [
+        -16.0,
+        -105
+       ],
+       "VMI Keydets": [
+        16.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-21T22:57:12Z",
+      "total": {
+       "Over": [
+        70.5,
+        -106
+       ],
+       "Under": [
+        70.5,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T22:59:56+00:00",
+    "mins_to_ko": 0.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Virginia Tech Hokies": [
+        -15.5,
+        -110
+       ],
+       "VMI Keydets": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:59:11Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Virginia Tech Hokies": [
+        -15.5,
+        -110
+       ],
+       "VMI Keydets": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:59:54Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Virginia Tech Hokies": [
+        -16.0,
+        -105
+       ],
+       "VMI Keydets": [
+        16.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-21T22:59:25Z",
+      "total": {
+       "Over": [
+        70.5,
+        -106
+       ],
+       "Under": [
+        70.5,
+        -114
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4054,7 +4579,158 @@
   "away": "GW Revolutionaries",
   "home": "Utah State Aggies",
   "kickoff": "2026-12-21T23:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-21T22:59:56+00:00",
+    "mins_to_ko": 30.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:59:04Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T22:59:54Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -106
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T22:59:44Z",
+      "total": {
+       "Over": [
+        73.5,
+        -105
+       ],
+       "Under": [
+        73.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-21T23:01:58+00:00",
+    "mins_to_ko": 28.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:01:28Z",
+      "total": {
+       "Over": [
+        74.5,
+        -110
+       ],
+       "Under": [
+        74.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-21T23:01:42Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "GW Revolutionaries": [
+        5.5,
+        -106
+       ],
+       "Utah State Aggies": [
+        -5.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-21T23:00:59Z",
+      "total": {
+       "Over": [
+        73.5,
+        -105
+       ],
+       "Under": [
+        73.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7a419e42dc7bc06fcfac0a999208779e": {
   "sport": "basketball_ncaab",
