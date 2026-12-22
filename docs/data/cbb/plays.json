@@ -157,8 +157,30 @@
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Wake Forest 7-5, Presbyterian 6-4"
    ]
+  },
+  {
+   "id": "401917587",
+   "date": "2026-12-22T22:00Z",
+   "game": "Portland @ Long Beach St",
+   "away_id": "2501",
+   "home_id": "299",
+   "half": "Portland 28, Long Beach St 21",
+   "posted": "2026-12-22T22:51+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 18.5 (49 pts vs 67.5)",
+    "2H O/U: Portland 4-7, Long Beach St 4-6"
+   ]
   }
  ],
- "updated": "2026-12-22T22:43+00:00",
+ "updated": "2026-12-22T22:53+00:00",
  "season": 2026
 }
