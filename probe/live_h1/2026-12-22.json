@@ -81,6 +81,58 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T16:31:17+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        2.5,
+        100
+       ],
+       "IUPUI Jaguars": [
+        -2.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T16:29:21Z",
+      "total": {
+       "Over": [
+        77.0,
+        -105
+       ],
+       "Under": [
+        77.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        2.5,
+        -105
+       ],
+       "IUPUI Jaguars": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T16:30:10Z",
+      "total": {
+       "Over": [
+        76.5,
+        -115
+       ],
+       "Under": [
+        76.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -188,6 +240,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T16:31:17+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        4.0,
+        -110
+       ],
+       "William & Mary Tribe": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T16:31:00Z",
+      "total": {
+       "Over": [
+        75.5,
+        -110
+       ],
+       "Under": [
+        75.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        4.0,
+        -115
+       ],
+       "William & Mary Tribe": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T16:30:49Z",
+      "total": {
+       "Over": [
+        75.0,
+        -110
+       ],
+       "Under": [
+        75.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        4.0,
+        -110
+       ],
+       "William & Mary Tribe": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T16:30:29Z",
+      "total": {
+       "Over": [
+        75.5,
+        -105
+       ],
+       "Under": [
+        75.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        4.0,
+        -112
+       ],
+       "William & Mary Tribe": [
+        -4.0,
+        -106
+       ]
+      },
+      "updated": "2026-12-22T16:30:06Z",
+      "total": {
+       "Over": [
+        75.0,
+        -111
+       ],
+       "Under": [
+        75.0,
+        -109
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -283,6 +433,104 @@
        ]
       },
       "updated": "2026-12-22T16:28:24Z",
+      "total": {
+       "Over": [
+        72.0,
+        -104
+       ],
+       "Under": [
+        72.0,
+        -116
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T16:31:17+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Tulane Green Wave": [
+        5.5,
+        -109
+       ],
+       "Western Kentucky Hilltoppers": [
+        -5.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T16:29:22Z",
+      "total": {
+       "Over": [
+        72.0,
+        -107
+       ],
+       "Under": [
+        72.0,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Tulane Green Wave": [
+        5.0,
+        -110
+       ],
+       "Western Kentucky Hilltoppers": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T16:30:47Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Tulane Green Wave": [
+        5.5,
+        -110
+       ],
+       "Western Kentucky Hilltoppers": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T16:30:29Z",
+      "total": {
+       "Over": [
+        72.0,
+        -105
+       ],
+       "Under": [
+        72.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Tulane Green Wave": [
+        5.0,
+        -111
+       ],
+       "Western Kentucky Hilltoppers": [
+        -5.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T16:30:44Z",
       "total": {
        "Over": [
         72.0,
