@@ -103,6 +103,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T18:26:41+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Delaware Blue Hens": [
+        -2.5,
+        -122
+       ],
+       "Miami (OH) RedHawks": [
+        2.5,
+        102
+       ]
+      },
+      "updated": "2026-12-22T18:26:30Z",
+      "total": {
+       "Over": [
+        28.5,
+        -120
+       ],
+       "Under": [
+        28.5,
+        100
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Delaware Blue Hens": [
+        -2.5,
+        -120
+       ],
+       "Miami (OH) RedHawks": [
+        2.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T18:26:02Z",
+      "total": {
+       "Over": [
+        28.5,
+        -120
+       ],
+       "Under": [
+        28.5,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Delaware Blue Hens": [
+        -3.0,
+        -109
+       ],
+       "Miami (OH) RedHawks": [
+        3.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T18:26:14Z",
+      "total": {
+       "Over": [
+        27.5,
+        -134
+       ],
+       "Under": [
+        27.5,
+        110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Delaware Blue Hens": [
+        -3.0,
+        -110
+       ],
+       "Miami (OH) RedHawks": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T18:25:17Z",
+      "total": {
+       "Over": [
+        28.5,
+        -112
+       ],
+       "Under": [
+        28.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2931,7 +3029,60 @@
   "away": "Colgate Raiders",
   "home": "Clemson Tigers",
   "kickoff": "2026-12-22T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T18:30:44+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Clemson Tigers": [
+        -8.5,
+        -108
+       ],
+       "Colgate Raiders": [
+        8.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T18:30:43Z",
+      "total": {
+       "Over": [
+        64.0,
+        -115
+       ],
+       "Under": [
+        64.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Clemson Tigers": [
+        -8.5,
+        -110
+       ],
+       "Colgate Raiders": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T18:30:35Z",
+      "total": {
+       "Over": [
+        64.5,
+        -105
+       ],
+       "Under": [
+        64.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "1aa18f4d688382ac9ffef3adb8cb30d5": {
   "sport": "basketball_ncaab",
@@ -2939,7 +3090,106 @@
   "away": "Tenn-Martin Skyhawks",
   "home": "Davidson Wildcats",
   "kickoff": "2026-12-22T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T18:30:44+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Davidson Wildcats": [
+        -5.0,
+        -110
+       ],
+       "Tenn-Martin Skyhawks": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T18:29:47Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Davidson Wildcats": [
+        -5.5,
+        -105
+       ],
+       "Tenn-Martin Skyhawks": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T18:30:34Z",
+      "total": {
+       "Over": [
+        63.0,
+        -105
+       ],
+       "Under": [
+        63.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Davidson Wildcats": [
+        -5.5,
+        -115
+       ],
+       "Tenn-Martin Skyhawks": [
+        5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T18:29:48Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Davidson Wildcats": [
+        -5.5,
+        -105
+       ],
+       "Tenn-Martin Skyhawks": [
+        5.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-22T18:29:53Z",
+      "total": {
+       "Over": [
+        62.5,
+        -117
+       ],
+       "Under": [
+        62.5,
+        -104
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "bf22758383fe397933f5dbe2af08bd74": {
   "sport": "basketball_ncaab",
@@ -2947,7 +3197,60 @@
   "away": "Texas Southern Tigers",
   "home": "Rice Owls",
   "kickoff": "2026-12-22T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T18:30:44+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Rice Owls": [
+        -7.5,
+        -110
+       ],
+       "Texas Southern Tigers": [
+        7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T18:29:49Z",
+      "total": {
+       "Over": [
+        73.0,
+        -105
+       ],
+       "Under": [
+        73.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Rice Owls": [
+        -6.5,
+        -115
+       ],
+       "Texas Southern Tigers": [
+        6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T18:29:42Z",
+      "total": {
+       "Over": [
+        72.5,
+        -115
+       ],
+       "Under": [
+        72.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5ecc19f68f8a4c792b1c7f18d5228aaa": {
   "sport": "basketball_ncaab",
