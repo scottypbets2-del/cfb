@@ -1,0 +1,26 @@
+{
+ "f009fa70a49dbbb086cac6fd37683994": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+  "away": "Delaware Blue Hens",
+  "home": "Miami (OH) RedHawks",
+  "kickoff": "2026-12-22T18:30:00Z",
+  "snaps": []
+ },
+ "ebb4c46adec63fa370e60207b51e0400": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Toledo Rockets @ Georgia Southern Eagles",
+  "away": "Toledo Rockets",
+  "home": "Georgia Southern Eagles",
+  "kickoff": "2026-12-22T22:00:00Z",
+  "snaps": []
+ },
+ "d677fdea16b36a6b8db435d9decff508": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Arizona State Sun Devils @ Washington Huskies",
+  "away": "Arizona State Sun Devils",
+  "home": "Washington Huskies",
+  "kickoff": "2026-12-23T01:30:00Z",
+  "snaps": []
+ }
+}
