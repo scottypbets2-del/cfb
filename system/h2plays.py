@@ -22,9 +22,18 @@ from espn import get, BASE
 import build as b
 
 TH = 8.0
-H1_ORDER = ("betonlineag", "betus", "pinnacle")     # 1st-half closers for the 2nd Half System: BetOnline, BetUS, Pinnacle
 GAP = 2
-PLAYS = os.path.join(ROOT, "docs", "data", "plays.json")
+CBB = os.environ.get("SPORT", "cfb") == "cbb"          # SPORT=cbb runs the same system for college basketball
+if CBB:
+    H1_ORDER = ("betonlineag", "betus", "pinnacle", "bovada")
+    SPORT_KEY, TABLE, TEAMS = "basketball_ncaab", "h2_table_cbb_pre2022.json", os.path.join(ROOT, "docs", "data", "cbb", "teams")
+    PLAYS, H1_FILE, NH1 = os.path.join(ROOT, "docs", "data", "cbb", "plays.json"), "h1_live_cbb.json", 1
+    TOPIC_ENV, TAG = "NTFY_TOPIC_CBB2H", "basketball"
+else:
+    H1_ORDER = ("betonlineag", "betus", "pinnacle")     # 1st-half closers for the 2nd Half System: BetOnline, BetUS, Pinnacle
+    SPORT_KEY, TABLE, TEAMS = "americanfootball_ncaaf", "h2_table_through2021.json", os.path.join(ROOT, "docs", "data", "teams")
+    PLAYS, H1_FILE, NH1 = os.path.join(ROOT, "docs", "data", "plays.json"), "h1_live_cfb.json", 2
+    TOPIC_ENV, TAG = "NTFY_TOPIC", "football"
 NOW = dt.datetime.now(dt.timezone.utc)
 ET = lambda t: t - dt.timedelta(hours=5)
 
@@ -40,7 +49,7 @@ def units(w, l):
 # ---------- finished games from the site data ----------
 def site_games():
     G = {}
-    for f in glob.glob(os.path.join(ROOT, "docs", "data", "teams", "*.json")):
+    for f in glob.glob(os.path.join(TEAMS, "*.json")):
         tid = os.path.basename(f)[:-5]
         T = json.load(open(f))
         for s in T["seasons"]:
@@ -52,15 +61,15 @@ def site_games():
 def graded(g):
     """From one side's game row: (1H margin a, 2H margin a, 1H pts, 2H pts) or None."""
     ls = g.get("linescore") or {}
-    if g.get("state") != "post" or not g.get("score") or len(ls.get("us", [])) < 4 or len(ls.get("them", [])) < 4:
+    if g.get("state") != "post" or not g.get("score") or len(ls.get("us", [])) < 2 * NH1 or len(ls.get("them", [])) < 2 * NH1:
         return None
-    h1a, h1b = sum(ls["us"][:2]), sum(ls["them"][:2])
+    h1a, h1b = sum(ls["us"][:NH1]), sum(ls["them"][:NH1])
     fa, fb = g["score"]
     return h1a, h1b, fa - h1a, fb - h1b
 
 
 def build_table(G):
-    t = json.load(open(os.path.join(ROOT, "data", "system", "h2_table_through2021.json")))
+    t = json.load(open(os.path.join(ROOT, "data", "system", TABLE)))
     tab = {k: collections.defaultdict(lambda: [0, 0], {float(m): list(v) for m, v in t[k].items()}) for k in ("sp", "O", "U")}
     rec = collections.defaultdict(lambda: [0, 0])
     cur = max((v["season"] for v in G.values()), default=None)
@@ -93,7 +102,7 @@ def h1_closers():
     out = []
     for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "*.json")))[-3:]:
         for g in json.load(open(f)).values():
-            if g.get("sport") != "americanfootball_ncaaf": continue
+            if g.get("sport") != SPORT_KEY: continue
             pre = [s for s in g["snaps"] if s["mins_to_ko"] >= -1]
             for s in reversed(pre):
                 for bk in H1_ORDER:                                        # same book for spread and total
@@ -132,8 +141,8 @@ def historical_closer(away, home, start):
         return cache[ev["id"]]
     ko = min(dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00")), start)
     when = (ko - dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    url = (f"{B}/historical/sports/americanfootball_ncaaf/events/{ev['id']}/odds?apiKey={key}&date={when}"
-           f"&bookmakers=pinnacle,betonlineag,betus&markets=spreads_h1,totals_h1&oddsFormat=american")
+    url = (f"{B}/historical/sports/{SPORT_KEY}/events/{ev['id']}/odds?apiKey={key}&date={when}"
+           f"&bookmakers={','.join(H1_ORDER)}&markets=spreads_h1,totals_h1&oddsFormat=american")
     try:
         with urllib.request.urlopen(url, timeout=60) as r: d = json.load(r).get("data") or {}
     except Exception as e:
@@ -171,9 +180,11 @@ def find_line(closers, away, home, start):
 def live_games():
     day = ET(NOW).strftime("%Y%m%d")
     out = {}
-    for grp in (80, 81):
+    urls = ([f"{BASE}/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={day}&groups=50&limit=500"] if CBB else
+            [f"{BASE}/site/v2/sports/football/college-football/scoreboard?dates={day}&groups={grp}&limit=400" for grp in (80, 81)])
+    for url in urls:
         try:
-            d = get(f"{BASE}/site/v2/sports/football/college-football/scoreboard?dates={day}&groups={grp}&limit=400", tries=2)
+            d = get(url, tries=2)
         except Exception as e:
             print("scoreboard error", e); continue
         for ev in d.get("events") or []:
@@ -193,18 +204,18 @@ def live_games():
 
 
 def notify(p):
-    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    topic = os.environ.get(TOPIC_ENV, "").strip()
     if not topic: return
     body = (f"{p['pick']} ({p['units']}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body, method="POST",
-                                 headers={"Title": f"{'System 3' if p['units'] > 1 else ('System 2' if p['rules'][0] == 'Team records' else 'System 1')} - {p['units']} UNIT{'S' if p['units'] > 1 else ''} - {p['pick']}", "Priority": "high", "Tags": "football"})
+                                 headers={"Title": f"{'System 3' if p['units'] > 1 else ('System 2' if p['rules'][0] == 'Team records' else 'System 1')} - {p['units']} UNIT{'S' if p['units'] > 1 else ''} - {p['pick']}", "Priority": "high", "Tags": TAG})
     try: urllib.request.urlopen(req, timeout=20).read()
     except Exception as e: print("ntfy error", e)
 
 
 def main():
     if os.environ.get("NTFY_TEST"):
-        notify({"pick": "Test alert", "units": 1, "rules": ["Table"], "game": "2nd Half System Plays",
+        notify({"pick": "Test alert", "units": 1, "rules": ["Table"], "game": ("College Basketball " if CBB else "") + "2nd Half System Plays",
                 "why": ["If you can read this, phone alerts are working."]})
         print("test alert sent")
     store = json.load(open(PLAYS)) if os.path.exists(PLAYS) else {"plays": []}
@@ -212,15 +223,19 @@ def main():
     G = site_games()
     tab, rec, season = build_table(G)
     closers = h1_closers()
-    h1_f = os.path.join(ROOT, "data", "lines", "h1_live_cfb.json")      # feeds the 1st-half lines on the team pages
+    h1_f = os.path.join(ROOT, "data", "lines", H1_FILE)      # feeds the 1st-half lines on the team pages
     h1_saved = json.load(open(h1_f)) if os.path.exists(h1_f) else {}
     h1_before = json.dumps(h1_saved, sort_keys=True)
     new = []
     for e in live_games().values():
-        if e["completed"] or e["period"] < 2: continue
-        if not (e["name"] == "STATUS_HALFTIME" or e["period"] == 3): continue
+        if e["completed"]: continue
+        if CBB:      # basketball: halftime, or the 2nd half has started
+            if not (e["name"] == "STATUS_HALFTIME" or e["period"] == 2): continue
+        else:
+            if e["period"] < 2: continue
+            if not (e["name"] == "STATUS_HALFTIME" or e["period"] == 3): continue
         a, h = e["away"], e["home"]
-        if len(a["ls"]) < 2 or len(h["ls"]) < 2: continue
+        if len(a["ls"]) < NH1 or len(h["ls"]) < NH1: continue
         if any((e["id"], m) in seen for m in ("2H spread", "2H total")) and all((e["id"], m) in seen for m in ("2H spread", "2H total")): continue
         start = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
         ln = find_line(closers, {"id": a["id"], "name": a["name"], "short": a["short"], "loc": a["loc"], "nick": a["nick"], "abbr": a["abbr"]},
@@ -229,14 +244,14 @@ def main():
             ln = historical_closer({"id": a["id"], "name": a["name"], "short": a["short"], "loc": a["loc"], "nick": a["nick"], "abbr": a["abbr"]},
                                    {"id": h["id"], "name": h["name"], "short": h["short"], "loc": h["loc"], "nick": h["nick"], "abbr": h["abbr"]}, start)
         if not ln: print("no 1H line:", a["name"], "@", h["name"]); continue
-        h1a, h1h = sum(a["ls"][:2]), sum(h["ls"][:2])
+        h1a, h1h = sum(a["ls"][:NH1]), sum(h["ls"][:NH1])
         sp_away = ln["spread_away"] if not ln["flip"] else (-ln["spread_away"] if ln["spread_away"] is not None else None)
         h1_saved[e["id"]] = {"status": "ok", "book": ln.get("book"), "h1_total": ln["total"],
                              "teams": {a["id"]: {"h1_spread": sp_away}, h["id"]: {"h1_spread": None if sp_away is None else -sp_away}}}
         game = f'{a["short"]} @ {h["short"]}'
         base = {"id": e["id"], "date": e["date"], "game": game, "away_id": a["id"], "home_id": h["id"],
                 "half": f'{a["short"]} {h1a}, {h["short"]} {h1h}', "posted": NOW.isoformat(timespec="minutes"),
-                "late": e["period"] >= 3, "status": "pending"}
+                "late": e["period"] >= (2 if CBB else 3) and e["name"] != "STATUS_HALFTIME", "status": "pending"}
         # ----- 2H spread -----
         if sp_away is not None and (e["id"], "2H spread") not in seen:
             m1 = (h1a - h1h) + sp_away
