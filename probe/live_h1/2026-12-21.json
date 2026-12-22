@@ -7559,6 +7559,16 @@
     "at": "2026-12-22T00:31:19+00:00",
     "mins_to_ko": 28.7,
     "books": {}
+   },
+   {
+    "at": "2026-12-22T00:55:38+00:00",
+    "mins_to_ko": 4.4,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:57:40+00:00",
+    "mins_to_ko": 2.3,
+    "books": {}
    }
   ]
  },
@@ -7718,6 +7728,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T00:55:38+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:55:09Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:54:43Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Green Bay Phoenix": [
+        3.0,
+        -107
+       ],
+       "South Dakota St Jackrabbits": [
+        -3.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T00:54:29Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:57:40+00:00",
+    "mins_to_ko": 2.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:57:36Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:57:35Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Green Bay Phoenix": [
+        3.0,
+        -107
+       ],
+       "South Dakota St Jackrabbits": [
+        -3.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T00:56:59Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -7865,6 +8025,156 @@
        ]
       },
       "updated": "2026-12-22T00:30:37Z",
+      "total": {
+       "Over": [
+        71.5,
+        -116
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:55:38+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -11.0,
+        -113
+       ],
+       "Lindenwood Lions": [
+        11.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T00:55:13Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -11.0,
+        -115
+       ],
+       "Lindenwood Lions": [
+        11.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T00:54:43Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -113
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T00:54:31Z",
+      "total": {
+       "Over": [
+        71.5,
+        -116
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:57:40+00:00",
+    "mins_to_ko": 2.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -11.0,
+        -113
+       ],
+       "Lindenwood Lions": [
+        11.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T00:56:25Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -11.0,
+        -115
+       ],
+       "Lindenwood Lions": [
+        11.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T00:57:35Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -113
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T00:56:59Z",
       "total": {
        "Over": [
         71.5,
@@ -8036,6 +8346,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T00:55:38+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -108
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T00:55:32Z",
+      "total": {
+       "Over": [
+        78.0,
+        -107
+       ],
+       "Under": [
+        78.0,
+        -113
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -110
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:54:43Z",
+      "total": {
+       "Over": [
+        78.0,
+        -105
+       ],
+       "Under": [
+        78.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -107
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T00:54:33Z",
+      "total": {
+       "Over": [
+        78.5,
+        -109
+       ],
+       "Under": [
+        78.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:57:40+00:00",
+    "mins_to_ko": 2.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -108
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T00:56:46Z",
+      "total": {
+       "Over": [
+        78.0,
+        -107
+       ],
+       "Under": [
+        78.0,
+        -113
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -110
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:57:35Z",
+      "total": {
+       "Over": [
+        78.0,
+        -105
+       ],
+       "Under": [
+        78.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -107
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T00:56:58Z",
+      "total": {
+       "Over": [
+        78.5,
+        -109
+       ],
+       "Under": [
+        78.5,
+        -111
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8195,6 +8655,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T00:55:38+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:55:34Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:54:43Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -14.5,
+        -115
+       ],
+       "The Citadel Bulldogs": [
+        14.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-22T00:54:30Z",
+      "total": {
+       "Over": [
+        72.0,
+        -114
+       ],
+       "Under": [
+        72.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:57:40+00:00",
+    "mins_to_ko": 2.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:55:34Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:57:35Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -14.5,
+        -115
+       ],
+       "The Citadel Bulldogs": [
+        14.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-22T00:57:01Z",
+      "total": {
+       "Over": [
+        72.0,
+        -114
+       ],
+       "Under": [
+        72.0,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8214,6 +8824,16 @@
     "at": "2026-12-22T00:31:19+00:00",
     "mins_to_ko": 28.7,
     "books": {}
+   },
+   {
+    "at": "2026-12-22T00:55:38+00:00",
+    "mins_to_ko": 4.4,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:57:40+00:00",
+    "mins_to_ko": 2.3,
+    "books": {}
    }
   ]
  },
@@ -8232,6 +8852,16 @@
    {
     "at": "2026-12-22T00:31:19+00:00",
     "mins_to_ko": 28.7,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:55:38+00:00",
+    "mins_to_ko": 4.4,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:57:40+00:00",
+    "mins_to_ko": 2.3,
     "books": {}
    }
   ]
