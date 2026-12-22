@@ -281,17 +281,16 @@ def main():
                 k = "O" if d1 > 0 else "U"
                 w, l = tab[k][row(d1)]
                 r1 = ("over" if w >= l else "under") if units(w, l) >= TH else None
-                r2 = None
-                if CBB:      # basketball: both teams' 2nd-half O/U records agree (+2 or better the same way)
-                    oa, oh = ourec[a["id"]], ourec[h["id"]]
-                    da, dh = oa[0] - oa[1], oh[0] - oh[1]
-                    r2 = "over" if (da >= GAP and dh >= GAP) else ("under" if (da <= -GAP and dh <= -GAP) else None)
+                # System 2 for totals: both teams' 2nd-half O/U records agree (+2 or better the same way)
+                oa, oh = ourec[a["id"]], ourec[h["id"]]
+                da, dh = oa[0] - oa[1], oh[0] - oh[1]
+                r2 = "over" if (da >= GAP and dh >= GAP) else ("under" if (da <= -GAP and dh <= -GAP) else None)
                 if (r1 or r2) and not (r1 and r2 and r1 != r2):
                     side = r1 or r2
                     n = 2 if (r1 and r2) else 1
                     why = [f'1H: {"Over" if d1 > 0 else "Under"} by {abs(d1):g} ({h1a + h1h} pts vs {ln["total"]:g})']
                     if r1: why.append(f'Table "{"Over" if d1 > 0 else "Under"} by {row(d1):g}{"+" if row(d1) == 40 else ""}": O {w:g} - U {l:g}, {units(w, l):+.1f}u')
-                    if CBB: why.append(f'2H O/U: {a["short"]} {oa[0]}-{oa[1]}, {h["short"]} {oh[0]}-{oh[1]}')
+                    why.append(f'2H O/U: {a["short"]} {oa[0]}-{oa[1]}, {h["short"]} {oh[0]}-{oh[1]}')
                     new.append(dict(base, market="2H total", pick=f'2H {"Over" if side == "over" else "Under"}', side=side,
                                     units=n, rules=[x for x, y in (("Table", r1), ("Team records", r2)) if y], why=why))
     if json.dumps(h1_saved, sort_keys=True) != h1_before:
