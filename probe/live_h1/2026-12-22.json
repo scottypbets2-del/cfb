@@ -6262,7 +6262,37 @@
   "away": "American Eagles",
   "home": "Pennsylvania Quakers",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "American Eagles": [
+        2.5,
+        100
+       ],
+       "Pennsylvania Quakers": [
+        -2.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T22:30:24Z",
+      "total": {
+       "Over": [
+        70.5,
+        -105
+       ],
+       "Under": [
+        70.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b8b9a211606a570c56a0fb43e95d9ed7": {
   "sport": "basketball_ncaab",
@@ -6270,7 +6300,37 @@
   "away": "Bethune-Cookman Wildcats",
   "home": "Florida St Seminoles",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bethune-Cookman Wildcats": [
+        11.5,
+        -105
+       ],
+       "Florida St Seminoles": [
+        -11.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:30:24Z",
+      "total": {
+       "Over": [
+        75.5,
+        100
+       ],
+       "Under": [
+        75.5,
+        -120
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8f737a82e2d8ae728675798fc66d635f": {
   "sport": "basketball_ncaab",
@@ -6278,7 +6338,83 @@
   "away": "Buffalo Bulls",
   "home": "Rhode Island Rams",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -115
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:30:24Z",
+      "total": {
+       "Over": [
+        67.0,
+        -115
+       ],
+       "Under": [
+        67.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -110
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -112
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-22T22:30:44Z",
+      "total": {
+       "Over": [
+        67.0,
+        -113
+       ],
+       "Under": [
+        67.0,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5c009e73b82b16c61c29094fffe0b504": {
   "sport": "basketball_ncaab",
@@ -6286,7 +6422,83 @@
   "away": "Northeastern Huskies",
   "home": "California Golden Bears",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:03Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -107
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T22:29:59Z",
+      "total": {
+       "Over": [
+        72.0,
+        -111
+       ],
+       "Under": [
+        72.0,
+        -109
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8d88c5b6314b0b693207034e0864682b": {
   "sport": "basketball_ncaab",
@@ -6294,7 +6506,83 @@
   "away": "North Carolina A&T Aggies",
   "home": "Charlotte 49ers",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:48Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.0,
+        -115
+       ],
+       "North Carolina A&T Aggies": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T22:29:58Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "bec47ba53b1bf8df1f9a2693849ba095": {
   "sport": "basketball_ncaab",
@@ -6302,7 +6590,37 @@
   "away": "Norfolk St Spartans",
   "home": "Drexel Dragons",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Drexel Dragons": [
+        -3.5,
+        -120
+       ],
+       "Norfolk St Spartans": [
+        3.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T22:30:25Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "f67f7a24fb7b10cdec07022d19b93d9a": {
   "sport": "basketball_ncaab",
@@ -6310,7 +6628,60 @@
   "away": "Indiana St Sycamores",
   "home": "Kansas Jayhawks",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betus": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.5,
+        -110
+       ],
+       "Kansas Jayhawks": [
+        -18.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        74.0,
+        -115
+       ],
+       "Under": [
+        74.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.0,
+        -103
+       ],
+       "Kansas Jayhawks": [
+        -18.0,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T22:30:22Z",
+      "total": {
+       "Over": [
+        74.5,
+        -109
+       ],
+       "Under": [
+        74.5,
+        -111
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ae2d5f8fdc37d27ff840826087dc9c8a": {
   "sport": "basketball_ncaab",
@@ -6318,7 +6689,37 @@
   "away": "LIU Sharks",
   "home": "San Diego St Aztecs",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "LIU Sharks": [
+        15.5,
+        -110
+       ],
+       "San Diego St Aztecs": [
+        -15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:23Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "720e11fcc260072d5efe1219fdef6f1c": {
   "sport": "basketball_ncaab",
@@ -6326,7 +6727,83 @@
   "away": "Louisiana Ragin' Cajuns",
   "home": "LSU Tigers",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -110
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:48Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -105
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -111
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T22:30:44Z",
+      "total": {
+       "Over": [
+        65.0,
+        -117
+       ],
+       "Under": [
+        65.0,
+        -104
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7ebc807aaa9d4d218c375dbd5b436e3a": {
   "sport": "basketball_ncaab",
@@ -6334,7 +6811,83 @@
   "away": "Wyoming Cowboys",
   "home": "Loyola Marymount Lions",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -110
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:01Z",
+      "total": {
+       "Over": [
+        67.0,
+        -110
+       ],
+       "Under": [
+        67.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -105
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -111
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T22:30:44Z",
+      "total": {
+       "Over": [
+        67.5,
+        -102
+       ],
+       "Under": [
+        67.5,
+        -119
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5d738afd3a4a0e5843554c3fb3e9b6ef": {
   "sport": "basketball_ncaab",
@@ -6342,7 +6895,83 @@
   "away": "Oakland Golden Grizzlies",
   "home": "Michigan St Spartans",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Michigan St Spartans": [
+        -16.0,
+        -105
+       ],
+       "Oakland Golden Grizzlies": [
+        16.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:30:01Z",
+      "total": {
+       "Over": [
+        68.5,
+        -115
+       ],
+       "Under": [
+        68.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.0,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.5,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T22:30:00Z",
+      "total": {
+       "Over": [
+        68.0,
+        -113
+       ],
+       "Under": [
+        68.0,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "01aaf9c1763e38615d4507fca1bc6207": {
   "sport": "basketball_ncaab",
@@ -6350,7 +6979,83 @@
   "away": "Western Carolina Catamounts",
   "home": "Wofford Terriers",
   "kickoff": "2026-12-22T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:30:49+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        -105
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:30:01Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        0.0,
+        -115
+       ],
+       "Wofford Terriers": [
+        0.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:30:31Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        -105
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-22T22:30:21Z",
+      "total": {
+       "Over": [
+        71.0,
+        -102
+       ],
+       "Under": [
+        71.0,
+        -119
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "bba3fa5b5786ba1aedb2df35018d0ea1": {
   "sport": "basketball_ncaab",
