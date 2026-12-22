@@ -1,5 +1,52 @@
 {
- "plays": [],
- "updated": "2026-12-22T21:03+00:00",
+ "plays": [
+  {
+   "id": "401921103",
+   "date": "2026-12-22T19:00Z",
+   "game": "Texas Southern @ Rice",
+   "away_id": "2640",
+   "home_id": "242",
+   "half": "Texas Southern 35, Rice 36",
+   "posted": "2026-12-22T21:12+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2640",
+   "pick": "Texas Southern 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Texas Southern covered by 6.5 (Texas Southern 35, Rice 36, Texas Southern +7.5)",
+    "Table \"Cover by 6.5\": 796-708, +17.2u \u2192 ride",
+    "2H ATS: Texas Southern 4-5, Rice 7-2"
+   ]
+  },
+  {
+   "id": "401921040",
+   "date": "2026-12-22T20:00Z",
+   "game": "Jackson St @ Louisiana Tech",
+   "away_id": "2296",
+   "home_id": "2348",
+   "half": "Jackson St 19, Louisiana Tech 27",
+   "posted": "2026-12-22T21:12+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2348",
+   "pick": "Louisiana Tech 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Louisiana Tech covered by 0.5 (Jackson St 19, Louisiana Tech 27, Jackson St +7.5)",
+    "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
+    "2H ATS: Louisiana Tech 6-6, Jackson St 6-4"
+   ]
+  }
+ ],
+ "updated": "2026-12-22T21:20+00:00",
  "season": 2026
 }
