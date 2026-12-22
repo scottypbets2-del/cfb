@@ -1,16 +1,14 @@
 name: 2nd Half System Plays
-# A long-running loop (system/live_loop.sh) covers game hours in three ~5h40m shifts:
-# 10 AM, 4 PM and 10 PM ET. Every 2 minutes it saves 1st-half lines near kickoff (The Odds API),
+# A long-running loop (system/live_loop.sh) runs around the clock in overlapping 5-hour shifts started every 4 hours
+# (Full Game alerts go out 5 hours before kickoff, so early games need morning coverage). Every 2 minutes it saves 1st-half lines near kickoff (The Odds API),
 # checks halftimes for 2nd Half System plays (alerts by ntfy), grades finished plays and refreshes the schedule feed.
 on:
   schedule:
-    - cron: "55 14 * * *"
-    - cron: "40 20 * * *"
-    - cron: "25 2 * * *"
+    - cron: "5 */4 * * *"       # a new 5-hour shift every 4 hours (each new shift replaces the last), all day
   workflow_dispatch:
     inputs:
       test_alert: {description: "Send a test alert to the phone", type: boolean, default: false}
-      minutes: {description: "How long to keep checking (minutes)", type: string, default: "340"}
+      minutes: {description: "How long to keep checking (minutes)", type: string, default: "300"}
 permissions:
   contents: write
 concurrency: {group: h2plays, cancel-in-progress: true}
@@ -34,4 +32,4 @@ jobs:
         env:
           THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_2HCFB }}
-          LOOP_SECONDS_MIN: ${{ inputs.minutes || '340' }}
+          LOOP_SECONDS_MIN: ${{ inputs.minutes || '300' }}

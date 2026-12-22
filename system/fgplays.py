@@ -7,13 +7,13 @@ Rules (the user's, Dec 21 2026), each for the spread and the total separately:
                            first team. Total - both teams 2+ games to the over (or both to the under) this season -> bet it.
   Master Play (2 units):   System Plays 1 and a model difference of 5+ on the same side.
   If System Plays 1 and the model point to opposite sides, there is no play.
-When: once, in the last 60 minutes before kickoff, using the latest projections (market refreshed ~every 30 minutes,
+When: once, when the game is 5 hours from kickoff, using the latest projections (market refreshed ~every 30 minutes,
 BetOnline > BetUS > Pinnacle, same book for spread and total). Plays are graded against the line they were posted at.
 Writes docs/data/fgplays.json (read by scottypbets.com/cfb/fullgame/) and alerts by ntfy (NTFY_TOPIC).
 """
 import json, os, glob, datetime as dt, urllib.request
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-PM1, PM2, GAP, WINDOW_MIN = 5.0, 10.0, 2, 60
+PM1, PM2, GAP, WINDOW_MIN = 5.0, 10.0, 2, 300          # alert 5 hours before kickoff
 OUT = os.path.join(ROOT, "docs", "data", "fgplays.json")
 NOW = dt.datetime.now(dt.timezone.utc)
 

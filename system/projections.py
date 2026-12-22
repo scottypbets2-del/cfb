@@ -38,12 +38,12 @@ def market_lines():
 
 def main():
     if os.environ.get("ONLY_IF_SOON"):
-        # live loop: only refresh (and spend Odds API credits) when a game starts within the next 3 hours
+        # live loop: only refresh (and spend Odds API credits) when a game starts within the next 6 hours
         ev = json.load(open(os.path.join(ROOT, "docs", "data", "schedule.json"))).get("games", [])
         soon = [g for g in ev if g.get("state") == "pre"
-                and 0 < (dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00")) - NOW).total_seconds() < 3 * 3600]
+                and 0 < (dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00")) - NOW).total_seconds() < 6 * 3600]
         if not soon:
-            print("no game starting within 3 hours; projections not refreshed"); return
+            print("no game starting within 6 hours; projections not refreshed"); return
     teams, meta = M.build()
     day = (NOW - dt.timedelta(hours=5)).date().isoformat()
     os.makedirs(os.path.join(ROOT, "data", "ratings"), exist_ok=True)
