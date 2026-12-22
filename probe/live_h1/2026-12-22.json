@@ -6291,6 +6291,93 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "American Eagles": [
+        3.5,
+        -120
+       ],
+       "Pennsylvania Quakers": [
+        -3.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T22:55:10Z",
+      "total": {
+       "Over": [
+        70.5,
+        -105
+       ],
+       "Under": [
+        70.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "American Eagles": [
+        3.5,
+        -120
+       ],
+       "Pennsylvania Quakers": [
+        -3.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T22:57:29Z",
+      "total": {
+       "Over": [
+        70.5,
+        -105
+       ],
+       "Under": [
+        70.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "American Eagles": [
+        3.5,
+        -120
+       ],
+       "Pennsylvania Quakers": [
+        -3.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T22:58:38Z",
+      "total": {
+       "Over": [
+        70.5,
+        -105
+       ],
+       "Under": [
+        70.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6325,6 +6412,93 @@
        "Under": [
         75.5,
         -120
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bethune-Cookman Wildcats": [
+        11.5,
+        -105
+       ],
+       "Florida St Seminoles": [
+        -11.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:54:49Z",
+      "total": {
+       "Over": [
+        74.5,
+        -115
+       ],
+       "Under": [
+        74.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bethune-Cookman Wildcats": [
+        11.5,
+        -105
+       ],
+       "Florida St Seminoles": [
+        -11.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:57:07Z",
+      "total": {
+       "Over": [
+        74.5,
+        -115
+       ],
+       "Under": [
+        74.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bethune-Cookman Wildcats": [
+        11.5,
+        -105
+       ],
+       "Florida St Seminoles": [
+        -11.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:59:26Z",
+      "total": {
+       "Over": [
+        74.5,
+        -115
+       ],
+       "Under": [
+        74.5,
+        -105
        ]
       }
      }
@@ -6413,6 +6587,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -105
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:54:49Z",
+      "total": {
+       "Over": [
+        67.0,
+        -115
+       ],
+       "Under": [
+        67.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -110
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -104
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:55:06Z",
+      "total": {
+       "Over": [
+        67.0,
+        -114
+       ],
+       "Under": [
+        67.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -105
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:57:07Z",
+      "total": {
+       "Over": [
+        67.0,
+        -115
+       ],
+       "Under": [
+        67.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -110
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -104
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:57:26Z",
+      "total": {
+       "Over": [
+        67.0,
+        -114
+       ],
+       "Under": [
+        67.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -105
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:59:25Z",
+      "total": {
+       "Over": [
+        67.0,
+        -115
+       ],
+       "Under": [
+        67.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -110
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Buffalo Bulls": [
+        3.5,
+        -104
+       ],
+       "Rhode Island Rams": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:58:35Z",
+      "total": {
+       "Over": [
+        67.0,
+        -114
+       ],
+       "Under": [
+        67.0,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6493,6 +6892,231 @@
        "Under": [
         72.0,
         -109
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:54:26Z",
+      "total": {
+       "Over": [
+        72.0,
+        -105
+       ],
+       "Under": [
+        72.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -107
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T22:55:31Z",
+      "total": {
+       "Over": [
+        72.0,
+        -106
+       ],
+       "Under": [
+        72.0,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:44Z",
+      "total": {
+       "Over": [
+        72.0,
+        -105
+       ],
+       "Under": [
+        72.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -107
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T22:56:41Z",
+      "total": {
+       "Over": [
+        72.0,
+        -106
+       ],
+       "Under": [
+        72.0,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:06Z",
+      "total": {
+       "Over": [
+        72.0,
+        -105
+       ],
+       "Under": [
+        72.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -110
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        -10.0,
+        -107
+       ],
+       "Northeastern Huskies": [
+        10.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T22:58:59Z",
+      "total": {
+       "Over": [
+        72.0,
+        -106
+       ],
+       "Under": [
+        72.0,
+        -114
        ]
       }
      }
@@ -6581,6 +7205,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:54:25Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.0,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T22:55:31Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:44Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.0,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T22:56:41Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:05Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.0,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charlotte 49ers": [
+        -8.5,
+        -110
+       ],
+       "North Carolina A&T Aggies": [
+        8.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T22:59:00Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6607,6 +7456,93 @@
        ]
       },
       "updated": "2026-12-22T22:30:25Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Drexel Dragons": [
+        -3.5,
+        -120
+       ],
+       "Norfolk St Spartans": [
+        3.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T22:54:50Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Drexel Dragons": [
+        -3.5,
+        -120
+       ],
+       "Norfolk St Spartans": [
+        3.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T22:57:06Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Drexel Dragons": [
+        -3.5,
+        -115
+       ],
+       "Norfolk St Spartans": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:59:28Z",
       "total": {
        "Over": [
         65.5,
@@ -6680,6 +7616,162 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.5,
+        -110
+       ],
+       "Kansas Jayhawks": [
+        -18.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z",
+      "total": {
+       "Over": [
+        74.0,
+        -115
+       ],
+       "Under": [
+        74.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.0,
+        -103
+       ],
+       "Kansas Jayhawks": [
+        -18.0,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T22:54:48Z",
+      "total": {
+       "Over": [
+        74.5,
+        -109
+       ],
+       "Under": [
+        74.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.5,
+        -110
+       ],
+       "Kansas Jayhawks": [
+        -18.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        74.0,
+        -115
+       ],
+       "Under": [
+        74.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.0,
+        100
+       ],
+       "Kansas Jayhawks": [
+        -18.0,
+        -118
+       ]
+      },
+      "updated": "2026-12-22T22:57:04Z",
+      "total": {
+       "Over": [
+        75.0,
+        -110
+       ],
+       "Under": [
+        75.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "betus": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.5,
+        -110
+       ],
+       "Kansas Jayhawks": [
+        -18.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        74.0,
+        -115
+       ],
+       "Under": [
+        74.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Indiana St Sycamores": [
+        18.0,
+        100
+       ],
+       "Kansas Jayhawks": [
+        -18.0,
+        -118
+       ]
+      },
+      "updated": "2026-12-22T22:59:24Z",
+      "total": {
+       "Over": [
+        75.0,
+        -110
+       ],
+       "Under": [
+        75.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6706,6 +7798,93 @@
        ]
       },
       "updated": "2026-12-22T22:30:23Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "LIU Sharks": [
+        15.5,
+        -110
+       ],
+       "San Diego St Aztecs": [
+        -15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:54:49Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "LIU Sharks": [
+        15.5,
+        -110
+       ],
+       "San Diego St Aztecs": [
+        -15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:57:06Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "LIU Sharks": [
+        15.5,
+        -110
+       ],
+       "San Diego St Aztecs": [
+        -15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:25Z",
       "total": {
        "Over": [
         68.5,
@@ -6802,6 +7981,211 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -105
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:55:09Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -105
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z"
+     },
+     "pinnacle": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -106
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T22:55:08Z",
+      "total": {
+       "Over": [
+        65.0,
+        -108
+       ],
+       "Under": [
+        65.0,
+        -112
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -105
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:57:29Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -105
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -106
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T22:57:26Z",
+      "total": {
+       "Over": [
+        65.0,
+        -108
+       ],
+       "Under": [
+        65.0,
+        -112
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -105
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:58:38Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -105
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z"
+     },
+     "pinnacle": {
+      "spread": {
+       "Louisiana Ragin' Cajuns": [
+        15.5,
+        -106
+       ],
+       "LSU Tigers": [
+        -15.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T22:58:37Z",
+      "total": {
+       "Over": [
+        65.0,
+        -108
+       ],
+       "Under": [
+        65.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6882,6 +8266,231 @@
        "Under": [
         67.5,
         -119
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -110
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:54:25Z",
+      "total": {
+       "Over": [
+        67.0,
+        -115
+       ],
+       "Under": [
+        67.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -105
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -111
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T22:55:07Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -116
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -110
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:44Z",
+      "total": {
+       "Over": [
+        67.0,
+        -115
+       ],
+       "Under": [
+        67.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -105
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -111
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T22:57:25Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -116
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -110
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:06Z",
+      "total": {
+       "Over": [
+        67.0,
+        -115
+       ],
+       "Under": [
+        67.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -105
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        3.0,
+        -111
+       ],
+       "Wyoming Cowboys": [
+        -3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T22:58:35Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -116
        ]
       }
      }
@@ -6970,6 +8579,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.5,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:54:48Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.0,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.5,
+        -117
+       ],
+       "Oakland Golden Grizzlies": [
+        15.5,
+        -102
+       ]
+      },
+      "updated": "2026-12-22T22:55:31Z",
+      "total": {
+       "Over": [
+        69.0,
+        -105
+       ],
+       "Under": [
+        69.0,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.5,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:57:06Z",
+      "total": {
+       "Over": [
+        68.5,
+        -105
+       ],
+       "Under": [
+        68.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.0,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.5,
+        -109
+       ],
+       "Oakland Golden Grizzlies": [
+        15.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-22T22:56:41Z",
+      "total": {
+       "Over": [
+        68.5,
+        -107
+       ],
+       "Under": [
+        68.5,
+        -113
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.5,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:28Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.0,
+        -110
+       ],
+       "Oakland Golden Grizzlies": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan St Spartans": [
+        -15.5,
+        -109
+       ],
+       "Oakland Golden Grizzlies": [
+        15.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-22T22:59:00Z",
+      "total": {
+       "Over": [
+        68.5,
+        -107
+       ],
+       "Under": [
+        68.5,
+        -113
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -7054,6 +8888,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:55:33+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        100
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T22:55:33Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        -115
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:55:05Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        100
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -118
+       ]
+      },
+      "updated": "2026-12-22T22:54:46Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:57:36+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        100
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T22:56:44Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        -115
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:56:51Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        100
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -118
+       ]
+      },
+      "updated": "2026-12-22T22:57:05Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        100
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T22:57:54Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        -115
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Western Carolina Catamounts": [
+        -0.5,
+        -108
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T22:59:25Z",
+      "total": {
+       "Over": [
+        71.5,
+        -120
+       ],
+       "Under": [
+        71.5,
+        -101
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -7063,7 +9122,158 @@
   "away": "Providence Friars",
   "home": "Villanova Wildcats",
   "kickoff": "2026-12-22T23:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T22:59:40+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Providence Friars": [
+        0.5,
+        -115
+       ],
+       "Villanova Wildcats": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:59:04Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Providence Friars": [
+        0.5,
+        -115
+       ],
+       "Villanova Wildcats": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:59:35Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Providence Friars": [
+        0.5,
+        -113
+       ],
+       "Villanova Wildcats": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T22:59:01Z",
+      "total": {
+       "Over": [
+        67.5,
+        -107
+       ],
+       "Under": [
+        67.5,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T23:01:44+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Providence Friars": [
+        0.5,
+        -115
+       ],
+       "Villanova Wildcats": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:01:26Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Providence Friars": [
+        0.5,
+        -115
+       ],
+       "Villanova Wildcats": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:01:27Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Providence Friars": [
+        0.5,
+        -113
+       ],
+       "Villanova Wildcats": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:01:24Z",
+      "total": {
+       "Over": [
+        67.5,
+        -107
+       ],
+       "Under": [
+        67.5,
+        -114
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "134b24d99d7549fb213ea508ad5ec084": {
   "sport": "basketball_ncaab",
