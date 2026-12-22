@@ -141,9 +141,37 @@ def standings():
     return tables, season
 
 
-def load_lines(year):
-    p = os.path.join(LINES, f"cbb_lines_{year}.json")     # {event_id: {team_id: {spread..}}} filled later
-    return json.load(open(p)) if os.path.exists(p) else {}
+import build
+build.ALIAS.update({
+    "va commonwealth": "vcu", "coll of charleston": "charleston", "college of charleston": "charleston",
+    "detroit": "detroit mercy", "nebraska omaha": "omaha", "illinois chicago": "uic", "iupui": "iu indy",
+    "md baltimore co": "umbc", "umkc": "kansas city", "arkansas little rock": "little rock",
+    "wisc green bay": "green bay", "ipfw": "purdue fw", "wisc milwaukee": "milwaukee", "hawaii": "hawaii",
+})
+
+
+def load_lines(year, games):
+    """Excel lines matched to ESPN games: {event_id: {team_id: lines}}. Also writes a match report."""
+    p = os.path.join(LINES, f"excel_cbb_{year}.json")
+    if not os.path.exists(p):
+        return {}
+    excel = build.dedupe(json.load(open(p)))
+    ev = [e for e in games if len(e["comps"]) == 2]
+    matched, unmatched = build.match(excel, ev)
+    bad = build.score_mismatches(matched, ev)
+    by_id = {e["id"]: e for e in ev}
+    out = {}
+    for eid, (xg, flip) in matched.items():
+        e = by_id[eid]
+        for k in (0, 1):
+            side = (1 - k) if flip else k
+            L = build.lines_for(xg, side)
+            if L:
+                out.setdefault(eid, {})[e["comps"][k]["id"]] = L
+    json.dump({"season": year, "excel_games": len(excel), "matched": len(matched), "score_mismatches": bad,
+               "unmatched": unmatched}, open(os.path.join(LINES, f"match_report_cbb_{year}.json"), "w"), indent=1)
+    print(f"{year} lines: Excel {len(excel)}, matched {len(matched)}, unmatched {len(unmatched)}, score differences {len(bad)}")
+    return out
 
 
 def team_game(e, me, op, d1, lines):
@@ -158,6 +186,9 @@ def team_game(e, me, op, d1, lines):
         "state": e["state"], "detail": e["detail"], "note": e["note"], "tv": e["tv"], "venue": e["venue"],
         "conf_game": e["conf_game"],
     }
+    if e["state"] == "post" and not e["completed"]:      # canceled / postponed
+        g["detail"] = e["detail"] or "Canceled"
+        return g
     if e["state"] in ("in", "post"):
         g["score"] = [me["score"], op["score"]]
     if final:
@@ -191,7 +222,7 @@ def main():
     for y in sorted(set(years) | set(range(FIRST, cur + 1))):
         games = history(y, cur) if y in years else (json.load(open(os.path.join(HIST, f"cbb_{y}.json")))["games"]
                                                    if os.path.exists(os.path.join(HIST, f"cbb_{y}.json")) else [])
-        lines = load_lines(y)
+        lines = load_lines(y, games)
         for e in games:
             if len(e["comps"]) != 2:
                 continue
