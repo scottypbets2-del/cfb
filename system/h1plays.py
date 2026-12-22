@@ -4,6 +4,7 @@ Rule (the user's, Dec 21 2026):
   Spread: one team is 2+ games over .500 against the 1st-half spread this season and its opponent is 2+ games under
           -> bet the first team's 1st half.
   Total:  both teams are 2+ games to the 1st-half over this season (or both 2+ to the under) -> bet it.
+Void: if the Full Game System has the same play (same game, same side or same over/under), the 1st half play is voided.
 When: once, 5 hours before kickoff (records are known in advance; books post 1st-half lines on game day, so the alert
 shows the current 1st-half line when there is one). Graded against the 1st-half closing line saved at kickoff
 (BetOnline > BetUS > Pinnacle, same book for spread and total) and the 1st-half score.
@@ -66,12 +67,17 @@ def main():
     store = json.load(open(OUT)) if os.path.exists(OUT) else {"plays": []}
     seen = {(p["id"], p["market"]) for p in store["plays"]}
     ats, ou = h1_records()
+    # Full Game plays decide first (same 5-hour mark); wait until the projections are fresh so they have had their turn
+    P = json.load(open(os.path.join(ROOT, "docs", "data", "projections.json")))
+    fresh = (NOW - dt.datetime.fromisoformat(P["updated"].replace("Z", "+00:00"))).total_seconds() < 75 * 60
+    fgf = os.path.join(ROOT, "docs", "data", "fgplays.json")
+    fg = {(p["id"], p["market"], p["side"]) for p in (json.load(open(fgf))["plays"] if os.path.exists(fgf) else [])}
     sched = {g["id"]: g for g in json.load(open(os.path.join(ROOT, "docs", "data", "schedule_season.json"))).get("games", [])}
     new = []
     for g in sched.values():
         if g.get("state") != "pre": continue
         mins = (dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00")) - NOW).total_seconds() / 60
-        if not (0 < mins <= WINDOW_MIN): continue
+        if not (0 < mins <= WINDOW_MIN) or not fresh: continue
         A, H = g["away"], g["home"]
         a, h = A["short"], H["short"]
         base = {"id": g["id"], "date": g["date"], "game": f"{a} vs {h}" if g.get("neutral") else f"{a} @ {h}",
@@ -91,7 +97,15 @@ def main():
                             why=[f"1st-half O/U this season: {a} {oa[0]}-{oa[1]}, {h} {oh[0]}-{oh[1]}",
                                  "Bet the 1st-half total; graded at the 1st-half closing line"]))
     for p in new:
+        if (p["id"], p["market"], p["side"]) in fg:
+            p.update(status="void", note="Voided: the Full Game System has the same play")
+            print("1H play voided (same as Full Game play):", p["pick"], p["game"]); continue
         print("1H PLAY", p["pick"], p["game"]); notify(p)
+    # a Full Game play posted later for the same side voids a 1st half play still waiting on its result
+    for p in store["plays"]:
+        if p["status"] == "pending" and (p["id"], p["market"], p["side"]) in fg:
+            p.update(status="void", note="Voided: the Full Game System has the same play")
+            notify(dict(p, pick=f"VOID - {p['pick']}", why=["The Full Game System has the same play, so this 1st half play is voided."]))
     store["plays"] += new
     # grade: 1st-half closing line (saved at kickoff / halftime) and the 1st-half score
     closers = {}
