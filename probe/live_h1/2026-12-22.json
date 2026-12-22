@@ -3864,7 +3864,181 @@
   "away": "North Dakota Fighting Hawks",
   "home": "Colorado Buffaloes",
   "kickoff": "2026-12-22T20:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T19:29:42+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:16:35Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:28:34Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:28:56Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -107
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T19:29:28Z",
+      "total": {
+       "Over": [
+        71.5,
+        -113
+       ],
+       "Under": [
+        71.5,
+        -107
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T19:31:44+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:31:04Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:31:30Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -107
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T19:30:43Z",
+      "total": {
+       "Over": [
+        71.5,
+        -113
+       ],
+       "Under": [
+        71.5,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "470738df00bae475a5a1d8025306ba94": {
   "sport": "basketball_ncaab",
@@ -3872,7 +4046,66 @@
   "away": "Coppin St Eagles",
   "home": "James Madison Dukes",
   "kickoff": "2026-12-22T20:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T19:29:42+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Coppin St Eagles": [
+        11.5,
+        -120
+       ],
+       "James Madison Dukes": [
+        -11.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T19:28:57Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T19:31:44+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Coppin St Eagles": [
+        11.5,
+        -120
+       ],
+       "James Madison Dukes": [
+        -11.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T19:31:22Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "f190d4047c9ca5dc5733ea8e8817b723": {
   "sport": "basketball_ncaab",
@@ -3880,7 +4113,66 @@
   "away": "Jackson St Tigers",
   "home": "Louisiana Tech Bulldogs",
   "kickoff": "2026-12-22T20:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T19:29:42+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Jackson St Tigers": [
+        7.5,
+        -115
+       ],
+       "Louisiana Tech Bulldogs": [
+        -7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T19:28:56Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T19:31:44+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Jackson St Tigers": [
+        7.5,
+        -115
+       ],
+       "Louisiana Tech Bulldogs": [
+        -7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T19:31:22Z",
+      "total": {
+       "Over": [
+        62.5,
+        -105
+       ],
+       "Under": [
+        62.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "07d62fa8655d28174a617a3d6edb5530": {
   "sport": "basketball_ncaab",
