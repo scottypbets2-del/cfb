@@ -174,7 +174,7 @@ def load_lines(year, games):
     return out
 
 
-def team_game(e, me, op, d1, lines):
+def team_game(e, me, op, d1, lines, api=None):
     st_post = e["stype"] == 3
     final = e["completed"] and me["score"] is not None and op["score"] is not None
     g = {
@@ -196,6 +196,8 @@ def team_game(e, me, op, d1, lines):
     if len(me["ls"]) >= 2 and len(op["ls"]) >= 2:
         g["linescore"] = {"us": me["ls"], "them": op["ls"]}
     L = (lines.get(e["id"]) or {}).get(me["id"])
+    if api and e["id"] in api:                        # The Odds API fills only what is still blank
+        L = build.fill_gaps(L, api[e["id"]], me["id"])
     if L:
         g["lines"] = L
     return g
@@ -223,13 +225,15 @@ def main():
         games = history(y, cur) if y in years else (json.load(open(os.path.join(HIST, f"cbb_{y}.json")))["games"]
                                                    if os.path.exists(os.path.join(HIST, f"cbb_{y}.json")) else [])
         lines = load_lines(y, games)
+        ap = os.path.join(LINES, f"oddsapi_cbb_{y}.json")
+        api = json.load(open(ap)) if os.path.exists(ap) else {}
         for e in games:
             if len(e["comps"]) != 2:
                 continue
             a, b = e["comps"]
             for me, op in ((a, b), (b, a)):
                 if me["id"] in per_team:
-                    per_team[me["id"]].setdefault(y, []).append(team_game(e, me, op, d1, lines))
+                    per_team[me["id"]].setdefault(y, []).append(team_game(e, me, op, d1, lines, api))
 
     meta = {}
     try:
