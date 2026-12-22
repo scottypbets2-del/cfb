@@ -4579,7 +4579,37 @@
   "away": "Binghamton Bearcats",
   "home": "Syracuse Orange",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Binghamton Bearcats": [
+        15.5,
+        -115
+       ],
+       "Syracuse Orange": [
+        -15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T20:30:22Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0fe83af38ebe3ff426293b460d5f73fe": {
   "sport": "basketball_ncaab",
@@ -4587,7 +4617,83 @@
   "away": "Stony Brook Seawolves",
   "home": "Brown Bears",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Brown Bears": [
+        2.5,
+        -115
+       ],
+       "Stony Brook Seawolves": [
+        -2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T20:30:01Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Brown Bears": [
+        2.0,
+        -104
+       ],
+       "Stony Brook Seawolves": [
+        -2.0,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T20:30:08Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Brown Bears": [
+        2.0,
+        -102
+       ],
+       "Stony Brook Seawolves": [
+        -2.0,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T20:29:57Z",
+      "total": {
+       "Over": [
+        63.5,
+        -111
+       ],
+       "Under": [
+        63.5,
+        -109
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "60f1214480de8524154c06a143e1cfca": {
   "sport": "basketball_ncaab",
@@ -4595,7 +4701,83 @@
   "away": "CSU Bakersfield Roadrunners",
   "home": "San Diego Toreros",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "CSU Bakersfield Roadrunners": [
+        5.5,
+        -115
+       ],
+       "San Diego Toreros": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T20:28:37Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "CSU Bakersfield Roadrunners": [
+        5.0,
+        -105
+       ],
+       "San Diego Toreros": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T20:30:08Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "CSU Bakersfield Roadrunners": [
+        5.0,
+        -108
+       ],
+       "San Diego Toreros": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T20:29:58Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "16c9e29c67babcf6372c8da1030aadb8": {
   "sport": "basketball_ncaab",
@@ -4603,7 +4785,37 @@
   "away": "Maryland-Eastern Shore Hawks",
   "home": "Liberty Flames",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Liberty Flames": [
+        -14.5,
+        -105
+       ],
+       "Maryland-Eastern Shore Hawks": [
+        14.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T20:29:18Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b63d75c2ae40eac9203c8d0f0e66108d": {
   "sport": "basketball_ncaab",
@@ -4611,7 +4823,13 @@
   "away": "Miss Valley St Delta Devils",
   "home": "Ohio State Buckeyes",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {}
+   }
+  ]
  },
  "0b6a00a5078dad7cb37d25df8f074438": {
   "sport": "basketball_ncaab",
@@ -4619,7 +4837,37 @@
   "away": "North Carolina Central Eagles",
   "home": "South Carolina Gamecocks",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "North Carolina Central Eagles": [
+        14.5,
+        100
+       ],
+       "South Carolina Gamecocks": [
+        -14.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T20:30:01Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "a40e83916b1db16ff4ab3e5d19113ea0": {
   "sport": "basketball_ncaab",
@@ -4627,7 +4875,83 @@
   "away": "Southern Miss Golden Eagles",
   "home": "Ole Miss Rebels",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -15.5,
+        -110
+       ],
+       "Southern Miss Golden Eagles": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T20:30:06Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -15.0,
+        -110
+       ],
+       "Southern Miss Golden Eagles": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T20:30:08Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -15.5,
+        -108
+       ],
+       "Southern Miss Golden Eagles": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T20:30:18Z",
+      "total": {
+       "Over": [
+        70.5,
+        -111
+       ],
+       "Under": [
+        70.5,
+        -109
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "45e08324bad0a24476ef361cc2c37bae": {
   "sport": "basketball_ncaab",
@@ -4635,7 +4959,37 @@
   "away": "Presbyterian Blue Hose",
   "home": "Wake Forest Demon Deacons",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Presbyterian Blue Hose": [
+        10.5,
+        -115
+       ],
+       "Wake Forest Demon Deacons": [
+        -10.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T20:30:02Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c71c5451744ee4e963aee6c8b506cc23": {
   "sport": "basketball_ncaab",
@@ -4643,7 +4997,83 @@
   "away": "UC Riverside Highlanders",
   "home": "UCLA Bruins",
   "kickoff": "2026-12-22T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T20:30:43+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "UCLA Bruins": [
+        -15.5,
+        -110
+       ],
+       "UC Riverside Highlanders": [
+        15.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T20:30:22Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "UCLA Bruins": [
+        -16.0,
+        -110
+       ],
+       "UC Riverside Highlanders": [
+        16.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T20:30:08Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "UCLA Bruins": [
+        -15.5,
+        -111
+       ],
+       "UC Riverside Highlanders": [
+        15.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T20:30:42Z",
+      "total": {
+       "Over": [
+        72.5,
+        -108
+       ],
+       "Under": [
+        72.5,
+        -112
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ca97b91b0ba800ce4e69cab3c4d9becc": {
   "sport": "basketball_ncaab",
