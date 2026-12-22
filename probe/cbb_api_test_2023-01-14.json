@@ -1,0 +1,467 @@
+{
+ "events": 152,
+ "coverage": {
+  "betonlineag": {
+   "h1": 0,
+   "fg": 30
+  },
+  "betus": {
+   "h1": 0,
+   "fg": 37
+  }
+ },
+ "markets": {
+  "Cleveland St Vikings @ IUPUI Jaguars": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Davidson Wildcats @ George Mason Patriots": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Seton Hall Pirates @ DePaul Blue Demons": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Drexel Dragons @ Northeastern Huskies": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Kentucky Wildcats @ Tennessee Volunteers": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Miami Hurricanes @ NC State Wolfpack": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "West Virginia Mountaineers @ Oklahoma Sooners": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Loyola (Chi) Ramblers @ Saint Joseph's Hawks": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Army Knights @ Boston Univ. Terriers": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Bowling Green Falcons @ Western Michigan Broncos": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Bryant Bulldogs @ New Hampshire Wildcats": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Fairleigh Dickinson Knights @ Central Connecticut St Blue Devils": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Columbia Lions @ Harvard Crimson": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Robert Morris Colonials @ Detroit Mercy Titans": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Georgia Bulldogs @ Ole Miss Rebels": {},
+  "Holy Cross Crusaders @ Lafayette Leopards": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Wisconsin Badgers @ Indiana Hoosiers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Maine Black Bears @ UMBC Retrievers": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "North Alabama Lions @ Queens University Royals": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Sacred Heart Pioneers @ St. Francis BKN Terriers": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Western Carolina Catamounts @ The Citadel Bulldogs": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "North Dakota St Bison @ Omaha Mavericks": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "American Eagles @ Lehigh Mountain Hawks": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Arkansas Razorbacks @ Vanderbilt Commodores": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Miami (OH) RedHawks @ Ball State Cardinals": {},
+  "UMass Lowell River Hawks @ Binghamton Bearcats": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Princeton Tigers @ Brown Bears": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Bucknell Bison @ Colgate Raiders": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Winthrop Eagles @ Campbell Fighting Camels": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Charleston Southern Buccaneers @ Radford Highlanders": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "UTSA Roadrunners @ Charlotte 49ers": {},
+  "Coastal Carolina Chanticleers @ Georgia St Panthers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Providence Friars @ Creighton Bluejays": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Pennsylvania Quakers @ Dartmouth Big Green": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Delaware Blue Hens @ Hofstra Pride": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "North Texas Mean Green @ Florida Atlantic Owls": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "UNC Asheville Bulldogs @ Gardner-Webb Bulldogs": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Kansas St Wildcats @ TCU Horned Frogs": {
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "North Florida Ospreys @ Kennesaw St Owls": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "North Carolina Tar Heels @ Louisville Cardinals": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  }
+ },
+ "games": [
+  {
+   "game": "Davidson Wildcats @ George Mason Patriots",
+   "tip": "2023-01-14T17:00:00Z",
+   "snapshot": null,
+   "books": {},
+   "error": {
+    "error": 422,
+    "body": "{\"message\":\"Historical odds are not available on this date for these markets: spreads_h1,totals_h1\",\"error_code\":\"HISTORICAL_MARKETS_UNAVAILABLE_AT_DATE\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#historical-markets-unavailable-at-date\"}\n"
+   }
+  },
+  {
+   "game": "Seton Hall Pirates @ DePaul Blue Demons",
+   "tip": "2023-01-14T17:00:00Z",
+   "snapshot": null,
+   "books": {},
+   "error": {
+    "error": 422,
+    "body": "{\"message\":\"Historical odds are not available on this date for these markets: spreads_h1,totals_h1\",\"error_code\":\"HISTORICAL_MARKETS_UNAVAILABLE_AT_DATE\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#historical-markets-unavailable-at-date\"}\n"
+   }
+  },
+  {
+   "game": "Drexel Dragons @ Northeastern Huskies",
+   "tip": "2023-01-14T17:00:00Z",
+   "snapshot": null,
+   "books": {},
+   "error": {
+    "error": 422,
+    "body": "{\"message\":\"Historical odds are not available on this date for these markets: totals_h1,spreads_h1\",\"error_code\":\"HISTORICAL_MARKETS_UNAVAILABLE_AT_DATE\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#historical-markets-unavailable-at-date\"}\n"
+   }
+  },
+  {
+   "game": "West Virginia Mountaineers @ Oklahoma Sooners",
+   "tip": "2023-01-14T17:00:00Z",
+   "snapshot": null,
+   "books": {},
+   "error": {
+    "error": 422,
+    "body": "{\"message\":\"Historical odds are not available on this date for these markets: totals_h1,spreads_h1\",\"error_code\":\"HISTORICAL_MARKETS_UNAVAILABLE_AT_DATE\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#historical-markets-unavailable-at-date\"}\n"
+   }
+  },
+  {
+   "game": "Army Knights @ Boston Univ. Terriers",
+   "tip": "2023-01-14T18:00:00Z",
+   "snapshot": null,
+   "books": {},
+   "error": {
+    "error": 422,
+    "body": "{\"message\":\"Historical odds are not available on this date for these markets: totals_h1,spreads_h1\",\"error_code\":\"HISTORICAL_MARKETS_UNAVAILABLE_AT_DATE\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#historical-markets-unavailable-at-date\"}\n"
+   }
+  }
+ ],
+ "credits_left": "3849"
+}
