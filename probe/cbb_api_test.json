@@ -1,0 +1,1523 @@
+{
+ "events": 55,
+ "coverage": {
+  "betonlineag": {
+   "h1": 39,
+   "fg": 55
+  },
+  "betus": {
+   "h1": 39,
+   "fg": 39
+  }
+ },
+ "markets": {
+  "Hofstra Pride @ Murray St Racers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Houston Cougars @ Rutgers Scarlet Knights": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Notre Dame Fighting Irish @ Florida Gators": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Marist Red Foxes @ Army Knights": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Liberty Flames @ Southern Illinois Salukis": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Saint Peter's Peacocks @ UMass Lowell River Hawks": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Lipscomb Bisons @ Purdue Boilermakers": {
+   "betonlineag": [
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Akron Zips @ Bucknell Bison": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Ball State Cardinals @ Florida St Seminoles": {
+   "betonlineag": [
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Bowling Green Falcons @ William & Mary Tribe": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Western Carolina Catamounts @ Butler Bulldogs": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "CSU Northridge Matadors @ Troy Trojans": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Central Michigan Chippewas @ Dayton Flyers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Charlotte 49ers @ Davidson Wildcats": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Cleveland St Vikings @ Xavier Musketeers": {
+   "betonlineag": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Illinois Fighting Illini @ Duke Blue Devils": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "East Tennessee St Buccaneers @ Marshall Thundering Herd": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Fordham Rams @ Manhattan Jaspers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Norfolk St Spartans @ Georgia Tech Yellow Jackets": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Green Bay Phoenix @ West Florida Argonauts": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Lehigh Mountain Hawks @ Mt. St. Mary's Mountaineers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Rider Broncs @ Miami Hurricanes": {
+   "betonlineag": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Mississippi St Bulldogs @ UCF Knights": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Monmouth Hawks @ Wake Forest Demon Deacons": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Villanova Wildcats @ Pittsburgh Panthers": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Sacred Heart Pioneers @ Providence Friars": {
+   "betonlineag": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Wagner Seahawks @ Saint Joseph's Hawks": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Tennessee St Tigers @ South Florida Bulls": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Kennesaw St Owls @ Alabama Crimson Tide": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Bryant Bulldogs @ Massachusetts Minutemen": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Florida Int'l Golden Panthers @ UAB Blazers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Jacksonville St Gamecocks @ Louisiana Tech Bulldogs": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Indiana Hoosiers @ Arkansas Razorbacks": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Bellarmine Knights @ Illinois St Redbirds": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Maryland-Eastern Shore Hawks @ DePaul Blue Demons": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Eastern Illinois Panthers @ Vanderbilt Commodores": {
+   "betonlineag": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Le Moyne Dolphins @ Evansville Purple Aces": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Middle Tennessee Blue Raiders @ Georgia Southern Eagles": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Lamar Cardinals @ Omaha Mavericks": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Lindenwood Lions @ Northern Iowa Panthers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "SIU-Edwardsville Cougars @ North Dakota Fighting Hawks": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Oral Roberts Golden Eagles @ SMU Mustangs": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Texas A&M-CC Islanders @ Rice Owls": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "UT-Arlington Mavericks @ Southern Miss Golden Eagles": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Eastern Washington Eagles @ Utah Utes": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Nicholls St Colonels @ Ole Miss Rebels": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Sam Houston St Bearkats @ Wyoming Cowboys": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Alabama St Hornets @ UC Davis Aggies": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "totals"
+   ]
+  },
+  "Michigan St Spartans @ Tennessee Volunteers": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Old Dominion Monarchs @ Virginia Cavaliers": {
+   "betonlineag": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "UNLV Rebels @ Kansas Jayhawks": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Seattle Redhawks @ Cal Baptist Lancers": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "UC Irvine Anteaters @ Stanford Cardinal": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Montana St Bobcats @ Gonzaga Bulldogs": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "West Virginia Mountaineers @ Auburn Tigers": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_assists_alternate",
+    "player_points",
+    "player_points_alternate",
+    "player_points_rebounds_assists",
+    "player_points_rebounds_assists_alternate",
+    "player_rebounds",
+    "player_rebounds_alternate",
+    "player_threes",
+    "player_threes_alternate",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  }
+ },
+ "games": [
+  {
+   "game": "Hofstra Pride @ Murray St Racers",
+   "tip": "2026-11-17T17:00:00Z",
+   "snapshot": "2026-11-17T16:55:36Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "Hofstra Pride",
+       null,
+       491
+      ],
+      [
+       "Murray St Racers",
+       null,
+       -675
+      ]
+     ],
+     "spreads": [
+      [
+       "Hofstra Pride",
+       11.0,
+       -105
+      ],
+      [
+       "Murray St Racers",
+       -11.0,
+       -115
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       146.0,
+       -110
+      ],
+      [
+       "Under",
+       146.0,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Hofstra Pride",
+       6.5,
+       -107
+      ],
+      [
+       "Murray St Racers",
+       -6.5,
+       -113
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       68.5,
+       -105
+      ],
+      [
+       "Under",
+       68.5,
+       -115
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "Hofstra Pride",
+       null,
+       510
+      ],
+      [
+       "Murray St Racers",
+       null,
+       -710
+      ]
+     ],
+     "spreads": [
+      [
+       "Hofstra Pride",
+       11.0,
+       -105
+      ],
+      [
+       "Murray St Racers",
+       -11.0,
+       -115
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       146.0,
+       -110
+      ],
+      [
+       "Under",
+       146.0,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Hofstra Pride",
+       6.5,
+       -110
+      ],
+      [
+       "Murray St Racers",
+       -6.5,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       68.5,
+       -115
+      ],
+      [
+       "Under",
+       68.5,
+       -105
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "Liberty Flames @ Southern Illinois Salukis",
+   "tip": "2026-11-17T23:00:00Z",
+   "snapshot": "2026-11-17T22:55:36Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "Liberty Flames",
+       null,
+       110
+      ],
+      [
+       "Southern Illinois Salukis",
+       null,
+       -130
+      ]
+     ],
+     "spreads": [
+      [
+       "Liberty Flames",
+       2.0,
+       -108
+      ],
+      [
+       "Southern Illinois Salukis",
+       -2.0,
+       -112
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       145.0,
+       -110
+      ],
+      [
+       "Under",
+       145.0,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Liberty Flames",
+       1.0,
+       -110
+      ],
+      [
+       "Southern Illinois Salukis",
+       -1.0,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       68.0,
+       -115
+      ],
+      [
+       "Under",
+       68.0,
+       -105
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "Liberty Flames",
+       null,
+       110
+      ],
+      [
+       "Southern Illinois Salukis",
+       null,
+       -130
+      ]
+     ],
+     "spreads": [
+      [
+       "Liberty Flames",
+       2.0,
+       -110
+      ],
+      [
+       "Southern Illinois Salukis",
+       -2.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       144.5,
+       -110
+      ],
+      [
+       "Under",
+       144.5,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Liberty Flames",
+       1.0,
+       -110
+      ],
+      [
+       "Southern Illinois Salukis",
+       -1.0,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       68.0,
+       -115
+      ],
+      [
+       "Under",
+       68.0,
+       -105
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "Central Michigan Chippewas @ Dayton Flyers",
+   "tip": "2026-11-18T00:00:00Z",
+   "snapshot": "2026-11-17T23:55:36Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "Central Michigan Chippewas",
+       null,
+       613
+      ],
+      [
+       "Dayton Flyers",
+       null,
+       -900
+      ]
+     ],
+     "spreads": [
+      [
+       "Central Michigan Chippewas",
+       13.0,
+       -107
+      ],
+      [
+       "Dayton Flyers",
+       -13.0,
+       -113
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       144.0,
+       -115
+      ],
+      [
+       "Under",
+       144.0,
+       -105
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Central Michigan Chippewas",
+       7.0,
+       -110
+      ],
+      [
+       "Dayton Flyers",
+       -7.0,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       67.0,
+       -115
+      ],
+      [
+       "Under",
+       67.0,
+       -105
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "Central Michigan Chippewas",
+       null,
+       600
+      ],
+      [
+       "Dayton Flyers",
+       null,
+       -900
+      ]
+     ],
+     "spreads": [
+      [
+       "Central Michigan Chippewas",
+       13.0,
+       -110
+      ],
+      [
+       "Dayton Flyers",
+       -13.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       144.0,
+       -115
+      ],
+      [
+       "Under",
+       144.0,
+       -105
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Central Michigan Chippewas",
+       7.0,
+       -110
+      ],
+      [
+       "Dayton Flyers",
+       -7.0,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       67.0,
+       -115
+      ],
+      [
+       "Under",
+       67.0,
+       -105
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "Rider Broncs @ Miami Hurricanes",
+   "tip": "2026-11-18T00:00:00Z",
+   "snapshot": "2026-11-17T23:55:36Z",
+   "books": {
+    "betonlineag": {
+     "spreads": [
+      [
+       "Miami Hurricanes",
+       -41.0,
+       -112
+      ],
+      [
+       "Rider Broncs",
+       41.0,
+       -108
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       149.0,
+       -105
+      ],
+      [
+       "Under",
+       149.0,
+       -115
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Miami Hurricanes",
+       -24.0,
+       -105
+      ],
+      [
+       "Rider Broncs",
+       24.0,
+       -115
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       70.5,
+       -115
+      ],
+      [
+       "Under",
+       70.5,
+       -105
+      ]
+     ]
+    },
+    "betus": {
+     "spreads": [
+      [
+       "Miami Hurricanes",
+       -41.0,
+       -110
+      ],
+      [
+       "Rider Broncs",
+       41.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       149.0,
+       -105
+      ],
+      [
+       "Under",
+       149.0,
+       -115
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Miami Hurricanes",
+       -24.0,
+       -105
+      ],
+      [
+       "Rider Broncs",
+       24.0,
+       -115
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       70.5,
+       -115
+      ],
+      [
+       "Under",
+       70.5,
+       -105
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "Illinois Fighting Illini @ Duke Blue Devils",
+   "tip": "2026-11-18T00:00:00Z",
+   "snapshot": "2026-11-17T23:55:36Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "Duke Blue Devils",
+       null,
+       -475
+      ],
+      [
+       "Illinois Fighting Illini",
+       null,
+       367
+      ]
+     ],
+     "spreads": [
+      [
+       "Duke Blue Devils",
+       -9.0,
+       -108
+      ],
+      [
+       "Illinois Fighting Illini",
+       9.0,
+       -112
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       166.5,
+       -119
+      ],
+      [
+       "Under",
+       166.5,
+       -101
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Duke Blue Devils",
+       -4.5,
+       -115
+      ],
+      [
+       "Illinois Fighting Illini",
+       4.5,
+       -105
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       78.0,
+       -115
+      ],
+      [
+       "Under",
+       78.0,
+       -105
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "Duke Blue Devils",
+       null,
+       -485
+      ],
+      [
+       "Illinois Fighting Illini",
+       null,
+       380
+      ]
+     ],
+     "spreads": [
+      [
+       "Duke Blue Devils",
+       -9.0,
+       -110
+      ],
+      [
+       "Illinois Fighting Illini",
+       9.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       167.5,
+       -110
+      ],
+      [
+       "Under",
+       167.5,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Duke Blue Devils",
+       -4.5,
+       -115
+      ],
+      [
+       "Illinois Fighting Illini",
+       4.5,
+       -105
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       78.0,
+       -115
+      ],
+      [
+       "Under",
+       78.0,
+       -105
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "credits_left": "3887"
+}
