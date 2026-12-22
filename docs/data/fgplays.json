@@ -20,9 +20,30 @@
    "why": [
     "Model: Miami OH -2.6 \u00b7 Market: Delaware -2.5 \u00b7 Difference 5.1"
    ]
+  },
+  {
+   "id": "401874410",
+   "date": "2026-12-22T22:00Z",
+   "game": "Toledo vs GA Southern",
+   "away_id": "2649",
+   "home_id": "290",
+   "posted": "2026-12-22T21:43+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.1,
+   "model_total": 51.03,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2649",
+   "line": 13.5,
+   "pick": "Toledo +13.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: GA Southern -8.1 \u00b7 Market: GA Southern -13.5 \u00b7 Difference 5.4"
+   ]
   }
  ],
- "updated": "2026-12-22T21:41+00:00",
+ "updated": "2026-12-22T21:51+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

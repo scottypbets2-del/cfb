@@ -544,5 +544,70 @@
     "h1_spread": -7.5
    }
   }
+ },
+ "401909724": {
+  "status": "ok",
+  "book": "bovada",
+  "h1_total": 67.5,
+  "teams": {
+   "2066": {
+    "h1_spread": 15.5
+   },
+   "183": {
+    "h1_spread": -15.5
+   }
+  }
+ },
+ "401925844": {
+  "status": "ok",
+  "book": "bovada",
+  "h1_total": 62.5,
+  "teams": {
+   "2379": {
+    "h1_spread": 14.5
+   },
+   "2335": {
+    "h1_spread": -14.5
+   }
+  }
+ },
+ "401911317": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 63.5,
+  "teams": {
+   "2619": {
+    "h1_spread": -2.0
+   },
+   "225": {
+    "h1_spread": 2.0
+   }
+  }
+ },
+ "401921823": {
+  "status": "ok",
+  "book": "bovada",
+  "h1_total": 65.5,
+  "teams": {
+   "2428": {
+    "h1_spread": 15.5
+   },
+   "2579": {
+    "h1_spread": -15.5
+   }
+  }
+ },
+ "401917584": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 68.0,
+  "teams": {
+   "2934": {
+    "h1_spread": 5.0
+   },
+   "301": {
+    "h1_spread": -5.0
+   }
+  }
  }
 }

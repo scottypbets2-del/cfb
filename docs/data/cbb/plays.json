@@ -45,8 +45,53 @@
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Louisiana Tech 6-6, Jackson St 6-4"
    ]
+  },
+  {
+   "id": "401909724",
+   "date": "2026-12-22T21:00Z",
+   "game": "Binghamton @ Syracuse",
+   "away_id": "2066",
+   "home_id": "183",
+   "half": "Binghamton 23, Syracuse 38",
+   "posted": "2026-12-22T21:45+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2066",
+   "pick": "Binghamton 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Binghamton covered by 0.5 (Binghamton 23, Syracuse 38, Binghamton +15.5)",
+    "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
+    "2H ATS: Binghamton 6-3, Syracuse 6-6"
+   ]
+  },
+  {
+   "id": "401917584",
+   "date": "2026-12-22T21:00Z",
+   "game": "Bakersfield @ San Diego",
+   "away_id": "2934",
+   "home_id": "301",
+   "half": "Bakersfield 32, San Diego 42",
+   "posted": "2026-12-22T21:51+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 6 (74 pts vs 68)",
+    "2H O/U: Bakersfield 3-6, San Diego 3-7"
+   ]
   }
  ],
- "updated": "2026-12-22T21:41+00:00",
+ "updated": "2026-12-22T21:51+00:00",
  "season": 2026
 }
