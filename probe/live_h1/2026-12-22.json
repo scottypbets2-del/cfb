@@ -1296,7 +1296,112 @@
   "away": "Alabama A&M Bulldogs",
   "home": "NC State Wolfpack",
   "kickoff": "2026-12-22T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T17:29:40+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Alabama A&M Bulldogs": [
+        17.0,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -17.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T17:29:00Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Alabama A&M Bulldogs": [
+        16.5,
+        100
+       ],
+       "NC State Wolfpack": [
+        -16.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T17:28:32Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T17:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Alabama A&M Bulldogs": [
+        17.0,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -17.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T17:31:19Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Alabama A&M Bulldogs": [
+        16.5,
+        100
+       ],
+       "NC State Wolfpack": [
+        -16.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T17:30:54Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "72477ea48532018217ec1ec961b39373": {
   "sport": "basketball_ncaab",
@@ -1304,7 +1409,112 @@
   "away": "Fairfield Stags",
   "home": "New Hampshire Wildcats",
   "kickoff": "2026-12-22T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T17:29:40+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Fairfield Stags": [
+        -2.0,
+        -110
+       ],
+       "New Hampshire Wildcats": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T17:29:12Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Fairfield Stags": [
+        -1.5,
+        -120
+       ],
+       "New Hampshire Wildcats": [
+        1.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T17:28:47Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T17:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Fairfield Stags": [
+        -2.0,
+        -110
+       ],
+       "New Hampshire Wildcats": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T17:31:36Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Fairfield Stags": [
+        -1.5,
+        -120
+       ],
+       "New Hampshire Wildcats": [
+        1.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T17:31:09Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "46af094c061406d91a7e59b32673bec3": {
   "sport": "basketball_ncaab",
@@ -1312,7 +1522,204 @@
   "away": "Sacred Heart Pioneers",
   "home": "Kentucky Wildcats",
   "kickoff": "2026-12-22T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T17:29:40+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -16.5,
+        -112
+       ],
+       "Sacred Heart Pioneers": [
+        16.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T17:27:55Z",
+      "total": {
+       "Over": [
+        79.0,
+        -115
+       ],
+       "Under": [
+        79.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -16.5,
+        -115
+       ],
+       "Sacred Heart Pioneers": [
+        16.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T17:28:31Z",
+      "total": {
+       "Over": [
+        79.0,
+        -115
+       ],
+       "Under": [
+        79.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -17.0,
+        -110
+       ],
+       "Sacred Heart Pioneers": [
+        17.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T17:29:21Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -16.5,
+        -112
+       ],
+       "Sacred Heart Pioneers": [
+        16.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-22T17:28:43Z",
+      "total": {
+       "Over": [
+        79.5,
+        -104
+       ],
+       "Under": [
+        79.5,
+        -116
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T17:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -16.5,
+        -112
+       ],
+       "Sacred Heart Pioneers": [
+        16.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T17:31:38Z",
+      "total": {
+       "Over": [
+        79.0,
+        -115
+       ],
+       "Under": [
+        79.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -16.5,
+        -115
+       ],
+       "Sacred Heart Pioneers": [
+        16.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T17:30:54Z",
+      "total": {
+       "Over": [
+        79.0,
+        -115
+       ],
+       "Under": [
+        79.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -17.0,
+        -110
+       ],
+       "Sacred Heart Pioneers": [
+        17.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T17:31:10Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kentucky Wildcats": [
+        -16.5,
+        -112
+       ],
+       "Sacred Heart Pioneers": [
+        16.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-22T17:31:07Z",
+      "total": {
+       "Over": [
+        79.5,
+        -104
+       ],
+       "Under": [
+        79.5,
+        -116
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0205d1971e76e1fa126dfc22413d0700": {
   "sport": "basketball_ncaab",
@@ -1320,7 +1727,204 @@
   "away": "Towson Tigers",
   "home": "UCF Knights",
   "kickoff": "2026-12-22T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T17:29:40+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Towson Tigers": [
+        5.5,
+        -113
+       ],
+       "UCF Knights": [
+        -5.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T17:28:42Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Towson Tigers": [
+        5.0,
+        -105
+       ],
+       "UCF Knights": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T17:28:30Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Towson Tigers": [
+        5.5,
+        -115
+       ],
+       "UCF Knights": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T17:29:21Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Towson Tigers": [
+        5.0,
+        -106
+       ],
+       "UCF Knights": [
+        -5.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T17:29:16Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T17:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Towson Tigers": [
+        5.5,
+        -113
+       ],
+       "UCF Knights": [
+        -5.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-22T17:30:59Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Towson Tigers": [
+        5.0,
+        -105
+       ],
+       "UCF Knights": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T17:30:55Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Towson Tigers": [
+        5.5,
+        -115
+       ],
+       "UCF Knights": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T17:31:10Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Towson Tigers": [
+        5.0,
+        -106
+       ],
+       "UCF Knights": [
+        -5.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T17:31:39Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "bffc10c95321bd75907836f258e1a307": {
   "sport": "basketball_ncaab",
