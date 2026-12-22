@@ -7,7 +7,7 @@ import build as b
 import cbb   # adds the basketball team-name aliases
 
 rows = json.load(open(sys.argv[1]))
-ORDER = ["BetOnline", "BetUS"]
+ORDER = ["BetOnline", "BetUS", "Heritage", "Horizon"]
 
 
 def spread(s):
