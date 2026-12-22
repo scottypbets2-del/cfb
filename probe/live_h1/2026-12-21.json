@@ -9022,6 +9022,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T02:00:37+00:00",
+    "mins_to_ko": -0.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        -14.0,
+        -110
+       ],
+       "Northern Illinois Huskies": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T02:00:14Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        -14.0,
+        -110
+       ],
+       "Northern Illinois Huskies": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T02:00:27Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        -15.0,
+        -106
+       ],
+       "Northern Illinois Huskies": [
+        15.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-22T01:59:44Z",
+      "total": {
+       "Over": [
+        72.5,
+        -106
+       ],
+       "Under": [
+        72.5,
+        -114
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9177,6 +9252,81 @@
        "Under": [
         65.5,
         -116
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T02:00:37+00:00",
+    "mins_to_ko": -0.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Belmont Bruins": [
+        4.0,
+        -105
+       ],
+       "Illinois St Redbirds": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T01:59:38Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Belmont Bruins": [
+        4.0,
+        -105
+       ],
+       "Illinois St Redbirds": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T02:00:27Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Belmont Bruins": [
+        4.5,
+        -114
+       ],
+       "Illinois St Redbirds": [
+        -4.5,
+        -104
+       ]
+      },
+      "updated": "2026-12-22T01:59:44Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
        ]
       }
      }
@@ -9357,6 +9507,81 @@
        ]
       },
       "updated": "2026-12-22T01:57:30Z",
+      "total": {
+       "Over": [
+        66.5,
+        -106
+       ],
+       "Under": [
+        66.5,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T02:00:37+00:00",
+    "mins_to_ko": -0.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -115
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T02:00:14Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -115
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T02:00:27Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -113
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T01:59:44Z",
       "total": {
        "Over": [
         66.5,
