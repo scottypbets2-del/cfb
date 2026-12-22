@@ -19,7 +19,8 @@ NOW = dt.datetime.now(dt.timezone.utc)
 
 
 def notify(p):
-    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    # its own ntfy topic when NTFY_TOPIC_FG is set (secret NTFY_TOPIC_FGCFB); otherwise the 2nd Half System's topic
+    topic = (os.environ.get("NTFY_TOPIC_FG") or os.environ.get("NTFY_TOPIC") or "").strip()
     if not topic: return
     body = (f"{p['pick']} ({p['units']:g}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body, method="POST",

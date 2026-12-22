@@ -32,4 +32,5 @@ jobs:
         env:
           THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_2HCFB }}
+          NTFY_TOPIC_FG: ${{ secrets.NTFY_TOPIC_FGCFB }}
           LOOP_SECONDS_MIN: ${{ inputs.minutes || '300' }}
