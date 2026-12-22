@@ -510,6 +510,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T22:06:09+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betus": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -7.0,
+        -120
+       ],
+       "Toledo Rockets": [
+        7.0,
+        100
+       ]
+      },
+      "updated": "2026-12-22T22:04:55Z",
+      "total": {
+       "Over": [
+        26.5,
+        -105
+       ],
+       "Under": [
+        26.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -6.5,
+        -134
+       ],
+       "Toledo Rockets": [
+        6.5,
+        114
+       ]
+      },
+      "updated": "2026-12-22T22:05:32Z",
+      "total": {
+       "Over": [
+        27.5,
+        114
+       ],
+       "Under": [
+        27.5,
+        -139
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -7.5,
+        -103
+       ],
+       "Toledo Rockets": [
+        7.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-22T21:58:23Z",
+      "total": {
+       "Over": [
+        27.5,
+        127
+       ],
+       "Under": [
+        27.5,
+        -147
+       ]
+      }
+     }
+    }
    }
   ]
  },
