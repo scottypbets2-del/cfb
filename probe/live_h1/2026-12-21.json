@@ -8872,7 +8872,158 @@
   "away": "Northern Illinois Huskies",
   "home": "Arizona Wildcats",
   "kickoff": "2026-12-22T02:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T01:56:30+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        -14.0,
+        -110
+       ],
+       "Northern Illinois Huskies": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T01:55:44Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        -14.0,
+        -110
+       ],
+       "Northern Illinois Huskies": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T01:55:55Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        -15.0,
+        -106
+       ],
+       "Northern Illinois Huskies": [
+        15.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-22T01:56:23Z",
+      "total": {
+       "Over": [
+        72.5,
+        -106
+       ],
+       "Under": [
+        72.5,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T01:58:32+00:00",
+    "mins_to_ko": 1.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        -14.0,
+        -110
+       ],
+       "Northern Illinois Huskies": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T01:58:01Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        -14.0,
+        -110
+       ],
+       "Northern Illinois Huskies": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T01:57:43Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        -15.0,
+        -106
+       ],
+       "Northern Illinois Huskies": [
+        15.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-22T01:57:29Z",
+      "total": {
+       "Over": [
+        72.5,
+        -106
+       ],
+       "Under": [
+        72.5,
+        -114
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5dcd6a0023f26be6b21365e7f14fe5b7": {
   "sport": "basketball_ncaab",
@@ -8880,7 +9031,158 @@
   "away": "Belmont Bruins",
   "home": "Illinois St Redbirds",
   "kickoff": "2026-12-22T02:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T01:56:30+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Belmont Bruins": [
+        4.0,
+        -105
+       ],
+       "Illinois St Redbirds": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T01:56:18Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Belmont Bruins": [
+        4.0,
+        -105
+       ],
+       "Illinois St Redbirds": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T01:55:55Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Belmont Bruins": [
+        4.5,
+        -115
+       ],
+       "Illinois St Redbirds": [
+        -4.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-22T01:56:22Z",
+      "total": {
+       "Over": [
+        65.5,
+        -104
+       ],
+       "Under": [
+        65.5,
+        -116
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T01:58:32+00:00",
+    "mins_to_ko": 1.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Belmont Bruins": [
+        4.0,
+        -105
+       ],
+       "Illinois St Redbirds": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T01:58:30Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Belmont Bruins": [
+        4.0,
+        -105
+       ],
+       "Illinois St Redbirds": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T01:57:43Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Belmont Bruins": [
+        4.5,
+        -115
+       ],
+       "Illinois St Redbirds": [
+        -4.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-22T01:57:33Z",
+      "total": {
+       "Over": [
+        65.5,
+        -104
+       ],
+       "Under": [
+        65.5,
+        -116
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "cd54bed56ce36ac611f64ce8f19fa11e": {
   "sport": "basketball_ncaab",
@@ -8917,6 +9219,157 @@
   "away": "Kent State Golden Flashes",
   "home": "UTEP Miners",
   "kickoff": "2026-12-22T02:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T01:56:30+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -115
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T01:55:45Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -115
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T01:55:55Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -113
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T01:56:22Z",
+      "total": {
+       "Over": [
+        66.5,
+        -106
+       ],
+       "Under": [
+        66.5,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T01:58:32+00:00",
+    "mins_to_ko": 1.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -115
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T01:56:52Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -115
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T01:57:43Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kent State Golden Flashes": [
+        2.0,
+        -113
+       ],
+       "UTEP Miners": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T01:57:30Z",
+      "total": {
+       "Over": [
+        66.5,
+        -106
+       ],
+       "Under": [
+        66.5,
+        -114
+       ]
+      }
+     }
+    }
+   }
+  ]
  }
 }
