@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T18:24+00:00",
+"updated": "2026-12-22T18:51+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-22.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874409",
-"date": "2026-12-22T18:30Z",
-"neutral": true,
-"note": "Sanders Grossman Law Puerto Rico Bowl",
-"venue": "Juan Ram\u00f3n Loubriel Stadium",
-"away": {
-"id": "48",
-"short": "Delaware",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png"
-},
-"home": {
-"id": "193",
-"short": "Miami OH",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -2.56,
-"total": 54.68,
-"home_score": 28.62,
-"away_score": 26.06
-},
-"flags": [],
-"market": {
-"home_spread": 3.5,
-"total": 58.5
-},
-"edge_spread": 6.06,
-"edge_total": -3.82
-},
 {
 "id": "401874410",
 "date": "2026-12-22T22:00Z",
