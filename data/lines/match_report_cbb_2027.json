@@ -1,0 +1,68 @@
+{
+ "season": 2027,
+ "excel_games": 659,
+ "matched": 659,
+ "score_mismatches": [
+  {
+   "date": "2026-11-16",
+   "excel": "Texas Southern 92 @ UC San Diego 94",
+   "espn": "Texas Southern Tigers 92 vs UC San Diego Tritons 97"
+  },
+  {
+   "date": "2026-11-16",
+   "excel": "Grambling 59 @ Kentucky 87",
+   "espn": "Grambling Tigers 59 vs Kentucky Wildcats 88"
+  },
+  {
+   "date": "2026-11-15",
+   "excel": "William & Mary 72 @ Michigan 79",
+   "espn": "William & Mary Tribe 79 vs Michigan Wolverines 123"
+  },
+  {
+   "date": "2026-11-15",
+   "excel": "Boise State 45 @ Nebraska 66",
+   "espn": "Boise State Broncos 75 vs Nebraska Cornhuskers 102"
+  },
+  {
+   "date": "2026-11-14",
+   "excel": "Brown 74 @ Siena 69",
+   "espn": "Brown Bears 74 vs Siena Saints 79"
+  },
+  {
+   "date": "2026-11-13",
+   "excel": "North Alabama 85 @ Miami Florida 78",
+   "espn": "North Alabama Lions 52 vs Miami Hurricanes 94"
+  },
+  {
+   "date": "2026-11-10",
+   "excel": "Texas State 82 @ UT Rio Grande Valley 65",
+   "espn": "Texas State Bobcats 72 vs UT Rio Grande Valley Vaqueros 65"
+  },
+  {
+   "date": "2026-11-07",
+   "excel": "Lamar 82 @ Abilene Christian 83",
+   "espn": "Lamar Cardinals 81 vs Abilene Christian Wildcats 83"
+  },
+  {
+   "date": "2026-11-03",
+   "excel": "Manhattan 57 @ Kentucky 84",
+   "espn": "Manhattan Jaspers 57 vs Kentucky Wildcats 85"
+  },
+  {
+   "date": "2026-11-02",
+   "excel": "Northwestern State 76 @ Baylor 90",
+   "espn": "Northwestern State Demons 65 vs Baylor Bears 87"
+  },
+  {
+   "date": "2026-11-02",
+   "excel": "Florida A&M 69 @ Florida State 112",
+   "espn": "Florida A&M Rattlers 69 vs Florida State Seminoles 113"
+  },
+  {
+   "date": "2026-11-02",
+   "excel": "Canisius 57 @ Penn State 96",
+   "espn": "Canisius Golden Griffins 57 vs Penn State Nittany Lions 97"
+  }
+ ],
+ "unmatched": []
+}

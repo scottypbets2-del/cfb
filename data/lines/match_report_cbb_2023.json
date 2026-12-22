@@ -1,0 +1,665 @@
+{
+ "season": 2023,
+ "excel_games": 5708,
+ "matched": 5699,
+ "score_mismatches": [
+  {
+   "date": "2023-03-09",
+   "excel": "Oklahoma State 47 @ Texas 60",
+   "espn": "Oklahoma State Cowboys 47 vs Texas Longhorns 61"
+  },
+  {
+   "date": "2023-03-05",
+   "excel": "Northwestern 65 @ Rutgers 73",
+   "espn": "Northwestern Wildcats 65 vs Rutgers Scarlet Knights 53"
+  },
+  {
+   "date": "2023-03-04",
+   "excel": "Chicago State 69 @ Fresno State 108",
+   "espn": "Chicago State Cougars 72 vs Fresno State Bulldogs 108"
+  },
+  {
+   "date": "2023-03-01",
+   "excel": "Georgetown 59 @ Creighton 78",
+   "espn": "Georgetown Hoyas 59 vs Creighton Bluejays 99"
+  },
+  {
+   "date": "2023-02-28",
+   "excel": "La Salle 53 @ Dayton 67",
+   "espn": "La Salle Explorers 53 vs Dayton Flyers 77"
+  },
+  {
+   "date": "2023-02-25",
+   "excel": "Northern Kentucky 78 @ Oakland 99",
+   "espn": "Northern Kentucky Norse 78 vs Oakland Golden Grizzlies 69"
+  },
+  {
+   "date": "2023-02-22",
+   "excel": "Stephen F. Austin 91 @ Abilene Christian 89",
+   "espn": "Stephen F. Austin Lumberjacks 91 vs Abilene Christian Wildcats 87"
+  },
+  {
+   "date": "2023-02-22",
+   "excel": "Kentucky 70 @ Florida 88",
+   "espn": "Kentucky Wildcats 82 vs Florida Gators 74"
+  },
+  {
+   "date": "2023-02-22",
+   "excel": "Minnesota 89 @ Maryland 80",
+   "espn": "Minnesota Golden Gophers 70 vs Maryland Terrapins 88"
+  },
+  {
+   "date": "2023-02-22",
+   "excel": "George Washington 67 @ Rhode Island 70",
+   "espn": "George Washington Revolutionaries 89 vs Rhode Island Rams 80"
+  },
+  {
+   "date": "2023-02-22",
+   "excel": "Mercer 83 @ Furman 87",
+   "espn": "Mercer Bears 67 vs Furman Paladins 70"
+  },
+  {
+   "date": "2023-02-21",
+   "excel": "VA Commonwealth 78 @ St. Joseph's 63",
+   "espn": "VCU Rams 88 vs Saint Joseph's Hawks 63"
+  },
+  {
+   "date": "2023-02-19",
+   "excel": "UNLV 59 @ Boise State 73",
+   "espn": "UNLV Rebels 69 vs Boise State Broncos 73"
+  },
+  {
+   "date": "2023-02-18",
+   "excel": "Hawaii 70 @ Long Beach State 66",
+   "espn": "Hawai'i Rainbow Warriors 70 vs Long Beach State Beach 67"
+  },
+  {
+   "date": "2023-02-18",
+   "excel": "North Florida 71 @ Austin Peay 72",
+   "espn": "North Florida Ospreys 71 vs Austin Peay Governors 73"
+  },
+  {
+   "date": "2023-02-04",
+   "excel": "Santa Clara 83 @ San Francisco 70",
+   "espn": "Santa Clara Broncos 84 vs San Francisco Dons 70"
+  },
+  {
+   "date": "2023-02-02",
+   "excel": "Pepperdine 72 @ Pacific 81",
+   "espn": "Pepperdine Waves 73 vs Pacific Tigers 81"
+  },
+  {
+   "date": "2023-01-28",
+   "excel": "Winthrop 76 @ Presbyterian 68",
+   "espn": "Winthrop Eagles 76 vs Presbyterian Blue Hose 58"
+  },
+  {
+   "date": "2023-01-21",
+   "excel": "Delaware 64 @ Drexel 77",
+   "espn": "Delaware Blue Hens 74 vs Drexel Dragons 77"
+  },
+  {
+   "date": "2023-01-19",
+   "excel": "Florida Atlantic 83 @ Texas San Antonio 60",
+   "espn": "Florida Atlantic Owls 83 vs UTSA Roadrunners 64"
+  },
+  {
+   "date": "2023-01-17",
+   "excel": "Evansville 70 @ Southern Illinois 78",
+   "espn": "Evansville Purple Aces 70 vs Southern Illinois Salukis 77"
+  },
+  {
+   "date": "2023-01-14",
+   "excel": "Weber State 52 @ Montana State 66",
+   "espn": "Weber State Wildcats 52 vs Montana State Bobcats 67"
+  },
+  {
+   "date": "2023-01-14",
+   "excel": "Pittsburgh 61 @ Georgia Tech 60",
+   "espn": "Pittsburgh Panthers 71 vs Georgia Tech Yellow Jackets 60"
+  },
+  {
+   "date": "2023-01-05",
+   "excel": "BYU 59 @ Loyola Marymount 75",
+   "espn": "BYU Cougars 59 vs Loyola Marymount Lions 64"
+  },
+  {
+   "date": "2023-01-03",
+   "excel": "Kansas 74 @ Texas Tech 72",
+   "espn": "Kansas Jayhawks 75 vs Texas Tech Red Raiders 72"
+  },
+  {
+   "date": "2022-12-31",
+   "excel": "Tarleton State 60 @ Abilene Christian 69",
+   "espn": "Tarleton State Texans 63 vs Abilene Christian Wildcats 69"
+  },
+  {
+   "date": "2022-12-29",
+   "excel": "South Alabama 50 @ Georgia Southern 68",
+   "espn": "South Alabama Jaguars 50 vs Georgia Southern Eagles 64"
+  },
+  {
+   "date": "2022-12-22",
+   "excel": "New Mexico State 47 @ North Carolina A&T 46",
+   "espn": "New Mexico State Aggies 85 vs North Carolina A&T Aggies 76"
+  },
+  {
+   "date": "2022-12-21",
+   "excel": "Chattanooga 75 @ Georgia 72",
+   "espn": "Chattanooga Mocs 65 vs Georgia Bulldogs 72"
+  },
+  {
+   "date": "2022-12-20",
+   "excel": "Wagner 58 @ Delaware State 61",
+   "espn": "Wagner Seahawks 58 vs Delaware State Hornets 51"
+  },
+  {
+   "date": "2022-12-17",
+   "excel": "Louisiana Tech 55 @ UTEP 50",
+   "espn": "Louisiana Tech Bulldogs 55 vs UTEP Miners 60"
+  },
+  {
+   "date": "2022-12-17",
+   "excel": "Texas Southern 63 @ North Carolina A&T 67",
+   "espn": "Texas Southern Tigers 66 vs North Carolina A&T Aggies 67"
+  },
+  {
+   "date": "2022-12-07",
+   "excel": "Loyola Maryland 61 @ Hampton 65",
+   "espn": "Loyola Maryland Greyhounds 61 vs Hampton Pirates 66"
+  },
+  {
+   "date": "2022-12-06",
+   "excel": "South Carolina State 57 @ Winthrop 81",
+   "espn": "South Carolina State Bulldogs 67 vs Winthrop Eagles 81"
+  },
+  {
+   "date": "2022-12-04",
+   "excel": "Nebraska 63 @ Creighton 55",
+   "espn": "Nebraska Cornhuskers 63 vs Creighton Bluejays 53"
+  },
+  {
+   "date": "2022-12-04",
+   "excel": "Georgia State 46 @ Northeastern 56",
+   "espn": "Georgia State Panthers 46 vs Northeastern Huskies 66"
+  },
+  {
+   "date": "2022-11-30",
+   "excel": "Montana State 86 @ Southern Utah 82",
+   "espn": "Montana State Bobcats 86 vs Southern Utah Thunderbirds 83"
+  },
+  {
+   "date": "2022-11-29",
+   "excel": "Weber State 62 @ Tarleton State 75",
+   "espn": "Weber State Wildcats 65 vs Tarleton State Texans 75"
+  },
+  {
+   "date": "2022-11-29",
+   "excel": "Brown 59 @ Central Connecticut 61",
+   "espn": "Brown Bears 59 vs Central Connecticut Blue Devils 51"
+  },
+  {
+   "date": "2022-11-27",
+   "excel": "UC San Diego 64 @ Eastern Michigan 63",
+   "espn": "UC San Diego Tritons 66 vs Eastern Michigan Eagles 63"
+  },
+  {
+   "date": "2022-11-25",
+   "excel": "Stephen F. Austin 44 @ Quinnipiac 48",
+   "espn": "Stephen F. Austin Lumberjacks 44 vs Quinnipiac Bobcats 58"
+  },
+  {
+   "date": "2022-11-23",
+   "excel": "St. Thomas 76 @ Wisc Milwaukee 82",
+   "espn": "St. Thomas Tommies 76 vs Milwaukee Panthers 72"
+  },
+  {
+   "date": "2022-11-23",
+   "excel": "Toledo 59 @ Northern Kentucky 73",
+   "espn": "Toledo Rockets 82 vs Northern Kentucky Norse 69"
+  },
+  {
+   "date": "2022-11-14",
+   "excel": "Florida Atlantic 76 @ Florida 84",
+   "espn": "Florida Atlantic Owls 76 vs Florida Gators 74"
+  },
+  {
+   "date": "2022-11-12",
+   "excel": "Jackson State 79 @ Tulsa 82",
+   "espn": "Jackson State Tigers 79 vs Tulsa Golden Hurricane 85"
+  },
+  {
+   "date": "2023-03-02",
+   "excel": "Jackson State 77 @ Ark Pine Bluff 63",
+   "espn": "Jackson State Tigers 67 vs Arkansas-Pine Bluff Golden Lions 63"
+  },
+  {
+   "date": "2023-02-12",
+   "excel": "Wofford 89 @ NC Greensboro 67",
+   "espn": "Wofford Terriers 89 vs UNC Greensboro Spartans 97"
+  },
+  {
+   "date": "2023-03-18",
+   "excel": "USC Upstate 32 @ Indiana State 67",
+   "espn": "South Carolina Upstate Spartans 62 vs Indiana State Sycamores 67"
+  },
+  {
+   "date": "2022-11-13",
+   "excel": "St. Francis NY 47 @ St. Thomas 84",
+   "espn": "St. Francis Brooklyn Terriers 48 vs St. Thomas Tommies 84"
+  },
+  {
+   "date": "2023-02-09",
+   "excel": "CS Northridge 58 @ CS Bakersfield 83",
+   "espn": "Cal State Northridge Matadors 58 vs Cal State Bakersfield Roadrunners 73"
+  },
+  {
+   "date": "2023-02-16",
+   "excel": "St. Francis PA 72 @ St. Francis NY 64",
+   "espn": "St. Francis Brooklyn Terriers 64 vs Saint Francis Red Wolves 72"
+  },
+  {
+   "date": "2023-01-20",
+   "excel": "St. Francis NY 61 @ St. Francis PA 87",
+   "espn": "Saint Francis Red Wolves 87 vs St. Francis Brooklyn Terriers 61"
+  }
+ ],
+ "unmatched": [
+  {
+   "date": "2022-11-13",
+   "tab": "11-13-22",
+   "time": null,
+   "away": "Arizona State",
+   "home": "Tarleton State",
+   "site": null,
+   "score_1h": [
+    28.0,
+    24.0
+   ],
+   "score_2h": [
+    38.0,
+    43.0
+   ],
+   "score_f": [
+    66.0,
+    67.0
+   ],
+   "open_spread": [
+    -8.5,
+    8.5
+   ],
+   "open_total": 143.5,
+   "ml": [
+    -800.0,
+    550.0
+   ],
+   "close_spread": [
+    -12.0,
+    12.0
+   ],
+   "close_total": 145.5,
+   "h1_spread": [
+    -6.0,
+    6.0
+   ],
+   "h1_total": 68.5,
+   "h2_spread": [
+    -5.5,
+    5.5
+   ],
+   "h2_total": 75.5
+  },
+  {
+   "date": "2022-11-21",
+   "tab": "11-21-22",
+   "time": null,
+   "away": "Southern Illinois",
+   "home": "UNLV",
+   "site": null,
+   "score_1h": [
+    30.0,
+    26.0
+   ],
+   "score_2h": [
+    19.0,
+    30.0
+   ],
+   "score_f": [
+    49.0,
+    56.0
+   ],
+   "open_spread": [
+    -1.0,
+    1.0
+   ],
+   "open_total": 128.5,
+   "ml": [
+    103.0,
+    -123.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 126.0,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 59.0,
+   "h2_spread": [
+    1.5,
+    -1.5
+   ],
+   "h2_total": 67.5
+  },
+  {
+   "date": "2022-11-23",
+   "tab": "11-23-22",
+   "time": null,
+   "away": "California Baptist",
+   "home": "Southern Illinois",
+   "site": null,
+   "score_1h": [
+    26.0,
+    33.0
+   ],
+   "score_2h": [
+    35.0,
+    31.0
+   ],
+   "score_f": [
+    61.0,
+    64.0
+   ],
+   "open_spread": [
+    4.0,
+    -4.0
+   ],
+   "open_total": 120.0,
+   "ml": [
+    132.0,
+    -152.0
+   ],
+   "close_spread": [
+    3.0,
+    -3.0
+   ],
+   "close_total": 120.0,
+   "h1_spread": [
+    1.5,
+    -1.5
+   ],
+   "h1_total": 56.0,
+   "h2_spread": [
+    -0.5,
+    0.5
+   ],
+   "h2_total": 63.5
+  },
+  {
+   "date": "2022-11-24",
+   "tab": "11-24-22",
+   "time": null,
+   "away": "Washington",
+   "home": "Saint Mary's CA",
+   "site": null,
+   "score_1h": [
+    28.0,
+    22.0
+   ],
+   "score_2h": [
+    40.0,
+    42.0
+   ],
+   "score_f": [
+    68.0,
+    64.0
+   ],
+   "open_spread": [
+    11.0,
+    -11.0
+   ],
+   "open_total": 129.0,
+   "ml": [
+    425.0,
+    -550.0
+   ],
+   "close_spread": [
+    10.5,
+    -10.5
+   ],
+   "close_total": 127.0,
+   "h1_spread": [
+    6.0,
+    -6.0
+   ],
+   "h1_total": 59.5,
+   "h2_spread": [
+    9.0,
+    -9.0
+   ],
+   "h2_total": 67.5
+  },
+  {
+   "date": "2022-11-24",
+   "tab": "11-24-22",
+   "time": null,
+   "away": "Portland State",
+   "home": "Gonzaga",
+   "site": null,
+   "score_1h": [
+    31.0,
+    55.0
+   ],
+   "score_2h": [
+    47.0,
+    47.0
+   ],
+   "score_f": [
+    78.0,
+    102.0
+   ],
+   "open_spread": [
+    27.5,
+    -27.5
+   ],
+   "open_total": 161.0,
+   "ml": [
+    3750.0,
+    -9000.0
+   ],
+   "close_spread": [
+    28.0,
+    -28.0
+   ],
+   "close_total": 163.0,
+   "h1_spread": [
+    17.0,
+    -17.0
+   ],
+   "h1_total": 77.5,
+   "h2_spread": [
+    12.0,
+    -12.0
+   ],
+   "h2_total": 86.5
+  },
+  {
+   "date": "2022-12-10",
+   "tab": "12-10-22",
+   "time": "00:30:00",
+   "away": "Loyola Marymount",
+   "home": "Utah State",
+   "site": null,
+   "score_1h": [
+    39.0,
+    36.0
+   ],
+   "score_2h": [
+    28.0,
+    43.0
+   ],
+   "score_f": [
+    67.0,
+    79.0
+   ],
+   "open_spread": [
+    7.5,
+    -7.5
+   ],
+   "open_total": 147.5,
+   "ml": [
+    270.0,
+    -330.0
+   ],
+   "close_spread": [
+    7.5,
+    -7.5
+   ],
+   "close_total": 149.0,
+   "h1_spread": [
+    4.0,
+    -4.0
+   ],
+   "h1_total": 70.5,
+   "h2_spread": [
+    5.5,
+    -5.5
+   ],
+   "h2_total": 79.5
+  },
+  {
+   "date": "2023-02-11",
+   "tab": "2-11-23",
+   "time": "20:00:00",
+   "away": "Wyoming",
+   "home": "Ball State",
+   "site": null,
+   "score_1h": [
+    23.0,
+    41.0
+   ],
+   "score_2h": [
+    40.0,
+    34.0
+   ],
+   "score_f": [
+    63.0,
+    75.0
+   ],
+   "open_spread": [
+    14.0,
+    -14.0
+   ],
+   "open_total": 133.5,
+   "ml": [
+    625.0,
+    -950.0
+   ],
+   "close_spread": [
+    13.0,
+    -13.0
+   ],
+   "close_total": 139.0,
+   "h1_spread": [
+    7.5,
+    -7.5
+   ],
+   "h1_total": 65.5,
+   "h2_spread": [
+    3.5,
+    -3.5
+   ],
+   "h2_total": 73.0
+  },
+  {
+   "date": "2023-03-04",
+   "tab": "3-4-23",
+   "time": null,
+   "away": "San Francisco",
+   "home": "Santa Clara",
+   "site": null,
+   "score_1h": [
+    30.0,
+    29.0
+   ],
+   "score_2h": [
+    63.0,
+    58.0
+   ],
+   "score_f": [
+    93.0,
+    87.0
+   ],
+   "open_spread": [
+    3.0,
+    -3.0
+   ],
+   "open_total": 155.0,
+   "ml": [
+    145.0,
+    -165.0
+   ],
+   "close_spread": [
+    3.5,
+    -3.5
+   ],
+   "close_total": 156.5,
+   "h1_spread": [
+    2.0,
+    -2.0
+   ],
+   "h1_total": 74.0,
+   "h2_spread": [
+    3.5,
+    -3.5
+   ],
+   "h2_total": 81.0
+  },
+  {
+   "date": "2023-03-25",
+   "tab": "3-25-23",
+   "time": null,
+   "away": "Florida Atlantic",
+   "home": "Michigan State",
+   "site": null,
+   "score_1h": [
+    42.0,
+    38.0
+   ],
+   "score_2h": [
+    37.0,
+    38.0
+   ],
+   "score_f": [
+    79.0,
+    76.0
+   ],
+   "open_spread": [
+    2.0,
+    -2.0
+   ],
+   "open_total": 143.5,
+   "ml": [
+    112.0,
+    -132.0
+   ],
+   "close_spread": [
+    1.5,
+    -1.5
+   ],
+   "close_total": 143.5,
+   "h1_spread": [
+    0.5,
+    -0.5
+   ],
+   "h1_total": 67.5,
+   "h2_spread": [
+    2.0,
+    -2.0
+   ],
+   "h2_total": 78.0
+  }
+ ]
+}

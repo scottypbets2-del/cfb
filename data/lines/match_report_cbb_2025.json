@@ -1,0 +1,68 @@
+{
+ "season": 2025,
+ "excel_games": 825,
+ "matched": 824,
+ "score_mismatches": [
+  {
+   "date": "2024-11-22",
+   "excel": "East Carolina 37 @ Stetson 33",
+   "espn": "East Carolina Pirates 71 vs Stetson Hatters 64"
+  },
+  {
+   "date": "2024-11-22",
+   "excel": "Ohio 46 @ Portland 30",
+   "espn": "Ohio Bobcats 85 vs Portland Pilots 73"
+  },
+  {
+   "date": "2024-11-22",
+   "excel": "Drake 32 @ Florida Atlantic 28",
+   "espn": "Drake Bulldogs 75 vs Florida Atlantic Owls 63"
+  },
+  {
+   "date": "2024-11-10",
+   "excel": "Binghamton 68 @ Miami Florida 88",
+   "espn": "Binghamton Bearcats 64 vs Miami Hurricanes 88"
+  },
+  {
+   "date": "2024-11-08",
+   "excel": "Davidson 51 @ Bowling Green 85",
+   "espn": "Davidson Wildcats 91 vs Bowling Green Falcons 85"
+  },
+  {
+   "date": "2024-11-22",
+   "excel": "Northeastern 30 @ Florida Intl 27",
+   "espn": "Northeastern Huskies 60 vs Florida International Panthers 58"
+  }
+ ],
+ "unmatched": [
+  {
+   "date": "2024-11-22",
+   "tab": "11-22-24",
+   "time": "00:30:00",
+   "away": "North Carolina",
+   "home": "Hawaii",
+   "site": null,
+   "score_1h": [
+    null,
+    null
+   ],
+   "score_2h": [
+    null,
+    null
+   ],
+   "score_f": null,
+   "open_spread": [
+    -16.0,
+    16.0
+   ],
+   "open_total": 151.0,
+   "ml": null,
+   "close_spread": null,
+   "close_total": null,
+   "h1_spread": null,
+   "h1_total": null,
+   "h2_spread": null,
+   "h2_total": null
+  }
+ ]
+}
