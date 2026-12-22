@@ -1,0 +1,1200 @@
+{
+ "events": 88,
+ "coverage": {
+  "betonlineag": {
+   "h1": 23,
+   "fg": 39
+  },
+  "betus": {
+   "h1": 23,
+   "fg": 23
+  }
+ },
+ "markets": {
+  "Georgia Tech Yellow Jackets @ Penn State Nittany Lions": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Lindenwood Lions @ IUPUI Jaguars": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "LSU Tigers @ Texas Longhorns": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "La Salle Explorers @ Miami Hurricanes": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Kansas Jayhawks @ Indiana Hoosiers": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "LIU Sharks @ Rutgers Scarlet Knights": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "NJIT Highlanders @ Niagara Purple Eagles": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Sacred Heart Pioneers @ Providence Friars": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Ball State Cardinals @ Indiana St Sycamores": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Albany Great Danes @ Drexel Dragons": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Baylor Bears @ Michigan St Spartans": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "UMKC Kangaroos @ Bowling Green Falcons": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Towson Tigers @ Bryant Bulldogs": {},
+  "Dartmouth Big Green @ Le Moyne Dolphins": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Florida Gulf Coast Eagles @ Mercer Bears": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "James Madison Dukes @ Hampton Pirates": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Norfolk St Spartans @ Hofstra Pride": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Kennesaw St Owls @ Presbyterian Blue Hose": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Rider Broncs @ Monmouth Hawks": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "South Carolina St Bulldogs @ Pittsburgh Panthers": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Santa Clara Broncos @ Washington St Cougars": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Southern Jaguars @ Tulane Green Wave": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Temple Owls @ VCU Rams": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Western Michigan Broncos @ UIC Flames": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Georgetown Hoyas @ Notre Dame Fighting Irish": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Eastern Michigan Eagles @ Michigan Wolverines": {
+   "betonlineag": [
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Texas A&M Aggies @ Houston Cougars": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Austin Peay Governors @ Western Kentucky Hilltoppers": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Belmont Bruins @ Samford Bulldogs": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Clemson Tigers @ Memphis Tigers": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "UNC Wilmington Seahawks @ Georgia Southern Eagles": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Missouri St Bears @ Tulsa Golden Hurricane": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Rice Owls @ Northwestern St Demons": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "UCLA Bruins @ Ohio State Buckeyes": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Radford Highlanders @ Bucknell Bison": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Fordham Rams @ St. John's Red Storm": {
+   "betonlineag": [
+    "h2h",
+    "player_assists",
+    "player_points",
+    "player_rebounds",
+    "player_threes",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  },
+  "Appalachian St Mountaineers @ Gardner-Webb Bulldogs": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Evansville Purple Aces @ Bellarmine Knights": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Chicago St Cougars @ Valparaiso Beacons": {
+   "betonlineag": [
+    "spreads",
+    "totals"
+   ]
+  },
+  "Florida Atlantic Owls @ St. Bonaventure Bonnies": {
+   "betonlineag": [
+    "h2h",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ],
+   "betus": [
+    "h2h",
+    "h2h_h1",
+    "spreads",
+    "spreads_h1",
+    "totals",
+    "totals_h1"
+   ]
+  }
+ },
+ "games": [
+  {
+   "game": "Georgia Tech Yellow Jackets @ Penn State Nittany Lions",
+   "tip": "2023-12-16T17:00:00Z",
+   "snapshot": "2023-12-16T16:55:38Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "Georgia Tech Yellow Jackets",
+       null,
+       144
+      ],
+      [
+       "Penn State Nittany Lions",
+       null,
+       -164
+      ]
+     ],
+     "spreads": [
+      [
+       "Georgia Tech Yellow Jackets",
+       3.0,
+       -105
+      ],
+      [
+       "Penn State Nittany Lions",
+       -3.0,
+       -115
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       148.5,
+       -115
+      ],
+      [
+       "Under",
+       148.5,
+       -105
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Georgia Tech Yellow Jackets",
+       1.5,
+       -107
+      ],
+      [
+       "Penn State Nittany Lions",
+       -1.5,
+       -113
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       69.5,
+       -105
+      ],
+      [
+       "Under",
+       69.5,
+       -115
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "Georgia Tech Yellow Jackets",
+       null,
+       140
+      ],
+      [
+       "Penn State Nittany Lions",
+       null,
+       -160
+      ]
+     ],
+     "spreads": [
+      [
+       "Georgia Tech Yellow Jackets",
+       3.5,
+       -110
+      ],
+      [
+       "Penn State Nittany Lions",
+       -3.5,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       148.0,
+       -112
+      ],
+      [
+       "Under",
+       148.0,
+       -108
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Georgia Tech Yellow Jackets",
+       1.5,
+       -105
+      ],
+      [
+       "Penn State Nittany Lions",
+       -1.5,
+       -115
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       69.5,
+       -105
+      ],
+      [
+       "Under",
+       69.5,
+       -115
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "Lindenwood Lions @ IUPUI Jaguars",
+   "tip": "2023-12-16T17:00:00Z",
+   "snapshot": "2023-12-16T16:55:38Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "IUPUI Jaguars",
+       null,
+       -143
+      ],
+      [
+       "Lindenwood Lions",
+       null,
+       122
+      ]
+     ],
+     "spreads": [
+      [
+       "IUPUI Jaguars",
+       -2.0,
+       -110
+      ],
+      [
+       "Lindenwood Lions",
+       2.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       140.0,
+       -110
+      ],
+      [
+       "Under",
+       140.0,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "IUPUI Jaguars",
+       -1.0,
+       -115
+      ],
+      [
+       "Lindenwood Lions",
+       1.0,
+       -105
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       66.0,
+       -118
+      ],
+      [
+       "Under",
+       66.0,
+       -102
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "IUPUI Jaguars",
+       null,
+       -142
+      ],
+      [
+       "Lindenwood Lions",
+       null,
+       122
+      ]
+     ],
+     "spreads": [
+      [
+       "IUPUI Jaguars",
+       -2.0,
+       -110
+      ],
+      [
+       "Lindenwood Lions",
+       2.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       139.5,
+       -110
+      ],
+      [
+       "Under",
+       139.5,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "IUPUI Jaguars",
+       -1.0,
+       -115
+      ],
+      [
+       "Lindenwood Lions",
+       1.0,
+       -105
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       66.0,
+       -110
+      ],
+      [
+       "Under",
+       66.0,
+       -110
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "LSU Tigers @ Texas Longhorns",
+   "tip": "2023-12-16T17:00:00Z",
+   "snapshot": "2023-12-16T16:55:38Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "LSU Tigers",
+       null,
+       265
+      ],
+      [
+       "Texas Longhorns",
+       null,
+       -312
+      ]
+     ],
+     "spreads": [
+      [
+       "LSU Tigers",
+       7.0,
+       -106
+      ],
+      [
+       "Texas Longhorns",
+       -7.0,
+       -114
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       143.5,
+       -110
+      ],
+      [
+       "Under",
+       143.5,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "LSU Tigers",
+       4.0,
+       -115
+      ],
+      [
+       "Texas Longhorns",
+       -4.0,
+       -105
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       68.0,
+       -130
+      ],
+      [
+       "Under",
+       68.0,
+       110
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "LSU Tigers",
+       null,
+       256
+      ],
+      [
+       "Texas Longhorns",
+       null,
+       -310
+      ]
+     ],
+     "spreads": [
+      [
+       "LSU Tigers",
+       7.0,
+       -110
+      ],
+      [
+       "Texas Longhorns",
+       -7.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       144.0,
+       -110
+      ],
+      [
+       "Under",
+       144.0,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "LSU Tigers",
+       4.0,
+       -115
+      ],
+      [
+       "Texas Longhorns",
+       -4.0,
+       -105
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       68.0,
+       -110
+      ],
+      [
+       "Under",
+       68.0,
+       -110
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "La Salle Explorers @ Miami Hurricanes",
+   "tip": "2023-12-16T17:00:00Z",
+   "snapshot": "2023-12-16T16:55:38Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "La Salle Explorers",
+       null,
+       870
+      ],
+      [
+       "Miami Hurricanes",
+       null,
+       -1429
+      ]
+     ],
+     "spreads": [
+      [
+       "La Salle Explorers",
+       15.0,
+       -105
+      ],
+      [
+       "Miami Hurricanes",
+       -15.0,
+       -115
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       155.0,
+       -115
+      ],
+      [
+       "Under",
+       155.0,
+       -105
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "La Salle Explorers",
+       9.0,
+       -102
+      ],
+      [
+       "Miami Hurricanes",
+       -9.0,
+       -118
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       74.0,
+       -125
+      ],
+      [
+       "Under",
+       74.0,
+       105
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "La Salle Explorers",
+       null,
+       920
+      ],
+      [
+       "Miami Hurricanes",
+       null,
+       -1800
+      ]
+     ],
+     "spreads": [
+      [
+       "La Salle Explorers",
+       15.5,
+       -110
+      ],
+      [
+       "Miami Hurricanes",
+       -15.5,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       155.5,
+       -110
+      ],
+      [
+       "Under",
+       155.5,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "La Salle Explorers",
+       9.5,
+       -110
+      ],
+      [
+       "Miami Hurricanes",
+       -9.5,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       74.0,
+       -110
+      ],
+      [
+       "Under",
+       74.0,
+       -110
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "game": "Kansas Jayhawks @ Indiana Hoosiers",
+   "tip": "2023-12-16T17:30:00Z",
+   "snapshot": "2023-12-16T17:25:39Z",
+   "books": {
+    "betonlineag": {
+     "h2h": [
+      [
+       "Indiana Hoosiers",
+       null,
+       265
+      ],
+      [
+       "Kansas Jayhawks",
+       null,
+       -312
+      ]
+     ],
+     "spreads": [
+      [
+       "Indiana Hoosiers",
+       7.0,
+       -110
+      ],
+      [
+       "Kansas Jayhawks",
+       -7.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       147.0,
+       -105
+      ],
+      [
+       "Under",
+       147.0,
+       -115
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Indiana Hoosiers",
+       4.0,
+       -110
+      ],
+      [
+       "Kansas Jayhawks",
+       -4.0,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       69.5,
+       -115
+      ],
+      [
+       "Under",
+       69.5,
+       -105
+      ]
+     ]
+    },
+    "betus": {
+     "h2h": [
+      [
+       "Indiana Hoosiers",
+       null,
+       256
+      ],
+      [
+       "Kansas Jayhawks",
+       null,
+       -310
+      ]
+     ],
+     "spreads": [
+      [
+       "Indiana Hoosiers",
+       7.0,
+       -110
+      ],
+      [
+       "Kansas Jayhawks",
+       -7.0,
+       -110
+      ]
+     ],
+     "totals": [
+      [
+       "Over",
+       146.5,
+       -110
+      ],
+      [
+       "Under",
+       146.5,
+       -110
+      ]
+     ],
+     "spreads_h1": [
+      [
+       "Indiana Hoosiers",
+       4.0,
+       -110
+      ],
+      [
+       "Kansas Jayhawks",
+       -4.0,
+       -110
+      ]
+     ],
+     "totals_h1": [
+      [
+       "Over",
+       69.5,
+       -115
+      ],
+      [
+       "Under",
+       69.5,
+       -105
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "credits_left": "3559"
+}
