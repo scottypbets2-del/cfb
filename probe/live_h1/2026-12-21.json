@@ -7477,6 +7477,11 @@
     "at": "2026-12-22T00:27:13+00:00",
     "mins_to_ko": 2.8,
     "books": {}
+   },
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 0.7,
+    "books": {}
    }
   ]
  },
@@ -7500,6 +7505,11 @@
    {
     "at": "2026-12-22T00:27:13+00:00",
     "mins_to_ko": 2.8,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 0.7,
     "books": {}
    }
   ]
@@ -7525,6 +7535,11 @@
     "at": "2026-12-22T00:27:13+00:00",
     "mins_to_ko": 2.8,
     "books": {}
+   },
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 0.7,
+    "books": {}
    }
   ]
  },
@@ -7534,7 +7549,18 @@
   "away": "Lipscomb Bisons",
   "home": "Austin Peay Governors",
   "kickoff": "2026-12-22T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 30.7,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:31:19+00:00",
+    "mins_to_ko": 28.7,
+    "books": {}
+   }
+  ]
  },
  "f290dd1d90896d25e7700c5440891d87": {
   "sport": "basketball_ncaab",
@@ -7542,7 +7568,158 @@
   "away": "Green Bay Phoenix",
   "home": "South Dakota St Jackrabbits",
   "kickoff": "2026-12-22T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 30.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:27:36Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:28:31Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Green Bay Phoenix": [
+        3.0,
+        -110
+       ],
+       "South Dakota St Jackrabbits": [
+        -3.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T00:29:17Z",
+      "total": {
+       "Over": [
+        68.5,
+        -108
+       ],
+       "Under": [
+        68.5,
+        -112
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:31:19+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:31:13Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Green Bay Phoenix": [
+        2.5,
+        -105
+       ],
+       "South Dakota St Jackrabbits": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:31:15Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Green Bay Phoenix": [
+        3.0,
+        -110
+       ],
+       "South Dakota St Jackrabbits": [
+        -3.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T00:30:33Z",
+      "total": {
+       "Over": [
+        68.5,
+        -108
+       ],
+       "Under": [
+        68.5,
+        -112
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "e3a5bae98bdfc4ed9424ce67044f515e": {
   "sport": "basketball_ncaab",
@@ -7550,7 +7727,158 @@
   "away": "Lindenwood Lions",
   "home": "Kansas St Wildcats",
   "kickoff": "2026-12-22T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 30.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -110
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:29:14Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -110
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:28:31Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -113
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T00:29:16Z",
+      "total": {
+       "Over": [
+        71.5,
+        -116
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:31:19+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -110
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:30:22Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -110
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:31:15Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -10.5,
+        -113
+       ],
+       "Lindenwood Lions": [
+        10.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T00:30:37Z",
+      "total": {
+       "Over": [
+        71.5,
+        -116
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0470c3ebf82eda785761a3d43ebc6fc3": {
   "sport": "basketball_ncaab",
@@ -7558,7 +7886,158 @@
   "away": "New Mexico Lobos",
   "home": "Oregon St Beavers",
   "kickoff": "2026-12-22T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 30.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -108
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T00:29:06Z",
+      "total": {
+       "Over": [
+        78.5,
+        -110
+       ],
+       "Under": [
+        78.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -110
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:28:31Z",
+      "total": {
+       "Over": [
+        78.5,
+        -110
+       ],
+       "Under": [
+        78.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -106
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T00:29:16Z",
+      "total": {
+       "Over": [
+        79.0,
+        -104
+       ],
+       "Under": [
+        79.0,
+        -117
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:31:19+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -108
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T00:30:23Z",
+      "total": {
+       "Over": [
+        78.5,
+        -110
+       ],
+       "Under": [
+        78.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -110
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:31:15Z",
+      "total": {
+       "Over": [
+        78.5,
+        -110
+       ],
+       "Under": [
+        78.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "New Mexico Lobos": [
+        -1.0,
+        -106
+       ],
+       "Oregon St Beavers": [
+        1.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T00:30:33Z",
+      "total": {
+       "Over": [
+        79.0,
+        -104
+       ],
+       "Under": [
+        79.0,
+        -117
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7641f9cb08fd9c9949110230c6870e13": {
   "sport": "basketball_ncaab",
@@ -7566,7 +8045,158 @@
   "away": "The Citadel Bulldogs",
   "home": "North Carolina Tar Heels",
   "kickoff": "2026-12-22T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 30.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.0,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:28:22Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.0,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:28:31Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -16.0,
+        -103
+       ],
+       "The Citadel Bulldogs": [
+        16.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:29:16Z",
+      "total": {
+       "Over": [
+        72.0,
+        -113
+       ],
+       "Under": [
+        72.0,
+        -107
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T00:31:19+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.0,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:30:48Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -15.0,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T00:31:15Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "North Carolina Tar Heels": [
+        -16.0,
+        -103
+       ],
+       "The Citadel Bulldogs": [
+        16.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T00:30:33Z",
+      "total": {
+       "Over": [
+        72.0,
+        -113
+       ],
+       "Under": [
+        72.0,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "162c82b6c1837774fd4d4924a7affc2b": {
   "sport": "basketball_ncaab",
@@ -7574,7 +8204,18 @@
   "away": "Prairie View Panthers",
   "home": "Texas Longhorns",
   "kickoff": "2026-12-22T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 30.7,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:31:19+00:00",
+    "mins_to_ko": 28.7,
+    "books": {}
+   }
+  ]
  },
  "140a3e4a93c6555736cd10f0e09befc1": {
   "sport": "basketball_ncaab",
@@ -7582,7 +8223,18 @@
   "away": "Stephen F. Austin Lumberjacks",
   "home": "Texas A&M-CC Islanders",
   "kickoff": "2026-12-22T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T00:29:16+00:00",
+    "mins_to_ko": 30.7,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T00:31:19+00:00",
+    "mins_to_ko": 28.7,
+    "books": {}
+   }
+  ]
  },
  "de992714bdbc25b8457c213bbb89231e": {
   "sport": "basketball_ncaab",
