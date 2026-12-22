@@ -9272,6 +9272,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:26:23+00:00",
+    "mins_to_ko": 3.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Providence Friars": [
+        -0.5,
+        100
+       ],
+       "Villanova Wildcats": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T23:25:58Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Providence Friars": [
+        0.0,
+        -110
+       ],
+       "Villanova Wildcats": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:25:47Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Providence Friars": [
+        -0.5,
+        -102
+       ],
+       "Villanova Wildcats": [
+        0.5,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T23:25:32Z",
+      "total": {
+       "Over": [
+        67.5,
+        -106
+       ],
+       "Under": [
+        67.5,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T23:28:25+00:00",
+    "mins_to_ko": 1.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Providence Friars": [
+        -0.5,
+        100
+       ],
+       "Villanova Wildcats": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T23:28:17Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Providence Friars": [
+        0.0,
+        -110
+       ],
+       "Villanova Wildcats": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:27:33Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Providence Friars": [
+        -0.5,
+        100
+       ],
+       "Villanova Wildcats": [
+        0.5,
+        -119
+       ]
+      },
+      "updated": "2026-12-22T23:27:52Z",
+      "total": {
+       "Over": [
+        67.5,
+        -106
+       ],
+       "Under": [
+        67.5,
+        -114
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": -0.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Providence Friars": [
+        -0.5,
+        100
+       ],
+       "Villanova Wildcats": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T23:29:26Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Providence Friars": [
+        0.0,
+        -110
+       ],
+       "Villanova Wildcats": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:29:22Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Providence Friars": [
+        -0.5,
+        100
+       ],
+       "Villanova Wildcats": [
+        0.5,
+        -119
+       ]
+      },
+      "updated": "2026-12-22T23:30:10Z",
+      "total": {
+       "Over": [
+        67.5,
+        -106
+       ],
+       "Under": [
+        67.5,
+        -114
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9281,7 +9506,83 @@
   "away": "Central Michigan Chippewas",
   "home": "Arkansas Razorbacks",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Arkansas Razorbacks": [
+        -16.0,
+        -105
+       ],
+       "Central Michigan Chippewas": [
+        16.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:29:25Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arkansas Razorbacks": [
+        -16.5,
+        -110
+       ],
+       "Central Michigan Chippewas": [
+        16.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        75.0,
+        -110
+       ],
+       "Under": [
+        75.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arkansas Razorbacks": [
+        -15.5,
+        -116
+       ],
+       "Central Michigan Chippewas": [
+        15.5,
+        -102
+       ]
+      },
+      "updated": "2026-12-22T23:30:10Z",
+      "total": {
+       "Over": [
+        74.0,
+        -111
+       ],
+       "Under": [
+        74.0,
+        -109
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "dcdadc5ec2048675361d7a1d43dd0b4e": {
   "sport": "basketball_ncaab",
@@ -9289,7 +9590,37 @@
   "away": "Stonehill Skyhawks",
   "home": "Boston College Eagles",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Boston College Eagles": [
+        -12.5,
+        -115
+       ],
+       "Stonehill Skyhawks": [
+        12.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:29:48Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "936fa9618cbaadcda7bd3a7db7ce6ae0": {
   "sport": "basketball_ncaab",
@@ -9297,7 +9628,37 @@
   "away": "Bryant Bulldogs",
   "home": "George Mason Patriots",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bryant Bulldogs": [
+        9.5,
+        -105
+       ],
+       "George Mason Patriots": [
+        -9.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:29:46Z",
+      "total": {
+       "Over": [
+        62.5,
+        -115
+       ],
+       "Under": [
+        62.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5e06d760fb27eeb8419051dc70de0846": {
   "sport": "basketball_ncaab",
@@ -9305,7 +9666,83 @@
   "away": "South Florida Bulls",
   "home": "Charleston Cougars",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Charleston Cougars": [
+        1.5,
+        -115
+       ],
+       "South Florida Bulls": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:29:47Z",
+      "total": {
+       "Over": [
+        81.5,
+        -115
+       ],
+       "Under": [
+        81.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charleston Cougars": [
+        1.5,
+        -110
+       ],
+       "South Florida Bulls": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        82.0,
+        -105
+       ],
+       "Under": [
+        82.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charleston Cougars": [
+        1.0,
+        -102
+       ],
+       "South Florida Bulls": [
+        -1.0,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T23:30:08Z",
+      "total": {
+       "Over": [
+        82.0,
+        -105
+       ],
+       "Under": [
+        82.0,
+        -116
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "54240e03bbca6c4f0995fecdb18b7f25": {
   "sport": "basketball_ncaab",
@@ -9313,7 +9750,83 @@
   "away": "Samford Bulldogs",
   "home": "Chattanooga Mocs",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -2.0,
+        -105
+       ],
+       "Samford Bulldogs": [
+        2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:29:46Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -2.0,
+        -105
+       ],
+       "Samford Bulldogs": [
+        2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -2.0,
+        -106
+       ],
+       "Samford Bulldogs": [
+        2.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T23:29:44Z",
+      "total": {
+       "Over": [
+        70.0,
+        -112
+       ],
+       "Under": [
+        70.0,
+        -108
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7ff6afe60ca8b56b0d482ea7d9379fec": {
   "sport": "basketball_ncaab",
@@ -9321,7 +9834,60 @@
   "away": "Marist Red Foxes",
   "home": "Cincinnati Bearcats",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "betus": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        -17.0,
+        -110
+       ],
+       "Marist Red Foxes": [
+        17.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        -17.0,
+        -107
+       ],
+       "Marist Red Foxes": [
+        17.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T23:29:44Z",
+      "total": {
+       "Over": [
+        63.0,
+        -102
+       ],
+       "Under": [
+        63.0,
+        -118
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "dc0f8506f586d7f57c28c2d1b53f822b": {
   "sport": "basketball_ncaab",
@@ -9329,7 +9895,83 @@
   "away": "Southern Illinois Salukis",
   "home": "Drake Bulldogs",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Drake Bulldogs": [
+        -2.0,
+        -110
+       ],
+       "Southern Illinois Salukis": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:30:12Z",
+      "total": {
+       "Over": [
+        69.0,
+        -105
+       ],
+       "Under": [
+        69.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Drake Bulldogs": [
+        -2.0,
+        -115
+       ],
+       "Southern Illinois Salukis": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        69.0,
+        -105
+       ],
+       "Under": [
+        69.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Drake Bulldogs": [
+        -2.0,
+        -109
+       ],
+       "Southern Illinois Salukis": [
+        2.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-22T23:29:21Z",
+      "total": {
+       "Over": [
+        69.0,
+        -107
+       ],
+       "Under": [
+        69.0,
+        -113
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "99f07de03e6faafeb7a85c1044610e4b": {
   "sport": "basketball_ncaab",
@@ -9337,7 +9979,83 @@
   "away": "Furman Paladins",
   "home": "East Tennessee St Buccaneers",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "East Tennessee St Buccaneers": [
+        -1.0,
+        -110
+       ],
+       "Furman Paladins": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:29:46Z",
+      "total": {
+       "Over": [
+        68.5,
+        -115
+       ],
+       "Under": [
+        68.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "East Tennessee St Buccaneers": [
+        -0.5,
+        -110
+       ],
+       "Furman Paladins": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "East Tennessee St Buccaneers": [
+        -1.0,
+        -110
+       ],
+       "Furman Paladins": [
+        1.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-22T23:29:44Z",
+      "total": {
+       "Over": [
+        68.5,
+        -113
+       ],
+       "Under": [
+        68.5,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "3975f16f96c4560e537b50a74ad72d3b": {
   "sport": "basketball_ncaab",
@@ -9345,7 +10063,37 @@
   "away": "Elon Phoenix",
   "home": "Radford Highlanders",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Elon Phoenix": [
+        0.5,
+        -120
+       ],
+       "Radford Highlanders": [
+        -0.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T23:29:25Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "3fddd03e40aeade174935ee13fda76ca": {
   "sport": "basketball_ncaab",
@@ -9353,7 +10101,13 @@
   "away": "Fairleigh Dickinson Knights",
   "home": "Indiana Hoosiers",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {}
+   }
+  ]
  },
  "461d43721f356331d88f41379277f80d": {
   "sport": "basketball_ncaab",
@@ -9361,7 +10115,83 @@
   "away": "UC Santa Barbara Gauchos",
   "home": "Fresno St Bulldogs",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        2.5,
+        -110
+       ],
+       "UC Santa Barbara Gauchos": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:30:11Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        3.0,
+        -115
+       ],
+       "UC Santa Barbara Gauchos": [
+        -3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        2.5,
+        -108
+       ],
+       "UC Santa Barbara Gauchos": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:29:46Z",
+      "total": {
+       "Over": [
+        69.0,
+        -108
+       ],
+       "Under": [
+        69.0,
+        -112
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0de18895300a5001a7fffd694f231a05": {
   "sport": "basketball_ncaab",
@@ -9369,7 +10199,37 @@
   "away": "Longwood Lancers",
   "home": "Georgia Tech Yellow Jackets",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Georgia Tech Yellow Jackets": [
+        -5.5,
+        -115
+       ],
+       "Longwood Lancers": [
+        5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:29:27Z",
+      "total": {
+       "Over": [
+        78.5,
+        -115
+       ],
+       "Under": [
+        78.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "22c2031aa9f0baeab4d708bd0198429f": {
   "sport": "basketball_ncaab",
@@ -9377,7 +10237,83 @@
   "away": "Wright St Raiders",
   "home": "Miami (OH) RedHawks",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Miami (OH) RedHawks": [
+        -2.0,
+        -110
+       ],
+       "Wright St Raiders": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:29:25Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Miami (OH) RedHawks": [
+        -2.0,
+        -115
+       ],
+       "Wright St Raiders": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        75.5,
+        -115
+       ],
+       "Under": [
+        75.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Miami (OH) RedHawks": [
+        -2.0,
+        -107
+       ],
+       "Wright St Raiders": [
+        2.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T23:29:46Z",
+      "total": {
+       "Over": [
+        76.5,
+        -108
+       ],
+       "Under": [
+        76.5,
+        -112
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "88163cc57dca941d83a37b48338bef31": {
   "sport": "basketball_ncaab",
@@ -9385,7 +10321,13 @@
   "away": "Morgan St Bears",
   "home": "VCU Rams",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {}
+   }
+  ]
  },
  "168eb4af13d711a495d1e81796ba0a2b": {
   "sport": "basketball_ncaab",
@@ -9393,7 +10335,83 @@
   "away": "Saint Joseph's Hawks",
   "home": "Penn State Nittany Lions",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Penn State Nittany Lions": [
+        -0.5,
+        100
+       ],
+       "Saint Joseph's Hawks": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T23:29:25Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Penn State Nittany Lions": [
+        0.5,
+        -115
+       ],
+       "Saint Joseph's Hawks": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Penn State Nittany Lions": [
+        -0.5,
+        -101
+       ],
+       "Saint Joseph's Hawks": [
+        0.5,
+        -118
+       ]
+      },
+      "updated": "2026-12-22T23:29:23Z",
+      "total": {
+       "Over": [
+        70.0,
+        -111
+       ],
+       "Under": [
+        70.0,
+        -109
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "99d802e08381e153c1038a00e358cb9c": {
   "sport": "basketball_ncaab",
@@ -9401,7 +10419,83 @@
   "away": "Temple Owls",
   "home": "Princeton Tigers",
   "kickoff": "2026-12-23T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-22T23:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Princeton Tigers": [
+        -0.5,
+        -105
+       ],
+       "Temple Owls": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:29:46Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Princeton Tigers": [
+        0.0,
+        -110
+       ],
+       "Temple Owls": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:30:18Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Princeton Tigers": [
+        -0.5,
+        -105
+       ],
+       "Temple Owls": [
+        0.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-22T23:29:23Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "89dc45115c108bf6665bc612db697760": {
   "sport": "basketball_ncaab",
