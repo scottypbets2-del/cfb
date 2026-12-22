@@ -9,6 +9,7 @@ on:
     inputs:
       test_alert: {description: "Send a test alert to the phone", type: boolean, default: false}
       test_fg_alert: {description: "Send a test Full Game alert to the phone", type: boolean, default: false}
+      test_1h_alert: {description: "Send a test 1st Half alert to the phone", type: boolean, default: false}
       minutes: {description: "How long to keep checking (minutes)", type: string, default: "300"}
 permissions:
   contents: write
@@ -34,10 +35,17 @@ jobs:
           python -c "import sys; sys.path.insert(0,'system'); import fgplays as F; F.notify({'system':'Full Game test','units':1,'pick':'Test alert','game':'Full Game System Plays','why':['If you can read this, Full Game alerts land in their own thread.']}); print('full game test sent')"
         env:
           NTFY_TOPIC_FG: ${{ secrets.NTFY_TOPIC_FGCFB }}
+      - name: Test 1st Half alert (manual)
+        if: inputs.test_1h_alert
+        run: |
+          python -c "import sys; sys.path.insert(0,'system'); import h1plays as F; F.notify({'units':1,'pick':'Test alert','game':'1st Half System Plays','why':['If you can read this, 1st Half alerts land in their own thread.']}); print('1h test sent')"
+        env:
+          NTFY_TOPIC_1H: ${{ secrets.NTFY_TOPIC_1HCFB }}
       - name: Live loop
         run: bash system/live_loop.sh
         env:
           THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_2HCFB }}
           NTFY_TOPIC_FG: ${{ secrets.NTFY_TOPIC_FGCFB }}
+          NTFY_TOPIC_1H: ${{ secrets.NTFY_TOPIC_1HCFB }}
           LOOP_SECONDS_MIN: ${{ inputs.minutes || '300' }}
