@@ -72,6 +72,7 @@ def build_table(G):
     t = json.load(open(os.path.join(ROOT, "data", "system", TABLE)))
     tab = {k: collections.defaultdict(lambda: [0, 0], {float(m): list(v) for m, v in t[k].items()}) for k in ("sp", "O", "U")}
     rec = collections.defaultdict(lambda: [0, 0])
+    ourec = collections.defaultdict(lambda: [0, 0])      # 2nd-half over/under record this season [overs, unders]
     cur = max((v["season"] for v in G.values()), default=None)
     for gid, v in G.items():
         tid, g = next(iter(v["sides"].items()))
@@ -94,7 +95,10 @@ def build_table(G):
             d1 = h1a + h1b - h1["total"]; d2 = h2a + h2b - h2["total"]
             if d1 and d2:
                 tab["O" if d1 > 0 else "U"][row(d1)][0 if d2 > 0 else 1] += 1
-    return tab, rec, cur
+            if d2 and v["season"] == cur:
+                ourec[tid][0 if d2 > 0 else 1] += 1
+                ourec[g["opp"]["id"]][0 if d2 > 0 else 1] += 1
+    return tab, rec, cur, ourec
 
 
 # ---------- 1st-half closing lines saved before kickoff ----------
@@ -221,7 +225,7 @@ def main():
     store = json.load(open(PLAYS)) if os.path.exists(PLAYS) else {"plays": []}
     seen = {(p["id"], p["market"]) for p in store["plays"]}
     G = site_games()
-    tab, rec, season = build_table(G)
+    tab, rec, season, ourec = build_table(G)
     closers = h1_closers()
     h1_f = os.path.join(ROOT, "data", "lines", H1_FILE)      # feeds the 1st-half lines on the team pages
     h1_saved = json.load(open(h1_f)) if os.path.exists(h1_f) else {}
@@ -276,12 +280,20 @@ def main():
             if d1:
                 k = "O" if d1 > 0 else "U"
                 w, l = tab[k][row(d1)]
-                if units(w, l) >= TH:
-                    over = w >= l
-                    why = [f'1H: {"Over" if d1 > 0 else "Under"} by {abs(d1):g} ({h1a + h1h} pts vs {ln["total"]:g})',
-                           f'Table "{"Over" if d1 > 0 else "Under"} by {row(d1):g}{"+" if row(d1) == 40 else ""}": O {w} - U {l}, {units(w, l):+.1f}u']
-                    new.append(dict(base, market="2H total", pick=f'2H {"Over" if over else "Under"}', side="over" if over else "under",
-                                    units=1, rules=["Table"], why=why))
+                r1 = ("over" if w >= l else "under") if units(w, l) >= TH else None
+                r2 = None
+                if CBB:      # basketball: both teams' 2nd-half O/U records agree (+2 or better the same way)
+                    oa, oh = ourec[a["id"]], ourec[h["id"]]
+                    da, dh = oa[0] - oa[1], oh[0] - oh[1]
+                    r2 = "over" if (da >= GAP and dh >= GAP) else ("under" if (da <= -GAP and dh <= -GAP) else None)
+                if (r1 or r2) and not (r1 and r2 and r1 != r2):
+                    side = r1 or r2
+                    n = 2 if (r1 and r2) else 1
+                    why = [f'1H: {"Over" if d1 > 0 else "Under"} by {abs(d1):g} ({h1a + h1h} pts vs {ln["total"]:g})']
+                    if r1: why.append(f'Table "{"Over" if d1 > 0 else "Under"} by {row(d1):g}{"+" if row(d1) == 40 else ""}": O {w:g} - U {l:g}, {units(w, l):+.1f}u')
+                    if CBB: why.append(f'2H O/U: {a["short"]} {oa[0]}-{oa[1]}, {h["short"]} {oh[0]}-{oh[1]}')
+                    new.append(dict(base, market="2H total", pick=f'2H {"Over" if side == "over" else "Under"}', side=side,
+                                    units=n, rules=[x for x, y in (("Table", r1), ("Team records", r2)) if y], why=why))
     if json.dumps(h1_saved, sort_keys=True) != h1_before:
         json.dump(h1_saved, open(h1_f, "w"), indent=1)
     for p in new:
