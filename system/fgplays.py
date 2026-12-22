@@ -1,15 +1,19 @@
 """Full Game System Plays for college football.
 
-Rules (from the user's model settings, Nov 18 2026 workbook):
-  Spread play (1 unit): model spread differs from the market spread by 3+ points -> bet the side the model likes.
-  Total play  (1 unit): model total differs from the market total by 4+ points  -> bet over/under.
+Rules (the user's, Dec 21 2026), each for the spread and the total separately:
+  Prediction Model System 1 (1 unit):   model differs from the market by 5.0-9.9 points -> bet the side the model likes.
+  Prediction Model System 2 (1.5 units): model differs from the market by 10.0+ points.
+  System Plays 1 (1 unit): spread - one team is 2+ games over .500 ATS this season and the other 2+ games under -> bet the
+                           first team. Total - both teams 2+ games to the over (or both to the under) this season -> bet it.
+  Master Play (2 units):   System Plays 1 and a model difference of 5+ on the same side.
+  If System Plays 1 and the model point to opposite sides, there is no play.
 When: once, in the last 60 minutes before kickoff, using the latest projections (market refreshed ~every 30 minutes,
 BetOnline > BetUS > Pinnacle, same book for spread and total). Plays are graded against the line they were posted at.
 Writes docs/data/fgplays.json (read by scottypbets.com/cfb/fullgame/) and alerts by ntfy (NTFY_TOPIC).
 """
 import json, os, glob, datetime as dt, urllib.request
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-SPREAD_EDGE, TOTAL_EDGE, WINDOW_MIN = 3.0, 4.0, 60
+PM1, PM2, GAP, WINDOW_MIN = 5.0, 10.0, 2, 60
 OUT = os.path.join(ROOT, "docs", "data", "fgplays.json")
 NOW = dt.datetime.now(dt.timezone.utc)
 
@@ -17,9 +21,9 @@ NOW = dt.datetime.now(dt.timezone.utc)
 def notify(p):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic: return
-    body = (f"{p['pick']} ({p['units']}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
+    body = (f"{p['pick']} ({p['units']:g}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body, method="POST",
-                                 headers={"Title": f"Full Game - {p['units']} UNIT{'S' if p['units'] > 1 else ''} - {p['pick']}",
+                                 headers={"Title": f"{p['system']} - {p['units']:g} UNIT{'S' if p['units'] != 1 else ''} - {p['pick']}",
                                           "Priority": "high", "Tags": "football"})
     try: urllib.request.urlopen(req, timeout=20).read()
     except Exception as e: print("ntfy error", e)
@@ -29,11 +33,47 @@ def fmt(x):
     return ("+" if x > 0 else "") + (f"{x:g}" if x != 0 else "PK")
 
 
+def season_records():
+    """Each team's full-game ATS and over/under record this season, from finished games with closing lines."""
+    ats = {}; ou = {}
+    for f in glob.glob(os.path.join(ROOT, "docs", "data", "teams", "*.json")):
+        tid = os.path.basename(f)[:-5]; T = json.load(open(f))
+        w = l = o = u = 0
+        for g in (T["seasons"][0]["games"] if T.get("seasons") else []):
+            if g.get("state") != "post" or not g.get("score") or g["score"][0] is None: continue
+            L = g.get("lines") or {}
+            sp = (L.get("spread") or {}).get("close"); tot = (L.get("total") or {}).get("close")
+            us, them = g["score"]
+            if sp is not None:
+                m = us - them + sp
+                w += m > 0; l += m < 0
+            if tot is not None:
+                d = us + them - tot
+                o += d > 0; u += d < 0
+        ats[tid] = (w, l); ou[tid] = (o, u)
+    return ats, ou
+
+
+def decide(edge, sp1_side, model_side):
+    """-> (units, system name, side) or None"""
+    pm = 1.5 if abs(edge) >= PM2 else 1.0 if abs(edge) >= PM1 else 0
+    if sp1_side and pm and sp1_side != model_side:
+        return None                                   # the systems disagree: no play
+    if sp1_side and pm:
+        return 2.0, "Master Play", sp1_side
+    if pm:
+        return pm, "Prediction Model System 2" if pm == 1.5 else "Prediction Model System 1", model_side
+    if sp1_side:
+        return 1.0, "System Plays 1", sp1_side
+    return None
+
+
 def main():
     store = json.load(open(OUT)) if os.path.exists(OUT) else {"plays": []}
     seen = {(p["id"], p["market"]) for p in store["plays"]}
     P = json.load(open(os.path.join(ROOT, "docs", "data", "projections.json")))
     fresh = (NOW - dt.datetime.fromisoformat(P["updated"].replace("Z", "+00:00"))).total_seconds() < 75 * 60
+    ats, ou = season_records()
     new = []
     for g in P.get("games", []):
         start = dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
@@ -45,21 +85,32 @@ def main():
                 "away_id": g["away"]["id"], "home_id": g["home"]["id"], "posted": NOW.isoformat(timespec="minutes"),
                 "status": "pending", "units": 1, "model_spread_home": round(m["home_spread"], 1), "model_total": m.get("total")}
         es = g.get("edge_spread")
-        if es is not None and abs(es) >= SPREAD_EDGE and (g["id"], "spread") not in seen:
-            home = es > 0
-            line = k["home_spread"] if home else -k["home_spread"]
-            team = h if home else a
-            mfav = h if m["home_spread"] < 0 else a
-            new.append(dict(base, market="spread", side="home" if home else "away", team_id=g["home" if home else "away"]["id"],
-                            line=line, pick=f"{team} {fmt(line)}",
-                            why=[f"Model: {mfav} -{abs(m['home_spread']):.1f} · Market: " + (f"{h if k['home_spread'] < 0 else a} -{abs(k['home_spread']):g}" if k['home_spread'] else "PK"),
-                                 f"Edge {abs(es):.1f} points toward {team}"]))
+        ha, hh = ats.get(g["away"]["id"], (0, 0)), ats.get(g["home"]["id"], (0, 0))
+        if es is not None and (g["id"], "spread") not in seen:
+            sp1 = "home" if (hh[0] - hh[1] >= GAP and ha[0] - ha[1] <= -GAP) else "away" if (ha[0] - ha[1] >= GAP and hh[0] - hh[1] <= -GAP) else None
+            d = decide(es, sp1, "home" if es > 0 else "away")
+            if d:
+                units, sysname, side = d
+                home = side == "home"
+                line = k["home_spread"] if home else -k["home_spread"]
+                team = h if home else a
+                mfav = h if m["home_spread"] < 0 else a
+                why = [f"Model: {mfav} -{abs(m['home_spread']):.1f} · Market: " + (f"{h if k['home_spread'] < 0 else a} -{abs(k['home_spread']):g}" if k['home_spread'] else "PK") +
+                       f" · Difference {abs(es):.1f}"]
+                if sp1: why.append(f"ATS this season: {a} {ha[0]}-{ha[1]}, {h} {hh[0]}-{hh[1]}")
+                new.append(dict(base, market="spread", side=side, team_id=g["home" if home else "away"]["id"], line=line,
+                                pick=f"{team} {fmt(line)}", units=units, system=sysname, why=why))
         et = g.get("edge_total")
-        if et is not None and abs(et) >= TOTAL_EDGE and (g["id"], "total") not in seen:
-            over = et > 0
-            new.append(dict(base, market="total", side="over" if over else "under", line=k["total"],
-                            pick=f"{'Over' if over else 'Under'} {k['total']:g}",
-                            why=[f"Model total {m['total']:.1f} · Market {k['total']:g}", f"Edge {abs(et):.1f} points to the {'over' if over else 'under'}"]))
+        oa, oh = ou.get(g["away"]["id"], (0, 0)), ou.get(g["home"]["id"], (0, 0))
+        if et is not None and (g["id"], "total") not in seen:
+            sp1 = "over" if (oa[0] - oa[1] >= GAP and oh[0] - oh[1] >= GAP) else "under" if (oa[1] - oa[0] >= GAP and oh[1] - oh[0] >= GAP) else None
+            d = decide(et, sp1, "over" if et > 0 else "under")
+            if d:
+                units, sysname, side = d
+                why = [f"Model total {m['total']:.1f} · Market {k['total']:g} · Difference {abs(et):.1f}"]
+                if sp1: why.append(f"O/U this season: {a} {oa[0]}-{oa[1]}, {h} {oh[0]}-{oh[1]}")
+                new.append(dict(base, market="total", side=side, line=k["total"], pick=f"{side.title()} {k['total']:g}",
+                                units=units, system=sysname, why=why))
     for p in new:
         print("FULL GAME PLAY", p["pick"], p["game"]); notify(p)
     store["plays"] += new
@@ -81,7 +132,7 @@ def main():
         p["result"] = 0 if r == 0 else (p["units"] if r > 0 else -1.1 * p["units"])
         p["final"] = f"{int(sa)}-{int(sh)}"
     store["updated"] = NOW.isoformat(timespec="minutes")
-    store["rules"] = {"spread_edge": SPREAD_EDGE, "total_edge": TOTAL_EDGE, "window_min": WINDOW_MIN}
+    store["rules"] = {"pm1": PM1, "pm2": PM2, "record_gap": GAP, "window_min": WINDOW_MIN}
     json.dump(store, open(OUT, "w"), indent=1)
     print(f"{len(new)} new full game plays; {sum(p['status'] == 'pending' for p in store['plays'])} pending")
 
