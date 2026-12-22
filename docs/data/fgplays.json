@@ -7,7 +7,7 @@
    "away_id": "48",
    "home_id": "193",
    "posted": "2026-12-22T13:30+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -2.6,
    "model_total": 54.68,
@@ -19,7 +19,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Miami OH -2.6 \u00b7 Market: Delaware -2.5 \u00b7 Difference 5.1"
-   ]
+   ],
+   "result": 1.0,
+   "final": "9-28"
   },
   {
    "id": "401874410",
@@ -43,7 +45,7 @@
    ]
   }
  ],
- "updated": "2026-12-22T21:51+00:00",
+ "updated": "2026-12-22T22:02+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

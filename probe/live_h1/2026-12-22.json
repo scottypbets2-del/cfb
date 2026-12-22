@@ -360,6 +360,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T21:55:52+00:00",
+    "mins_to_ko": 4.1,
+    "books": {
+     "betus": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -7.0,
+        -120
+       ],
+       "Toledo Rockets": [
+        7.0,
+        100
+       ]
+      },
+      "updated": "2026-12-22T21:55:04Z",
+      "total": {
+       "Over": [
+        26.5,
+        -110
+       ],
+       "Under": [
+        26.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -6.5,
+        -134
+       ],
+       "Toledo Rockets": [
+        6.5,
+        114
+       ]
+      },
+      "updated": "2026-12-22T21:55:04Z",
+      "total": {
+       "Over": [
+        27.5,
+        114
+       ],
+       "Under": [
+        27.5,
+        -139
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -7.0,
+        -117
+       ],
+       "Toledo Rockets": [
+        7.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-22T21:53:53Z",
+      "total": {
+       "Over": [
+        27.5,
+        117
+       ],
+       "Under": [
+        27.5,
+        -137
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T21:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betus": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -7.0,
+        -120
+       ],
+       "Toledo Rockets": [
+        7.0,
+        100
+       ]
+      },
+      "updated": "2026-12-22T21:57:42Z",
+      "total": {
+       "Over": [
+        26.5,
+        -110
+       ],
+       "Under": [
+        26.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -6.5,
+        -134
+       ],
+       "Toledo Rockets": [
+        6.5,
+        114
+       ]
+      },
+      "updated": "2026-12-22T21:57:22Z",
+      "total": {
+       "Over": [
+        27.5,
+        114
+       ],
+       "Under": [
+        27.5,
+        -139
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia Southern Eagles": [
+        -7.0,
+        -117
+       ],
+       "Toledo Rockets": [
+        7.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-22T21:56:05Z",
+      "total": {
+       "Over": [
+        27.5,
+        117
+       ],
+       "Under": [
+        27.5,
+        -137
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5799,6 +5949,231 @@
        "Under": [
         67.5,
         -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T21:55:52+00:00",
+    "mins_to_ko": 4.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -105
+       ],
+       "Portland Pilots": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T21:55:05Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -110
+       ],
+       "Portland Pilots": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T21:55:44Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -103
+       ],
+       "Portland Pilots": [
+        0.5,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T21:55:23Z",
+      "total": {
+       "Over": [
+        68.0,
+        -109
+       ],
+       "Under": [
+        68.0,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T21:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -105
+       ],
+       "Portland Pilots": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T21:57:23Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -110
+       ],
+       "Portland Pilots": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T21:57:29Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -103
+       ],
+       "Portland Pilots": [
+        0.5,
+        -116
+       ]
+      },
+      "updated": "2026-12-22T21:57:45Z",
+      "total": {
+       "Over": [
+        68.0,
+        -109
+       ],
+       "Under": [
+        68.0,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T21:59:58+00:00",
+    "mins_to_ko": 0.0,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -105
+       ],
+       "Portland Pilots": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T21:59:38Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -110
+       ],
+       "Portland Pilots": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T21:59:12Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Long Beach St 49ers": [
+        -0.5,
+        -104
+       ],
+       "Portland Pilots": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T21:58:49Z",
+      "total": {
+       "Over": [
+        68.0,
+        -101
+       ],
+       "Under": [
+        68.0,
+        -120
        ]
       }
      }
