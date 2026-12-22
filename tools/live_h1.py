@@ -1,16 +1,16 @@
-"""Test run: save 1st-half spread/total for CFB and CBB games in their last ~40 minutes before kickoff.
+"""Save 1st-half spread/total for CFB and CBB games in their last ~30 minutes before kickoff.
 Every run appends a snapshot per game to probe/live_h1/<ET date>.json; the last one before kickoff is the closer.
-College football runs every day (its closers feed system/h2plays.py); basketball only on the test days in DAYS.
+Both sports run every day: football's closers feed system/h2plays.py, basketball's feed tools/cbb_h1_live.py.
 Stops if credits drop below FLOOR."""
 import json, os, urllib.request, urllib.error, datetime as dt
 KEY = os.environ["THEODDSAPI_KEY"].strip()
 B = "https://api.the-odds-api.com/v4"
 DAYS = {"2026-12-21"}
 FLOOR = 1500
-BOOKS = ["pinnacle", "betonlineag", "betus"]
+BOOKS = ["pinnacle", "betonlineag", "betus", "bovada"]   # Bovada covers the small basketball games
 now = dt.datetime.now(dt.timezone.utc)
 et_day = (now - dt.timedelta(hours=5)).date().isoformat()
-SPORTS = ["americanfootball_ncaaf"] + (["basketball_ncaab"] if et_day in DAYS else [])   # CFB every day (feeds the 2nd Half System)
+SPORTS = ["americanfootball_ncaaf", "basketball_ncaab"]
 def get(p):
     try:
         with urllib.request.urlopen(f"{B}{p}{'&' if '?' in p else '?'}apiKey={KEY}", timeout=60) as r:
@@ -57,7 +57,7 @@ json.dump(data, open(path, "w"), indent=1)
 # ---------- Excel sheet of every game of the day ----------
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
-NAMES = {"pinnacle": "Pinnacle", "betonlineag": "BetOnline", "betus": "BetUS"}
+NAMES = {"pinnacle": "Pinnacle", "betonlineag": "BetOnline", "betus": "BetUS", "bovada": "Bovada"}
 wb = Workbook()
 for sport, title in (("americanfootball_ncaaf", "College Football"), ("basketball_ncaab", "College Basketball")):
     ws = wb.active if sport.startswith("american") else wb.create_sheet()

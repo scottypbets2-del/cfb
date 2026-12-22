@@ -227,6 +227,10 @@ def main():
         lines = load_lines(y, games)
         ap = os.path.join(LINES, f"oddsapi_cbb_{y}.json")
         api = json.load(open(ap)) if os.path.exists(ap) else {}
+        lp = os.path.join(LINES, "h1_live_cbb.json")                   # live 1st-half closers (BetOnline, BetUS, Bovada)
+        if os.path.exists(lp):
+            live = json.load(open(lp))
+            api = {**api, **{k: v for k, v in live.items() if k not in api}}
         for e in games:
             if len(e["comps"]) != 2:
                 continue
