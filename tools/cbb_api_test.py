@@ -12,7 +12,10 @@ KEY = os.environ["THEODDSAPI_KEY"].strip()
 BASE = "https://api.the-odds-api.com/v4"
 SPORT = "basketball_ncaab"
 BOOKS = "betonlineag,betus"
-PICK = ["Hofstra", "Liberty", "Central Michigan", "Rider", "Duke"]   # one team from each test game
+DAY = sys.argv[1] if len(sys.argv) > 1 else "2026-11-17"
+NEXT = (dt.date.fromisoformat(DAY) + dt.timedelta(days=1)).isoformat()
+MAXEV = int(sys.argv[2]) if len(sys.argv) > 2 else 60      # events whose market list is checked (1 credit each)
+PICK = ["Hofstra", "Liberty", "Central Michigan", "Rider", "Duke"] if DAY == "2026-11-17" else None
 left = None
 
 
@@ -33,15 +36,15 @@ def iso(t):
 
 
 out = {}
-ev = get(f"/historical/sports/{SPORT}/events", date="2026-11-17T14:00:00Z")
-events = [e for e in (ev.get("data") or []) if e["commence_time"].startswith(("2026-11-17", "2026-11-18T0"))]
+ev = get(f"/historical/sports/{SPORT}/events", date=f"{DAY}T14:00:00Z")
+events = [e for e in (ev.get("data") or []) if e["commence_time"].startswith((DAY, NEXT + "T0"))]
 print("events listed:", len(events), "credits left:", left)
 if not events:
     print(ev); sys.exit(1)
 
 cov = {"betonlineag": {"h1": 0, "fg": 0}, "betus": {"h1": 0, "fg": 0}}
 markets = {}
-for e in events:
+for e in events[:MAXEV]:
     t = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) - dt.timedelta(minutes=5)
     m = get(f"/historical/sports/{SPORT}/events/{e['id']}/markets", date=iso(t), bookmakers=BOOKS)
     if "error" in m:
@@ -56,6 +59,9 @@ print("market lists:", len(markets), "coverage:", cov, "credits left:", left)
 out["events"] = len(events); out["coverage"] = cov; out["markets"] = markets
 
 games = []
+if PICK is None:     # first 5 games whose market list had BetOnline spreads
+    keys = [k for k, v in markets.items() if "spreads" in v.get("betonlineag", [])][:5]
+    PICK = [k.split(" @ ")[1] for k in keys]
 for name in PICK:
     e = next((x for x in events if name in x["home_team"] or name in x["away_team"]), None)
     if not e:
@@ -77,5 +83,5 @@ for name in PICK:
 out["games"] = games
 out["credits_left"] = left
 os.makedirs("probe", exist_ok=True)
-json.dump(out, open("probe/cbb_api_test.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(f"probe/cbb_api_test_{DAY}.json", "w"), indent=1, ensure_ascii=False)
 print("credits left:", left)
