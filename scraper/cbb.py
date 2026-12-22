@@ -174,7 +174,7 @@ def load_lines(year, games):
     return out
 
 
-def team_game(e, me, op, d1, lines, api=None):
+def team_game(e, me, op, d1, lines, api=None, db=None):
     st_post = e["stype"] == 3
     final = e["completed"] and me["score"] is not None and op["score"] is not None
     g = {
@@ -196,6 +196,8 @@ def team_game(e, me, op, d1, lines, api=None):
     if len(me["ls"]) >= 2 and len(op["ls"]) >= 2:
         g["linescore"] = {"us": me["ls"], "them": op["ls"]}
     L = (lines.get(e["id"]) or {}).get(me["id"])
+    if db and e["id"] in db:                          # DonBest closers (BetOnline, BetUS) fill blanks first
+        L = build.fill_gaps(L, db[e["id"]], me["id"])
     if api and e["id"] in api:                        # The Odds API fills only what is still blank
         L = build.fill_gaps(L, api[e["id"]], me["id"])
     if L:
@@ -221,6 +223,8 @@ def main():
     d1 = set(index)
 
     per_team = {tid: {} for tid in index}
+    dp = os.path.join(LINES, "donbest_cbb.json")
+    db = json.load(open(dp)) if os.path.exists(dp) else {}
     for y in sorted(set(years) | set(range(FIRST, cur + 1))):
         games = history(y, cur) if y in years else (json.load(open(os.path.join(HIST, f"cbb_{y}.json")))["games"]
                                                    if os.path.exists(os.path.join(HIST, f"cbb_{y}.json")) else [])
@@ -237,7 +241,7 @@ def main():
             a, b = e["comps"]
             for me, op in ((a, b), (b, a)):
                 if me["id"] in per_team:
-                    per_team[me["id"]].setdefault(y, []).append(team_game(e, me, op, d1, lines, api))
+                    per_team[me["id"]].setdefault(y, []).append(team_game(e, me, op, d1, lines, api, db))
 
     meta = {}
     try:
