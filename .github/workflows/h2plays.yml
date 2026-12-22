@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       test_alert: {description: "Send a test alert to the phone", type: boolean, default: false}
+      test_fg_alert: {description: "Send a test Full Game alert to the phone", type: boolean, default: false}
       minutes: {description: "How long to keep checking (minutes)", type: string, default: "300"}
 permissions:
   contents: write
@@ -27,6 +28,12 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_2HCFB }}
           NTFY_TEST: "1"
+      - name: Test Full Game alert (manual)
+        if: inputs.test_fg_alert
+        run: |
+          python -c "import sys; sys.path.insert(0,'system'); import fgplays as F; F.notify({'system':'Full Game test','units':1,'pick':'Test alert','game':'Full Game System Plays','why':['If you can read this, Full Game alerts land in their own thread.']}); print('full game test sent')"
+        env:
+          NTFY_TOPIC_FG: ${{ secrets.NTFY_TOPIC_FGCFB }}
       - name: Live loop
         run: bash system/live_loop.sh
         env:
