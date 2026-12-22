@@ -1,6 +1,25 @@
 {
- "plays": [],
- "updated": "2026-12-22T13:26+00:00",
+ "plays": [
+  {
+   "id": "401874409",
+   "date": "2026-12-22T18:30Z",
+   "game": "Delaware vs Miami OH",
+   "away_id": "48",
+   "home_id": "193",
+   "posted": "2026-12-22T13:30+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Delaware 8-4, Miami OH 9-3",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  }
+ ],
+ "updated": "2026-12-22T13:36+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
