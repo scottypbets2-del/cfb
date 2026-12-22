@@ -4,7 +4,8 @@ Rule (the user's, Dec 21 2026):
   Spread: one team is 2+ games over .500 against the 1st-half spread this season and its opponent is 2+ games under
           -> bet the first team's 1st half.
   Total:  both teams are 2+ games to the 1st-half over this season (or both 2+ to the under) -> bet it.
-Void: if the Full Game System has the same play (same game, same side or same over/under), the 1st half play is voided.
+If the Full Game System has the same play (same game, same side or same over/under), the 1st half play is dropped:
+no alert, and it is not shown.
 When: once, 5 hours before kickoff (records are known in advance; books post 1st-half lines on game day, so the alert
 shows the current 1st-half line when there is one). Graded against the 1st-half closing line saved at kickoff
 (BetOnline > BetUS > Pinnacle, same book for spread and total) and the 1st-half score.
@@ -96,16 +97,12 @@ def main():
             new.append(dict(base, market="total", side=tside, pick=f"1H {tside.title()}",
                             why=[f"1st-half O/U this season: {a} {oa[0]}-{oa[1]}, {h} {oh[0]}-{oh[1]}",
                                  "Bet the 1st-half total; graded at the 1st-half closing line"]))
+    # a 1st half play that matches a Full Game play (same game, same side / same over-under) is dropped entirely:
+    # no alert, not saved, not shown on the page
+    new = [p for p in new if (p["id"], p["market"], p["side"]) not in fg]
+    store["plays"] = [p for p in store["plays"] if not (p["status"] == "pending" and (p["id"], p["market"], p["side"]) in fg)]
     for p in new:
-        if (p["id"], p["market"], p["side"]) in fg:
-            p.update(status="void", note="Voided: the Full Game System has the same play")
-            print("1H play voided (same as Full Game play):", p["pick"], p["game"]); continue
         print("1H PLAY", p["pick"], p["game"]); notify(p)
-    # a Full Game play posted later for the same side voids a 1st half play still waiting on its result
-    for p in store["plays"]:
-        if p["status"] == "pending" and (p["id"], p["market"], p["side"]) in fg:
-            p.update(status="void", note="Voided: the Full Game System has the same play")
-            notify(dict(p, pick=f"VOID - {p['pick']}", why=["The Full Game System has the same play, so this 1st half play is voided."]))
     store["plays"] += new
     # grade: 1st-half closing line (saved at kickoff / halftime) and the 1st-half score
     closers = {}
