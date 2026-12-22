@@ -4037,6 +4037,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T19:56:08+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:56:07Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:55:42Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -109
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-22T19:55:28Z",
+      "total": {
+       "Over": [
+        72.0,
+        -109
+       ],
+       "Under": [
+        72.0,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T19:58:10+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:57:23Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:57:28Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -109
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-22T19:58:02Z",
+      "total": {
+       "Over": [
+        72.0,
+        -109
+       ],
+       "Under": [
+        72.0,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T20:00:12+00:00",
+    "mins_to_ko": -0.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:59:54Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -110
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T19:59:22Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -11.5,
+        -109
+       ],
+       "North Dakota Fighting Hawks": [
+        11.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-22T19:59:17Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4104,6 +4329,93 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T19:56:08+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Coppin St Eagles": [
+        11.5,
+        -120
+       ],
+       "James Madison Dukes": [
+        -11.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T19:55:08Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T19:58:10+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Coppin St Eagles": [
+        11.5,
+        -120
+       ],
+       "James Madison Dukes": [
+        -11.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T19:57:47Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T20:00:12+00:00",
+    "mins_to_ko": -0.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Coppin St Eagles": [
+        11.5,
+        -120
+       ],
+       "James Madison Dukes": [
+        -11.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T19:59:00Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4159,6 +4471,93 @@
        ]
       },
       "updated": "2026-12-22T19:31:22Z",
+      "total": {
+       "Over": [
+        62.5,
+        -105
+       ],
+       "Under": [
+        62.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T19:56:08+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Jackson St Tigers": [
+        7.5,
+        -115
+       ],
+       "Louisiana Tech Bulldogs": [
+        -7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T19:55:10Z",
+      "total": {
+       "Over": [
+        62.5,
+        -105
+       ],
+       "Under": [
+        62.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T19:58:10+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Jackson St Tigers": [
+        7.5,
+        -115
+       ],
+       "Louisiana Tech Bulldogs": [
+        -7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T19:57:47Z",
+      "total": {
+       "Over": [
+        62.5,
+        -105
+       ],
+       "Under": [
+        62.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T20:00:12+00:00",
+    "mins_to_ko": -0.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Jackson St Tigers": [
+        7.5,
+        -115
+       ],
+       "Louisiana Tech Bulldogs": [
+        -7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T19:59:02Z",
       "total": {
        "Over": [
         62.5,
