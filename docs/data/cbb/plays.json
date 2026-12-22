@@ -179,8 +179,75 @@
     "1H: Under by 18.5 (49 pts vs 67.5)",
     "2H O/U: Portland 4-7, Long Beach St 4-6"
    ]
+  },
+  {
+   "id": "401921164",
+   "date": "2026-12-22T23:00Z",
+   "game": "NC A&T @ Charlotte",
+   "away_id": "2448",
+   "home_id": "2429",
+   "half": "NC A&T 33, Charlotte 46",
+   "posted": "2026-12-22T23:46+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 11 (79 pts vs 68)",
+    "Table \"Over by 11\": O 255 - U 207, +27.3u",
+    "2H O/U: NC A&T 3-4, Charlotte 7-5"
+   ]
+  },
+  {
+   "id": "401909794",
+   "date": "2026-12-22T23:00Z",
+   "game": "Indiana St @ Kansas",
+   "away_id": "282",
+   "home_id": "2305",
+   "half": "Indiana St 26, Kansas 46",
+   "posted": "2026-12-22T23:48+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2305",
+   "pick": "Kansas 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Kansas covered by 1.5 (Indiana St 26, Kansas 46, Indiana St +18.5)",
+    "2H ATS: Kansas 9-3, Indiana St 4-7"
+   ]
+  },
+  {
+   "id": "401911833",
+   "date": "2026-12-22T23:00Z",
+   "game": "W Carolina @ Wofford",
+   "away_id": "2717",
+   "home_id": "2747",
+   "half": "W Carolina 48, Wofford 33",
+   "posted": "2026-12-22T23:55+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 9.5 (81 pts vs 71.5)",
+    "2H O/U: W Carolina 5-3, Wofford 7-4"
+   ]
   }
  ],
- "updated": "2026-12-22T23:44+00:00",
+ "updated": "2026-12-22T23:55+00:00",
  "season": 2026
 }

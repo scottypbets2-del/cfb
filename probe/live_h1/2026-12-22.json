@@ -9581,6 +9581,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Arkansas Razorbacks": [
+        -15.5,
+        -115
+       ],
+       "Central Michigan Chippewas": [
+        15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:53Z",
+      "total": {
+       "Over": [
+        73.5,
+        -115
+       ],
+       "Under": [
+        73.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arkansas Razorbacks": [
+        -16.5,
+        -110
+       ],
+       "Central Michigan Chippewas": [
+        16.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        74.0,
+        -111
+       ],
+       "Under": [
+        74.0,
+        -109
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arkansas Razorbacks": [
+        -15.5,
+        -112
+       ],
+       "Central Michigan Chippewas": [
+        15.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-22T23:54:05Z",
+      "total": {
+       "Over": [
+        73.5,
+        -111
+       ],
+       "Under": [
+        73.5,
+        -109
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9619,6 +9694,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Boston College Eagles": [
+        -12.5,
+        -115
+       ],
+       "Stonehill Skyhawks": [
+        12.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:30Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9645,6 +9749,35 @@
        ]
       },
       "updated": "2026-12-22T23:29:46Z",
+      "total": {
+       "Over": [
+        62.5,
+        -115
+       ],
+       "Under": [
+        62.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bryant Bulldogs": [
+        9.5,
+        -105
+       ],
+       "George Mason Patriots": [
+        -9.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:54:53Z",
       "total": {
        "Over": [
         62.5,
@@ -9741,6 +9874,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Charleston Cougars": [
+        1.5,
+        -115
+       ],
+       "South Florida Bulls": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        82.5,
+        -110
+       ],
+       "Under": [
+        82.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charleston Cougars": [
+        1.5,
+        -110
+       ],
+       "South Florida Bulls": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        82.0,
+        -105
+       ],
+       "Under": [
+        82.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charleston Cougars": [
+        1.0,
+        -102
+       ],
+       "South Florida Bulls": [
+        -1.0,
+        -117
+       ]
+      },
+      "updated": "2026-12-22T23:54:07Z",
+      "total": {
+       "Over": [
+        82.0,
+        -118
+       ],
+       "Under": [
+        82.0,
+        -103
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9825,6 +10033,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -2.0,
+        -105
+       ],
+       "Samford Bulldogs": [
+        2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:53:22Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -2.0,
+        -105
+       ],
+       "Samford Bulldogs": [
+        2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -2.0,
+        -106
+       ],
+       "Samford Bulldogs": [
+        2.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-22T23:54:49Z",
+      "total": {
+       "Over": [
+        70.0,
+        -108
+       ],
+       "Under": [
+        70.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9882,6 +10165,58 @@
        "Under": [
         63.0,
         -118
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        -17.0,
+        -110
+       ],
+       "Marist Red Foxes": [
+        17.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        63.0,
+        105
+       ],
+       "Under": [
+        63.0,
+        -125
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        -16.0,
+        -117
+       ],
+       "Marist Red Foxes": [
+        16.0,
+        -102
+       ]
+      },
+      "updated": "2026-12-22T23:54:51Z",
+      "total": {
+       "Over": [
+        63.0,
+        -106
+       ],
+       "Under": [
+        63.0,
+        -114
        ]
       }
      }
@@ -9970,6 +10305,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Drake Bulldogs": [
+        -2.0,
+        -110
+       ],
+       "Southern Illinois Salukis": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:09Z",
+      "total": {
+       "Over": [
+        69.0,
+        -105
+       ],
+       "Under": [
+        69.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Drake Bulldogs": [
+        -2.0,
+        -115
+       ],
+       "Southern Illinois Salukis": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        69.0,
+        -105
+       ],
+       "Under": [
+        69.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Drake Bulldogs": [
+        -2.0,
+        -109
+       ],
+       "Southern Illinois Salukis": [
+        2.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-22T23:54:26Z",
+      "total": {
+       "Over": [
+        69.0,
+        -104
+       ],
+       "Under": [
+        69.0,
+        -116
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10054,6 +10464,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "East Tennessee St Buccaneers": [
+        -0.5,
+        -105
+       ],
+       "Furman Paladins": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:54:30Z",
+      "total": {
+       "Over": [
+        68.5,
+        -115
+       ],
+       "Under": [
+        68.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "East Tennessee St Buccaneers": [
+        -0.5,
+        -110
+       ],
+       "Furman Paladins": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "East Tennessee St Buccaneers": [
+        -0.5,
+        -104
+       ],
+       "Furman Paladins": [
+        0.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-22T23:54:49Z",
+      "total": {
+       "Over": [
+        68.5,
+        -113
+       ],
+       "Under": [
+        68.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10092,6 +10577,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Elon Phoenix": [
+        0.5,
+        -120
+       ],
+       "Radford Highlanders": [
+        -0.5,
+        100
+       ]
+      },
+      "updated": "2026-12-22T23:54:32Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10105,6 +10619,11 @@
    {
     "at": "2026-12-22T23:30:28+00:00",
     "mins_to_ko": 29.5,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
     "books": {}
    }
   ]
@@ -10190,6 +10709,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        2.5,
+        -115
+       ],
+       "UC Santa Barbara Gauchos": [
+        -2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:30Z",
+      "total": {
+       "Over": [
+        68.5,
+        -105
+       ],
+       "Under": [
+        68.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        3.0,
+        -115
+       ],
+       "UC Santa Barbara Gauchos": [
+        -3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        2.5,
+        -108
+       ],
+       "UC Santa Barbara Gauchos": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:50Z",
+      "total": {
+       "Over": [
+        68.5,
+        -108
+       ],
+       "Under": [
+        68.5,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10216,6 +10810,35 @@
        ]
       },
       "updated": "2026-12-22T23:29:27Z",
+      "total": {
+       "Over": [
+        78.5,
+        -115
+       ],
+       "Under": [
+        78.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Georgia Tech Yellow Jackets": [
+        -5.5,
+        -115
+       ],
+       "Longwood Lancers": [
+        5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:30Z",
       "total": {
        "Over": [
         78.5,
@@ -10312,6 +10935,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Miami (OH) RedHawks": [
+        -2.0,
+        -115
+       ],
+       "Wright St Raiders": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:53:44Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Miami (OH) RedHawks": [
+        -2.5,
+        -110
+       ],
+       "Wright St Raiders": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        76.0,
+        -110
+       ],
+       "Under": [
+        76.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Miami (OH) RedHawks": [
+        -2.0,
+        -107
+       ],
+       "Wright St Raiders": [
+        2.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-22T23:54:49Z",
+      "total": {
+       "Over": [
+        76.5,
+        -108
+       ],
+       "Under": [
+        76.5,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10325,6 +11023,11 @@
    {
     "at": "2026-12-22T23:30:28+00:00",
     "mins_to_ko": 29.5,
+    "books": {}
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
     "books": {}
    }
   ]
@@ -10410,6 +11113,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Penn State Nittany Lions": [
+        -0.5,
+        100
+       ],
+       "Saint Joseph's Hawks": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-22T23:54:09Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Penn State Nittany Lions": [
+        0.5,
+        -115
+       ],
+       "Saint Joseph's Hawks": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Penn State Nittany Lions": [
+        -0.5,
+        -101
+       ],
+       "Saint Joseph's Hawks": [
+        0.5,
+        -118
+       ]
+      },
+      "updated": "2026-12-22T23:54:28Z",
+      "total": {
+       "Over": [
+        70.0,
+        -111
+       ],
+       "Under": [
+        70.0,
+        -109
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10482,6 +11260,81 @@
        ]
       },
       "updated": "2026-12-22T23:29:23Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-22T23:55:07+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Princeton Tigers": [
+        -0.5,
+        -105
+       ],
+       "Temple Owls": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Princeton Tigers": [
+        0.0,
+        -110
+       ],
+       "Temple Owls": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-22T23:54:54Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Princeton Tigers": [
+        -0.5,
+        -105
+       ],
+       "Temple Owls": [
+        0.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-22T23:54:27Z",
       "total": {
        "Over": [
         68.5,
