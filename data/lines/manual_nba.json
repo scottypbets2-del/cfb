@@ -1,1 +1,2043 @@
-{"401468379": {"status": "ok", "note": "Scotty, Dec 23 2026: Heat @ Wizards 11/18/22 2nd half", "teams": {"27": {"h2_spread": -8.0}, "14": {"h2_spread": 8.0}}, "h2_total": 106.0}}
+{
+"401468379": {
+"status": "ok",
+"note": "Scotty, Dec 23 2026: Heat @ Wizards 11/18/22 2nd half",
+"teams": {
+"27": {
+"h2_spread": -8.0
+},
+"14": {
+"h2_spread": 8.0
+}
+},
+"h2_total": 106.0
+},
+"401469285": {
+"status": "ok",
+"teams": {
+"27": {
+"h1_spread": 6.5
+},
+"2": {
+"h1_spread": -6.5
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469287": {
+"status": "ok",
+"teams": {
+"28": {
+"h1_spread": -3.5
+},
+"14": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 111.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469286": {
+"status": "ok",
+"teams": {
+"1": {
+"h1_spread": -1.5
+},
+"5": {
+"h1_spread": 1.5
+}
+},
+"h1_total": 123.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469289": {
+"status": "ok",
+"teams": {
+"25": {
+"h1_spread": -6.0
+},
+"30": {
+"h1_spread": 6.0
+}
+},
+"h1_total": 116.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469288": {
+"status": "ok",
+"teams": {
+"29": {
+"h1_spread": -3.5
+},
+"19": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 117.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469290": {
+"status": "ok",
+"teams": {
+"9": {
+"h1_spread": -5.0
+},
+"3": {
+"h1_spread": 5.0
+}
+},
+"h1_total": 116.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469291": {
+"status": "ok",
+"teams": {
+"11": {
+"h1_spread": 7.5
+},
+"15": {
+"h1_spread": -7.5
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469293": {
+"status": "ok",
+"teams": {
+"18": {
+"h1_spread": -3.0
+},
+"14": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 115.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469294": {
+"status": "ok",
+"teams": {
+"20": {
+"h1_spread": -3.5
+},
+"6": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 119.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469292": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": -6.0
+},
+"10": {
+"h1_spread": 6.0
+}
+},
+"h1_total": 117.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469296": {
+"status": "ok",
+"teams": {
+"29": {
+"h1_spread": -1.0
+},
+"12": {
+"h1_spread": 1.0
+}
+},
+"h1_total": 113.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469298": {
+"status": "ok",
+"teams": {
+"24": {
+"h1_spread": 1.0
+},
+"26": {
+"h1_spread": -1.0
+}
+},
+"h1_total": 115.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469297": {
+"status": "ok",
+"teams": {
+"25": {
+"h1_spread": -5.5
+},
+"8": {
+"h1_spread": 5.5
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469295": {
+"status": "ok",
+"teams": {
+"4": {
+"h1_spread": 1.5
+},
+"13": {
+"h1_spread": -1.5
+}
+},
+"h1_total": 115.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469300": {
+"status": "ok",
+"teams": {
+"22": {
+"h1_spread": 9.0
+},
+"23": {
+"h1_spread": -9.0
+}
+},
+"h1_total": 119.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469299": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": -3.0
+},
+"16": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 119.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469301": {
+"status": "ok",
+"teams": {
+"15": {
+"h1_spread": -1.0
+},
+"2": {
+"h1_spread": 1.0
+}
+},
+"h1_total": 121.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469302": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": -1.5
+},
+"3": {
+"h1_spread": 1.5
+}
+},
+"h1_total": 110.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469303": {
+"status": "ok",
+"teams": {
+"30": {
+"h1_spread": 6.5
+},
+"4": {
+"h1_spread": -6.5
+}
+},
+"h1_total": 110.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469306": {
+"status": "ok",
+"teams": {
+"27": {
+"h1_spread": 2.0
+},
+"19": {
+"h1_spread": -2.0
+}
+},
+"h1_total": 116.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469304": {
+"status": "ok",
+"teams": {
+"11": {
+"h1_spread": 3.0
+},
+"25": {
+"h1_spread": -3.0
+}
+},
+"h1_total": 125.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469305": {
+"status": "ok",
+"teams": {
+"20": {
+"h1_spread": -2.0
+},
+"28": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 115.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469309": {
+"status": "ok",
+"teams": {
+"5": {
+"h1_spread": -2.0
+},
+"18": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 113.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469308": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": 0.5
+},
+"1": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 124.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469307": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": -7.5
+},
+"26": {
+"h1_spread": 7.5
+}
+},
+"h1_total": 114.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469312": {
+"status": "ok",
+"teams": {
+"16": {
+"h1_spread": 0.5
+},
+"13": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 117.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469310": {
+"status": "ok",
+"teams": {
+"10": {
+"h1_spread": -3.5
+},
+"8": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 117.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469311": {
+"status": "ok",
+"teams": {
+"29": {
+"h1_spread": -3.0
+},
+"12": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469314": {
+"status": "ok",
+"teams": {
+"22": {
+"h1_spread": 8.0
+},
+"23": {
+"h1_spread": -8.0
+}
+},
+"h1_total": 118.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469313": {
+"status": "ok",
+"teams": {
+"9": {
+"h1_spread": -11.0
+},
+"24": {
+"h1_spread": 11.0
+}
+},
+"h1_total": 124.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469315": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": -8.0
+},
+"7": {
+"h1_spread": 8.0
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469316": {
+"status": "ok",
+"teams": {
+"14": {
+"h1_spread": 1.0
+},
+"6": {
+"h1_spread": -1.0
+}
+},
+"h1_total": 115.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469317": {
+"status": "ok",
+"teams": {
+"3": {
+"h1_spread": -2.0
+},
+"12": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 111.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469318": {
+"status": "ok",
+"teams": {
+"30": {
+"h1_spread": 10.0
+},
+"28": {
+"h1_spread": -10.0
+}
+},
+"h1_total": 113.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469320": {
+"status": "ok",
+"teams": {
+"4": {
+"h1_spread": -0.5
+},
+"29": {
+"h1_spread": 0.5
+}
+},
+"h1_total": 112.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469321": {
+"status": "ok",
+"teams": {
+"16": {
+"h1_spread": -11.5
+},
+"22": {
+"h1_spread": 11.5
+}
+},
+"h1_total": 114.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469319": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": -4.5
+},
+"26": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 113.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469325": {
+"status": "ok",
+"teams": {
+"23": {
+"h1_spread": -9.5
+},
+"24": {
+"h1_spread": 9.5
+}
+},
+"h1_total": 124.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469323": {
+"status": "ok",
+"teams": {
+"18": {
+"h1_spread": -6.5
+},
+"27": {
+"h1_spread": 6.5
+}
+},
+"h1_total": 109.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469322": {
+"status": "ok",
+"teams": {
+"1": {
+"h1_spread": -1.5
+},
+"6": {
+"h1_spread": 1.5
+}
+},
+"h1_total": 125.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469324": {
+"status": "ok",
+"teams": {
+"19": {
+"h1_spread": -7.0
+},
+"8": {
+"h1_spread": 7.0
+}
+},
+"h1_total": 116.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469326": {
+"status": "ok",
+"teams": {
+"10": {
+"h1_spread": 7.0
+},
+"13": {
+"h1_spread": -7.0
+}
+},
+"h1_total": 120.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469327": {
+"status": "ok",
+"teams": {
+"25": {
+"h1_spread": 3.0
+},
+"21": {
+"h1_spread": -3.0
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469328": {
+"status": "ok",
+"teams": {
+"5": {
+"h1_spread": -7.5
+},
+"11": {
+"h1_spread": 7.5
+}
+},
+"h1_total": 118.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469329": {
+"status": "ok",
+"teams": {
+"15": {
+"h1_spread": -3.0
+},
+"20": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 120.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469330": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": 2.0
+},
+"9": {
+"h1_spread": -2.0
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469332": {
+"status": "ok",
+"teams": {
+"8": {
+"h1_spread": 8.0
+},
+"14": {
+"h1_spread": -8.0
+}
+},
+"h1_total": 111.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469333": {
+"status": "ok",
+"teams": {
+"19": {
+"h1_spread": 1.5
+},
+"5": {
+"h1_spread": -1.5
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469331": {
+"status": "ok",
+"teams": {
+"30": {
+"h1_spread": 9.0
+},
+"28": {
+"h1_spread": -9.0
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469334": {
+"status": "ok",
+"teams": {
+"27": {
+"h1_spread": 8.5
+},
+"15": {
+"h1_spread": -8.5
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469335": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": 0.5
+},
+"16": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 115.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469336": {
+"status": "ok",
+"teams": {
+"20": {
+"h1_spread": -2.0
+},
+"2": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469337": {
+"status": "ok",
+"teams": {
+"4": {
+"h1_spread": -3.0
+},
+"1": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469340": {
+"status": "ok",
+"teams": {
+"3": {
+"h1_spread": -2.0
+},
+"23": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 120.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469338": {
+"status": "ok",
+"teams": {
+"10": {
+"h1_spread": 6.5
+},
+"7": {
+"h1_spread": -6.5
+}
+},
+"h1_total": 119.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469339": {
+"status": "ok",
+"teams": {
+"29": {
+"h1_spread": -11.0
+},
+"22": {
+"h1_spread": 11.0
+}
+},
+"h1_total": 117.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469341": {
+"status": "ok",
+"teams": {
+"26": {
+"h1_spread": 6.5
+},
+"13": {
+"h1_spread": -6.5
+}
+},
+"h1_total": 119.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469342": {
+"status": "ok",
+"teams": {
+"9": {
+"h1_spread": -4.5
+},
+"25": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 124.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469343": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": -11.5
+},
+"24": {
+"h1_spread": 11.5
+}
+},
+"h1_total": 120.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469345": {
+"status": "ok",
+"teams": {
+"11": {
+"h1_spread": 2.5
+},
+"18": {
+"h1_spread": -2.5
+}
+},
+"h1_total": 118.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469344": {
+"status": "ok",
+"teams": {
+"8": {
+"h1_spread": 7.0
+},
+"17": {
+"h1_spread": -7.0
+}
+},
+"h1_total": 110.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469347": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": 1.0
+},
+"28": {
+"h1_spread": -1.0
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469346": {
+"status": "ok",
+"teams": {
+"1": {
+"h1_spread": -7.5
+},
+"27": {
+"h1_spread": 7.5
+}
+},
+"h1_total": 115.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469348": {
+"status": "ok",
+"teams": {
+"15": {
+"h1_spread": -2.5
+},
+"4": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 112.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469349": {
+"status": "ok",
+"teams": {
+"3": {
+"h1_spread": -3.5
+},
+"29": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 110.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469350": {
+"status": "ok",
+"teams": {
+"6": {
+"h1_spread": -3.5
+},
+"23": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 124.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469351": {
+"status": "ok",
+"teams": {
+"12": {
+"h1_spread": 0.5
+},
+"13": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 118.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469352": {
+"status": "ok",
+"teams": {
+"19": {
+"h1_spread": -2.5
+},
+"5": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 109.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469353": {
+"status": "ok",
+"teams": {
+"20": {
+"h1_spread": -1.0
+},
+"14": {
+"h1_spread": 1.0
+}
+},
+"h1_total": 112.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469354": {
+"status": "ok",
+"teams": {
+"24": {
+"h1_spread": -2.5
+},
+"22": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 116.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469355": {
+"status": "ok",
+"teams": {
+"26": {
+"h1_spread": 4.0
+},
+"25": {
+"h1_spread": -4.0
+}
+},
+"h1_total": 123.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469356": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": -7.5
+},
+"7": {
+"h1_spread": 7.5
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469359": {
+"status": "ok",
+"teams": {
+"27": {
+"h1_spread": 2.0
+},
+"14": {
+"h1_spread": -2.0
+}
+},
+"h1_total": 111.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469357": {
+"status": "ok",
+"teams": {
+"30": {
+"h1_spread": 3.0
+},
+"10": {
+"h1_spread": -3.0
+}
+},
+"h1_total": 118.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469358": {
+"status": "ok",
+"teams": {
+"11": {
+"h1_spread": -4.0
+},
+"8": {
+"h1_spread": 4.0
+}
+},
+"h1_total": 119.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469360": {
+"status": "ok",
+"teams": {
+"1": {
+"h1_spread": -6.5
+},
+"20": {
+"h1_spread": 6.5
+}
+},
+"h1_total": 122.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469362": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": -5.0
+},
+"19": {
+"h1_spread": 5.0
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469361": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": 0.5
+},
+"28": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469364": {
+"status": "ok",
+"teams": {
+"3": {
+"h1_spread": -4.5
+},
+"18": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 114.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469363": {
+"status": "ok",
+"teams": {
+"15": {
+"h1_spread": 5.0
+},
+"29": {
+"h1_spread": -5.0
+}
+},
+"h1_total": 112.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469365": {
+"status": "ok",
+"teams": {
+"6": {
+"h1_spread": -1.0
+},
+"4": {
+"h1_spread": 1.0
+}
+},
+"h1_total": 106.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469366": {
+"status": "ok",
+"teams": {
+"23": {
+"h1_spread": 7.0
+},
+"9": {
+"h1_spread": -7.0
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469367": {
+"status": "ok",
+"teams": {
+"13": {
+"h1_spread": -8.0
+},
+"21": {
+"h1_spread": 8.0
+}
+},
+"h1_total": 109.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469368": {
+"status": "ok",
+"teams": {
+"26": {
+"h1_spread": 6.0
+},
+"7": {
+"h1_spread": -6.0
+}
+},
+"h1_total": 120.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469369": {
+"status": "ok",
+"teams": {
+"24": {
+"h1_spread": 9.0
+},
+"16": {
+"h1_spread": -9.0
+}
+},
+"h1_total": 120.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469370": {
+"status": "ok",
+"teams": {
+"12": {
+"h1_spread": -10.5
+},
+"22": {
+"h1_spread": 10.5
+}
+},
+"h1_total": 119.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469376": {
+"status": "ok",
+"teams": {
+"28": {
+"h1_spread": -2.0
+},
+"15": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 107.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469373": {
+"status": "ok",
+"teams": {
+"5": {
+"h1_spread": -4.0
+},
+"30": {
+"h1_spread": 4.0
+}
+},
+"h1_total": 110.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469377": {
+"status": "ok",
+"teams": {
+"27": {
+"h1_spread": 2.0
+},
+"10": {
+"h1_spread": -2.0
+}
+},
+"h1_total": 118.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469371": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": -2.0
+},
+"1": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 114.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469374": {
+"status": "ok",
+"teams": {
+"14": {
+"h1_spread": -2.5
+},
+"19": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 111.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469378": {
+"status": "ok",
+"teams": {
+"4": {
+"h1_spread": -5.0
+},
+"8": {
+"h1_spread": 5.0
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469372": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": -0.5
+},
+"20": {
+"h1_spread": 0.5
+}
+},
+"h1_total": 112.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469375": {
+"status": "ok",
+"teams": {
+"18": {
+"h1_spread": -5.5
+},
+"11": {
+"h1_spread": 5.5
+}
+},
+"h1_total": 119.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469382": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": 4.0
+},
+"23": {
+"h1_spread": -4.0
+}
+},
+"h1_total": 118.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469379": {
+"status": "ok",
+"teams": {
+"6": {
+"h1_spread": -2.0
+},
+"24": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 119.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469384": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": 6.0
+},
+"12": {
+"h1_spread": -6.0
+}
+},
+"h1_total": 110.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469381": {
+"status": "ok",
+"teams": {
+"25": {
+"h1_spread": -1.5
+},
+"29": {
+"h1_spread": 1.5
+}
+},
+"h1_total": 112.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469385": {
+"status": "ok",
+"teams": {
+"22": {
+"h1_spread": 10.5
+},
+"9": {
+"h1_spread": -10.5
+}
+},
+"h1_total": 114.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469383": {
+"status": "ok",
+"teams": {
+"13": {
+"h1_spread": -10.0
+},
+"26": {
+"h1_spread": 10.0
+}
+},
+"h1_total": 115.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401469380": {
+"status": "ok",
+"teams": {
+"16": {
+"h1_spread": -1.5
+},
+"3": {
+"h1_spread": 1.5
+}
+},
+"h1_total": 111.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401539671": {
+"status": "ok",
+"teams": {
+"14": {
+"h1_spread": -2.5
+},
+"1": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401539672": {
+"status": "ok",
+"teams": {
+"13": {
+"h1_spread": -4.5
+},
+"16": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 119.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401539673": {
+"status": "ok",
+"teams": {
+"28": {
+"h1_spread": -3.5
+},
+"4": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 102.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401539674": {
+"status": "ok",
+"teams": {
+"3": {
+"h1_spread": -3.0
+},
+"25": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 115.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401539675": {
+"status": "ok",
+"teams": {
+"14": {
+"h1_spread": -2.5
+},
+"4": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 102.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401539676": {
+"status": "ok",
+"teams": {
+"16": {
+"h1_spread": -4.0
+},
+"25": {
+"h1_spread": 4.0
+}
+},
+"h1_total": 117.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540750": {
+"status": "ok",
+"teams": {
+"20": {
+"h1_spread": -5.0
+},
+"17": {
+"h1_spread": 5.0
+}
+},
+"h1_total": 109.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540751": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": -6.0
+},
+"1": {
+"h1_spread": 6.0
+}
+},
+"h1_total": 118.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540752": {
+"status": "ok",
+"teams": {
+"5": {
+"h1_spread": -3.0
+},
+"18": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 110.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540753": {
+"status": "ok",
+"teams": {
+"23": {
+"h1_spread": -1.0
+},
+"9": {
+"h1_spread": 1.0
+}
+},
+"h1_total": 117.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540756": {
+"status": "ok",
+"teams": {
+"29": {
+"h1_spread": -2.5
+},
+"13": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 117.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540754": {
+"status": "ok",
+"teams": {
+"15": {
+"h1_spread": -5.5
+},
+"14": {
+"h1_spread": 5.5
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540757": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": -4.5
+},
+"12": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 109.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401540755": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": -4.5
+},
+"16": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 115.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541173": {
+"status": "ok",
+"teams": {
+"20": {
+"h1_spread": -5.5
+},
+"17": {
+"h1_spread": 5.5
+}
+},
+"h1_total": 109.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541169": {
+"status": "ok",
+"teams": {
+"23": {
+"h1_spread": 0.5
+},
+"9": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 116.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541172": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": -6.0
+},
+"1": {
+"h1_spread": 6.0
+}
+},
+"h1_total": 119.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541174": {
+"status": "ok",
+"teams": {
+"5": {
+"h1_spread": -3.5
+},
+"18": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 109.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541170": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": -5.5
+},
+"12": {
+"h1_spread": 5.5
+}
+},
+"h1_total": 111.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541168": {
+"status": "ok",
+"teams": {
+"29": {
+"h1_spread": 0.0
+},
+"13": {
+"h1_spread": 0.0
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541171": {
+"status": "ok",
+"teams": {
+"15": {
+"h1_spread": -3.5
+},
+"14": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 110.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541167": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": -4.5
+},
+"16": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 113.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541181": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": 1.5
+},
+"20": {
+"h1_spread": -1.5
+}
+},
+"h1_total": 107.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541177": {
+"status": "ok",
+"teams": {
+"9": {
+"h1_spread": -4.5
+},
+"23": {
+"h1_spread": 4.5
+}
+},
+"h1_total": 122.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541178": {
+"status": "ok",
+"teams": {
+"12": {
+"h1_spread": 4.0
+},
+"21": {
+"h1_spread": -4.0
+}
+},
+"h1_total": 110.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541180": {
+"status": "ok",
+"teams": {
+"1": {
+"h1_spread": 1.5
+},
+"2": {
+"h1_spread": -1.5
+}
+},
+"h1_total": 117.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541182": {
+"status": "ok",
+"teams": {
+"18": {
+"h1_spread": -1.0
+},
+"5": {
+"h1_spread": 1.0
+}
+},
+"h1_total": 108.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541175": {
+"status": "ok",
+"teams": {
+"16": {
+"h1_spread": -0.5
+},
+"7": {
+"h1_spread": 0.5
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541189": {
+"status": "ok",
+"teams": {
+"17": {
+"h1_spread": 0.5
+},
+"20": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 107.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541186": {
+"status": "ok",
+"teams": {
+"12": {
+"h1_spread": 4.0
+},
+"21": {
+"h1_spread": -4.0
+}
+},
+"h1_total": 111.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541179": {
+"status": "ok",
+"teams": {
+"14": {
+"h1_spread": 0.5
+},
+"15": {
+"h1_spread": -0.5
+}
+},
+"h1_total": 107.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541176": {
+"status": "ok",
+"teams": {
+"13": {
+"h1_spread": -2.0
+},
+"29": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 109.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541190": {
+"status": "ok",
+"teams": {
+"18": {
+"h1_spread": -0.5
+},
+"5": {
+"h1_spread": 0.5
+}
+},
+"h1_total": 104.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541185": {
+"status": "ok",
+"teams": {
+"9": {
+"h1_spread": -3.5
+},
+"23": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 120.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541188": {
+"status": "ok",
+"teams": {
+"1": {
+"h1_spread": 4.0
+},
+"2": {
+"h1_spread": -4.0
+}
+},
+"h1_total": 118.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541183": {
+"status": "ok",
+"teams": {
+"16": {
+"h1_spread": 1.5
+},
+"7": {
+"h1_spread": -1.5
+}
+},
+"h1_total": 114.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541187": {
+"status": "ok",
+"teams": {
+"14": {
+"h1_spread": 4.0
+},
+"15": {
+"h1_spread": -4.0
+}
+},
+"h1_total": 107.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541184": {
+"status": "ok",
+"teams": {
+"13": {
+"h1_spread": -2.0
+},
+"29": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 109.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541243": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": -8.5
+},
+"1": {
+"h1_spread": 8.5
+}
+},
+"h1_total": 117.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541196": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": -6.0
+},
+"16": {
+"h1_spread": 6.0
+}
+},
+"h1_total": 112.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541237": {
+"status": "ok",
+"teams": {
+"21": {
+"h1_spread": -7.0
+},
+"12": {
+"h1_spread": 7.0
+}
+},
+"h1_total": 110.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541249": {
+"status": "ok",
+"teams": {
+"5": {
+"h1_spread": -3.5
+},
+"18": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 101.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541231": {
+"status": "ok",
+"teams": {
+"29": {
+"h1_spread": -3.5
+},
+"13": {
+"h1_spread": 3.5
+}
+},
+"h1_total": 113.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541240": {
+"status": "ok",
+"teams": {
+"15": {
+"h1_spread": -9.0
+},
+"14": {
+"h1_spread": 9.0
+}
+},
+"h1_total": 112.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541234": {
+"status": "ok",
+"teams": {
+"23": {
+"h1_spread": 1.0
+},
+"9": {
+"h1_spread": -1.0
+}
+},
+"h1_total": 115.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541244": {
+"status": "ok",
+"teams": {
+"1": {
+"h1_spread": 4.0
+},
+"2": {
+"h1_spread": -4.0
+}
+},
+"h1_total": 118.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541235": {
+"status": "ok",
+"teams": {
+"9": {
+"h1_spread": -3.0
+},
+"23": {
+"h1_spread": 3.0
+}
+},
+"h1_total": 121.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541232": {
+"status": "ok",
+"teams": {
+"13": {
+"h1_spread": -2.5
+},
+"29": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 108.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401544334": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": -2.5
+},
+"21": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 111.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401544973": {
+"status": "ok",
+"teams": {
+"18": {
+"h1_spread": -2.5
+},
+"14": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 107.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401541236": {
+"status": "ok",
+"teams": {
+"23": {
+"h1_spread": -0.5
+},
+"9": {
+"h1_spread": 0.5
+}
+},
+"h1_total": 112.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401545111": {
+"status": "ok",
+"teams": {
+"2": {
+"h1_spread": -6.0
+},
+"20": {
+"h1_spread": 6.0
+}
+},
+"h1_total": 110.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401544335": {
+"status": "ok",
+"teams": {
+"7": {
+"h1_spread": -2.0
+},
+"21": {
+"h1_spread": 2.0
+}
+},
+"h1_total": 112.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401544974": {
+"status": "ok",
+"teams": {
+"18": {
+"h1_spread": -6.5
+},
+"14": {
+"h1_spread": 6.5
+}
+},
+"h1_total": 105.5,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401545231": {
+"status": "ok",
+"teams": {
+"9": {
+"h1_spread": -2.5
+},
+"13": {
+"h1_spread": 2.5
+}
+},
+"h1_total": 116.0,
+"note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+}
+}
