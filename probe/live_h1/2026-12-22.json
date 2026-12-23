@@ -13137,6 +13137,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T00:25:40+00:00",
+    "mins_to_ko": 4.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -110
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:24:14Z",
+      "total": {
+       "Over": [
+        87.0,
+        -110
+       ],
+       "Under": [
+        87.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -110
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:25:31Z",
+      "total": {
+       "Over": [
+        86.5,
+        -105
+       ],
+       "Under": [
+        86.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -109
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-23T00:25:13Z",
+      "total": {
+       "Over": [
+        87.0,
+        -109
+       ],
+       "Under": [
+        87.0,
+        -111
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -13209,6 +13284,81 @@
        ]
       },
       "updated": "2026-12-23T00:00:11Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:25:40+00:00",
+    "mins_to_ko": 4.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.5,
+        -105
+       ],
+       "UC San Diego Tritons": [
+        4.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:23:52Z",
+      "total": {
+       "Over": [
+        72.0,
+        -105
+       ],
+       "Under": [
+        72.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.0,
+        -115
+       ],
+       "UC San Diego Tritons": [
+        4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:25:31Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.0,
+        -115
+       ],
+       "UC San Diego Tritons": [
+        4.0,
+        -104
+       ]
+      },
+      "updated": "2026-12-23T00:24:54Z",
       "total": {
        "Over": [
         71.0,
