@@ -104,9 +104,30 @@
     "Model total 145.2 \u00b7 Market 146 \u00b7 Difference 0.8",
     "O/U this season: Marquette 2-11, Butler 5-8"
    ]
+  },
+  {
+   "id": "401911194",
+   "date": "2026-12-24T00:00Z",
+   "game": "SE Louisiana @ Dayton",
+   "away_id": "2545",
+   "home_id": "2168",
+   "posted": "2026-12-23T19:02+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -13.6,
+   "model_total": 151.07,
+   "market": "total",
+   "side": "over",
+   "line": 142.0,
+   "pick": "Over 142",
+   "system": "Master Play",
+   "why": [
+    "Model total 151.1 \u00b7 Market 142 \u00b7 Difference 9.1",
+    "O/U this season: SE Louisiana 8-6, Dayton 8-5"
+   ]
   }
  ],
- "updated": "2026-12-23T18:59+00:00",
+ "updated": "2026-12-23T19:02+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
