@@ -125,9 +125,71 @@
     "Model total 151.1 \u00b7 Market 142 \u00b7 Difference 9.1",
     "O/U this season: SE Louisiana 8-6, Dayton 8-5"
    ]
+  },
+  {
+   "id": "401920577",
+   "date": "2026-12-24T01:00Z",
+   "game": "St John's @ Seton Hall",
+   "away_id": "2599",
+   "home_id": "2550",
+   "posted": "2026-12-23T20:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 6.0,
+   "model_total": 144.2,
+   "market": "total",
+   "side": "under",
+   "line": 140.5,
+   "pick": "Under 140.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 144.2 \u00b7 Market 140.5 \u00b7 Difference 3.7",
+    "O/U this season: St John's 5-8, Seton Hall 5-8"
+   ]
+  },
+  {
+   "id": "401921738",
+   "date": "2026-12-24T01:00Z",
+   "game": "Idaho @ Arizona St",
+   "away_id": "70",
+   "home_id": "9",
+   "posted": "2026-12-23T20:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -16.1,
+   "model_total": 151.28,
+   "market": "spread",
+   "side": "away",
+   "team_id": "70",
+   "line": 21.5,
+   "pick": "Idaho +21.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Arizona St -16.1 \u00b7 Market: Arizona St -21.5 \u00b7 Difference 5.4"
+   ]
+  },
+  {
+   "id": "401921738",
+   "date": "2026-12-24T01:00Z",
+   "game": "Idaho @ Arizona St",
+   "away_id": "70",
+   "home_id": "9",
+   "posted": "2026-12-23T20:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -16.1,
+   "model_total": 151.28,
+   "market": "total",
+   "side": "over",
+   "line": 145.0,
+   "pick": "Over 145",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 151.3 \u00b7 Market 145 \u00b7 Difference 6.3"
+   ]
   }
  ],
- "updated": "2026-12-23T19:59+00:00",
+ "updated": "2026-12-23T20:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -977,7 +977,83 @@
   "away": "Boise State Broncos",
   "home": "New Mexico Lobos",
   "kickoff": "2026-12-23T20:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T20:01:03+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Boise State Broncos": [
+        1.5,
+        -110
+       ],
+       "New Mexico Lobos": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T19:59:44Z",
+      "total": {
+       "Over": [
+        76.0,
+        -115
+       ],
+       "Under": [
+        76.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Boise State Broncos": [
+        1.5,
+        -110
+       ],
+       "New Mexico Lobos": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T20:00:59Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Boise State Broncos": [
+        1.5,
+        -107
+       ],
+       "New Mexico Lobos": [
+        -1.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-23T20:00:21Z",
+      "total": {
+       "Over": [
+        76.5,
+        -113
+       ],
+       "Under": [
+        76.5,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "29f48346f66ef6cd9d2bb37e496a54ce": {
   "sport": "basketball_ncaab",
