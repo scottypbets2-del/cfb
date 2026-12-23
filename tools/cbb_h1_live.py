@@ -7,12 +7,13 @@ sys.path.insert(0, os.path.dirname(__file__))
 os.environ.setdefault("THEODDSAPI_KEY", "x")
 from cbb_api_fill import sim
 
+LG = os.environ.get("LEAGUE", "cbb")                # LEAGUE=nba: the same for the NBA
 ORDER = ["betonlineag", "betus", "bovada"]
-OUT = os.path.join(ROOT, "data", "lines", "h1_live_cbb.json")
+OUT = os.path.join(ROOT, "data", "lines", f"h1_live_{LG}.json")
 out = json.load(open(OUT)) if os.path.exists(OUT) else {}
 
 hist = {}
-for f in glob.glob(os.path.join(ROOT, "data", "history", "cbb_*.json")):
+for f in glob.glob(os.path.join(ROOT, "data", "history", f"{LG}_*.json")):
     for e in json.load(open(f))["games"]:
         if len(e["comps"]) == 2:
             hist[e["id"]] = e
@@ -21,7 +22,7 @@ recent = [e for e in hist.values() if e["date"] and e["date"] >= (dt.datetime.no
 n = 0
 for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "*.json")))[-7:]:
     for g in json.load(open(f)).values():
-        if g.get("sport") != "basketball_ncaab":
+        if g.get("sport") != ("basketball_nba" if LG == "nba" else "basketball_ncaab"):
             continue
         pre = [s for s in g["snaps"] if s["mins_to_ko"] >= -1]
         close = None

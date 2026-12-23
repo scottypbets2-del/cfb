@@ -12,13 +12,14 @@ while [ $SECONDS -lt $END ]; do
 import json,glob
 p=json.load(open('docs/data/plays.json'))['plays']
 import os
-p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}, json.load(open('docs/data/fgplays.json'))['plays'] if os.path.exists('docs/data/fgplays.json') else [], json.load(open('docs/data/h1plays.json'))['plays'] if os.path.exists('docs/data/h1plays.json') else [], json.load(open('docs/data/cbb/plays.json'))['plays'] if os.path.exists('docs/data/cbb/plays.json') else []] + [json.load(open(f))['plays'] for f in ('docs/data/cbb/fgplays.json','docs/data/cbb/h1plays.json') if os.path.exists(f)]
+p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}, json.load(open('docs/data/fgplays.json'))['plays'] if os.path.exists('docs/data/fgplays.json') else [], json.load(open('docs/data/h1plays.json'))['plays'] if os.path.exists('docs/data/h1plays.json') else [], json.load(open('docs/data/cbb/plays.json'))['plays'] if os.path.exists('docs/data/cbb/plays.json') else []] + [json.load(open(f))['plays'] for f in ('docs/data/cbb/fgplays.json','docs/data/cbb/h1plays.json','docs/data/nba/plays.json') if os.path.exists(f)]
 n=sum(len(g.get('snaps') or []) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values() if isinstance(g,dict))
 print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   before=$(sig)
   python tools/live_h1.py || true
   python system/h2plays.py || true
   SPORT=cbb python system/h2plays.py || true          # college basketball 2nd Half System (same rules)
+  SPORT=nba python system/h2plays.py || true          # NBA 2nd Half System (same rules)
   if [ $((i % 15)) -eq 0 ]; then ONLY_IF_SOON=1 python system/projections.py | tail -1 || true; fi   # market lines ~every 30 min before kickoffs
   python system/schedule.py >/dev/null 2>&1 || true
   if [ $((i % 15)) -eq 0 ]; then MARKET=1 python system/cbb_schedule.py || true; else python system/cbb_schedule.py >/dev/null 2>&1 || true; fi   # basketball homepage feed
@@ -30,7 +31,7 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   after=$(sig)
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
-    for f in probe/live_h1 data/lines/h1_live_cfb.json data/lines/h1_live_cbb.json docs/data/cbb/plays.json docs/data/cbb/schedule.json docs/data/cbb/fgplays.json docs/data/cbb/h1plays.json docs/data/nba/schedule.json data/lines/nba_market.json data/lines/cbb_market.json data/ratings/cbb/model_lines_*.json docs/data/plays.json docs/data/fgplays.json docs/data/h1plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json; do [ -e "$f" ] && git add "$f" 2>/dev/null; done   # one by one: a missing file must not block the rest
+    for f in probe/live_h1 data/lines/h1_live_cfb.json data/lines/h1_live_cbb.json docs/data/cbb/plays.json docs/data/cbb/schedule.json docs/data/cbb/fgplays.json docs/data/cbb/h1plays.json docs/data/nba/schedule.json docs/data/nba/plays.json data/lines/h1_live_nba.json data/lines/nba_market.json data/lines/cbb_market.json data/ratings/cbb/model_lines_*.json docs/data/plays.json docs/data/fgplays.json docs/data/h1plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json; do [ -e "$f" ] && git add "$f" 2>/dev/null; done   # one by one: a missing file must not block the rest
     if ! git diff --cached --quiet; then
       git commit -qm "Live update" && (git pull --rebase --autostash -X theirs -q && git push -q || (sleep 5; git pull --rebase --autostash -X theirs -q && git push -q)) || { echo "PUSH FAILED"; git status --short | head -20; }
     fi

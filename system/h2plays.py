@@ -23,8 +23,15 @@ import build as b
 
 TH = 8.0
 GAP = 2
-CBB = os.environ.get("SPORT", "cfb") == "cbb"          # SPORT=cbb runs the same system for college basketball
-if CBB:
+SPORTNAME = os.environ.get("SPORT", "cfb")
+CBB = SPORTNAME == "cbb"                                # SPORT=cbb runs the same system for college basketball
+NBA = SPORTNAME == "nba"                                # SPORT=nba: the same system for the NBA (halves = 2 quarters)
+if NBA:
+    H1_ORDER = ("betonlineag", "betus", "pinnacle", "bovada")
+    SPORT_KEY, TABLE, TEAMS = "basketball_nba", "h2_table_nba_pre2022.json", os.path.join(ROOT, "docs", "data", "nba", "teams")
+    PLAYS, H1_FILE, NH1 = os.path.join(ROOT, "docs", "data", "nba", "plays.json"), "h1_live_nba.json", 2
+    TOPIC_ENV, TAG = "NTFY_TOPIC_NBA2H", "basketball"
+elif CBB:
     H1_ORDER = ("betonlineag", "betus", "pinnacle", "bovada")
     SPORT_KEY, TABLE, TEAMS = "basketball_ncaab", "h2_table_cbb_pre2022.json", os.path.join(ROOT, "docs", "data", "cbb", "teams")
     PLAYS, H1_FILE, NH1 = os.path.join(ROOT, "docs", "data", "cbb", "plays.json"), "h1_live_cbb.json", 1
@@ -68,7 +75,14 @@ def graded(g):
     return h1a, h1b, fa - h1a, fb - h1b
 
 
+def estimated_ids():
+    """Games whose 2nd-half line was estimated by hand (no real closer anywhere): left out of the table and records."""
+    f = os.path.join(ROOT, "data", "lines", f"manual_{SPORTNAME}.json")
+    return {k for k, v in (json.load(open(f)).items() if os.path.exists(f) else []) if "h2" in (v.get("estimated") or [])}
+
+
 def build_table(G):
+    est = estimated_ids()
     t = json.load(open(os.path.join(ROOT, "data", "system", TABLE)))
     tab = {k: collections.defaultdict(lambda: [0, 0], {float(m): list(v) for m, v in t[k].items()}) for k in ("sp", "O", "U")}
     rec = collections.defaultdict(lambda: [0, 0])
@@ -77,7 +91,7 @@ def build_table(G):
     for gid, v in G.items():
         tid, g = next(iter(v["sides"].items()))
         r = graded(g)
-        if not r: continue
+        if not r or gid in est: continue
         h1a, h1b, h2a, h2b = r
         L = g.get("lines") or {}
         h1, h2 = L.get("h1") or {}, L.get("h2") or {}
@@ -129,7 +143,7 @@ def historical_closer(away, home, start):
     if not key: return None
     B = "https://api.the-odds-api.com/v4"
     try:
-        with urllib.request.urlopen(f"{B}/sports/americanfootball_ncaaf/events?apiKey={key}", timeout=60) as r: evs = json.load(r)
+        with urllib.request.urlopen(f"{B}/sports/{SPORT_KEY}/events?apiKey={key}", timeout=60) as r: evs = json.load(r)
     except Exception as e:
         print("events error", e); return None
     best = (0, None)
@@ -184,7 +198,8 @@ def find_line(closers, away, home, start):
 def live_games():
     day = ET(NOW).strftime("%Y%m%d")
     out = {}
-    urls = ([f"{BASE}/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={day}&groups=50&limit=500"] if CBB else
+    urls = ([f"{BASE}/site/v2/sports/basketball/nba/scoreboard?dates={day}&limit=100"] if NBA else
+            [f"{BASE}/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={day}&groups=50&limit=500"] if CBB else
             [f"{BASE}/site/v2/sports/football/college-football/scoreboard?dates={day}&groups={grp}&limit=400" for grp in (80, 81)])
     for url in urls:
         try:
@@ -219,7 +234,7 @@ def notify(p):
 
 def main():
     if os.environ.get("NTFY_TEST"):
-        notify({"pick": "Test alert", "units": 1, "rules": ["Table"], "game": ("College Basketball " if CBB else "") + "2nd Half System Plays",
+        notify({"pick": "Test alert", "units": 1, "rules": ["Table"], "game": ("NBA " if NBA else "College Basketball " if CBB else "") + "2nd Half System Plays",
                 "why": ["If you can read this, phone alerts are working."]})
         print("test alert sent")
     store = json.load(open(PLAYS)) if os.path.exists(PLAYS) else {"plays": []}

@@ -10,7 +10,7 @@ FLOOR = 1500
 BOOKS = ["pinnacle", "betonlineag", "betus", "bovada"]   # Bovada covers the small basketball games
 now = dt.datetime.now(dt.timezone.utc)
 et_day = (now - dt.timedelta(hours=5)).date().isoformat()
-SPORTS = ["americanfootball_ncaaf", "basketball_ncaab"]
+SPORTS = ["americanfootball_ncaaf", "basketball_ncaab", "basketball_nba"]
 def get(p):
     try:
         with urllib.request.urlopen(f"{B}{p}{'&' if '?' in p else '?'}apiKey={KEY}", timeout=60) as r:
