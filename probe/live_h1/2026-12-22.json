@@ -19500,6 +19500,93 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T04:55:19+00:00",
+    "mins_to_ko": 3.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Alabama St Hornets": [
+        13.5,
+        -110
+       ],
+       "Hawai'i Rainbow Warriors": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T04:54:16Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T04:57:23+00:00",
+    "mins_to_ko": 1.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Alabama St Hornets": [
+        13.5,
+        -110
+       ],
+       "Hawai'i Rainbow Warriors": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T04:56:34Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T04:59:28+00:00",
+    "mins_to_ko": -0.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Alabama St Hornets": [
+        13.5,
+        -110
+       ],
+       "Hawai'i Rainbow Warriors": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T04:57:41Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  }

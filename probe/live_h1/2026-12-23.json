@@ -1,0 +1,106 @@
+{
+ "f035cad2bdb8b19bf0938d18f4915676": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
+  "away": "Louisiana Ragin Cajuns",
+  "home": "Jacksonville State Gamecocks",
+  "kickoff": "2026-12-23T19:00:00Z",
+  "snaps": []
+ },
+ "af8900e946a6840c2f6e9b3af9282d8e": {
+  "sport": "americanfootball_ncaaf",
+  "game": "UTSA Roadrunners @ Air Force Falcons",
+  "away": "UTSA Roadrunners",
+  "home": "Air Force Falcons",
+  "kickoff": "2026-12-23T22:30:00Z",
+  "snaps": []
+ },
+ "3194427132e289fee47770503fb20f06": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Stanford Cardinal @ Oregon State Beavers",
+  "away": "Stanford Cardinal",
+  "home": "Oregon State Beavers",
+  "kickoff": "2026-12-24T00:30:00Z",
+  "snaps": []
+ },
+ "33c9688a56ae6199caaa2686d405f3c6": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Liberty Flames @ New Mexico Lobos",
+  "away": "Liberty Flames",
+  "home": "New Mexico Lobos",
+  "kickoff": "2026-12-24T02:00:00Z",
+  "snaps": []
+ },
+ "c5b1174bdca532ceb0d71703e9d99fcb": {
+  "sport": "basketball_ncaab",
+  "game": "NJIT Highlanders @ Wagner Seahawks",
+  "away": "NJIT Highlanders",
+  "home": "Wagner Seahawks",
+  "kickoff": "2026-12-23T18:00:00Z",
+  "snaps": []
+ },
+ "cd2bcb6ae9f9859c55a181aef0ea047d": {
+  "sport": "basketball_ncaab",
+  "game": "Ohio Bobcats @ Robert Morris Colonials",
+  "away": "Ohio Bobcats",
+  "home": "Robert Morris Colonials",
+  "kickoff": "2026-12-23T19:00:00Z",
+  "snaps": []
+ },
+ "421553b70393fe0baa93a7183df6d592": {
+  "sport": "basketball_ncaab",
+  "game": "Georgetown Hoyas @ UConn Huskies",
+  "away": "Georgetown Hoyas",
+  "home": "UConn Huskies",
+  "kickoff": "2026-12-23T20:00:00Z",
+  "snaps": []
+ },
+ "f90ab791968432700ab792d579fad387": {
+  "sport": "basketball_ncaab",
+  "game": "Boise State Broncos @ New Mexico Lobos",
+  "away": "Boise State Broncos",
+  "home": "New Mexico Lobos",
+  "kickoff": "2026-12-23T20:30:00Z",
+  "snaps": []
+ },
+ "29f48346f66ef6cd9d2bb37e496a54ce": {
+  "sport": "basketball_ncaab",
+  "game": "Marquette Golden Eagles @ Butler Bulldogs",
+  "away": "Marquette Golden Eagles",
+  "home": "Butler Bulldogs",
+  "kickoff": "2026-12-23T23:00:00Z",
+  "snaps": []
+ },
+ "d04896219d57dc57b3b2e237fcec9223": {
+  "sport": "basketball_ncaab",
+  "game": "Santa Clara Broncos @ Oregon St Beavers",
+  "away": "Santa Clara Broncos",
+  "home": "Oregon St Beavers",
+  "kickoff": "2026-12-23T23:00:00Z",
+  "snaps": []
+ },
+ "eb0ecf30584c1b24bc08a8b7cbbfbeb0": {
+  "sport": "basketball_ncaab",
+  "game": "SE Louisiana Lions @ Dayton Flyers",
+  "away": "SE Louisiana Lions",
+  "home": "Dayton Flyers",
+  "kickoff": "2026-12-24T00:00:00Z",
+  "snaps": []
+ },
+ "3eb19fa8502a3b23ef67e3c16973e0d2": {
+  "sport": "basketball_ncaab",
+  "game": "Idaho Vandals @ Arizona St Sun Devils",
+  "away": "Idaho Vandals",
+  "home": "Arizona St Sun Devils",
+  "kickoff": "2026-12-24T01:00:00Z",
+  "snaps": []
+ },
+ "4d1d26810af86a4006a39dbc32458ed2": {
+  "sport": "basketball_ncaab",
+  "game": "St. John's Red Storm @ Seton Hall Pirates",
+  "away": "St. John's Red Storm",
+  "home": "Seton Hall Pirates",
+  "kickoff": "2026-12-24T01:00:00Z",
+  "snaps": []
+ }
+}
