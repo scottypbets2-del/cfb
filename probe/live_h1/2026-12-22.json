@@ -13212,6 +13212,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T00:27:45+00:00",
+    "mins_to_ko": 2.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -110
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:27:06Z",
+      "total": {
+       "Over": [
+        87.0,
+        -110
+       ],
+       "Under": [
+        87.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -110
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:27:25Z",
+      "total": {
+       "Over": [
+        86.5,
+        -105
+       ],
+       "Under": [
+        86.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -109
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-23T00:27:23Z",
+      "total": {
+       "Over": [
+        87.0,
+        -109
+       ],
+       "Under": [
+        87.0,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 0.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -110
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:29:41Z",
+      "total": {
+       "Over": [
+        87.0,
+        -110
+       ],
+       "Under": [
+        87.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -110
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:29:09Z",
+      "total": {
+       "Over": [
+        86.5,
+        -105
+       ],
+       "Under": [
+        86.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Mercer Bears": [
+        7.5,
+        -109
+       ],
+       "Tennessee Tech Golden Eagles": [
+        -7.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-23T00:28:38Z",
+      "total": {
+       "Over": [
+        87.0,
+        -109
+       ],
+       "Under": [
+        87.0,
+        -111
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -13371,6 +13521,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T00:27:45+00:00",
+    "mins_to_ko": 2.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.5,
+        -105
+       ],
+       "UC San Diego Tritons": [
+        4.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:27:29Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.0,
+        -115
+       ],
+       "UC San Diego Tritons": [
+        4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:27:25Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.0,
+        -115
+       ],
+       "UC San Diego Tritons": [
+        4.0,
+        -104
+       ]
+      },
+      "updated": "2026-12-23T00:27:02Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 0.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.5,
+        -105
+       ],
+       "UC San Diego Tritons": [
+        4.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:28:41Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.0,
+        -115
+       ],
+       "UC San Diego Tritons": [
+        4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:29:09Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Jos\u00e9 St Spartans": [
+        -4.0,
+        -117
+       ],
+       "UC San Diego Tritons": [
+        4.0,
+        -101
+       ]
+      },
+      "updated": "2026-12-23T00:29:20Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -13380,7 +13680,158 @@
   "away": "Arkansas-Little Rock Trojans",
   "home": "Memphis Tigers",
   "kickoff": "2026-12-23T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        10.0,
+        -115
+       ],
+       "Memphis Tigers": [
+        -10.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:29:37Z",
+      "total": {
+       "Over": [
+        77.5,
+        -110
+       ],
+       "Under": [
+        77.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        9.5,
+        -105
+       ],
+       "Memphis Tigers": [
+        -9.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:29:09Z",
+      "total": {
+       "Over": [
+        78.0,
+        -110
+       ],
+       "Under": [
+        78.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        10.0,
+        -108
+       ],
+       "Memphis Tigers": [
+        -10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:29:19Z",
+      "total": {
+       "Over": [
+        78.0,
+        -102
+       ],
+       "Under": [
+        78.0,
+        -118
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:31:53+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        10.0,
+        -115
+       ],
+       "Memphis Tigers": [
+        -10.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:30:52Z",
+      "total": {
+       "Over": [
+        77.5,
+        -110
+       ],
+       "Under": [
+        77.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        9.5,
+        -105
+       ],
+       "Memphis Tigers": [
+        -9.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:31:45Z",
+      "total": {
+       "Over": [
+        78.0,
+        -110
+       ],
+       "Under": [
+        78.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        10.0,
+        -108
+       ],
+       "Memphis Tigers": [
+        -10.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:31:49Z",
+      "total": {
+       "Over": [
+        78.0,
+        -102
+       ],
+       "Under": [
+        78.0,
+        -118
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c355875738bc98fe521290af8eb592b1": {
   "sport": "basketball_ncaab",
@@ -13388,7 +13839,112 @@
   "away": "Canisius Golden Griffins",
   "home": "DePaul Blue Demons",
   "kickoff": "2026-12-23T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "betus": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        20.5,
+        -110
+       ],
+       "DePaul Blue Demons": [
+        -20.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:29:09Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        21.0,
+        -116
+       ],
+       "DePaul Blue Demons": [
+        -21.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T00:29:20Z",
+      "total": {
+       "Over": [
+        66.5,
+        -119
+       ],
+       "Under": [
+        66.5,
+        -102
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:31:53+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "betus": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        20.5,
+        -110
+       ],
+       "DePaul Blue Demons": [
+        -20.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:31:45Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        21.0,
+        -116
+       ],
+       "DePaul Blue Demons": [
+        -21.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T00:31:51Z",
+      "total": {
+       "Over": [
+        66.5,
+        -119
+       ],
+       "Under": [
+        66.5,
+        -102
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "75f919980b3e4bae831ce020d0688ab5": {
   "sport": "basketball_ncaab",
@@ -13396,7 +13952,66 @@
   "away": "Chicago St Cougars",
   "home": "Missouri Tigers",
   "kickoff": "2026-12-23T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Chicago St Cougars": [
+        16.5,
+        -115
+       ],
+       "Missouri Tigers": [
+        -16.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:29:37Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:31:53+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Chicago St Cougars": [
+        16.5,
+        -115
+       ],
+       "Missouri Tigers": [
+        -16.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:30:56Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ee2bb1b5b2068ef9f81a2f5b3d4ef161": {
   "sport": "basketball_ncaab",
@@ -13404,7 +14019,158 @@
   "away": "Fort Wayne Mastodons",
   "home": "Wisconsin Badgers",
   "kickoff": "2026-12-23T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -115
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:28:43Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:29:09Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -113
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:29:19Z",
+      "total": {
+       "Over": [
+        67.5,
+        -112
+       ],
+       "Under": [
+        67.5,
+        -108
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:31:53+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -115
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:31:11Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:31:45Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -113
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:31:48Z",
+      "total": {
+       "Over": [
+        67.5,
+        -112
+       ],
+       "Under": [
+        67.5,
+        -108
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "81a416dd0f5ab4a394efa4408a55094d": {
   "sport": "basketball_ncaab",
@@ -13412,7 +14178,66 @@
   "away": "UMBC Retrievers",
   "home": "Grand Canyon Antelopes",
   "kickoff": "2026-12-23T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Grand Canyon Antelopes": [
+        -16.5,
+        -105
+       ],
+       "UMBC Retrievers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:29:05Z",
+      "total": {
+       "Over": [
+        72.5,
+        -105
+       ],
+       "Under": [
+        72.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:31:53+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Grand Canyon Antelopes": [
+        -16.5,
+        -105
+       ],
+       "UMBC Retrievers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:31:34Z",
+      "total": {
+       "Over": [
+        72.5,
+        -105
+       ],
+       "Under": [
+        72.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ef1cd0ff04fbc72990ac6ce518ffbcf2": {
   "sport": "basketball_ncaab",
@@ -13420,7 +14245,66 @@
   "away": "Houston Christian Huskies",
   "home": "TCU Horned Frogs",
   "kickoff": "2026-12-23T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Houston Christian Huskies": [
+        12.5,
+        -110
+       ],
+       "TCU Horned Frogs": [
+        -12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:29:04Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:31:53+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Houston Christian Huskies": [
+        12.5,
+        -110
+       ],
+       "TCU Horned Frogs": [
+        -12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:31:33Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "61ecd1755df3a06d4fb1bfdc43b677a7": {
   "sport": "basketball_ncaab",
@@ -13428,7 +14312,158 @@
   "away": "St. Thomas (MN) Tommies",
   "home": "Stanford Cardinal",
   "kickoff": "2026-12-23T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T00:29:48+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        5.5,
+        -105
+       ],
+       "Stanford Cardinal": [
+        -5.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:29:09Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        6.0,
+        -110
+       ],
+       "Stanford Cardinal": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:29:09Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        5.5,
+        -105
+       ],
+       "Stanford Cardinal": [
+        -5.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-23T00:28:43Z",
+      "total": {
+       "Over": [
+        67.5,
+        -109
+       ],
+       "Under": [
+        67.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:31:53+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        5.5,
+        -105
+       ],
+       "Stanford Cardinal": [
+        -5.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:31:35Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        6.0,
+        -110
+       ],
+       "Stanford Cardinal": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:31:45Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        5.5,
+        -105
+       ],
+       "Stanford Cardinal": [
+        -5.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-23T00:31:06Z",
+      "total": {
+       "Over": [
+        67.5,
+        -109
+       ],
+       "Under": [
+        67.5,
+        -111
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "27c4dd097dd86dd8c6a3300ee1436ed5": {
   "sport": "basketball_ncaab",

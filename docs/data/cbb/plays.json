@@ -313,8 +313,30 @@
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Penn 3-6, American 9-3"
    ]
+  },
+  {
+   "id": "401920575",
+   "date": "2026-12-22T23:30Z",
+   "game": "Providence @ Villanova",
+   "away_id": "2507",
+   "home_id": "222",
+   "half": "Providence 23, Villanova 29",
+   "posted": "2026-12-23T00:29+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 16 (52 pts vs 68)",
+    "2H O/U: Providence 4-7, Villanova 4-6"
+   ]
   }
  ],
- "updated": "2026-12-23T00:25+00:00",
+ "updated": "2026-12-23T00:36+00:00",
  "season": 2026
 }
