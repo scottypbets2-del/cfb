@@ -102,5 +102,13 @@
   "home": "Seton Hall Pirates",
   "kickoff": "2026-12-24T01:00:00Z",
   "snaps": []
+ },
+ "40da404cb0d842f4dd29a81537571748": {
+  "sport": "basketball_ncaab",
+  "game": "Alabama St Hornets @ Hawai'i Rainbow Warriors",
+  "away": "Alabama St Hornets",
+  "home": "Hawai'i Rainbow Warriors",
+  "kickoff": "2026-12-23T05:00:00Z",
+  "snaps": []
  }
 }
