@@ -2039,5 +2039,53 @@
 },
 "h1_total": 116.0,
 "note": "DonBest archive schedule, BetOnline 1st-half close (read Dec 23 2026)"
+},
+"401810496": {
+"status": "ok",
+"teams": {
+"25": {
+"spread": -15.5,
+"h1_spread": -9.5
+},
+"11": {
+"spread": 15.5,
+"h1_spread": 9.5
+}
+},
+"total": 226.5,
+"h1_total": 110,
+"note": "DonBest archive schedule, BetOnline close (read Dec 23 2026)"
+},
+"401810569": {
+"status": "ok",
+"teams": {
+"29": {
+"spread": 7.5,
+"h1_spread": 4
+},
+"16": {
+"spread": -7.5,
+"h1_spread": -4
+}
+},
+"total": 232,
+"h1_total": 113,
+"note": "DonBest archive schedule, BetOnline close (read Dec 23 2026)"
+},
+"401810570": {
+"status": "ok",
+"teams": {
+"12": {
+"spread": 1,
+"h1_spread": 0.5
+},
+"20": {
+"spread": -1,
+"h1_spread": -0.5
+}
+},
+"total": 219.5,
+"h1_total": 113,
+"note": "DonBest archive schedule, BetOnline close (read Dec 23 2026)"
 }
 }
