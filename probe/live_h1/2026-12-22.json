@@ -19442,6 +19442,65 @@
   "away": "Alabama St Hornets",
   "home": "Hawai'i Rainbow Warriors",
   "kickoff": "2026-12-23T04:59:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T04:28:20+00:00",
+    "mins_to_ko": 30.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Alabama St Hornets": [
+        13.5,
+        -110
+       ],
+       "Hawai'i Rainbow Warriors": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T04:27:50Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T04:30:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Alabama St Hornets": [
+        13.5,
+        -110
+       ],
+       "Hawai'i Rainbow Warriors": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T04:30:09Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  }
 }
