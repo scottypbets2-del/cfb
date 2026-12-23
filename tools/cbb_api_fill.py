@@ -14,9 +14,10 @@ from collections import defaultdict
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scraper"))
 import build
 
-KEY = os.environ["THEODDSAPI_KEY"].strip()
+KEY = os.environ.get("THEODDSAPI_KEY", "").strip()
 BASE = "https://api.the-odds-api.com/v4"
-SPORT = "basketball_ncaab"
+LG = os.environ.get("LEAGUE", "cbb")                      # LEAGUE=nba: the same backfill for the NBA
+SPORT = "basketball_nba" if LG == "nba" else "basketball_ncaab"
 BOOKS = ["betonlineag", "betus", "bovada"]
 MARKETS = "h2h,spreads,totals,spreads_h1,totals_h1"
 RESERVE = 50000
@@ -73,11 +74,11 @@ def sim(api_name, c):
 
 def targets(year):
     """ESPN games (finished, D-I vs D-I) still missing full-game or 1st-half lines."""
-    hist = json.load(open(os.path.join(ROOT, "data", "history", f"cbb_{year}.json")))["games"]
-    teams = set(json.load(open(os.path.join(ROOT, "docs", "data", "cbb", "teams.json")))["teams"])
+    hist = json.load(open(os.path.join(ROOT, "data", "history", f"{LG}_{year}.json")))["games"]
+    teams = set(json.load(open(os.path.join(ROOT, "docs", "data", LG, "teams.json")))["teams"])
     have = {}
-    for p in os.listdir(os.path.join(ROOT, "docs", "data", "cbb", "teams")):
-        T = json.load(open(os.path.join(ROOT, "docs", "data", "cbb", "teams", p)))
+    for p in os.listdir(os.path.join(ROOT, "docs", "data", LG, "teams")):
+        T = json.load(open(os.path.join(ROOT, "docs", "data", LG, "teams", p)))
         for S in T["seasons"]:
             if S["season"] != year - 1:
                 continue
@@ -142,7 +143,7 @@ def lines_from(odds, e, flip):
 
 
 def run(year):
-    path = os.path.join(ROOT, "data", "lines", f"oddsapi_cbb_{year}.json")
+    path = os.path.join(ROOT, "data", "lines", f"oddsapi_{LG}_{year}.json")
     store = json.load(open(path)) if os.path.exists(path) else {}
     todo = [e for e in targets(year) if e["id"] not in store]
     print(f"{year}: {len(todo)} games to look up ({len(store)} already done), credits {left}")

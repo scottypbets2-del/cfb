@@ -1,0 +1,32 @@
+name: NBA lines from The Odds API
+
+on:
+  workflow_dispatch:
+    inputs:
+      years: {description: "ESPN years, e.g. 2027 (= 2026-27)", default: "2023 2024 2025 2026 2027"}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nba-api-fill
+  cancel-in-progress: false
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: LEAGUE=nba timeout 340m python tools/cbb_api_fill.py ${{ inputs.years }}
+        env:
+          THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "nba-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/lines/oddsapi_nba_*.json
+          git diff --cached --quiet || (git commit -qm "NBA lines from The Odds API" && for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done)
