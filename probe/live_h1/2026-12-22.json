@@ -14400,6 +14400,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T01:02:20+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -105
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:01:27Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:01:41Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -116
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T01:02:08Z",
+      "total": {
+       "Over": [
+        68.0,
+        -113
+       ],
+       "Under": [
+        68.0,
+        -107
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:04:25+00:00",
+    "mins_to_ko": 2.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -105
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:02:57Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:03:33Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -116
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T01:04:24Z",
+      "total": {
+       "Over": [
+        68.0,
+        -113
+       ],
+       "Under": [
+        68.0,
+        -107
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:06:29+00:00",
+    "mins_to_ko": 0.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -105
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:02:57Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:06:17Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -116
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T01:05:31Z",
+      "total": {
+       "Over": [
+        68.0,
+        -113
+       ],
+       "Under": [
+        68.0,
+        -107
+       ]
+      }
+     }
+    }
    }
   ]
  },
