@@ -652,8 +652,30 @@
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: SMU 3-9, Oklahoma 6-4"
    ]
+  },
+  {
+   "id": "401917585",
+   "date": "2026-12-23T02:00Z",
+   "game": "Harvard @ Saint Mary's",
+   "away_id": "108",
+   "home_id": "2608",
+   "half": "Harvard 35, Saint Mary's 53",
+   "posted": "2026-12-23T02:46+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2608",
+   "pick": "Saint Mary's 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Saint Mary's covered by 7.5 (Harvard 35, Saint Mary's 53, Harvard +10.5)",
+    "2H ATS: Saint Mary's 8-5, Harvard 3-7"
+   ]
   }
  ],
- "updated": "2026-12-23T02:38+00:00",
+ "updated": "2026-12-23T02:48+00:00",
  "season": 2026
 }
