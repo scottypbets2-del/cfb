@@ -7,7 +7,7 @@
    "away_id": "2885",
    "home_id": "2681",
    "posted": "2026-12-23T17:38+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -5.4,
    "model_total": 133.78,
@@ -19,7 +19,9 @@
    "why": [
     "Model total 133.8 \u00b7 Market 131 \u00b7 Difference 2.8",
     "O/U this season: NJIT 6-8, Wagner 2-8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "69-71"
   },
   {
    "id": "401920578",
@@ -189,7 +191,7 @@
    ]
   }
  ],
- "updated": "2026-12-23T20:01+00:00",
+ "updated": "2026-12-23T20:03+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
