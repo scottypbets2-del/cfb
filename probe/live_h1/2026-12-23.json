@@ -539,6 +539,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T22:35:14+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "betus": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -115
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T22:34:56Z",
+      "total": {
+       "Over": [
+        27.0,
+        -115
+       ],
+       "Under": [
+        27.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -112
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T22:35:02Z",
+      "total": {
+       "Over": [
+        27.0,
+        -113
+       ],
+       "Under": [
+        27.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -115
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T22:35:04Z",
+      "total": {
+       "Over": [
+        27.5,
+        -115
+       ],
+       "Under": [
+        27.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
