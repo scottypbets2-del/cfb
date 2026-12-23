@@ -1,0 +1,4726 @@
+{
+"meta": {
+"season": 2026,
+"sources_file": "sources_2026-12-22.json",
+"sources_asof": {
+"sagarin": "December 19 Saturday - Week 16",
+"fpi": null,
+"sp": null,
+"fei": null,
+"ncaa_fbs": null,
+"ncaa_fcs": null
+},
+"d1_avg_pace": 65.80610931552108,
+"avg_pace": {
+"FBS": 66.13313503539068,
+"FCS": 65.44959767008947
+},
+"score_model": {
+"mu": 26.160597930307276,
+"hfa_half": 1.25,
+"games": 1659,
+"prior": "last season",
+"fcs_gap": 32.502101863076334
+},
+"massey_slot": "score-based",
+"od_fit": {
+"off": [
+-6.749356854606752,
+1.2622731602195771
+],
+"def": [
+-7.815716254717373,
+1.2783271735733723
+]
+},
+"settings": {
+"scale": 13.31,
+"hfa": 2.5,
+"pace_w": 0.5,
+"fbs_w": {
+"sp": 0.3,
+"fpi": 0.25,
+"fei": 0.15,
+"sagarin": 0.15,
+"massey": 0.15
+},
+"fcs_w": {
+"sagarin": 0.5,
+"massey": 0.5
+},
+"od_sp_w": 0.7
+}
+},
+"teams": {
+"2636": {
+"name": "UTSA Roadrunners",
+"short": "UTSA",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+"power": 0.085,
+"off": 30.237,
+"def": 27.197,
+"pace": 68.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"249": {
+"name": "North Texas Mean Green",
+"short": "North Texas",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+"power": 1.789,
+"off": 35.827,
+"def": 31.495,
+"pace": 70.429,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"235": {
+"name": "Memphis Tigers",
+"short": "Memphis",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+"power": 2.674,
+"off": 36.501,
+"def": 28.84,
+"pace": 70.417,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2226": {
+"name": "Florida Atlantic Owls",
+"short": "FAU",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+"power": -2.885,
+"off": 33.262,
+"def": 32.356,
+"pace": 77.308,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"349": {
+"name": "Army Black Knights",
+"short": "Army",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+"power": -2.455,
+"off": 27.578,
+"def": 28.506,
+"pace": 62.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"151": {
+"name": "East Carolina Pirates",
+"short": "East Carolina",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+"power": -7.825,
+"off": 18.522,
+"def": 24.124,
+"pace": 70.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"202": {
+"name": "Tulsa Golden Hurricane",
+"short": "Tulsa",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+"power": 1.472,
+"off": 29.315,
+"def": 24.924,
+"pace": 65.615,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2655": {
+"name": "Tulane Green Wave",
+"short": "Tulane",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+"power": -10.252,
+"off": 19.546,
+"def": 28.666,
+"pace": 62.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"5": {
+"name": "UAB Blazers",
+"short": "UAB",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+"power": -9.026,
+"off": 17.934,
+"def": 24.837,
+"pace": 66.083,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2426": {
+"name": "Navy Midshipmen",
+"short": "Navy",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+"power": -4.564,
+"off": 29.725,
+"def": 31.957,
+"pace": 66.133,
+"pace_est": true,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"58": {
+"name": "South Florida Bulls",
+"short": "South Florida",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
+"power": -3.732,
+"off": 25.158,
+"def": 25.287,
+"pace": 63.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"218": {
+"name": "Temple Owls",
+"short": "Temple",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
+"power": -12.255,
+"off": 23.476,
+"def": 34.577,
+"pace": 66.133,
+"pace_est": true,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"242": {
+"name": "Rice Owls",
+"short": "Rice",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
+"power": -16.343,
+"off": 19.161,
+"def": 34.183,
+"pace": 63.667,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2429": {
+"name": "Charlotte 49ers",
+"short": "Charlotte",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png",
+"power": -22.626,
+"off": 15.296,
+"def": 39.527,
+"pace": 59.417,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2390": {
+"name": "Miami Hurricanes",
+"short": "Miami",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+"power": 23.99,
+"off": 42.377,
+"def": 18.493,
+"pace": 71.286,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"154": {
+"name": "Wake Forest Demon Deacons",
+"short": "Wake Forest",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+"power": 24.799,
+"off": 40.346,
+"def": 16.093,
+"pace": 65.462,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"97": {
+"name": "Louisville Cardinals",
+"short": "Louisville",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+"power": 15.694,
+"off": 38.158,
+"def": 20.956,
+"pace": 65.417,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"228": {
+"name": "Clemson Tigers",
+"short": "Clemson",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+"power": 4.007,
+"off": 19.832,
+"def": 18.014,
+"pace": 69.75,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2567": {
+"name": "SMU Mustangs",
+"short": "SMU",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+"power": 6.244,
+"off": 31.841,
+"def": 24.636,
+"pace": 68.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"24": {
+"name": "Stanford Cardinal",
+"short": "Stanford",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+"power": -5.812,
+"off": 25.58,
+"def": 32.192,
+"pace": 66.75,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"258": {
+"name": "Virginia Cavaliers",
+"short": "Virginia",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+"power": 7.125,
+"off": 27.942,
+"def": 20.264,
+"pace": 66.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"150": {
+"name": "Duke Blue Devils",
+"short": "Duke",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+"power": 9.424,
+"off": 28.305,
+"def": 20.101,
+"pace": 65.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"153": {
+"name": "North Carolina Tar Heels",
+"short": "North Carolina",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+"power": 6.811,
+"off": 28.245,
+"def": 22.6,
+"pace": 63.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"103": {
+"name": "Boston College Eagles",
+"short": "Boston College",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
+"power": -7.448,
+"off": 19.423,
+"def": 29.115,
+"pace": 61.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"52": {
+"name": "Florida State Seminoles",
+"short": "Florida St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+"power": 2.724,
+"off": 27.527,
+"def": 25.942,
+"pace": 64.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"221": {
+"name": "Pittsburgh Panthers",
+"short": "Pitt",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+"power": 1.805,
+"off": 24.915,
+"def": 22.352,
+"pace": 69.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"259": {
+"name": "Virginia Tech Hokies",
+"short": "Virginia Tech",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+"power": -0.696,
+"off": 26.586,
+"def": 27.714,
+"pace": 66.133,
+"pace_est": true,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"152": {
+"name": "NC State Wolfpack",
+"short": "NC State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+"power": -1.545,
+"off": 27.138,
+"def": 29.254,
+"pace": 67.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"183": {
+"name": "Syracuse Orange",
+"short": "Syracuse",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+"power": -2.972,
+"off": 24.785,
+"def": 29.506,
+"pace": 78.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"25": {
+"name": "California Golden Bears",
+"short": "California",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+"power": -10.314,
+"off": 19.754,
+"def": 31.697,
+"pace": 69.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"59": {
+"name": "Georgia Tech Yellow Jackets",
+"short": "Georgia Tech",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+"power": -7.723,
+"off": 23.245,
+"def": 32.588,
+"pace": 62.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"254": {
+"name": "Utah Utes",
+"short": "Utah",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+"power": 22.367,
+"off": 41.093,
+"def": 17.611,
+"pace": 69.615,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2641": {
+"name": "Texas Tech Red Raiders",
+"short": "Texas Tech",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+"power": 18.742,
+"off": 38.752,
+"def": 19.699,
+"pace": 67.929,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"252": {
+"name": "BYU Cougars",
+"short": "BYU",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+"power": 18.71,
+"off": 33.763,
+"def": 15.315,
+"pace": 64.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"12": {
+"name": "Arizona Wildcats",
+"short": "Arizona",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+"power": 15.474,
+"off": 36.926,
+"def": 20.798,
+"pace": 67.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"248": {
+"name": "Houston Cougars",
+"short": "Houston",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+"power": 12.306,
+"off": 36.176,
+"def": 24.299,
+"pace": 71.5,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"197": {
+"name": "Oklahoma State Cowboys",
+"short": "Oklahoma St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+"power": 12.078,
+"off": 39.653,
+"def": 27.659,
+"pace": 72.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"9": {
+"name": "Arizona State Sun Devils",
+"short": "Arizona St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+"power": 1.968,
+"off": 25.661,
+"def": 25.446,
+"pace": 71.417,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"239": {
+"name": "Baylor Bears",
+"short": "Baylor",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+"power": 10.334,
+"off": 27.996,
+"def": 18.932,
+"pace": 66.133,
+"pace_est": true,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"66": {
+"name": "Iowa State Cyclones",
+"short": "Iowa State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+"power": 3.022,
+"off": 28.994,
+"def": 28.251,
+"pace": 63.5,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2116": {
+"name": "UCF Knights",
+"short": "UCF",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+"power": 2.004,
+"off": 27.732,
+"def": 26.846,
+"pace": 63.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2132": {
+"name": "Cincinnati Bearcats",
+"short": "Cincinnati",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+"power": 0.773,
+"off": 30.991,
+"def": 32.187,
+"pace": 66.231,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"38": {
+"name": "Colorado Buffaloes",
+"short": "Colorado",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+"power": 0.085,
+"off": 25.631,
+"def": 27.197,
+"pace": 68.083,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2628": {
+"name": "TCU Horned Frogs",
+"short": "TCU",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
+"power": 4.992,
+"off": 22.694,
+"def": 19.12,
+"pace": 67.75,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"277": {
+"name": "West Virginia Mountaineers",
+"short": "West Virginia",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+"power": -1.185,
+"off": 31.854,
+"def": 36.177,
+"pace": 75.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2305": {
+"name": "Kansas Jayhawks",
+"short": "Kansas",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+"power": 5.976,
+"off": 29.421,
+"def": 25.253,
+"pace": 74.083,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2306": {
+"name": "Kansas State Wildcats",
+"short": "Kansas St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+"power": 0.614,
+"off": 27.932,
+"def": 27.009,
+"pace": 68.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2294": {
+"name": "Iowa Hawkeyes",
+"short": "Iowa",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+"power": 19.71,
+"off": 30.688,
+"def": 11.197,
+"pace": 63.923,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"84": {
+"name": "Indiana Hoosiers",
+"short": "Indiana",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+"power": 20.744,
+"off": 33.826,
+"def": 11.07,
+"pace": 60.286,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"26": {
+"name": "UCLA Bruins",
+"short": "UCLA",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+"power": 12.841,
+"off": 29.322,
+"def": 15.253,
+"pace": 65.846,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"30": {
+"name": "USC Trojans",
+"short": "USC",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+"power": 17.282,
+"off": 37.008,
+"def": 19.842,
+"pace": 68.417,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"194": {
+"name": "Ohio State Buckeyes",
+"short": "Ohio State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+"power": 24.423,
+"off": 38.906,
+"def": 13.957,
+"pace": 68.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2483": {
+"name": "Oregon Ducks",
+"short": "Oregon",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+"power": 19.562,
+"off": 35.64,
+"def": 16.665,
+"pace": 69.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"275": {
+"name": "Wisconsin Badgers",
+"short": "Wisconsin",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+"power": 13.051,
+"off": 25.956,
+"def": 13.68,
+"pace": 59.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"264": {
+"name": "Washington Huskies",
+"short": "Washington",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+"power": 10.016,
+"off": 29.127,
+"def": 19.493,
+"pace": 64.667,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"158": {
+"name": "Nebraska Cornhuskers",
+"short": "Nebraska",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+"power": 13.502,
+"off": 29.838,
+"def": 16.255,
+"pace": 71.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"77": {
+"name": "Northwestern Wildcats",
+"short": "Northwestern",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+"power": 12.293,
+"off": 30.989,
+"def": 19.652,
+"pace": 64.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"213": {
+"name": "Penn State Nittany Lions",
+"short": "Penn State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+"power": 10.924,
+"off": 29.788,
+"def": 18.603,
+"pace": 65.417,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"356": {
+"name": "Illinois Fighting Illini",
+"short": "Illinois",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+"power": 5.615,
+"off": 27.625,
+"def": 24.143,
+"pace": 62.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"135": {
+"name": "Minnesota Golden Gophers",
+"short": "Minnesota",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+"power": -0.299,
+"off": 20.359,
+"def": 23.621,
+"pace": 60.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"130": {
+"name": "Michigan Wolverines",
+"short": "Michigan",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+"power": 3.89,
+"off": 19.392,
+"def": 15.793,
+"pace": 59.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"120": {
+"name": "Maryland Terrapins",
+"short": "Maryland",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+"power": -1.594,
+"off": 26.335,
+"def": 28.702,
+"pace": 63.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"127": {
+"name": "Michigan State Spartans",
+"short": "Michigan St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+"power": -1.187,
+"off": 20.256,
+"def": 24.709,
+"pace": 65.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2509": {
+"name": "Purdue Boilermakers",
+"short": "Purdue",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+"power": -3.306,
+"off": 25.213,
+"def": 33.257,
+"pace": 65.5,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"164": {
+"name": "Rutgers Scarlet Knights",
+"short": "Rutgers",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+"power": -7.444,
+"off": 23.194,
+"def": 34.137,
+"pace": 61.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2335": {
+"name": "Liberty Flames",
+"short": "Liberty",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+"power": 8.715,
+"off": 32.914,
+"def": 18.392,
+"pace": 63.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"55": {
+"name": "Jacksonville State Gamecocks",
+"short": "Jax State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+"power": -1.418,
+"off": 26.817,
+"def": 23.924,
+"pace": 61.769,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2393": {
+"name": "Middle Tennessee Blue Raiders",
+"short": "MTSU",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+"power": -13.436,
+"off": 23.982,
+"def": 35.683,
+"pace": 62.462,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"338": {
+"name": "Kennesaw State Owls",
+"short": "Kennesaw St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+"power": -8.54,
+"off": 23.827,
+"def": 29.59,
+"pace": 65.231,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"48": {
+"name": "Delaware Blue Hens",
+"short": "Delaware",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+"power": -9.29,
+"off": 26.43,
+"def": 33.634,
+"pace": 67.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2229": {
+"name": "Florida International Panthers",
+"short": "FIU",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
+"power": -12.84,
+"off": 17.349,
+"def": 26.29,
+"pace": 67.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2623": {
+"name": "Missouri State Bears",
+"short": "Missouri St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
+"power": -16.224,
+"off": 19.698,
+"def": 34.139,
+"pace": 63.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"98": {
+"name": "Western Kentucky Hilltoppers",
+"short": "Western KY",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
+"power": -15.551,
+"off": 21.096,
+"def": 35.442,
+"pace": 74.5,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"166": {
+"name": "New Mexico State Aggies",
+"short": "New Mexico St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
+"power": -18.681,
+"off": 17.571,
+"def": 34.321,
+"pace": 64.417,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2534": {
+"name": "Sam Houston Bearkats",
+"short": "Sam Houston",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+"power": -22.601,
+"off": 11.86,
+"def": 32.899,
+"pace": 62.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"87": {
+"name": "Notre Dame Fighting Irish",
+"short": "Notre Dame",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+"power": 27.906,
+"off": 39.557,
+"def": 14.016,
+"pace": 66.75,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"41": {
+"name": "UConn Huskies",
+"short": "UConn",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+"power": -0.607,
+"off": 29.863,
+"def": 28.616,
+"pace": 65.923,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2649": {
+"name": "Toledo Rockets",
+"short": "Toledo",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+"power": -1.453,
+"off": 26.042,
+"def": 22.175,
+"pace": 70.615,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2084": {
+"name": "Buffalo Bulls",
+"short": "Buffalo",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+"power": -9.095,
+"off": 19.532,
+"def": 26.442,
+"pace": 69.143,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"193": {
+"name": "Miami (OH) RedHawks",
+"short": "Miami OH",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+"power": -6.307,
+"off": 24.047,
+"def": 26.097,
+"pace": 60.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"195": {
+"name": "Ohio Bobcats",
+"short": "Ohio",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+"power": -7.445,
+"off": 25.239,
+"def": 28.189,
+"pace": 62.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2711": {
+"name": "Western Michigan Broncos",
+"short": "W Michigan",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+"power": -3.851,
+"off": 24.485,
+"def": 24.788,
+"pace": 62.769,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2117": {
+"name": "Central Michigan Chippewas",
+"short": "C Michigan",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+"power": -13.173,
+"off": 16.833,
+"def": 27.489,
+"pace": 63.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2199": {
+"name": "Eastern Michigan Eagles",
+"short": "E Michigan",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png",
+"power": -18.306,
+"off": 15.573,
+"def": 32.444,
+"pace": 64.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"113": {
+"name": "Massachusetts Minutemen",
+"short": "UMass",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
+"power": -14.947,
+"off": 17.639,
+"def": 29.141,
+"pace": 60.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"189": {
+"name": "Bowling Green Falcons",
+"short": "Bowling Green",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
+"power": -18.522,
+"off": 13.262,
+"def": 30.238,
+"pace": 57.667,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2050": {
+"name": "Ball State Cardinals",
+"short": "Ball State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
+"power": -21.551,
+"off": 16.476,
+"def": 36.782,
+"pace": 64.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2309": {
+"name": "Kent State Golden Flashes",
+"short": "Kent State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+"power": -24.651,
+"off": 10.554,
+"def": 32.47,
+"pace": 61.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2006": {
+"name": "Akron Zips",
+"short": "Akron",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png",
+"power": -24.236,
+"off": 14.923,
+"def": 37.377,
+"pace": 62.667,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"16": {
+"name": "Sacramento State Hornets",
+"short": "Sacramento St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+"power": -28.144,
+"off": 9.494,
+"def": 34.798,
+"pace": 61.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"167": {
+"name": "New Mexico Lobos",
+"short": "New Mexico",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+"power": 8.973,
+"off": 28.758,
+"def": 15.429,
+"pace": 64.692,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2449": {
+"name": "North Dakota State Bison",
+"short": "N Dakota St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+"power": 3.11,
+"off": 26.373,
+"def": 18.018,
+"pace": 64.462,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2439": {
+"name": "UNLV Rebels",
+"short": "UNLV",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+"power": -2.938,
+"off": 25.682,
+"def": 26.477,
+"pace": 65.083,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2751": {
+"name": "Wyoming Cowboys",
+"short": "Wyoming",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+"power": -8.752,
+"off": 18.393,
+"def": 24.744,
+"pace": 58.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2005": {
+"name": "Air Force Falcons",
+"short": "Air Force",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+"power": 0.388,
+"off": 28.192,
+"def": 25.781,
+"pace": 72.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2440": {
+"name": "Nevada Wolf Pack",
+"short": "Nevada",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+"power": -7.739,
+"off": 17.913,
+"def": 23.797,
+"pace": 61.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"23": {
+"name": "San Jos\u00e9 State Spartans",
+"short": "San Jos\u00e9 St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
+"power": -12.94,
+"off": 15.694,
+"def": 27.819,
+"pace": 63.923,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"62": {
+"name": "Hawai'i Rainbow Warriors",
+"short": "Hawai'i",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
+"power": -12.394,
+"off": 15.213,
+"def": 25.722,
+"pace": 70.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2459": {
+"name": "Northern Illinois Huskies",
+"short": "N Illinois",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
+"power": -23.885,
+"off": 14.794,
+"def": 39.075,
+"pace": 64.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2638": {
+"name": "UTEP Miners",
+"short": "UTEP",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
+"power": -28.342,
+"off": 10.731,
+"def": 38.353,
+"pace": 57.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"68": {
+"name": "Boise State Broncos",
+"short": "Boise St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+"power": 10.205,
+"off": 37.676,
+"def": 25.426,
+"pace": 69.786,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"326": {
+"name": "Texas State Bobcats",
+"short": "Texas St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+"power": 6.562,
+"off": 38.147,
+"def": 28.792,
+"pace": 74.385,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"21": {
+"name": "San Diego State Aztecs",
+"short": "San Diego St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+"power": -6.19,
+"off": 21.906,
+"def": 28.26,
+"pace": 62.538,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"204": {
+"name": "Oregon State Beavers",
+"short": "Oregon St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+"power": 5.914,
+"off": 34.357,
+"def": 26.841,
+"pace": 69.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"278": {
+"name": "Fresno State Bulldogs",
+"short": "Fresno St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+"power": 0.203,
+"off": 27.283,
+"def": 25.915,
+"pace": 62.769,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"328": {
+"name": "Utah State Aggies",
+"short": "Utah State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+"power": -4.997,
+"off": 18.668,
+"def": 23.759,
+"pace": 63.667,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"36": {
+"name": "Colorado State Rams",
+"short": "Colorado St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
+"power": -15.935,
+"off": 29.75,
+"def": 44.692,
+"pace": 66.75,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"265": {
+"name": "Washington State Cougars",
+"short": "Washington St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+"power": -7.554,
+"off": 18.379,
+"def": 27.311,
+"pace": 66.5,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"61": {
+"name": "Georgia Bulldogs",
+"short": "Georgia",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+"power": 34.067,
+"off": 42.61,
+"def": 8.198,
+"pace": 63.769,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"251": {
+"name": "Texas Longhorns",
+"short": "Texas",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+"power": 24.142,
+"off": 33.331,
+"def": 11.04,
+"pace": 65.786,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2633": {
+"name": "Tennessee Volunteers",
+"short": "Tennessee",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+"power": 21.132,
+"off": 33.25,
+"def": 12.044,
+"pace": 70.385,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"333": {
+"name": "Alabama Crimson Tide",
+"short": "Alabama",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+"power": 22.417,
+"off": 37.284,
+"def": 15.143,
+"pace": 64.385,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"201": {
+"name": "Oklahoma Sooners",
+"short": "Oklahoma",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+"power": 13.322,
+"off": 25.231,
+"def": 15.204,
+"pace": 67.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2": {
+"name": "Auburn Tigers",
+"short": "Auburn",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+"power": 11.819,
+"off": 29.411,
+"def": 19.652,
+"pace": 68.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"57": {
+"name": "Florida Gators",
+"short": "Florida",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+"power": 12.14,
+"off": 30.444,
+"def": 21.189,
+"pace": 67.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"96": {
+"name": "Kentucky Wildcats",
+"short": "Kentucky",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+"power": 8.953,
+"off": 29.648,
+"def": 22.558,
+"pace": 63.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"145": {
+"name": "Ole Miss Rebels",
+"short": "Ole Miss",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+"power": 18.356,
+"off": 37.368,
+"def": 21.044,
+"pace": 70.75,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"99": {
+"name": "LSU Tigers",
+"short": "LSU",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+"power": 20.433,
+"off": 34.356,
+"def": 13.614,
+"pace": 78.25,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"142": {
+"name": "Missouri Tigers",
+"short": "Missouri",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+"power": 12.049,
+"off": 30.63,
+"def": 19.689,
+"pace": 64.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2579": {
+"name": "South Carolina Gamecocks",
+"short": "South Carolina",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+"power": 8.953,
+"off": 29.421,
+"def": 22.312,
+"pace": 67.917,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"344": {
+"name": "Mississippi State Bulldogs",
+"short": "Mississippi St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+"power": 2.577,
+"off": 27.115,
+"def": 26.12,
+"pace": 66.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"8": {
+"name": "Arkansas Razorbacks",
+"short": "Arkansas",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+"power": 0.141,
+"off": 22.571,
+"def": 26.614,
+"pace": 69.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"245": {
+"name": "Texas A&M Aggies",
+"short": "Texas A&M",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+"power": 7.541,
+"off": 22.906,
+"def": 18.936,
+"pace": 65.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"238": {
+"name": "Vanderbilt Commodores",
+"short": "Vanderbilt",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+"power": 0.025,
+"off": 22.858,
+"def": 26.267,
+"pace": 63.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"290": {
+"name": "Georgia Southern Eagles",
+"short": "GA Southern",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+"power": 6.668,
+"off": 30.564,
+"def": 20.691,
+"pace": 66.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"256": {
+"name": "James Madison Dukes",
+"short": "James Madison",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+"power": 8.313,
+"off": 35.168,
+"def": 21.832,
+"pace": 70.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2026": {
+"name": "App State Mountaineers",
+"short": "App State",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+"power": -9.042,
+"off": 20.656,
+"def": 25.872,
+"pace": 67.308,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"276": {
+"name": "Marshall Thundering Herd",
+"short": "Marshall",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+"power": -13.747,
+"off": 21.547,
+"def": 32.544,
+"pace": 69.0,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"324": {
+"name": "Coastal Carolina Chanticleers",
+"short": "Coastal",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+"power": -13.333,
+"off": 21.416,
+"def": 32.81,
+"pace": 64.333,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2247": {
+"name": "Georgia State Panthers",
+"short": "Georgia St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+"power": -8.294,
+"off": 27.421,
+"def": 34.163,
+"pace": 68.75,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"295": {
+"name": "Old Dominion Monarchs",
+"short": "Old Dominion",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+"power": -16.765,
+"off": 13.136,
+"def": 27.652,
+"pace": 66.083,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2348": {
+"name": "Louisiana Tech Bulldogs",
+"short": "Louisiana Tech",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+"power": 0.125,
+"off": 28.672,
+"def": 25.899,
+"pace": 65.615,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"309": {
+"name": "Louisiana Ragin' Cajuns",
+"short": "Louisiana",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+"power": -0.849,
+"off": 30.664,
+"def": 26.203,
+"pace": 63.167,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"6": {
+"name": "South Alabama Jaguars",
+"short": "South Alabama",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+"power": -10.605,
+"off": 26.205,
+"def": 34.705,
+"pace": 69.231,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2032": {
+"name": "Arkansas State Red Wolves",
+"short": "Arkansas St",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+"power": -12.324,
+"off": 21.43,
+"def": 30.372,
+"pace": 61.583,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2572": {
+"name": "Southern Miss Golden Eagles",
+"short": "Southern Miss",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+"power": -15.904,
+"off": 22.189,
+"def": 35.952,
+"pace": 69.667,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2653": {
+"name": "Troy Trojans",
+"short": "Troy",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+"power": -16.528,
+"off": 14.33,
+"def": 30.031,
+"pace": 66.133,
+"pace_est": true,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"2433": {
+"name": "UL Monroe Warhawks",
+"short": "UL Monroe",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+"power": -23.68,
+"off": 14.528,
+"def": 36.644,
+"pace": 65.833,
+"pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"147": {
+"name": "Montana State Bobcats",
+"short": "Montana St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
+"power": -3.548,
+"off": 24.289,
+"def": 31.922,
+"pace": 64.6,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2464": {
+"name": "Northern Arizona Lumberjacks",
+"short": "N Arizona",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
+"power": -19.988,
+"off": 15.835,
+"def": 41.462,
+"pace": 63.857,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2692": {
+"name": "Weber State Wildcats",
+"short": "Weber St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+"power": -23.316,
+"off": 16.83,
+"def": 47.327,
+"pace": 69.214,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"302": {
+"name": "UC Davis Aggies",
+"short": "UC Davis",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png",
+"power": -31.442,
+"off": 9.717,
+"def": 46.579,
+"pace": 68.75,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"149": {
+"name": "Montana Grizzlies",
+"short": "Montana",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
+"power": -20.34,
+"off": 19.994,
+"def": 44.655,
+"pace": 67.429,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"70": {
+"name": "Idaho Vandals",
+"short": "Idaho",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+"power": -24.986,
+"off": 13.218,
+"def": 44.5,
+"pace": 68.25,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"253": {
+"name": "Southern Utah Thunderbirds",
+"short": "Southern Utah",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/253.png",
+"power": -25.775,
+"off": 13.116,
+"def": 44.425,
+"pace": 65.833,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"304": {
+"name": "Idaho State Bengals",
+"short": "Idaho St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/304.png",
+"power": -20.136,
+"off": 13.121,
+"def": 38.28,
+"pace": 70.769,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"13": {
+"name": "Cal Poly Mustangs",
+"short": "Cal Poly",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
+"power": -38.537,
+"off": 6.768,
+"def": 51.503,
+"pace": 66.333,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2502": {
+"name": "Portland State Vikings",
+"short": "Portland St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
+"power": -40.537,
+"off": 5.941,
+"def": 54.237,
+"pace": 66.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"331": {
+"name": "Eastern Washington Eagles",
+"short": "E Washington",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
+"power": -35.834,
+"off": 11.543,
+"def": 53.73,
+"pace": 74.833,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2458": {
+"name": "Northern Colorado Bears",
+"short": "N Colorado",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+"power": -32.931,
+"off": 2.559,
+"def": 42.845,
+"pace": 66.167,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"3101": {
+"name": "Utah Tech Trailblazers",
+"short": "Utah Tech",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+"power": -39.778,
+"off": 2.135,
+"def": 49.903,
+"pace": 68.167,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2405": {
+"name": "Monmouth Hawks",
+"short": "Monmouth",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
+"power": -29.932,
+"off": 15.576,
+"def": 49.338,
+"pace": 74.231,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2803": {
+"name": "Bryant Bulldogs",
+"short": "Bryant",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
+"power": -33.332,
+"off": 4.142,
+"def": 42.151,
+"pace": 64.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"399": {
+"name": "UAlbany Great Danes",
+"short": "UAlbany",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png",
+"power": -27.815,
+"off": 7.144,
+"def": 38.867,
+"pace": 64.462,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2097": {
+"name": "Campbell Fighting Camels",
+"short": "Campbell",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+"power": -28.927,
+"off": 15.747,
+"def": 49.128,
+"pace": 72.417,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2210": {
+"name": "Elon Phoenix",
+"short": "Elon",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
+"power": -36.679,
+"off": 0.359,
+"def": 41.004,
+"pace": 63.25,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2619": {
+"name": "Stony Brook Seawolves",
+"short": "Stony Brook",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
+"power": -35.168,
+"off": 11.019,
+"def": 49.308,
+"pace": 70.75,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2529": {
+"name": "Sacred Heart Pioneers",
+"short": "Sacred Heart",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
+"power": -38.173,
+"off": 5.156,
+"def": 47.493,
+"pace": 67.727,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2448": {
+"name": "North Carolina A&T Aggies",
+"short": "NC A&T",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+"power": -42.091,
+"off": -0.857,
+"def": 46.886,
+"pace": 62.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"160": {
+"name": "New Hampshire Wildcats",
+"short": "New Hampshire",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
+"power": -41.771,
+"off": 2.503,
+"def": 48.519,
+"pace": 61.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"119": {
+"name": "Towson Tigers",
+"short": "Towson",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
+"power": -36.19,
+"off": 7.565,
+"def": 48.029,
+"pace": 66.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"227": {
+"name": "Rhode Island Rams",
+"short": "Rhode Island",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
+"power": -36.751,
+"off": 4.362,
+"def": 43.575,
+"pace": 64.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"311": {
+"name": "Maine Black Bears",
+"short": "Maine",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
+"power": -45.525,
+"off": -3.01,
+"def": 46.184,
+"pace": 66.636,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2261": {
+"name": "Hampton Pirates",
+"short": "Hampton",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png",
+"power": -58.096,
+"off": -7.44,
+"def": 56.198,
+"pace": 58.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2771": {
+"name": "Merrimack Warriors",
+"short": "Merrimack",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+"power": -44.103,
+"off": -0.585,
+"def": 48.273,
+"pace": 64.0,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2130": {
+"name": "Chicago State Cougars",
+"short": "Chicago St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
+"power": -59.406,
+"off": -0.009,
+"def": 60.883,
+"pace": 65.909,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"108": {
+"name": "Harvard Crimson",
+"short": "Harvard",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
+"power": -21.951,
+"off": 12.373,
+"def": 37.665,
+"pace": 67.833,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"225": {
+"name": "Brown Bears",
+"short": "Brown",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+"power": -30.989,
+"off": 3.595,
+"def": 38.841,
+"pace": 67.1,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"163": {
+"name": "Princeton Tigers",
+"short": "Princeton",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png",
+"power": -33.718,
+"off": -0.257,
+"def": 37.202,
+"pace": 60.1,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"43": {
+"name": "Yale Bulldogs",
+"short": "Yale",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
+"power": -27.752,
+"off": 9.737,
+"def": 41.441,
+"pace": 75.3,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"159": {
+"name": "Dartmouth Big Green",
+"short": "Dartmouth",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
+"power": -31.571,
+"off": 2.799,
+"def": 38.507,
+"pace": 62.6,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"219": {
+"name": "Pennsylvania Quakers",
+"short": "Penn",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
+"power": -36.158,
+"off": 1.683,
+"def": 42.107,
+"pace": 68.9,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"171": {
+"name": "Columbia Lions",
+"short": "Columbia",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+"power": -43.175,
+"off": 4.066,
+"def": 52.155,
+"pace": 75.9,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"172": {
+"name": "Cornell Big Red",
+"short": "Cornell",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+"power": -32.407,
+"off": 10.884,
+"def": 47.667,
+"pace": 69.7,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2569": {
+"name": "South Carolina State Bulldogs",
+"short": "SC State",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+"power": -29.723,
+"off": 14.745,
+"def": 45.955,
+"pace": 70.538,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2428": {
+"name": "North Carolina Central Eagles",
+"short": "NC Central",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
+"power": -38.295,
+"off": 5.708,
+"def": 48.093,
+"pace": 67.083,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2169": {
+"name": "Delaware State Hornets",
+"short": "Delaware St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+"power": -42.505,
+"off": 1.208,
+"def": 47.406,
+"pace": 62.667,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"47": {
+"name": "Howard Bison",
+"short": "Howard",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+"power": -45.92,
+"off": -1.039,
+"def": 49.365,
+"pace": 63.333,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2415": {
+"name": "Morgan State Bears",
+"short": "Morgan St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png",
+"power": -43.473,
+"off": 2.744,
+"def": 50.175,
+"pace": 55.083,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2450": {
+"name": "Norfolk State Spartans",
+"short": "Norfolk St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
+"power": -38.779,
+"off": 5.552,
+"def": 47.788,
+"pace": 66.25,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2571": {
+"name": "South Dakota State Jackrabbits",
+"short": "S Dakota St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
+"power": -3.787,
+"off": 22.497,
+"def": 31.095,
+"pace": 69.133,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"233": {
+"name": "South Dakota Coyotes",
+"short": "South Dakota",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
+"power": -15.229,
+"off": 17.306,
+"def": 37.138,
+"pace": 62.133,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2754": {
+"name": "Youngstown State Penguins",
+"short": "Youngstown St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
+"power": -12.903,
+"off": 23.803,
+"def": 41.231,
+"pace": 64.692,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"155": {
+"name": "North Dakota Fighting Hawks",
+"short": "North Dakota",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
+"power": -19.123,
+"off": 18.701,
+"def": 41.632,
+"pace": 70.571,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2287": {
+"name": "Illinois State Redbirds",
+"short": "Illinois St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+"power": -20.13,
+"off": 12.479,
+"def": 35.787,
+"pace": 72.077,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"79": {
+"name": "Southern Illinois Salukis",
+"short": "S Illinois",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
+"power": -27.618,
+"off": 9.175,
+"def": 41.831,
+"pace": 68.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2460": {
+"name": "Northern Iowa Panthers",
+"short": "Northern Iowa",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png",
+"power": -30.953,
+"off": 7.905,
+"def": 44.43,
+"pace": 64.364,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"93": {
+"name": "Murray State Racers",
+"short": "Murray St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+"power": -37.842,
+"off": 5.812,
+"def": 51.648,
+"pace": 62.667,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"282": {
+"name": "Indiana State Sycamores",
+"short": "Indiana St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png",
+"power": -40.795,
+"off": 6.549,
+"def": 52.999,
+"pace": 62.25,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2115": {
+"name": "Central Connecticut Blue Devils",
+"short": "C Connecticut",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
+"power": -32.593,
+"off": 12.188,
+"def": 48.968,
+"pace": 61.182,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2184": {
+"name": "Duquesne Dukes",
+"short": "Duquesne",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
+"power": -36.454,
+"off": 3.428,
+"def": 43.529,
+"pace": 58.455,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2341": {
+"name": "Long Island University Sharks",
+"short": "Long Island",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2341.png",
+"power": -41.25,
+"off": -2.361,
+"def": 42.832,
+"pace": 62.308,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2523": {
+"name": "Robert Morris Colonials",
+"short": "Robert Morris",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+"power": -42.082,
+"off": -0.462,
+"def": 45.617,
+"pace": 59.417,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"284": {
+"name": "Stonehill Skyhawks",
+"short": "Stonehill",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
+"power": -42.929,
+"off": -2.337,
+"def": 43.865,
+"pace": 58.833,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2681": {
+"name": "Wagner Seahawks",
+"short": "Wagner",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
+"power": -51.589,
+"off": -2.877,
+"def": 53.932,
+"pace": 67.333,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2441": {
+"name": "New Haven Chargers",
+"short": "New Haven",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
+"power": -49.156,
+"off": -4.152,
+"def": 49.552,
+"pace": 65.45,
+"pace_est": true,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2385": {
+"name": "Mercyhurst Lakers",
+"short": "Mercyhurst",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
+"power": -47.211,
+"off": 2.944,
+"def": 54.255,
+"pace": 65.45,
+"pace_est": true,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2710": {
+"name": "Western Illinois Leathernecks",
+"short": "W Illinois",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+"power": -24.716,
+"off": 15.768,
+"def": 45.73,
+"pace": 69.923,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2546": {
+"name": "Southeast Missouri State Redhawks",
+"short": "SE Missouri",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png",
+"power": -30.142,
+"off": 9.327,
+"def": 44.215,
+"pace": 68.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2630": {
+"name": "UT Martin Skyhawks",
+"short": "UT Martin",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
+"power": -36.138,
+"off": 7.939,
+"def": 48.327,
+"pace": 66.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2815": {
+"name": "Lindenwood Lions",
+"short": "Lindenwood",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+"power": -36.077,
+"off": 5.051,
+"def": 44.622,
+"pace": 62.818,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2197": {
+"name": "Eastern Illinois Panthers",
+"short": "E Illinois",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png",
+"power": -37.836,
+"off": 2.046,
+"def": 45.795,
+"pace": 56.083,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2634": {
+"name": "Tennessee State Tigers",
+"short": "Tennessee St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+"power": -43.699,
+"off": -3.965,
+"def": 45.369,
+"pace": 63.917,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2241": {
+"name": "Gardner-Webb Runnin' Bulldogs",
+"short": "Gardner-Webb",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
+"power": -34.325,
+"off": 3.608,
+"def": 40.72,
+"pace": 68.0,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2127": {
+"name": "Charleston Southern Buccaneers",
+"short": "Charleston So",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",
+"power": -35.881,
+"off": 3.044,
+"def": 42.24,
+"pace": 55.833,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2329": {
+"name": "Lehigh Mountain Hawks",
+"short": "Lehigh",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png",
+"power": -27.213,
+"off": 11.92,
+"def": 41.284,
+"pace": 62.929,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"107": {
+"name": "Holy Cross Crusaders",
+"short": "Holy Cross",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+"power": -34.494,
+"off": 5.322,
+"def": 44.793,
+"pace": 62.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2142": {
+"name": "Colgate Raiders",
+"short": "Colgate",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
+"power": -31.156,
+"off": 2.017,
+"def": 36.099,
+"pace": 66.25,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"222": {
+"name": "Villanova Wildcats",
+"short": "Villanova",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+"power": -29.69,
+"off": 9.905,
+"def": 43.688,
+"pace": 62.667,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"257": {
+"name": "Richmond Spiders",
+"short": "Richmond",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
+"power": -41.565,
+"off": -1.032,
+"def": 44.869,
+"pace": 62.417,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2230": {
+"name": "Fordham Rams",
+"short": "Fordham",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
+"power": -41.375,
+"off": 0.488,
+"def": 46.764,
+"pace": 61.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"322": {
+"name": "Lafayette Leopards",
+"short": "Lafayette",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
+"power": -40.271,
+"off": 6.749,
+"def": 51.131,
+"pace": 64.636,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"46": {
+"name": "Georgetown Hoyas",
+"short": "Georgetown",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
+"power": -45.375,
+"off": -0.858,
+"def": 49.342,
+"pace": 66.1,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2729": {
+"name": "William & Mary Tribe",
+"short": "William & Mary",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
+"power": -45.132,
+"off": 2.78,
+"def": 52.056,
+"pace": 61.833,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2083": {
+"name": "Bucknell Bison",
+"short": "Bucknell",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
+"power": -49.699,
+"off": -4.65,
+"def": 50.116,
+"pace": 59.0,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2086": {
+"name": "Butler Bulldogs",
+"short": "Butler",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
+"power": -31.773,
+"off": 4.496,
+"def": 41.681,
+"pace": 62.0,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2168": {
+"name": "Dayton Flyers",
+"short": "Dayton",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
+"power": -37.236,
+"off": 2.414,
+"def": 44.445,
+"pace": 64.583,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2900": {
+"name": "St. Thomas Tommies",
+"short": "St Thomas",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
+"power": -37.926,
+"off": 7.389,
+"def": 49.807,
+"pace": 66.083,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"301": {
+"name": "San Diego Toreros",
+"short": "San Diego",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
+"power": -40.547,
+"off": 10.269,
+"def": 56.096,
+"pace": 76.091,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2368": {
+"name": "Marist Red Foxes",
+"short": "Marist",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+"power": -46.417,
+"off": -4.761,
+"def": 46.327,
+"pace": 63.75,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2674": {
+"name": "Valparaiso Beacons",
+"short": "Valparaiso",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
+"power": -46.224,
+"off": -3.46,
+"def": 47.515,
+"pace": 63.455,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2506": {
+"name": "Presbyterian Blue Hose",
+"short": "Presbyterian",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
+"power": -54.114,
+"off": -0.49,
+"def": 57.892,
+"pace": 72.909,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2181": {
+"name": "Drake Bulldogs",
+"short": "Drake",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
+"power": -51.03,
+"off": 2.076,
+"def": 57.835,
+"pace": 77.455,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2166": {
+"name": "Davidson Wildcats",
+"short": "Davidson",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
+"power": -66.051,
+"off": -9.505,
+"def": 62.786,
+"pace": 68.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2413": {
+"name": "Morehead State Eagles",
+"short": "Morehead St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
+"power": -60.383,
+"off": -3.364,
+"def": 62.876,
+"pace": 65.45,
+"pace_est": true,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"56": {
+"name": "Stetson Hatters",
+"short": "Stetson",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+"power": -64.67,
+"off": -2.489,
+"def": 67.862,
+"pace": 65.417,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2382": {
+"name": "Mercer Bears",
+"short": "Mercer",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
+"power": -20.144,
+"off": 12.49,
+"def": 37.469,
+"pace": 62.571,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2635": {
+"name": "Tennessee Tech Golden Eagles",
+"short": "Tennessee Tech",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+"power": -19.562,
+"off": 16.75,
+"def": 40.624,
+"pace": 64.857,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"236": {
+"name": "Chattanooga Mocs",
+"short": "Chattanooga",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
+"power": -26.601,
+"off": 2.305,
+"def": 34.503,
+"pace": 55.0,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2193": {
+"name": "East Tennessee State Buccaneers",
+"short": "ETSU",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+"power": -26.681,
+"off": 11.298,
+"def": 43.468,
+"pace": 69.083,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2717": {
+"name": "Western Carolina Catamounts",
+"short": "W Carolina",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+"power": -28.106,
+"off": 12.916,
+"def": 46.137,
+"pace": 72.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2535": {
+"name": "Samford Bulldogs",
+"short": "Samford",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+"power": -33.699,
+"off": 2.728,
+"def": 43.239,
+"pace": 65.45,
+"pace_est": true,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2747": {
+"name": "Wofford Terriers",
+"short": "Wofford",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
+"power": -31.84,
+"off": 5.23,
+"def": 41.984,
+"pace": 60.917,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"231": {
+"name": "Furman Paladins",
+"short": "Furman",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png",
+"power": -32.859,
+"off": 0.087,
+"def": 39.214,
+"pace": 68.167,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2643": {
+"name": "The Citadel Bulldogs",
+"short": "The Citadel",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2643.png",
+"power": -40.187,
+"off": 2.91,
+"def": 48.397,
+"pace": 63.917,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2678": {
+"name": "VMI Keydets",
+"short": "VMI",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2678.png",
+"power": -60.715,
+"off": -8.358,
+"def": 59.861,
+"pace": 55.667,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2617": {
+"name": "Stephen F. Austin Lumberjacks",
+"short": "SF Austin",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
+"power": -6.273,
+"off": 23.13,
+"def": 32.74,
+"pace": 68.533,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2320": {
+"name": "Lamar Cardinals",
+"short": "Lamar",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
+"power": -21.48,
+"off": 15.341,
+"def": 40.585,
+"pace": 66.231,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2916": {
+"name": "Incarnate Word Cardinals",
+"short": "Incarnate Word",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
+"power": -18.622,
+"off": 19.717,
+"def": 42.513,
+"pace": 75.154,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2545": {
+"name": "SE Louisiana Lions",
+"short": "SE Louisiana",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
+"power": -30.961,
+"off": 8.394,
+"def": 42.295,
+"pace": 62.083,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"292": {
+"name": "UT Rio Grande Valley Vaqueros",
+"short": "UT Rio Grande",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
+"power": -34.412,
+"off": 5.653,
+"def": 43.169,
+"pace": 66.417,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2277": {
+"name": "Houston Christian Huskies",
+"short": "Hou Christian",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png",
+"power": -38.916,
+"off": 1.902,
+"def": 43.415,
+"pace": 68.083,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2377": {
+"name": "McNeese Cowboys",
+"short": "McNeese",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+"power": -35.52,
+"off": 0.755,
+"def": 40.452,
+"pace": 62.417,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2447": {
+"name": "Nicholls Colonels",
+"short": "Nicholls",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2447.png",
+"power": -50.939,
+"off": -1.503,
+"def": 53.723,
+"pace": 68.75,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2837": {
+"name": "East Texas A&M Lions",
+"short": "East Texas A&M",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+"power": -44.44,
+"off": 1.807,
+"def": 50.12,
+"pace": 68.667,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2466": {
+"name": "Northwestern State Demons",
+"short": "N'Western St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+"power": -61.722,
+"off": -2.999,
+"def": 65.221,
+"pace": 71.25,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2010": {
+"name": "Alabama A&M Bulldogs",
+"short": "Alabama A&M",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
+"power": -31.746,
+"off": 12.694,
+"def": 49.685,
+"pace": 65.462,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2296": {
+"name": "Jackson State Tigers",
+"short": "Jackson St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
+"power": -35.522,
+"off": 7.712,
+"def": 46.226,
+"pace": 68.091,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2011": {
+"name": "Alabama State Hornets",
+"short": "Alabama St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+"power": -39.51,
+"off": 2.797,
+"def": 44.251,
+"pace": 58.333,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2065": {
+"name": "Bethune-Cookman Wildcats",
+"short": "Bethune",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
+"power": -51.217,
+"off": 0.252,
+"def": 54.804,
+"pace": 67.5,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"50": {
+"name": "Florida A&M Rattlers",
+"short": "Florida A&M",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+"power": -49.673,
+"off": -3.119,
+"def": 51.986,
+"pace": 58.667,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2400": {
+"name": "Mississippi Valley State Delta Devils",
+"short": "Miss Valley St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+"power": -62.451,
+"off": -8.877,
+"def": 59.774,
+"pace": 60.417,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2504": {
+"name": "Prairie View A&M Panthers",
+"short": "Prairie View",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+"power": -29.381,
+"off": 9.658,
+"def": 43.383,
+"pace": 67.071,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2029": {
+"name": "Arkansas-Pine Bluff Golden Lions",
+"short": "AR-Pine Bluff",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
+"power": -33.781,
+"off": 8.448,
+"def": 49.279,
+"pace": 58.091,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2582": {
+"name": "Southern Jaguars",
+"short": "Southern",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+"power": -41.203,
+"off": 3.031,
+"def": 51.106,
+"pace": 65.917,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2016": {
+"name": "Alcorn State Braves",
+"short": "Alcorn St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+"power": -40.442,
+"off": 13.966,
+"def": 58.256,
+"pace": 68.917,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2755": {
+"name": "Grambling Tigers",
+"short": "Grambling",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+"power": -42.559,
+"off": 8.132,
+"def": 55.248,
+"pace": 64.182,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2640": {
+"name": "Texas Southern Tigers",
+"short": "Texas Southern",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+"power": -51.409,
+"off": 0.444,
+"def": 55.949,
+"pace": 62.0,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2627": {
+"name": "Tarleton State Texans",
+"short": "Tarleton St",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
+"power": -14.962,
+"off": 22.37,
+"def": 40.67,
+"pace": 64.571,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2000": {
+"name": "Abilene Christian Wildcats",
+"short": "Abilene Chrstn",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+"power": -23.493,
+"off": 11.989,
+"def": 39.846,
+"pace": 64.833,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2046": {
+"name": "Austin Peay Governors",
+"short": "Austin Peay",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
+"power": -20.923,
+"off": 17.949,
+"def": 42.296,
+"pace": 58.333,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2453": {
+"name": "North Alabama Lions",
+"short": "North Alabama",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+"power": -27.359,
+"off": 5.822,
+"def": 38.728,
+"pace": 63.333,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2110": {
+"name": "Central Arkansas Bears",
+"short": "C Arkansas",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
+"power": -32.644,
+"off": 6.785,
+"def": 45.468,
+"pace": 69.0,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2198": {
+"name": "Eastern Kentucky Colonels",
+"short": "E Kentucky",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+"power": -34.194,
+"off": 6.906,
+"def": 46.89,
+"pace": 63.25,
+"pace_est": false,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"110242": {
+"name": "West Florida Argonauts",
+"short": "West Florida",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/110242.png",
+"power": -33.294,
+"off": 3.212,
+"def": 41.832,
+"pace": 65.45,
+"pace_est": true,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+},
+"2698": {
+"name": "West Georgia Wolves",
+"short": "West Georgia",
+"level": "FCS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
+"power": -49.204,
+"off": -2.821,
+"def": 50.374,
+"pace": 65.45,
+"pace_est": true,
+"sources": [
+"massey",
+"sagarin"
+],
+"missing": []
+}
+}
+}
