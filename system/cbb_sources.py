@@ -64,8 +64,9 @@ def evanmiya():
     f = matcher("evanmiya"); out = {}; miss = []
     for m in re.finditer(r'\{"rank":\d+,"team":"([^"]+)","conf":"[^"]*","obpr":([-\d.eE]+),"dbpr":([-\d.eE]+),"bpr":([-\d.eE]+)', h):
         t = re.search(r'"tempo":([\d.]+)', h[m.end():m.end() + 3000])
-        tid = f(m.group(1))
-        if not tid: miss.append(m.group(1)); continue
+        name = m.group(1).replace("\\u0026", "&").replace("\u0026", "&")
+        tid = f(name)
+        if not tid: miss.append(name); continue
         out[tid] = {"em_net": float(m.group(4)), "em_o": float(m.group(2)), "em_d": float(m.group(3)),
                     "em_t": float(t.group(1)) if t else None}
     return out, miss
