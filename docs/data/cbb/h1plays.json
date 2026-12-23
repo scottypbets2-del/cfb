@@ -17,9 +17,27 @@
     "1st-half O/U this season: Ohio 3-7, Robert Morris 1-11",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401917589",
+   "date": "2026-12-23T23:00Z",
+   "game": "Santa Clara vs Oregon St",
+   "away_id": "2541",
+   "home_id": "204",
+   "posted": "2026-12-23T18:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Santa Clara 10-4, Oregon St 10-4",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-23T17:59+00:00",
+ "updated": "2026-12-23T18:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
