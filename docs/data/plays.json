@@ -9,7 +9,7 @@
    "half": "Toledo 3, GA Southern 14",
    "posted": "2026-12-22T23:42+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "290",
    "pick": "GA Southern 2H",
@@ -22,7 +22,10 @@
     "1H: GA Southern covered by 4 (Toledo 3, GA Southern 14, Toledo +7)",
     "Table \"Cover by 4\": 220-192, +8.8u \u2192 ride",
     "2H ATS: GA Southern 8-5, Toledo 4-8"
-   ]
+   ],
+   "h2_line": -7,
+   "final": "13-21",
+   "result": -2.2
   },
   {
    "id": "401874411",
@@ -33,7 +36,7 @@
    "half": "Arizona St 14, Washington 31",
    "posted": "2026-12-23T03:21+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -44,9 +47,12 @@
    "why": [
     "1H: Over by 21 (45 pts vs 24)",
     "2H O/U: Arizona St 5-7, Washington 3-9"
-   ]
+   ],
+   "h2_line": 24,
+   "final": "23-41",
+   "result": 1
   }
  ],
- "updated": "2026-12-23T15:41+00:00",
+ "updated": "2026-12-23T15:51+00:00",
  "season": 2026
 }
