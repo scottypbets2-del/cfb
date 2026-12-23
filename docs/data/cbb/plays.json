@@ -606,8 +606,54 @@
     "1H: Memphis covered by 11.5 (Little Rock 36, Memphis 57, Little Rock +9.5)",
     "2H ATS: Memphis 7-4, Little Rock 4-6"
    ]
+  },
+  {
+   "id": "401920804",
+   "date": "2026-12-23T01:30Z",
+   "game": "Lehigh @ Auburn",
+   "away_id": "2329",
+   "home_id": "2",
+   "half": "Lehigh 27, Auburn 43",
+   "posted": "2026-12-23T02:19+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2329",
+   "pick": "Lehigh 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Lehigh covered by 0.5 (Lehigh 27, Auburn 43, Lehigh +16.5)",
+    "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
+    "2H ATS: Lehigh 4-5, Auburn 6-5"
+   ]
+  },
+  {
+   "id": "401906813",
+   "date": "2026-12-23T01:30Z",
+   "game": "Oklahoma @ SMU",
+   "away_id": "201",
+   "home_id": "2567",
+   "half": "Oklahoma 26, SMU 28",
+   "posted": "2026-12-23T02:19+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2567",
+   "pick": "SMU 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: SMU covered by 0.5 (Oklahoma 26, SMU 28, Oklahoma +1.5)",
+    "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
+    "2H ATS: SMU 3-9, Oklahoma 6-4"
+   ]
   }
  ],
- "updated": "2026-12-23T02:12+00:00",
+ "updated": "2026-12-23T02:28+00:00",
  "season": 2026
 }
