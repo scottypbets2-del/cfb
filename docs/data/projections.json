@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T18:51+00:00",
+"updated": "2026-12-23T19:12+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-23.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874412",
-"date": "2026-12-23T19:00Z",
-"neutral": true,
-"note": "AWM New Orleans Bowl",
-"venue": "Caesars Superdome",
-"away": {
-"id": "309",
-"short": "Louisiana",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png"
-},
-"home": {
-"id": "55",
-"short": "Jax State",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": 0.61,
-"total": 52.44,
-"home_score": 25.91,
-"away_score": 26.52
-},
-"flags": [],
-"market": {
-"home_spread": 6.5,
-"total": 48.5
-},
-"edge_spread": 5.89,
-"edge_total": 3.94
-},
 {
 "id": "401874413",
 "date": "2026-12-23T22:30Z",
