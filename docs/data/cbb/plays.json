@@ -516,8 +516,53 @@
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Elon 5-6, Radford 3-5"
    ]
+  },
+  {
+   "id": "401911478",
+   "date": "2026-12-23T00:30Z",
+   "game": "UC San Diego @ San Jos\u00e9 St",
+   "away_id": "28",
+   "home_id": "23",
+   "half": "UC San Diego 29, San Jos\u00e9 St 49",
+   "posted": "2026-12-23T01:18+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "28",
+   "pick": "UC San Diego 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: San Jos\u00e9 St covered by 16 (UC San Diego 29, San Jos\u00e9 St 49, UC San Diego +4)",
+    "Table \"Cover by 16\": 161-195, +17.9u \u2192 fade",
+    "2H ATS: San Jos\u00e9 St 6-6, UC San Diego 3-6"
+   ]
+  },
+  {
+   "id": "401911478",
+   "date": "2026-12-23T00:30Z",
+   "game": "UC San Diego @ San Jos\u00e9 St",
+   "away_id": "28",
+   "home_id": "23",
+   "half": "UC San Diego 29, San Jos\u00e9 St 49",
+   "posted": "2026-12-23T01:18+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 7 (78 pts vs 71)",
+    "2H O/U: UC San Diego 7-2, San Jos\u00e9 St 7-5"
+   ]
   }
  ],
- "updated": "2026-12-23T01:10+00:00",
+ "updated": "2026-12-23T01:20+00:00",
  "season": 2026
 }
