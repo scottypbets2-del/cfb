@@ -239,7 +239,83 @@
   "away": "UTSA Roadrunners",
   "home": "Air Force Falcons",
   "kickoff": "2026-12-23T22:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T21:59:33+00:00",
+    "mins_to_ko": 30.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -110
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T21:58:49Z",
+      "total": {
+       "Over": [
+        27.0,
+        -105
+       ],
+       "Under": [
+        27.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -109
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-23T21:58:36Z",
+      "total": {
+       "Over": [
+        27.0,
+        -113
+       ],
+       "Under": [
+        27.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -108
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-23T21:58:00Z",
+      "total": {
+       "Over": [
+        27.0,
+        -112
+       ],
+       "Under": [
+        27.0,
+        -108
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "3194427132e289fee47770503fb20f06": {
   "sport": "americanfootball_ncaaf",
