@@ -1,0 +1,28 @@
+{
+ "plays": [
+  {
+   "id": "401928827",
+   "date": "2026-12-23T19:00Z",
+   "game": "Ohio @ Robert Morris",
+   "away_id": "195",
+   "home_id": "2523",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Ohio 3-7, Robert Morris 1-11",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  }
+ ],
+ "updated": "2026-12-23T17:38+00:00",
+ "rules": {
+  "record_gap": 2,
+  "window_min": 300,
+  "units": 1
+ }
+}

@@ -45,9 +45,51 @@
    ],
    "result": 1.0,
    "final": "13-21"
+  },
+  {
+   "id": "401874412",
+   "date": "2026-12-23T19:00Z",
+   "game": "Louisiana vs Jax State",
+   "away_id": "309",
+   "home_id": "55",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 0.6,
+   "model_total": 52.44,
+   "market": "spread",
+   "side": "home",
+   "team_id": "55",
+   "line": 6.0,
+   "pick": "Jax State +6",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Louisiana -0.6 \u00b7 Market: Louisiana -6 \u00b7 Difference 5.4"
+   ]
+  },
+  {
+   "id": "401874413",
+   "date": "2026-12-23T22:30Z",
+   "game": "UTSA vs Air Force",
+   "away_id": "2636",
+   "home_id": "2005",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.3,
+   "model_total": 57.53,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2636",
+   "line": 9.0,
+   "pick": "UTSA +9",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Air Force -0.3 \u00b7 Market: Air Force -9 \u00b7 Difference 8.7"
+   ]
   }
  ],
- "updated": "2026-12-23T17:00+00:00",
+ "updated": "2026-12-23T17:38+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

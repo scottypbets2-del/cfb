@@ -20,9 +20,27 @@
    "line": 28.5,
    "result": -1.1,
    "final": "Half 3-7"
+  },
+  {
+   "id": "401874413",
+   "date": "2026-12-23T22:30Z",
+   "game": "UTSA vs Air Force",
+   "away_id": "2636",
+   "home_id": "2005",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: UTSA 8-5, Air Force 7-5",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-23T17:00+00:00",
+ "updated": "2026-12-23T17:38+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

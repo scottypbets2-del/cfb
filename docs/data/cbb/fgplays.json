@@ -1,0 +1,95 @@
+{
+ "plays": [
+  {
+   "id": "401920874",
+   "date": "2026-12-23T18:00Z",
+   "game": "NJIT @ Wagner",
+   "away_id": "2885",
+   "home_id": "2681",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.4,
+   "model_total": 133.78,
+   "market": "total",
+   "side": "under",
+   "line": 131.0,
+   "pick": "Under 131",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 133.8 \u00b7 Market 131 \u00b7 Difference 2.8",
+    "O/U this season: NJIT 6-8, Wagner 2-8"
+   ]
+  },
+  {
+   "id": "401920578",
+   "date": "2026-12-23T20:00Z",
+   "game": "Georgetown @ UConn",
+   "away_id": "46",
+   "home_id": "41",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -12.6,
+   "model_total": 159.36,
+   "market": "total",
+   "side": "over",
+   "line": 146.0,
+   "pick": "Over 146",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 159.4 \u00b7 Market 146 \u00b7 Difference 13.4"
+   ]
+  },
+  {
+   "id": "401929173",
+   "date": "2026-12-23T20:30Z",
+   "game": "New Mexico vs Boise St",
+   "away_id": "167",
+   "home_id": "68",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.1,
+   "model_total": 162.43,
+   "market": "spread",
+   "side": "home",
+   "team_id": "68",
+   "line": -3.0,
+   "pick": "Boise St -3",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Boise St -0.1 \u00b7 Market: Boise St -3 \u00b7 Difference 2.9",
+    "ATS this season: New Mexico 5-7, Boise St 7-5"
+   ]
+  },
+  {
+   "id": "401929173",
+   "date": "2026-12-23T20:30Z",
+   "game": "New Mexico vs Boise St",
+   "away_id": "167",
+   "home_id": "68",
+   "posted": "2026-12-23T17:38+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.1,
+   "model_total": 162.43,
+   "market": "total",
+   "side": "over",
+   "line": 163.5,
+   "pick": "Over 163.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 162.4 \u00b7 Market 163.5 \u00b7 Difference 1.1",
+    "O/U this season: New Mexico 8-4, Boise St 7-5"
+   ]
+  }
+ ],
+ "updated": "2026-12-23T17:38+00:00",
+ "rules": {
+  "pm1": 5.0,
+  "pm2": 10.0,
+  "record_gap": 2,
+  "window_min": 300
+ }
+}
