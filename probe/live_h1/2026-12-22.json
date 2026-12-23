@@ -744,6 +744,306 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T01:35:28+00:00",
+    "mins_to_ko": 4.5,
+    "books": {
+     "betus": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.0,
+        -115
+       ],
+       "Washington Huskies": [
+        -6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T01:35:12Z",
+      "total": {
+       "Over": [
+        24.0,
+        -115
+       ],
+       "Under": [
+        24.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.5,
+        -110
+       ],
+       "Washington Huskies": [
+        -6.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T01:35:12Z",
+      "total": {
+       "Over": [
+        25.5,
+        110
+       ],
+       "Under": [
+        25.5,
+        -134
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.0,
+        -105
+       ],
+       "Washington Huskies": [
+        -6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:28:36Z",
+      "total": {
+       "Over": [
+        25.5,
+        107
+       ],
+       "Under": [
+        25.5,
+        -127
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:37:31+00:00",
+    "mins_to_ko": 2.5,
+    "books": {
+     "betus": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.5,
+        -110
+       ],
+       "Washington Huskies": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:37:06Z",
+      "total": {
+       "Over": [
+        24.0,
+        -115
+       ],
+       "Under": [
+        24.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.5,
+        -110
+       ],
+       "Washington Huskies": [
+        -6.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T01:36:26Z",
+      "total": {
+       "Over": [
+        25.5,
+        110
+       ],
+       "Under": [
+        25.5,
+        -134
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.0,
+        -105
+       ],
+       "Washington Huskies": [
+        -6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:28:36Z",
+      "total": {
+       "Over": [
+        25.5,
+        107
+       ],
+       "Under": [
+        25.5,
+        -127
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:39:35+00:00",
+    "mins_to_ko": 2.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.0,
+        -115
+       ],
+       "Washington Huskies": [
+        -6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T01:38:49Z",
+      "total": {
+       "Over": [
+        24.0,
+        -115
+       ],
+       "Under": [
+        24.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.5,
+        -110
+       ],
+       "Washington Huskies": [
+        -6.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T01:38:53Z",
+      "total": {
+       "Over": [
+        25.5,
+        110
+       ],
+       "Under": [
+        25.5,
+        -134
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.0,
+        -105
+       ],
+       "Washington Huskies": [
+        -6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:28:36Z",
+      "total": {
+       "Over": [
+        25.5,
+        107
+       ],
+       "Under": [
+        25.5,
+        -127
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:41:39+00:00",
+    "mins_to_ko": 0.3,
+    "books": {
+     "betus": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.0,
+        -115
+       ],
+       "Washington Huskies": [
+        -6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T01:39:42Z",
+      "total": {
+       "Over": [
+        24.0,
+        -115
+       ],
+       "Under": [
+        24.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.5,
+        -110
+       ],
+       "Washington Huskies": [
+        -6.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T01:38:53Z",
+      "total": {
+       "Over": [
+        25.5,
+        110
+       ],
+       "Under": [
+        25.5,
+        -134
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona State Sun Devils": [
+        6.0,
+        -105
+       ],
+       "Washington Huskies": [
+        -6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:28:36Z",
+      "total": {
+       "Over": [
+        25.5,
+        107
+       ],
+       "Under": [
+        25.5,
+        -127
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -15520,6 +15820,81 @@
        ]
       },
       "updated": "2026-12-23T01:28:59Z",
+      "total": {
+       "Over": [
+        75.0,
+        -109
+       ],
+       "Under": [
+        75.0,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:41:39+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Creighton Bluejays": [
+        2.5,
+        -115
+       ],
+       "Xavier Musketeers": [
+        -2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T01:41:23Z",
+      "total": {
+       "Over": [
+        75.0,
+        -110
+       ],
+       "Under": [
+        75.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Creighton Bluejays": [
+        2.0,
+        -105
+       ],
+       "Xavier Musketeers": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:33:44Z",
+      "total": {
+       "Over": [
+        75.0,
+        -110
+       ],
+       "Under": [
+        75.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Creighton Bluejays": [
+        2.0,
+        -103
+       ],
+       "Xavier Musketeers": [
+        -2.0,
+        -116
+       ]
+      },
+      "updated": "2026-12-23T01:41:19Z",
       "total": {
        "Over": [
         75.0,

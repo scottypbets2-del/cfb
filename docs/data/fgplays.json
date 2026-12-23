@@ -30,7 +30,7 @@
    "away_id": "2649",
    "home_id": "290",
    "posted": "2026-12-22T21:43+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -8.1,
    "model_total": 51.03,
@@ -42,10 +42,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: GA Southern -8.1 \u00b7 Market: GA Southern -13.5 \u00b7 Difference 5.4"
-   ]
+   ],
+   "result": 1.0,
+   "final": "13-21"
   }
  ],
- "updated": "2026-12-23T01:31+00:00",
+ "updated": "2026-12-23T01:41+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
