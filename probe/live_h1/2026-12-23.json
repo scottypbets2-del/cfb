@@ -623,7 +623,83 @@
   "away": "Stanford Cardinal",
   "home": "Oregon State Beavers",
   "kickoff": "2026-12-24T00:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T23:59:26+00:00",
+    "mins_to_ko": 30.6,
+    "books": {
+     "betus": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        -110
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T23:58:32Z",
+      "total": {
+       "Over": [
+        33.5,
+        -110
+       ],
+       "Under": [
+        33.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        -101
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -119
+       ]
+      },
+      "updated": "2026-12-23T23:58:39Z",
+      "total": {
+       "Over": [
+        33.5,
+        -102
+       ],
+       "Under": [
+        33.5,
+        -119
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        100
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-23T23:57:26Z",
+      "total": {
+       "Over": [
+        33.5,
+        -103
+       ],
+       "Under": [
+        33.5,
+        -117
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "33c9688a56ae6199caaa2686d405f3c6": {
   "sport": "americanfootball_ncaaf",
@@ -2355,6 +2431,35 @@
        ]
       },
       "updated": "2026-12-23T23:56:26Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T23:59:26+00:00",
+    "mins_to_ko": 0.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Dayton Flyers": [
+        -8.5,
+        -110
+       ],
+       "SE Louisiana Lions": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T23:57:33Z",
       "total": {
        "Over": [
         67.5,
