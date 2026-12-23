@@ -145,6 +145,7 @@ def lines_from(odds, e, flip):
 def run(year):
     path = os.path.join(ROOT, "data", "lines", f"oddsapi_{LG}_{year}.json")
     store = json.load(open(path)) if os.path.exists(path) else {}
+    store = {k: v for k, v in store.items() if v.get("status") != "no_odds"}     # try those again
     todo = [e for e in targets(year) if e["id"] not in store]
     print(f"{year}: {len(todo)} games to look up ({len(store)} already done), credits {left}")
     by_day = defaultdict(list)
@@ -179,6 +180,9 @@ def run(year):
             ct = dt.datetime.fromisoformat(best["commence_time"].replace("Z", "+00:00"))
             o = get(f"/historical/sports/{SPORT}/events/{best['id']}/odds", date=iso(ct - dt.timedelta(minutes=2)),
                     bookmakers=",".join(BOOKS), markets=MARKETS, oddsFormat="american")
+            if "error" in o or not o.get("data"):            # 1st-half markets don't exist that far back: full game only
+                o = get(f"/historical/sports/{SPORT}/events/{best['id']}/odds", date=iso(ct - dt.timedelta(minutes=2)),
+                        bookmakers=",".join(BOOKS), markets="h2h,spreads,totals", oddsFormat="american")
             if "error" in o or not o.get("data"):
                 store[e["id"]] = {"status": "no_odds", "err": str(o.get("error", ""))[:40]}
                 continue
