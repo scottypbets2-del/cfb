@@ -1,0 +1,28 @@
+{
+ "season": 2024,
+ "excel_games": 895,
+ "matched": 895,
+ "score_mismatches": [
+  {
+   "date": "2024-02-24",
+   "excel": "Brooklyn Nets 116 @ Minnesota Timberwolves 102",
+   "espn": "Brooklyn Nets 86 vs Minnesota Timberwolves 101"
+  },
+  {
+   "date": "2024-02-24",
+   "excel": "Boston Celtics 86 @ New York Knicks 101",
+   "espn": "Boston Celtics 116 vs New York Knicks 102"
+  },
+  {
+   "date": "2023-12-18",
+   "excel": "Memphis Grizzlies 97 @ Oklahoma City Thunder 111",
+   "espn": "Memphis Grizzlies 97 vs Oklahoma City Thunder 116"
+  },
+  {
+   "date": "2023-12-02",
+   "excel": "Oklahoma City Thunder 126 @ Dallas Mavericks 110",
+   "espn": "Oklahoma City Thunder 126 vs Dallas Mavericks 120"
+  }
+ ],
+ "unmatched": []
+}

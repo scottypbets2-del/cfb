@@ -1,0 +1,23 @@
+{
+ "season": 2026,
+ "excel_games": 520,
+ "matched": 520,
+ "score_mismatches": [
+  {
+   "date": "2025-12-23",
+   "excel": "Houston Rockets 105 @ Los Angeles Clippers 128",
+   "espn": "Houston Rockets 108 vs LA Clippers 128"
+  },
+  {
+   "date": "2025-12-02",
+   "excel": "Oklahoma City Thunder 124 @ Golden State Warriors 82",
+   "espn": "Oklahoma City Thunder 124 vs Golden State Warriors 112"
+  },
+  {
+   "date": "2025-11-07",
+   "excel": "Cleveland Cavaliers 148 @ Washington Wizards 114",
+   "espn": "Cleveland Cavaliers 148 vs Washington Wizards 115"
+  }
+ ],
+ "unmatched": []
+}

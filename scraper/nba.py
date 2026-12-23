@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from espn import get, logo_of, wl, pct
 from cbb import compact, et_day, team_game
 import build
+build.ALIAS.update({"los angeles clippers": "la clippers"})
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 HIST = os.path.join(ROOT, "data", "history")

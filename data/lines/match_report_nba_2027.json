@@ -1,0 +1,18 @@
+{
+ "season": 2027,
+ "excel_games": 235,
+ "matched": 235,
+ "score_mismatches": [
+  {
+   "date": "2026-11-17",
+   "excel": "Charlotte Hornets 132 @ Los Angeles Lakers 107",
+   "espn": "Charlotte Hornets 114 vs Los Angeles Lakers 118"
+  },
+  {
+   "date": "2026-11-17",
+   "excel": "Utah Jazz 114 @ Los Angeles Clippers 118",
+   "espn": "Utah Jazz 132 vs LA Clippers 107"
+  }
+ ],
+ "unmatched": []
+}

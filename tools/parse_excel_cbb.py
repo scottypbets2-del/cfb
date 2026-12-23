@@ -34,6 +34,8 @@ def columns(hdr):
     for i, h in enumerate(hdr):
         if isinstance(h, str):
             first.setdefault(h.strip(), i)
+    if "Vegas O/U" not in first and "O/U" in first:          # NBA sheets: plain "O/U"
+        first["Vegas O/U"] = first["O/U"]
     need = ["Team Name", "Vegas Spread", "Vegas O/U", "SS", "ML", "ST", "1H", "2H", "F", "Spread", "1HS", "1HT", "2HS", "2HT"]
     miss = [k for k in need if k not in first]
     if miss:
@@ -102,7 +104,7 @@ if __name__ == "__main__":
                     out[j] = g
                 continue
             seen.add(k); out.append(g)
-        json.dump(out, open(os.path.join(OUT, f"excel_cbb_{y}.json"), "w"), separators=(",", ":"))
+        json.dump(out, open(os.path.join(OUT, f"excel_{os.environ.get('SPORT', 'cbb')}_{y}.json"), "w"), separators=(",", ":"))
         cnt = lambda k: sum(1 for x in out if x[k] is not None)
         print(y, "games", len(out), "| days", len({x["date"] for x in out}), f"{min(x['date'] for x in out)} to {max(x['date'] for x in out)}",
               "| close spr", cnt("close_spread"), "tot", cnt("close_total"), "ML", cnt("ml"),
