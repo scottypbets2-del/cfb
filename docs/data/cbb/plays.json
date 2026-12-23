@@ -696,8 +696,77 @@
     "1H: Over by 15.5 (85 pts vs 69.5)",
     "2H O/U: Evansville 7-2, Valparaiso 6-3"
    ]
+  },
+  {
+   "id": "401920303",
+   "date": "2026-12-23T03:00Z",
+   "game": "N Dakota St @ CSU Northridge",
+   "away_id": "2449",
+   "home_id": "2463",
+   "half": "N Dakota St 35, CSU Northridge 55",
+   "posted": "2026-12-23T03:46+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 2,
+   "rules": [
+    "Table",
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 12 (90 pts vs 78)",
+    "Table \"Over by 12\": O 265 - U 213, +30.7u",
+    "2H O/U: N Dakota St 8-6, CSU Northridge 5-3"
+   ]
+  },
+  {
+   "id": "401917586",
+   "date": "2026-12-23T03:00Z",
+   "game": "Pacific @ Sacramento St",
+   "away_id": "279",
+   "home_id": "16",
+   "half": "Pacific 36, Sacramento St 26",
+   "posted": "2026-12-23T03:46+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 6.5 (62 pts vs 68.5)",
+    "2H O/U: Pacific 4-7, Sacramento St 1-7"
+   ]
+  },
+  {
+   "id": "401911529",
+   "date": "2026-12-23T03:00Z",
+   "game": "UC Davis @ Seattle U",
+   "away_id": "302",
+   "home_id": "2547",
+   "half": "UC Davis 42, Seattle U 37",
+   "posted": "2026-12-23T03:48+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 12.5 (79 pts vs 66.5)",
+    "Table \"Over by 12.5\": O 227 - U 184, +24.6u",
+    "2H O/U: UC Davis 3-8, Seattle U 6-6"
+   ]
   }
  ],
- "updated": "2026-12-23T03:40+00:00",
+ "updated": "2026-12-23T03:50+00:00",
  "season": 2026
 }

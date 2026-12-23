@@ -1207,5 +1207,44 @@
     "h1_spread": -6.0
    }
   }
+ },
+ "401920303": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 78.0,
+  "teams": {
+   "2449": {
+    "h1_spread": 3.0
+   },
+   "2463": {
+    "h1_spread": -3.0
+   }
+  }
+ },
+ "401917586": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 68.5,
+  "teams": {
+   "279": {
+    "h1_spread": -0.5
+   },
+   "16": {
+    "h1_spread": 0.5
+   }
+  }
+ },
+ "401911529": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 66.5,
+  "teams": {
+   "302": {
+    "h1_spread": 8.0
+   },
+   "2547": {
+    "h1_spread": -8.0
+   }
+  }
  }
 }
