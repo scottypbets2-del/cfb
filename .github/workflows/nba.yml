@@ -1,0 +1,37 @@
+name: Update NBA
+
+# NBA standings, every game since 2022-23 with quarter scores, team pages and the homepage feed.
+on:
+  schedule:
+    - cron: "17 */3 * * *"     # every 3 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nba
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Standings, games and team pages
+        run: python scraper/nba.py
+      - name: Homepage feed
+        run: python system/nba_schedule.py
+      - name: Save changes
+        run: |
+          git config user.name "nba-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data/nba data/history/nba_*.json data/lines/match_report_nba_*.json 2>/dev/null || git add docs/data/nba data/history/nba_*.json
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -qm "Update NBA $(date -u +'%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+          fi
