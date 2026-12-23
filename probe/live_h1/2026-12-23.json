@@ -2280,7 +2280,37 @@
   "away": "SE Louisiana Lions",
   "home": "Dayton Flyers",
   "kickoff": "2026-12-24T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T23:30:15+00:00",
+    "mins_to_ko": 29.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Dayton Flyers": [
+        -8.5,
+        -105
+       ],
+       "SE Louisiana Lions": [
+        8.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T23:29:09Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "3eb19fa8502a3b23ef67e3c16973e0d2": {
   "sport": "basketball_ncaab",
