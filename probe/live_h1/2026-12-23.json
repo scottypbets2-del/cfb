@@ -1887,6 +1887,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T23:00:23+00:00",
+    "mins_to_ko": -0.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Butler Bulldogs": [
+        4.5,
+        -110
+       ],
+       "Marquette Golden Eagles": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T22:59:18Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Butler Bulldogs": [
+        4.0,
+        -115
+       ],
+       "Marquette Golden Eagles": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T22:59:37Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Butler Bulldogs": [
+        3.5,
+        -102
+       ],
+       "Marquette Golden Eagles": [
+        -3.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-23T22:59:33Z",
+      "total": {
+       "Over": [
+        68.0,
+        -113
+       ],
+       "Under": [
+        68.0,
+        -107
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2109,6 +2184,81 @@
        ]
       },
       "updated": "2026-12-23T22:57:09Z",
+      "total": {
+       "Over": [
+        79.5,
+        -101
+       ],
+       "Under": [
+        79.5,
+        -120
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T23:00:23+00:00",
+    "mins_to_ko": -0.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Oregon St Beavers": [
+        -1.5,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T23:00:15Z",
+      "total": {
+       "Over": [
+        79.5,
+        -110
+       ],
+       "Under": [
+        79.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oregon St Beavers": [
+        -1.5,
+        -105
+       ],
+       "Santa Clara Broncos": [
+        1.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T22:59:21Z",
+      "total": {
+       "Over": [
+        79.5,
+        -105
+       ],
+       "Under": [
+        79.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oregon St Beavers": [
+        -1.0,
+        -112
+       ],
+       "Santa Clara Broncos": [
+        1.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T22:59:37Z",
       "total": {
        "Over": [
         79.5,
