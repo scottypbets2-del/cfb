@@ -17813,7 +17813,83 @@
   "away": "North Dakota St Bison",
   "home": "CSU Northridge Matadors",
   "kickoff": "2026-12-23T03:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T02:30:07+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -110
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:33Z",
+      "total": {
+       "Over": [
+        78.5,
+        -110
+       ],
+       "Under": [
+        78.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -111
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T02:29:43Z",
+      "total": {
+       "Over": [
+        78.5,
+        -105
+       ],
+       "Under": [
+        78.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -110
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:14Z",
+      "total": {
+       "Over": [
+        78.0,
+        -115
+       ],
+       "Under": [
+        78.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "51595465c8549ddb4f771024c0852746": {
   "sport": "basketball_ncaab",
@@ -17821,7 +17897,83 @@
   "away": "Cal Poly Mustangs",
   "home": "UNLV Rebels",
   "kickoff": "2026-12-23T03:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T02:30:07+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.5,
+        -110
+       ],
+       "UNLV Rebels": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:33Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.5,
+        -110
+       ],
+       "UNLV Rebels": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:12Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.5,
+        -110
+       ],
+       "UNLV Rebels": [
+        -6.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T02:29:44Z",
+      "total": {
+       "Over": [
+        79.5,
+        -120
+       ],
+       "Under": [
+        79.5,
+        -101
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ae007b334bf793dd463c40e22c4c86f4": {
   "sport": "basketball_ncaab",
@@ -17829,7 +17981,83 @@
   "away": "Eastern Washington Eagles",
   "home": "Washington St Cougars",
   "kickoff": "2026-12-23T03:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T02:30:07+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        2.5,
+        -110
+       ],
+       "Washington St Cougars": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:33Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        3.0,
+        -111
+       ],
+       "Washington St Cougars": [
+        -3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T02:29:09Z",
+      "total": {
+       "Over": [
+        69.5,
+        -112
+       ],
+       "Under": [
+        69.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        3.0,
+        -115
+       ],
+       "Washington St Cougars": [
+        -3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T02:29:46Z",
+      "total": {
+       "Over": [
+        70.0,
+        -115
+       ],
+       "Under": [
+        70.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5e97c2a99c43f6b1ffcd1da2781f2ecd": {
   "sport": "basketball_ncaab",
@@ -17837,7 +18065,83 @@
   "away": "Pacific Tigers",
   "home": "Sacramento St Hornets",
   "kickoff": "2026-12-23T03:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T02:30:07+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -110
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:33Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -105
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-23T02:30:00Z",
+      "total": {
+       "Over": [
+        68.5,
+        -113
+       ],
+       "Under": [
+        68.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -105
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:30:03Z",
+      "total": {
+       "Over": [
+        68.5,
+        -115
+       ],
+       "Under": [
+        68.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c1b1c97cb9335f319d1636e418f92e57": {
   "sport": "basketball_ncaab",
@@ -17845,7 +18149,83 @@
   "away": "UC Davis Aggies",
   "home": "Seattle Redhawks",
   "kickoff": "2026-12-23T03:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T02:30:07+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Seattle Redhawks": [
+        -8.0,
+        -110
+       ],
+       "UC Davis Aggies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:33Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Seattle Redhawks": [
+        -9.0,
+        -105
+       ],
+       "UC Davis Aggies": [
+        9.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T02:29:44Z",
+      "total": {
+       "Over": [
+        66.5,
+        -111
+       ],
+       "Under": [
+        66.5,
+        -109
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Seattle Redhawks": [
+        -9.0,
+        -105
+       ],
+       "UC Davis Aggies": [
+        9.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:29:48Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ad86639d30d4de4dbb500e720fda5926": {
   "sport": "basketball_ncaab",
@@ -17853,7 +18233,83 @@
   "away": "Western Michigan Broncos",
   "home": "USC Trojans",
   "kickoff": "2026-12-23T03:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T02:30:07+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "USC Trojans": [
+        -12.5,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:33Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -109
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-23T02:29:45Z",
+      "total": {
+       "Over": [
+        70.5,
+        -120
+       ],
+       "Under": [
+        70.5,
+        -101
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:29:46Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "40da404cb0d842f4dd29a81537571748": {
   "sport": "basketball_ncaab",
