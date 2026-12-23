@@ -788,8 +788,31 @@
     "Table \"Under by 15\": O 136 - U 160, +10.4u",
     "2H O/U: Washington St 5-7, E Washington 5-5"
    ]
+  },
+  {
+   "id": "401926775",
+   "date": "2026-12-23T03:00Z",
+   "game": "W Michigan @ USC",
+   "away_id": "2711",
+   "home_id": "30",
+   "half": "W Michigan 25, USC 37",
+   "posted": "2026-12-23T04:05+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2711",
+   "pick": "W Michigan 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: W Michigan covered by 0.5 (W Michigan 25, USC 37, W Michigan +12.5)",
+    "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
+    "2H ATS: W Michigan 6-3, USC 7-6"
+   ]
   }
  ],
- "updated": "2026-12-23T04:01+00:00",
+ "updated": "2026-12-23T04:11+00:00",
  "season": 2026
 }
