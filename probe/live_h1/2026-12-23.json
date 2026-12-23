@@ -155,6 +155,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T19:04:09+00:00",
+    "mins_to_ko": -0.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Jacksonville State Gamecocks": [
+        3.0,
+        100
+       ],
+       "Louisiana Ragin Cajuns": [
+        -3.0,
+        -120
+       ]
+      },
+      "updated": "2026-12-23T19:03:06Z",
+      "total": {
+       "Over": [
+        24.0,
+        -115
+       ],
+       "Under": [
+        24.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Jacksonville State Gamecocks": [
+        3.0,
+        103
+       ],
+       "Louisiana Ragin Cajuns": [
+        -3.0,
+        -121
+       ]
+      },
+      "updated": "2026-12-23T19:03:50Z",
+      "total": {
+       "Over": [
+        24.0,
+        -114
+       ],
+       "Under": [
+        24.0,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Jacksonville State Gamecocks": [
+        3.5,
+        -112
+       ],
+       "Louisiana Ragin Cajuns": [
+        -3.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T19:03:11Z",
+      "total": {
+       "Over": [
+        24.0,
+        -115
+       ],
+       "Under": [
+        24.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
