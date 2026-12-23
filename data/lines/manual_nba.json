@@ -2295,5 +2295,21 @@
 "h2"
 ],
 "note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401909456": {
+"status": "ok",
+"teams": {
+"24": {
+"h2_spread": -1.5
+},
+"2": {
+"h2_spread": 1.5
+}
+},
+"h2_total": 104.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half) - DonBest has no Dec 11 2026 data (NBA Cup final)"
 }
 }
