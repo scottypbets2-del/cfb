@@ -389,6 +389,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T22:31:01+00:00",
+    "mins_to_ko": 4.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -115
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T22:30:22Z",
+      "total": {
+       "Over": [
+        27.0,
+        -110
+       ],
+       "Under": [
+        27.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Air Force Falcons": [
+        -6.5,
+        -112
+       ],
+       "UTSA Roadrunners": [
+        6.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T22:30:15Z",
+      "total": {
+       "Over": [
+        27.0,
+        -113
+       ],
+       "Under": [
+        27.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Air Force Falcons": [
+        -7.0,
+        100
+       ],
+       "UTSA Roadrunners": [
+        7.0,
+        -120
+       ]
+      },
+      "updated": "2026-12-23T22:30:33Z",
+      "total": {
+       "Over": [
+        27.0,
+        -117
+       ],
+       "Under": [
+        27.0,
+        -103
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1437,7 +1512,83 @@
   "away": "Marquette Golden Eagles",
   "home": "Butler Bulldogs",
   "kickoff": "2026-12-23T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T22:31:01+00:00",
+    "mins_to_ko": 29.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Butler Bulldogs": [
+        4.5,
+        -115
+       ],
+       "Marquette Golden Eagles": [
+        -4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T22:30:51Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Butler Bulldogs": [
+        4.5,
+        -110
+       ],
+       "Marquette Golden Eagles": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T22:30:56Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Butler Bulldogs": [
+        4.5,
+        -110
+       ],
+       "Marquette Golden Eagles": [
+        -4.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T22:30:53Z",
+      "total": {
+       "Over": [
+        68.0,
+        -106
+       ],
+       "Under": [
+        68.0,
+        -114
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "d04896219d57dc57b3b2e237fcec9223": {
   "sport": "basketball_ncaab",
@@ -1445,7 +1596,83 @@
   "away": "Santa Clara Broncos",
   "home": "Oregon St Beavers",
   "kickoff": "2026-12-23T23:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T22:31:01+00:00",
+    "mins_to_ko": 29.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Oregon St Beavers": [
+        -1.5,
+        -110
+       ],
+       "Santa Clara Broncos": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T22:30:51Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oregon St Beavers": [
+        -1.5,
+        -105
+       ],
+       "Santa Clara Broncos": [
+        1.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T22:30:15Z",
+      "total": {
+       "Over": [
+        79.5,
+        -105
+       ],
+       "Under": [
+        79.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oregon St Beavers": [
+        -1.0,
+        -111
+       ],
+       "Santa Clara Broncos": [
+        1.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T22:30:54Z",
+      "total": {
+       "Over": [
+        78.5,
+        -114
+       ],
+       "Under": [
+        78.5,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "eb0ecf30584c1b24bc08a8b7cbbfbeb0": {
   "sport": "basketball_ncaab",
