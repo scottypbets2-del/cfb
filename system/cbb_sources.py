@@ -94,7 +94,12 @@ def torvik():
         tid = f(name)
         if not tid: miss.append(name); continue
         out[tid] = {"tv_net": o - d, "tv_o": o, "tv_d": d, "tv_t": t}
-    age = (NOW - dt.datetime.fromtimestamp(os.path.getmtime(p), dt.timezone.utc)).days
+    import subprocess          # age = when the laptop last sent it (git commit time; file times reset on checkout)
+    try:
+        ts = int(subprocess.run(["git", "log", "-1", "--format=%ct", "--", p], capture_output=True, text=True, cwd=ROOT).stdout.strip())
+    except ValueError:
+        ts = int(os.path.getmtime(p))
+    age = (NOW - dt.datetime.fromtimestamp(ts, dt.timezone.utc)).days
     return out, miss, age
 
 
