@@ -87,9 +87,51 @@
    "why": [
     "Model: Air Force -0.3 \u00b7 Market: Air Force -9 \u00b7 Difference 8.7"
    ]
+  },
+  {
+   "id": "401915245",
+   "date": "2026-12-24T00:30Z",
+   "game": "Stanford vs Oregon St",
+   "away_id": "24",
+   "home_id": "204",
+   "posted": "2026-12-23T19:31+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -11.7,
+   "model_total": 60.61,
+   "market": "spread",
+   "side": "home",
+   "team_id": "204",
+   "line": -1.0,
+   "pick": "Oregon St -1",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model: Oregon St -11.7 \u00b7 Market: Oregon St -1 \u00b7 Difference 10.7"
+   ]
+  },
+  {
+   "id": "401915245",
+   "date": "2026-12-24T00:30Z",
+   "game": "Stanford vs Oregon St",
+   "away_id": "24",
+   "home_id": "204",
+   "posted": "2026-12-23T19:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.7,
+   "model_total": 60.61,
+   "market": "total",
+   "side": "over",
+   "line": 65.0,
+   "pick": "Over 65",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 60.6 \u00b7 Market 65 \u00b7 Difference 4.4",
+    "O/U this season: Stanford 10-2, Oregon St 9-3"
+   ]
   }
  ],
- "updated": "2026-12-23T19:29+00:00",
+ "updated": "2026-12-23T19:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
