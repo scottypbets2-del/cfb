@@ -434,6 +434,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T18:59:54+00:00",
+    "mins_to_ko": 0.1,
+    "books": {
+     "betus": {
+      "spread": {
+       "Ohio Bobcats": [
+        -3.0,
+        -110
+       ],
+       "Robert Morris Colonials": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T18:59:10Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Ohio Bobcats": [
+        -3.5,
+        -110
+       ],
+       "Robert Morris Colonials": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T18:59:06Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Ohio Bobcats": [
+        -3.5,
+        -108
+       ],
+       "Robert Morris Colonials": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T18:59:21Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
