@@ -818,6 +818,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T19:56:49+00:00",
+    "mins_to_ko": 3.2,
+    "books": {
+     "betus": {
+      "spread": {
+       "Georgetown Hoyas": [
+        7.0,
+        -105
+       ],
+       "UConn Huskies": [
+        -7.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T19:56:03Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgetown Hoyas": [
+        7.0,
+        -115
+       ],
+       "UConn Huskies": [
+        -7.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T19:56:02Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgetown Hoyas": [
+        7.0,
+        -112
+       ],
+       "UConn Huskies": [
+        -7.0,
+        -106
+       ]
+      },
+      "updated": "2026-12-23T19:56:35Z",
+      "total": {
+       "Over": [
+        68.5,
+        -102
+       ],
+       "Under": [
+        68.5,
+        -119
+       ]
+      }
+     }
+    }
    }
   ]
  },
