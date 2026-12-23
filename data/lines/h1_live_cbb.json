@@ -1246,5 +1246,31 @@
     "h1_spread": -8.0
    }
   }
+ },
+ "401920725": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 70.0,
+  "teams": {
+   "265": {
+    "h1_spread": -2.5
+   },
+   "331": {
+    "h1_spread": 2.5
+   }
+  }
+ },
+ "401920127": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 79.0,
+  "teams": {
+   "13": {
+    "h1_spread": 6.5
+   },
+   "2439": {
+    "h1_spread": -6.5
+   }
+  }
  }
 }

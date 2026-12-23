@@ -765,8 +765,31 @@
     "Table \"Over by 12.5\": O 227 - U 184, +24.6u",
     "2H O/U: UC Davis 3-8, Seattle U 6-6"
    ]
+  },
+  {
+   "id": "401920725",
+   "date": "2026-12-23T03:00Z",
+   "game": "Washington St @ E Washington",
+   "away_id": "265",
+   "home_id": "331",
+   "half": "Washington St 31, E Washington 24",
+   "posted": "2026-12-23T03:53+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Under by 15 (55 pts vs 70)",
+    "Table \"Under by 15\": O 136 - U 160, +10.4u",
+    "2H O/U: Washington St 5-7, E Washington 5-5"
+   ]
   }
  ],
- "updated": "2026-12-23T03:50+00:00",
+ "updated": "2026-12-23T04:01+00:00",
  "season": 2026
 }
