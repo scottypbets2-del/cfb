@@ -52,7 +52,7 @@
    "away_id": "167",
    "home_id": "68",
    "posted": "2026-12-23T17:38+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -0.1,
    "model_total": 162.43,
@@ -65,7 +65,9 @@
    "why": [
     "Model: Boise St -0.1 \u00b7 Market: Boise St -3 \u00b7 Difference 2.9",
     "ATS this season: New Mexico 5-7, Boise St 7-5"
-   ]
+   ],
+   "result": -1.1,
+   "final": "73-61"
   },
   {
    "id": "401929173",
@@ -74,7 +76,7 @@
    "away_id": "167",
    "home_id": "68",
    "posted": "2026-12-23T17:38+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -0.1,
    "model_total": 162.43,
@@ -86,7 +88,9 @@
    "why": [
     "Model total 162.4 \u00b7 Market 163.5 \u00b7 Difference 1.1",
     "O/U this season: New Mexico 8-4, Boise St 7-5"
-   ]
+   ],
+   "result": -1.1,
+   "final": "73-61"
   },
   {
    "id": "401920576",
@@ -193,7 +197,7 @@
    ]
   }
  ],
- "updated": "2026-12-23T22:37+00:00",
+ "updated": "2026-12-23T22:45+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
