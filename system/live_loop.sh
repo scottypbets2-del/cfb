@@ -12,7 +12,7 @@ while [ $SECONDS -lt $END ]; do
 import json,glob
 p=json.load(open('docs/data/plays.json'))['plays']
 import os
-p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}, json.load(open('docs/data/fgplays.json'))['plays'] if os.path.exists('docs/data/fgplays.json') else [], json.load(open('docs/data/h1plays.json'))['plays'] if os.path.exists('docs/data/h1plays.json') else [], json.load(open('docs/data/cbb/plays.json'))['plays'] if os.path.exists('docs/data/cbb/plays.json') else []]
+p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}, json.load(open('docs/data/fgplays.json'))['plays'] if os.path.exists('docs/data/fgplays.json') else [], json.load(open('docs/data/h1plays.json'))['plays'] if os.path.exists('docs/data/h1plays.json') else [], json.load(open('docs/data/cbb/plays.json'))['plays'] if os.path.exists('docs/data/cbb/plays.json') else []] + [json.load(open(f))['plays'] for f in ('docs/data/cbb/fgplays.json','docs/data/cbb/h1plays.json') if os.path.exists(f)]
 n=sum(len(g['snaps']) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values())
 print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   before=$(sig)
@@ -25,10 +25,11 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   SPORT=cbb python system/fgplays.py || true          # college basketball Full Game plays (same rules)
   python system/fgplays.py || true                    # Full Game System: alerts 5 hours before kickoff, grading after
   python system/h1plays.py || true                    # 1st Half System: alerts 5 hours before kickoff, grading at halftime
+  SPORT=cbb python system/h1plays.py || true          # college basketball 1st Half System (same rules)
   after=$(sig)
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
-    git add probe/live_h1 data/lines/h1_live_cfb.json data/lines/h1_live_cbb.json docs/data/cbb/plays.json docs/data/cbb/schedule.json docs/data/cbb/fgplays.json data/lines/cbb_market.json data/ratings/cbb/model_lines_*.json docs/data/plays.json docs/data/fgplays.json docs/data/h1plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
+    git add probe/live_h1 data/lines/h1_live_cfb.json data/lines/h1_live_cbb.json docs/data/cbb/plays.json docs/data/cbb/schedule.json docs/data/cbb/fgplays.json docs/data/cbb/h1plays.json data/lines/cbb_market.json data/ratings/cbb/model_lines_*.json docs/data/plays.json docs/data/fgplays.json docs/data/h1plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
     if ! git diff --cached --quiet; then
       git commit -qm "Live update" && (git pull --rebase -X theirs -q && git push -q || (sleep 5; git pull --rebase -X theirs -q && git push -q)) || true
     fi

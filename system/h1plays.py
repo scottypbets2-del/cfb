@@ -15,17 +15,23 @@ Full Game topic).
 import json, os, glob, datetime as dt, urllib.request
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 GAP, WINDOW_MIN, UNITS = 2, 300, 1
-OUT = os.path.join(ROOT, "docs", "data", "h1plays.json")
 NOW = dt.datetime.now(dt.timezone.utc)
 ORDER = ("betonlineag", "betus", "pinnacle")
+CBB = os.environ.get("SPORT", "cfb") == "cbb"          # SPORT=cbb: the same rule for college basketball
+D = os.path.join(ROOT, "docs", "data", "cbb") if CBB else os.path.join(ROOT, "docs", "data")
+OUT = os.path.join(D, "h1plays.json")
+TEAMS = os.path.join(D, "teams")
+NH1 = 1 if CBB else 2                                     # periods in a 1st half (basketball halves, football quarters)
+TOPICS = ("NTFY_TOPIC_CBB1H", "NTFY_TOPIC_CBBFG") if CBB else ("NTFY_TOPIC_1H", "NTFY_TOPIC_FG", "NTFY_TOPIC")
+TAG = "basketball" if CBB else "football"
 
 
 def notify(p):
-    topic = (os.environ.get("NTFY_TOPIC_1H") or os.environ.get("NTFY_TOPIC_FG") or os.environ.get("NTFY_TOPIC") or "").strip()
+    topic = next((os.environ[t].strip() for t in TOPICS if os.environ.get(t, "").strip()), "")
     if not topic: return
     body = (f"{p['pick']} ({p['units']:g}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body, method="POST",
-                                 headers={"Title": f"1st Half System - {p['units']:g} UNIT - {p['pick']}", "Priority": "high", "Tags": "football"})
+                                 headers={"Title": f"1st Half System - {p['units']:g} UNIT - {p['pick']}", "Priority": "high", "Tags": TAG})
     try: urllib.request.urlopen(req, timeout=20).read()
     except Exception as e: print("ntfy error", e)
 
@@ -33,14 +39,14 @@ def notify(p):
 def h1_records():
     """Each team's 1st-half ATS and 1st-half over/under record this season."""
     ats, ou = {}, {}
-    for f in glob.glob(os.path.join(ROOT, "docs", "data", "teams", "*.json")):
+    for f in glob.glob(os.path.join(TEAMS, "*.json")):
         tid = os.path.basename(f)[:-5]; T = json.load(open(f))
         w = l = o = u = 0
         for g in (T["seasons"][0]["games"] if T.get("seasons") else []):
             ls = g.get("linescore") or {}
-            if g.get("state") != "post" or len(ls.get("us", [])) < 2 or len(ls.get("them", [])) < 2: continue
+            if g.get("state") != "post" or len(ls.get("us", [])) < 2 * NH1 or len(ls.get("them", [])) < 2 * NH1: continue
             h = (g.get("lines") or {}).get("h1") or {}
-            us, them = sum(ls["us"][:2]), sum(ls["them"][:2])
+            us, them = sum(ls["us"][:NH1]), sum(ls["them"][:NH1])
             if h.get("spread") is not None:
                 m = us - them + h["spread"]; w += m > 0; l += m < 0
             if h.get("total") is not None:
@@ -69,11 +75,11 @@ def main():
     seen = {(p["id"], p["market"]) for p in store["plays"]}
     ats, ou = h1_records()
     # Full Game plays decide first (same 5-hour mark); wait until the projections are fresh so they have had their turn
-    P = json.load(open(os.path.join(ROOT, "docs", "data", "projections.json")))
+    P = json.load(open(os.path.join(D, "schedule.json") if CBB else os.path.join(ROOT, "docs", "data", "projections.json")))
     fresh = (NOW - dt.datetime.fromisoformat(P["updated"].replace("Z", "+00:00"))).total_seconds() < 75 * 60
-    fgf = os.path.join(ROOT, "docs", "data", "fgplays.json")
+    fgf = os.path.join(D, "fgplays.json")
     fg = {(p["id"], p["market"], p["side"]) for p in (json.load(open(fgf))["plays"] if os.path.exists(fgf) else [])}
-    sched = {g["id"]: g for g in json.load(open(os.path.join(ROOT, "docs", "data", "schedule_season.json"))).get("games", [])}
+    sched = {g["id"]: g for g in json.load(open(os.path.join(D, "schedule.json") if CBB else os.path.join(ROOT, "docs", "data", "schedule_season.json"))).get("games", [])}
     new = []
     for g in sched.values():
         if g.get("state") != "pre": continue
@@ -106,19 +112,19 @@ def main():
     store["plays"] += new
     # grade: 1st-half closing line (saved at kickoff / halftime) and the 1st-half score
     closers = {}
-    f = os.path.join(ROOT, "data", "lines", "h1_live_cfb.json")
+    f = os.path.join(ROOT, "data", "lines", "h1_live_cbb.json" if CBB else "h1_live_cfb.json")
     if os.path.exists(f): closers = json.load(open(f))
     for p in store["plays"]:
         if p["status"] != "pending": continue
-        tf = os.path.join(ROOT, "docs", "data", "teams", f"{p['away_id']}.json")
+        tf = os.path.join(TEAMS, f"{p['away_id']}.json")
         if not os.path.exists(tf): continue
         T = json.load(open(tf))
         row = next((x for s in T["seasons"][:1] for x in s["games"] if x["id"] == p["id"]), None)
         if not row: continue
         ls = row.get("linescore") or {}
-        if len(ls.get("us", [])) < 2 or len(ls.get("them", [])) < 2 or row.get("state") == "pre": continue
-        if row.get("state") == "in" and len(ls["us"]) < 3: continue        # 1st half not over yet
-        au, hu = sum(ls["us"][:2]), sum(ls["them"][:2])                   # away team's file: us = away
+        if len(ls.get("us", [])) < NH1 or len(ls.get("them", [])) < NH1 or row.get("state") == "pre": continue
+        if row.get("state") == "in" and len(ls["us"]) < NH1 + 1: continue  # 1st half not over yet
+        au, hu = sum(ls["us"][:NH1]), sum(ls["them"][:NH1])               # away team's file: us = away
         c = closers.get(p["id"]) or {}
         h1 = (row.get("lines") or {}).get("h1") or {}
         if p["market"] == "spread":
