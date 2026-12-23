@@ -11,6 +11,7 @@ on:
       test_fg_alert: {description: "Send a test Full Game alert to the phone", type: boolean, default: false}
       test_1h_alert: {description: "Send a test 1st Half alert to the phone", type: boolean, default: false}
       test_cbb2h_alert: {description: "Send a test college basketball 2nd Half alert", type: boolean, default: false}
+      test_cbbfg_alert: {description: "Send a test college basketball Full Game alert", type: boolean, default: false}
       minutes: {description: "How long to keep checking (minutes)", type: string, default: "300"}
 permissions:
   contents: write
@@ -48,6 +49,16 @@ jobs:
         env:
           NTFY_TOPIC_CBB2H: ${{ secrets.NTFY_TOPIC_CBB2H }}
           NTFY_TEST: "1"
+      - name: Test CBB Full Game alert (manual)
+        if: inputs.test_cbbfg_alert
+        run: |
+          python - <<'PY'
+          import os, sys; os.environ["SPORT"] = "cbb"; sys.path.insert(0, "system")
+          import fgplays
+          fgplays.notify({"pick": "Test alert", "units": 1, "game": "College Basketball Full Game Plays", "system": "System Plays 1", "why": ["If you see this, the alerts work."]})
+          PY
+        env:
+          NTFY_TOPIC_CBBFG: ${{ secrets.NTFY_TOPIC_CBBFG }}
       - name: Live loop
         run: bash system/live_loop.sh
         env:
@@ -56,4 +67,5 @@ jobs:
           NTFY_TOPIC_FG: ${{ secrets.NTFY_TOPIC_FGCFB }}
           NTFY_TOPIC_1H: ${{ secrets.NTFY_TOPIC_1HCFB }}
           NTFY_TOPIC_CBB2H: ${{ secrets.NTFY_TOPIC_CBB2H }}
+          NTFY_TOPIC_CBBFG: ${{ secrets.NTFY_TOPIC_CBBFG }}
           LOOP_SECONDS_MIN: ${{ inputs.minutes || '300' }}

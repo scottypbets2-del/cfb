@@ -14,18 +14,40 @@ Writes docs/data/fgplays.json (read by scottypbets.com/cfb/fullgame/) and alerts
 import json, os, glob, datetime as dt, urllib.request
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 PM1, PM2, GAP, WINDOW_MIN = 5.0, 10.0, 2, 300          # alert 5 hours before kickoff
-OUT = os.path.join(ROOT, "docs", "data", "fgplays.json")
 NOW = dt.datetime.now(dt.timezone.utc)
+CBB = os.environ.get("SPORT", "cfb") == "cbb"          # SPORT=cbb: the same rules for college basketball
+if CBB:
+    OUT = os.path.join(ROOT, "docs", "data", "cbb", "fgplays.json")
+    TEAMS = os.path.join(ROOT, "docs", "data", "cbb", "teams")
+    TOPICS, TAG = ("NTFY_TOPIC_CBBFG",), "basketball"
+else:
+    OUT = os.path.join(ROOT, "docs", "data", "fgplays.json")
+    TEAMS = os.path.join(ROOT, "docs", "data", "teams")
+    TOPICS, TAG = ("NTFY_TOPIC_FG", "NTFY_TOPIC"), "football"
+
+
+def cbb_projections():
+    """Basketball: model and market come from the homepage feed (docs/data/cbb/schedule.json)."""
+    S = json.load(open(os.path.join(ROOT, "docs", "data", "cbb", "schedule.json")))
+    games = []
+    for g in S.get("games", []):
+        m, k = g.get("model"), g.get("line") or {}
+        if g.get("state") != "pre" or not m or k.get("home_spread") is None:
+            continue
+        games.append({"id": g["id"], "date": g["date"], "neutral": g["neutral"], "away": g["away"], "home": g["home"],
+                      "model": m, "market": k, "edge_spread": k["home_spread"] - m["home_spread"],
+                      "edge_total": (m["total"] - k["total"]) if k.get("total") is not None else None})
+    return {"updated": S["updated"], "games": games}
 
 
 def notify(p):
     # its own ntfy topic when NTFY_TOPIC_FG is set (secret NTFY_TOPIC_FGCFB); otherwise the 2nd Half System's topic
-    topic = (os.environ.get("NTFY_TOPIC_FG") or os.environ.get("NTFY_TOPIC") or "").strip()
+    topic = next((os.environ[t].strip() for t in TOPICS if os.environ.get(t, "").strip()), "")
     if not topic: return
     body = (f"{p['pick']} ({p['units']:g}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body, method="POST",
                                  headers={"Title": f"{p['system']} - {p['units']:g} UNIT{'S' if p['units'] != 1 else ''} - {p['pick']}",
-                                          "Priority": "high", "Tags": "football"})
+                                          "Priority": "high", "Tags": TAG})
     try: urllib.request.urlopen(req, timeout=20).read()
     except Exception as e: print("ntfy error", e)
 
@@ -37,7 +59,7 @@ def fmt(x):
 def season_records():
     """Each team's full-game ATS and over/under record this season, from finished games with closing lines."""
     ats = {}; ou = {}
-    for f in glob.glob(os.path.join(ROOT, "docs", "data", "teams", "*.json")):
+    for f in glob.glob(os.path.join(TEAMS, "*.json")):
         tid = os.path.basename(f)[:-5]; T = json.load(open(f))
         w = l = o = u = 0
         for g in (T["seasons"][0]["games"] if T.get("seasons") else []):
@@ -72,7 +94,7 @@ def decide(edge, sp1_side, model_side):
 def main():
     store = json.load(open(OUT)) if os.path.exists(OUT) else {"plays": []}
     seen = {(p["id"], p["market"]) for p in store["plays"]}
-    P = json.load(open(os.path.join(ROOT, "docs", "data", "projections.json")))
+    P = cbb_projections() if CBB else json.load(open(os.path.join(ROOT, "docs", "data", "projections.json")))
     fresh = (NOW - dt.datetime.fromisoformat(P["updated"].replace("Z", "+00:00"))).total_seconds() < 75 * 60
     ats, ou = season_records()
     new = []
@@ -116,7 +138,8 @@ def main():
         print("FULL GAME PLAY", p["pick"], p["game"]); notify(p)
     store["plays"] += new
     # grade with final scores against the line each play was posted at
-    sched = {g["id"]: g for g in json.load(open(os.path.join(ROOT, "docs", "data", "schedule_season.json"))).get("games", [])}
+    sp = os.path.join(ROOT, "docs", "data", "cbb", "schedule.json") if CBB else os.path.join(ROOT, "docs", "data", "schedule_season.json")
+    sched = {g["id"]: g for g in json.load(open(sp)).get("games", [])}
     for p in store["plays"]:
         if p["status"] != "pending": continue
         g = sched.get(p["id"])
