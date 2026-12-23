@@ -172,6 +172,9 @@ def main():
             api = {**api, **{k: v for k, v in live.items() if k not in api}}
         dp = os.path.join(LINES, "donbest_nba.json")
         db = json.load(open(dp)) if os.path.exists(dp) else {}
+        mp = os.path.join(LINES, "manual_nba.json")                 # lines Scotty gives by hand fill first
+        if os.path.exists(mp):
+            db = {**db, **json.load(open(mp))}
         for e in games:
             if len(e["comps"]) != 2:
                 continue
