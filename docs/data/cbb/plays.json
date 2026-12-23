@@ -246,8 +246,75 @@
     "1H: Over by 9.5 (81 pts vs 71.5)",
     "2H O/U: W Carolina 5-3, Wofford 7-4"
    ]
+  },
+  {
+   "id": "401925759",
+   "date": "2026-12-22T23:00Z",
+   "game": "Oakland @ Michigan St",
+   "away_id": "2473",
+   "home_id": "127",
+   "half": "Oakland 23, Michigan St 51",
+   "posted": "2026-12-22T23:56+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "127",
+   "pick": "Michigan St 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Michigan St covered by 13 (Oakland 23, Michigan St 51, Oakland +15)",
+    "2H ATS: Michigan St 7-5, Oakland 5-8"
+   ]
+  },
+  {
+   "id": "401925759",
+   "date": "2026-12-22T23:00Z",
+   "game": "Oakland @ Michigan St",
+   "away_id": "2473",
+   "home_id": "127",
+   "half": "Oakland 23, Michigan St 51",
+   "posted": "2026-12-22T23:56+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 6 (74 pts vs 68)",
+    "2H O/U: Oakland 8-5, Michigan St 7-5"
+   ]
+  },
+  {
+   "id": "401912219",
+   "date": "2026-12-22T23:00Z",
+   "game": "American @ Penn",
+   "away_id": "44",
+   "home_id": "219",
+   "half": "American 29, Penn 33",
+   "posted": "2026-12-22T23:56+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "219",
+   "pick": "Penn 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Penn covered by 0.5 (American 29, Penn 33, American +3.5)",
+    "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
+    "2H ATS: Penn 3-6, American 9-3"
+   ]
   }
  ],
- "updated": "2026-12-22T23:55+00:00",
+ "updated": "2026-12-23T00:05+00:00",
  "season": 2026
 }
