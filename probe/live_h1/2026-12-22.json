@@ -19208,6 +19208,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T03:05:18+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betus": {
+      "spread": {
+       "USC Trojans": [
+        -12.5,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T03:04:47Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -107
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-23T03:04:35Z",
+      "total": {
+       "Over": [
+        70.5,
+        -113
+       ],
+       "Under": [
+        70.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -105
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T03:01:58Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T03:07:22+00:00",
+    "mins_to_ko": 2.6,
+    "books": {
+     "betus": {
+      "spread": {
+       "USC Trojans": [
+        -12.5,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T03:06:33Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -107
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-23T03:06:43Z",
+      "total": {
+       "Over": [
+        70.5,
+        -113
+       ],
+       "Under": [
+        70.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -105
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T03:01:58Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T03:09:26+00:00",
+    "mins_to_ko": 0.6,
+    "books": {
+     "betus": {
+      "spread": {
+       "USC Trojans": [
+        -12.5,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T03:09:17Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -106
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-23T03:08:52Z",
+      "total": {
+       "Over": [
+        70.5,
+        -103
+       ],
+       "Under": [
+        70.5,
+        -118
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -105
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T03:01:58Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
