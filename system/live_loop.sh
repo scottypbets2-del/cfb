@@ -31,7 +31,7 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
     git add probe/live_h1 data/lines/h1_live_cfb.json data/lines/h1_live_cbb.json docs/data/cbb/plays.json docs/data/cbb/schedule.json docs/data/cbb/fgplays.json docs/data/cbb/h1plays.json data/lines/cbb_market.json data/ratings/cbb/model_lines_*.json docs/data/plays.json docs/data/fgplays.json docs/data/h1plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json 2>/dev/null || true
     if ! git diff --cached --quiet; then
-      git commit -qm "Live update" && (git pull --rebase -X theirs -q && git push -q || (sleep 5; git pull --rebase -X theirs -q && git push -q)) || true
+      git commit -qm "Live update" && (git pull --rebase --autostash -X theirs -q && git push -q || (sleep 5; git pull --rebase --autostash -X theirs -q && git push -q)) || { echo "PUSH FAILED"; git status --short | head -20; }
     fi
   fi
   sleep 120
