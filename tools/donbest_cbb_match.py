@@ -5,6 +5,9 @@ import json, re, sys, datetime as dt, collections, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scraper"))
 import build as b
 import cbb   # adds the basketball team-name aliases
+LG = os.environ.get("LEAGUE", "cbb")     # LEAGUE=nba: the same for the NBA
+if LG == "nba":
+    import nba  # adds the NBA aliases
 
 rows = json.load(open(sys.argv[1]))
 ORDER = ["BetOnline", "BetUS", "Heritage", "BetHorizon"]
@@ -25,8 +28,8 @@ def total(s):
 
 
 byday = collections.defaultdict(list)
-for y in sorted({int(r["date"][:4]) + (1 if int(r["date"][5:7]) >= 7 else 0) for r in rows}):
-    for e in json.load(open(f"data/history/cbb_{y}.json"))["games"]:
+for y in sorted({int(r["date"][:4]) + (1 if int(r["date"][5:7]) >= (8 if LG == "nba" else 7) else 0) for r in rows}):
+    for e in json.load(open(f"data/history/{LG}_{y}.json"))["games"]:
         if e.get("date") and len(e["comps"]) == 2:
             byday[b.et_date(e["date"])].append(e)
 
@@ -66,6 +69,6 @@ for eid, k in matched.items():
                 put(x["away"], "spread", x["sp_a"]); put(x["home"], "spread", x["sp_h"])
             if x["tot"] is not None and "total" not in o: o["total"] = x["tot"]
     out[eid] = o
-json.dump(out, open("data/lines/donbest_cbb.json", "w"), separators=(",", ":"))
+json.dump(out, open(f"data/lines/donbest_{LG}.json", "w"), separators=(",", ":"))
 print("rows", len(rows), "unmatched", len(miss), "games", len(out))
 for m in sorted(set(miss)): print("  unmatched:", m)
