@@ -1327,8 +1327,8 @@
  },
  "401920578": {
   "status": "ok",
-  "h1_book": "betus",
-  "h1_total": 68.5,
+  "book": "betus",
+  "h1_total": 68.0,
   "teams": {
    "46": {
     "h1_spread": 7.0
