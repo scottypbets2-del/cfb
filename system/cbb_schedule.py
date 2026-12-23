@@ -118,6 +118,25 @@ def main():
         refresh_market(games, mkt)
         json.dump(mkt, open(MKT, "w"), separators=(",", ":"))
 
+    # the model's number, kept as of its last calculation before tip-off
+    sys.path.insert(0, os.path.dirname(__file__))
+    from cbb_model import project
+    rp = os.path.join(ROOT, "docs", "data", "cbb", "ratings.json")
+    R = {r["id"]: r for r in json.load(open(rp))["teams"]} if os.path.exists(rp) else {}
+    mp = os.path.join(ROOT, "data", "ratings", "cbb", f"model_lines_{y}.json")
+    mlines = json.load(open(mp)) if os.path.exists(mp) else {}
+    for e in games:
+        if when(e) <= NOW:
+            continue
+        c = {x["ha"]: x for x in e["comps"]}
+        a, h = c.get("away"), c.get("home")
+        if a and h and a["id"] in R and h["id"] in R:
+            p = project(R[a["id"]], R[h["id"]], e["neutral"])
+            mlines[e["id"]] = {"home_spread": round(p["home_spread"], 2), "total": round(p["total"], 2),
+                               "home_score": round(p["home_score"], 1), "away_score": round(p["away_score"], 1),
+                               "at": NOW.isoformat(timespec="minutes")}
+    json.dump(mlines, open(mp, "w"), separators=(",", ":"))
+
     live = live_overlay([today])
     out = []
     for e in sorted(games, key=lambda e: e["date"]):
@@ -148,7 +167,8 @@ def main():
             line = {"home_spread": mkt[e["id"]]["home_spread"], "total": mkt[e["id"]]["total"]}
         out.append({"id": e["id"], "date": lv.get("date") or e["date"], "neutral": e["neutral"], "note": e["note"], "tv": e["tv"],
                     "state": state, "completed": done, "detail": lv.get("detail") or e["detail"],
-                    "away": side(a, aw), "home": side(h, hw), "line": line})
+                    "away": side(a, aw), "home": side(h, hw), "line": line,
+                    "model": mlines.get(e["id"])})
     json.dump({"updated": NOW.isoformat(timespec="minutes"), "games": out}, open(OUT, "w"), separators=(",", ":"))
     print(f"cbb schedule: {len(out)} games")
 

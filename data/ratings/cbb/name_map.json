@@ -1,0 +1,2922 @@
+{
+"150": {
+"master": "Duke",
+"kenpom": "Duke",
+"torvik": "Duke",
+"evanmiya": "Duke",
+"massey": "Duke",
+"bpi": "Duke Blue Devils"
+},
+"57": {
+"master": "Florida",
+"kenpom": "Florida",
+"torvik": "Florida",
+"evanmiya": "Florida",
+"massey": "Florida",
+"bpi": "Florida Gators"
+},
+"248": {
+"master": "Houston",
+"kenpom": "Houston",
+"torvik": "Houston",
+"evanmiya": "Houston",
+"massey": "Houston",
+"bpi": "Houston Cougars"
+},
+"356": {
+"master": "Illinois",
+"kenpom": "Illinois",
+"torvik": "Illinois",
+"evanmiya": "Illinois",
+"massey": "Illinois",
+"bpi": "Illinois Fighting Illini"
+},
+"2305": {
+"master": "Kansas",
+"kenpom": "Kansas",
+"torvik": "Kansas",
+"evanmiya": "Kansas",
+"massey": "Kansas",
+"bpi": "Kansas Jayhawks"
+},
+"127": {
+"master": "Michigan St.",
+"kenpom": "Michigan St.",
+"torvik": "Michigan St.",
+"evanmiya": "Michigan State",
+"massey": "Michigan St",
+"bpi": "Michigan State Spartans"
+},
+"238": {
+"master": "Vanderbilt",
+"kenpom": "Vanderbilt",
+"torvik": "Vanderbilt",
+"evanmiya": "Vanderbilt",
+"massey": "Vanderbilt",
+"bpi": "Vanderbilt Commodores"
+},
+"251": {
+"master": "Texas",
+"kenpom": "Texas",
+"torvik": "Texas",
+"evanmiya": "Texas",
+"massey": "Texas",
+"bpi": "Texas Longhorns"
+},
+"258": {
+"master": "Virginia",
+"kenpom": "Virginia",
+"torvik": "Virginia",
+"evanmiya": "Virginia",
+"massey": "Virginia",
+"bpi": "Virginia Cavaliers"
+},
+"2250": {
+"master": "Gonzaga",
+"kenpom": "Gonzaga",
+"torvik": "Gonzaga",
+"evanmiya": "Gonzaga",
+"massey": "Gonzaga",
+"bpi": "Gonzaga Bulldogs"
+},
+"41": {
+"master": "Connecticut",
+"kenpom": "Connecticut",
+"torvik": "Connecticut",
+"evanmiya": "Connecticut",
+"massey": "Connecticut",
+"bpi": "UConn Huskies"
+},
+"12": {
+"master": "Arizona",
+"kenpom": "Arizona",
+"torvik": "Arizona",
+"evanmiya": "Arizona",
+"massey": "Arizona",
+"bpi": "Arizona Wildcats"
+},
+"66": {
+"master": "Iowa St.",
+"kenpom": "Iowa St.",
+"torvik": "Iowa St.",
+"evanmiya": "Iowa State",
+"massey": "Iowa St",
+"bpi": "Iowa State Cyclones"
+},
+"158": {
+"master": "Nebraska",
+"kenpom": "Nebraska",
+"torvik": "Nebraska",
+"evanmiya": "Nebraska",
+"massey": "Nebraska",
+"bpi": "Nebraska Cornhuskers"
+},
+"26": {
+"master": "UCLA",
+"kenpom": "UCLA",
+"torvik": "UCLA",
+"evanmiya": "UCLA",
+"massey": "UCLA",
+"bpi": "UCLA Bruins"
+},
+"333": {
+"master": "Alabama",
+"kenpom": "Alabama",
+"torvik": "Alabama",
+"evanmiya": "Alabama",
+"massey": "Alabama",
+"bpi": "Alabama Crimson Tide"
+},
+"2641": {
+"master": "Texas Tech",
+"kenpom": "Texas Tech",
+"torvik": "Texas Tech",
+"evanmiya": "Texas Tech",
+"massey": "Texas Tech",
+"bpi": "Texas Tech Red Raiders"
+},
+"97": {
+"master": "Louisville",
+"kenpom": "Louisville",
+"torvik": "Louisville",
+"evanmiya": "Louisville",
+"massey": "Louisville",
+"bpi": "Louisville Cardinals"
+},
+"252": {
+"master": "BYU",
+"kenpom": "BYU",
+"torvik": "BYU",
+"evanmiya": "BYU",
+"massey": "BYU",
+"bpi": "BYU Cougars"
+},
+"2599": {
+"master": "St. John's",
+"kenpom": "St. John's",
+"torvik": "St. John's",
+"evanmiya": "St. John's",
+"massey": "St John's",
+"bpi": "St. John's Red Storm"
+},
+"2633": {
+"master": "Tennessee",
+"kenpom": "Tennessee",
+"torvik": "Tennessee",
+"evanmiya": "Tennessee",
+"massey": "Tennessee",
+"bpi": "Tennessee Volunteers"
+},
+"2": {
+"master": "Auburn",
+"kenpom": "Auburn",
+"torvik": "Auburn",
+"evanmiya": "Auburn",
+"massey": "Auburn",
+"bpi": "Auburn Tigers"
+},
+"2390": {
+"master": "Miami FL",
+"kenpom": "Miami FL",
+"torvik": "Miami FL",
+"evanmiya": "Miami (Fla.)",
+"massey": "Miami FL",
+"bpi": "Miami Hurricanes"
+},
+"245": {
+"master": "Texas A&M",
+"kenpom": "Texas A&M",
+"torvik": "Texas A&M",
+"evanmiya": "Texas A&M",
+"massey": "Texas A&M",
+"bpi": "Texas A&M Aggies"
+},
+"269": {
+"master": "Marquette",
+"kenpom": "Marquette",
+"torvik": "Marquette",
+"evanmiya": "Marquette",
+"massey": "Marquette",
+"bpi": "Marquette Golden Eagles"
+},
+"194": {
+"master": "Ohio St.",
+"kenpom": "Ohio St.",
+"torvik": "Ohio St.",
+"evanmiya": "Ohio State",
+"massey": "Ohio St",
+"bpi": "Ohio State Buckeyes"
+},
+"142": {
+"master": "Missouri",
+"kenpom": "Missouri",
+"torvik": "Missouri",
+"evanmiya": "Missouri",
+"massey": "Missouri",
+"bpi": "Missouri Tigers"
+},
+"8": {
+"master": "Arkansas",
+"kenpom": "Arkansas",
+"torvik": "Arkansas",
+"evanmiya": "Arkansas",
+"massey": "Arkansas",
+"bpi": "Arkansas Razorbacks"
+},
+"96": {
+"master": "Kentucky",
+"kenpom": "Kentucky",
+"torvik": "Kentucky",
+"evanmiya": "Kentucky",
+"massey": "Kentucky",
+"bpi": "Kentucky Wildcats"
+},
+"130": {
+"master": "Michigan",
+"kenpom": "Michigan",
+"torvik": "Michigan",
+"evanmiya": "Michigan",
+"massey": "Michigan",
+"bpi": "Michigan Wolverines"
+},
+"2132": {
+"master": "Cincinnati",
+"kenpom": "Cincinnati",
+"torvik": "Cincinnati",
+"evanmiya": "Cincinnati",
+"massey": "Cincinnati",
+"bpi": "Cincinnati Bearcats"
+},
+"277": {
+"master": "West Virginia",
+"kenpom": "West Virginia",
+"torvik": "West Virginia",
+"evanmiya": "West Virginia",
+"massey": "West Virginia",
+"bpi": "West Virginia Mountaineers"
+},
+"99": {
+"master": "LSU",
+"kenpom": "LSU",
+"torvik": "LSU",
+"evanmiya": "LSU",
+"massey": "LSU",
+"bpi": "LSU Tigers"
+},
+"30": {
+"master": "USC",
+"kenpom": "USC",
+"torvik": "USC",
+"evanmiya": "USC",
+"massey": "USC",
+"bpi": "USC Trojans"
+},
+"145": {
+"master": "Mississippi",
+"kenpom": "Mississippi",
+"torvik": "Mississippi",
+"evanmiya": "Ole Miss",
+"massey": "Mississippi",
+"bpi": "Ole Miss Rebels"
+},
+"197": {
+"master": "Oklahoma St.",
+"kenpom": "Oklahoma St.",
+"torvik": "Oklahoma St.",
+"evanmiya": "Oklahoma State",
+"massey": "Oklahoma St",
+"bpi": "Oklahoma State Cowboys"
+},
+"239": {
+"master": "Baylor",
+"kenpom": "Baylor",
+"torvik": "Baylor",
+"evanmiya": "Baylor",
+"massey": "Baylor",
+"bpi": "Baylor Bears"
+},
+"2294": {
+"master": "Iowa",
+"kenpom": "Iowa",
+"torvik": "Iowa",
+"evanmiya": "Iowa",
+"massey": "Iowa",
+"bpi": "Iowa Hawkeyes"
+},
+"2628": {
+"master": "TCU",
+"kenpom": "TCU",
+"torvik": "TCU",
+"evanmiya": "TCU",
+"massey": "TCU",
+"bpi": "TCU Horned Frogs"
+},
+"222": {
+"master": "Villanova",
+"kenpom": "Villanova",
+"torvik": "Villanova",
+"evanmiya": "Villanova",
+"massey": "Villanova",
+"bpi": "Villanova Wildcats"
+},
+"2509": {
+"master": "Purdue",
+"kenpom": "Purdue",
+"torvik": "Purdue",
+"evanmiya": "Purdue",
+"massey": "Purdue",
+"bpi": "Purdue Boilermakers"
+},
+"2752": {
+"master": "Xavier",
+"kenpom": "Xavier",
+"torvik": "Xavier",
+"evanmiya": "Xavier",
+"massey": "Xavier",
+"bpi": "Xavier Musketeers"
+},
+"135": {
+"master": "Minnesota",
+"kenpom": "Minnesota",
+"torvik": "Minnesota",
+"evanmiya": "Minnesota",
+"massey": "Minnesota",
+"bpi": "Minnesota Golden Gophers"
+},
+"139": {
+"master": "Saint Louis",
+"kenpom": "Saint Louis",
+"torvik": "Saint Louis",
+"evanmiya": "Saint Louis",
+"massey": "St Louis",
+"bpi": "Saint Louis Billikens"
+},
+"153": {
+"master": "North Carolina",
+"kenpom": "North Carolina",
+"torvik": "North Carolina",
+"evanmiya": "North Carolina",
+"massey": "North Carolina",
+"bpi": "North Carolina Tar Heels"
+},
+"84": {
+"master": "Indiana",
+"kenpom": "Indiana",
+"torvik": "Indiana",
+"evanmiya": "Indiana",
+"massey": "Indiana",
+"bpi": "Indiana Hoosiers"
+},
+"328": {
+"master": "Utah St.",
+"kenpom": "Utah St.",
+"torvik": "Utah St.",
+"evanmiya": "Utah State",
+"massey": "Utah St",
+"bpi": "Utah State Aggies"
+},
+"259": {
+"master": "Virginia Tech",
+"kenpom": "Virginia Tech",
+"torvik": "Virginia Tech",
+"evanmiya": "Virginia Tech",
+"massey": "Virginia Tech",
+"bpi": "Virginia Tech Hokies"
+},
+"156": {
+"master": "Creighton",
+"kenpom": "Creighton",
+"torvik": "Creighton",
+"evanmiya": "Creighton",
+"massey": "Creighton",
+"bpi": "Creighton Bluejays"
+},
+"2253": {
+"master": "Grand Canyon",
+"kenpom": "Grand Canyon",
+"torvik": "Grand Canyon",
+"evanmiya": "Grand Canyon",
+"massey": "Grand Canyon",
+"bpi": "Grand Canyon Lopes"
+},
+"275": {
+"master": "Wisconsin",
+"kenpom": "Wisconsin",
+"torvik": "Wisconsin",
+"evanmiya": "Wisconsin",
+"massey": "Wisconsin",
+"bpi": "Wisconsin Badgers"
+},
+"2507": {
+"master": "Providence",
+"kenpom": "Providence",
+"torvik": "Providence",
+"evanmiya": "Providence",
+"massey": "Providence",
+"bpi": "Providence Friars"
+},
+"201": {
+"master": "Oklahoma",
+"kenpom": "Oklahoma",
+"torvik": "Oklahoma",
+"evanmiya": "Oklahoma",
+"massey": "Oklahoma",
+"bpi": "Oklahoma Sooners"
+},
+"68": {
+"master": "Boise St.",
+"kenpom": "Boise St.",
+"torvik": "Boise St.",
+"evanmiya": "Boise State",
+"massey": "Boise St",
+"bpi": "Boise State Broncos"
+},
+"61": {
+"master": "Georgia",
+"kenpom": "Georgia",
+"torvik": "Georgia",
+"evanmiya": "Georgia",
+"massey": "Georgia",
+"bpi": "Georgia Bulldogs"
+},
+"52": {
+"master": "Florida St.",
+"kenpom": "Florida St.",
+"torvik": "Florida St.",
+"evanmiya": "Florida State",
+"massey": "Florida St",
+"bpi": "Florida State Seminoles"
+},
+"2670": {
+"master": "VCU",
+"kenpom": "VCU",
+"torvik": "VCU",
+"evanmiya": "VCU",
+"massey": "VCU",
+"bpi": "VCU Rams"
+},
+"120": {
+"master": "Maryland",
+"kenpom": "Maryland",
+"torvik": "Maryland",
+"evanmiya": "Maryland",
+"massey": "Maryland",
+"bpi": "Maryland Terrapins"
+},
+"2483": {
+"master": "Oregon",
+"kenpom": "Oregon",
+"torvik": "Oregon",
+"evanmiya": "Oregon",
+"massey": "Oregon",
+"bpi": "Oregon Ducks"
+},
+"2440": {
+"master": "Nevada",
+"kenpom": "Nevada",
+"torvik": "Nevada",
+"evanmiya": "Nevada",
+"massey": "Nevada",
+"bpi": "Nevada Wolf Pack"
+},
+"221": {
+"master": "Pittsburgh",
+"kenpom": "Pittsburgh",
+"torvik": "Pittsburgh",
+"evanmiya": "Pittsburgh",
+"massey": "Pittsburgh",
+"bpi": "Pittsburgh Panthers"
+},
+"2608": {
+"master": "Saint Mary's",
+"kenpom": "Saint Mary's",
+"torvik": "Saint Mary's",
+"evanmiya": "Saint Mary's",
+"massey": "St Mary's CA",
+"bpi": "Saint Mary's Gaels"
+},
+"344": {
+"master": "Mississippi St.",
+"kenpom": "Mississippi St.",
+"torvik": "Mississippi St.",
+"evanmiya": "Mississippi State",
+"massey": "Mississippi St",
+"bpi": "Mississippi State Bulldogs"
+},
+"167": {
+"master": "New Mexico",
+"kenpom": "New Mexico",
+"torvik": "New Mexico",
+"evanmiya": "New Mexico",
+"massey": "New Mexico",
+"bpi": "New Mexico Lobos"
+},
+"2116": {
+"master": "UCF",
+"kenpom": "UCF",
+"torvik": "UCF",
+"evanmiya": "UCF",
+"massey": "UCF",
+"bpi": "UCF Knights"
+},
+"305": {
+"master": "DePaul",
+"kenpom": "DePaul",
+"torvik": "DePaul",
+"evanmiya": "DePaul",
+"massey": "DePaul",
+"bpi": "DePaul Blue Demons"
+},
+"21": {
+"master": "San Diego St.",
+"kenpom": "San Diego St.",
+"torvik": "San Diego St.",
+"evanmiya": "San Diego State",
+"massey": "San Diego St",
+"bpi": "San Diego State Aztecs"
+},
+"228": {
+"master": "Clemson",
+"kenpom": "Clemson",
+"torvik": "Clemson",
+"evanmiya": "Clemson",
+"massey": "Clemson",
+"bpi": "Clemson Tigers"
+},
+"46": {
+"master": "Georgetown",
+"kenpom": "Georgetown",
+"torvik": "Georgetown",
+"evanmiya": "Georgetown",
+"massey": "Georgetown",
+"bpi": "Georgetown Hoyas"
+},
+"87": {
+"master": "Notre Dame",
+"kenpom": "Notre Dame",
+"torvik": "Notre Dame",
+"evanmiya": "Notre Dame",
+"massey": "Notre Dame",
+"bpi": "Notre Dame Fighting Irish"
+},
+"2272": {
+"master": "High Point",
+"kenpom": "High Point",
+"torvik": "High Point",
+"evanmiya": "High Point",
+"massey": "High Point",
+"bpi": "High Point Panthers"
+},
+"9": {
+"master": "Arizona St.",
+"kenpom": "Arizona St.",
+"torvik": "Arizona St.",
+"evanmiya": "Arizona State",
+"massey": "Arizona St",
+"bpi": "Arizona State Sun Devils"
+},
+"152": {
+"master": "N.C. State",
+"kenpom": "N.C. State",
+"torvik": "N.C. State",
+"evanmiya": "NC State",
+"massey": "NC State",
+"bpi": "NC State Wolfpack"
+},
+"235": {
+"master": "Memphis",
+"kenpom": "Memphis",
+"torvik": "Memphis",
+"evanmiya": "Memphis",
+"massey": "Memphis",
+"bpi": "Memphis Tigers"
+},
+"24": {
+"master": "Stanford",
+"kenpom": "Stanford",
+"torvik": "Stanford",
+"evanmiya": "Stanford",
+"massey": "Stanford",
+"bpi": "Stanford Cardinal"
+},
+"2567": {
+"master": "SMU",
+"kenpom": "SMU",
+"torvik": "SMU",
+"evanmiya": "SMU",
+"massey": "SMU",
+"bpi": "SMU Mustangs"
+},
+"183": {
+"master": "Syracuse",
+"kenpom": "Syracuse",
+"torvik": "Syracuse",
+"evanmiya": "Syracuse",
+"massey": "Syracuse",
+"bpi": "Syracuse Orange"
+},
+"264": {
+"master": "Washington",
+"kenpom": "Washington",
+"torvik": "Washington",
+"evanmiya": "Washington",
+"massey": "Washington",
+"bpi": "Washington Huskies"
+},
+"2550": {
+"master": "Seton Hall",
+"kenpom": "Seton Hall",
+"torvik": "Seton Hall",
+"evanmiya": "Seton Hall",
+"massey": "Seton Hall",
+"bpi": "Seton Hall Pirates"
+},
+"2541": {
+"master": "Santa Clara",
+"kenpom": "Santa Clara",
+"torvik": "Santa Clara",
+"evanmiya": "Santa Clara",
+"massey": "Santa Clara",
+"bpi": "Santa Clara Broncos"
+},
+"2724": {
+"master": "Wichita St.",
+"kenpom": "Wichita St.",
+"torvik": "Wichita St.",
+"evanmiya": "Wichita State",
+"massey": "Wichita St",
+"bpi": "Wichita State Shockers"
+},
+"164": {
+"master": "Rutgers",
+"kenpom": "Rutgers",
+"torvik": "Rutgers",
+"evanmiya": "Rutgers",
+"massey": "Rutgers",
+"bpi": "Rutgers Scarlet Knights"
+},
+"38": {
+"master": "Colorado",
+"kenpom": "Colorado",
+"torvik": "Colorado",
+"evanmiya": "Colorado",
+"massey": "Colorado",
+"bpi": "Colorado Buffaloes"
+},
+"36": {
+"master": "Colorado St.",
+"kenpom": "Colorado St.",
+"torvik": "Colorado St.",
+"evanmiya": "Colorado State",
+"massey": "Colorado St",
+"bpi": "Colorado State Rams"
+},
+"204": {
+"master": "Oregon St.",
+"kenpom": "Oregon St.",
+"torvik": "Oregon St.",
+"evanmiya": "Oregon State",
+"massey": "Oregon St",
+"bpi": "Oregon State Beavers"
+},
+"77": {
+"master": "Northwestern",
+"kenpom": "Northwestern",
+"torvik": "Northwestern",
+"evanmiya": "Northwestern",
+"massey": "Northwestern",
+"bpi": "Northwestern Wildcats"
+},
+"2086": {
+"master": "Butler",
+"kenpom": "Butler",
+"torvik": "Butler",
+"evanmiya": "Butler",
+"massey": "Butler",
+"bpi": "Butler Bulldogs"
+},
+"28": {
+"master": "UC San Diego",
+"kenpom": "UC San Diego",
+"torvik": "UC San Diego",
+"evanmiya": "UC San Diego",
+"massey": "UC San Diego",
+"bpi": "UC San Diego Tritons"
+},
+"2540": {
+"master": "UC Santa Barbara",
+"kenpom": "UC Santa Barbara",
+"torvik": "UC Santa Barbara",
+"evanmiya": "UC Santa Barbara",
+"massey": "UC Santa Barbara",
+"bpi": "UC Santa Barbara Gauchos"
+},
+"58": {
+"master": "South Florida",
+"kenpom": "South Florida",
+"torvik": "South Florida",
+"evanmiya": "South Florida",
+"massey": "South Florida",
+"bpi": "South Florida Bulls"
+},
+"154": {
+"master": "Wake Forest",
+"kenpom": "Wake Forest",
+"torvik": "Wake Forest",
+"evanmiya": "Wake Forest",
+"massey": "Wake Forest",
+"bpi": "Wake Forest Demon Deacons"
+},
+"93": {
+"master": "Murray St.",
+"kenpom": "Murray St.",
+"torvik": "Murray St.",
+"evanmiya": "Murray State",
+"massey": "Murray St",
+"bpi": "Murray State Racers"
+},
+"2168": {
+"master": "Dayton",
+"kenpom": "Dayton",
+"torvik": "Dayton",
+"evanmiya": "Dayton",
+"massey": "Dayton",
+"bpi": "Dayton Flyers"
+},
+"2579": {
+"master": "South Carolina",
+"kenpom": "South Carolina",
+"torvik": "South Carolina",
+"evanmiya": "South Carolina",
+"massey": "South Carolina",
+"bpi": "South Carolina Gamecocks"
+},
+"103": {
+"master": "Boston College",
+"kenpom": "Boston College",
+"torvik": "Boston College",
+"evanmiya": "Boston College",
+"massey": "Boston College",
+"bpi": "Boston College Eagles"
+},
+"45": {
+"master": "George Washington",
+"kenpom": "George Washington",
+"torvik": "George Washington",
+"evanmiya": "George Washington",
+"massey": "G Washington",
+"bpi": "George Washington Revolutionaries"
+},
+"213": {
+"master": "Penn St.",
+"kenpom": "Penn St.",
+"torvik": "Penn St.",
+"evanmiya": "Penn State",
+"massey": "Penn St",
+"bpi": "Penn State Nittany Lions"
+},
+"2006": {
+"master": "Akron",
+"kenpom": "Akron",
+"torvik": "Akron",
+"evanmiya": "Akron",
+"massey": "Akron",
+"bpi": "Akron Zips"
+},
+"82": {
+"master": "Illinois Chicago",
+"kenpom": "Illinois Chicago",
+"torvik": "Illinois Chicago",
+"evanmiya": "Illinois-Chicago",
+"massey": "IL Chicago",
+"bpi": "UIC Flames"
+},
+"2439": {
+"master": "UNLV",
+"kenpom": "UNLV",
+"torvik": "UNLV",
+"evanmiya": "UNLV",
+"massey": "UNLV",
+"bpi": "UNLV Rebels"
+},
+"257": {
+"master": "Richmond",
+"kenpom": "Richmond",
+"torvik": "Richmond",
+"evanmiya": "Richmond",
+"massey": "Richmond",
+"bpi": "Richmond Spiders"
+},
+"254": {
+"master": "Utah",
+"kenpom": "Utah",
+"torvik": "Utah",
+"evanmiya": "Utah",
+"massey": "Utah",
+"bpi": "Utah Utes"
+},
+"25": {
+"master": "California",
+"kenpom": "California",
+"torvik": "California",
+"evanmiya": "California",
+"massey": "California",
+"bpi": "California Golden Bears"
+},
+"2244": {
+"master": "George Mason",
+"kenpom": "George Mason",
+"torvik": "George Mason",
+"evanmiya": "George Mason",
+"massey": "George Mason",
+"bpi": "George Mason Patriots"
+},
+"2547": {
+"master": "Seattle",
+"kenpom": "Seattle",
+"torvik": "Seattle",
+"evanmiya": "Seattle",
+"massey": "Seattle",
+"bpi": "Seattle U Redhawks"
+},
+"326": {
+"master": "Texas St.",
+"kenpom": "Texas St.",
+"torvik": "Texas St.",
+"evanmiya": "Texas State",
+"massey": "Texas St",
+"bpi": "Texas State Bobcats"
+},
+"59": {
+"master": "Georgia Tech",
+"kenpom": "Georgia Tech",
+"torvik": "Georgia Tech",
+"evanmiya": "Georgia Tech",
+"massey": "Georgia Tech",
+"bpi": "Georgia Tech Yellow Jackets"
+},
+"249": {
+"master": "North Texas",
+"kenpom": "North Texas",
+"torvik": "North Texas",
+"evanmiya": "North Texas",
+"massey": "North Texas",
+"bpi": "North Texas Mean Green"
+},
+"2166": {
+"master": "Davidson",
+"kenpom": "Davidson",
+"torvik": "Davidson",
+"evanmiya": "Davidson",
+"massey": "Davidson",
+"bpi": "Davidson Wildcats"
+},
+"2377": {
+"master": "McNeese",
+"kenpom": "McNeese",
+"torvik": "McNeese St.",
+"evanmiya": "McNeese State",
+"massey": "McNeese St",
+"bpi": "McNeese Cowboys"
+},
+"227": {
+"master": "Rhode Island",
+"kenpom": "Rhode Island",
+"torvik": "Rhode Island",
+"evanmiya": "Rhode Island",
+"massey": "Rhode Island",
+"bpi": "Rhode Island Rams"
+},
+"300": {
+"master": "UC Irvine",
+"kenpom": "UC Irvine",
+"torvik": "UC Irvine",
+"evanmiya": "UC Irvine",
+"massey": "UC Irvine",
+"bpi": "UC Irvine Anteaters"
+},
+"202": {
+"master": "Tulsa",
+"kenpom": "Tulsa",
+"torvik": "Tulsa",
+"evanmiya": "Tulsa",
+"massey": "Tulsa",
+"bpi": "Tulsa Golden Hurricane"
+},
+"2287": {
+"master": "Illinois St.",
+"kenpom": "Illinois St.",
+"torvik": "Illinois St.",
+"evanmiya": "Illinois State",
+"massey": "Illinois St",
+"bpi": "Illinois State Redbirds"
+},
+"350": {
+"master": "UNC Wilmington",
+"kenpom": "UNC Wilmington",
+"torvik": "UNC Wilmington",
+"evanmiya": "UNC Wilmington",
+"massey": "UNC Wilmington",
+"bpi": "UNC Wilmington Seahawks"
+},
+"2230": {
+"master": "Fordham",
+"kenpom": "Fordham",
+"torvik": "Fordham",
+"evanmiya": "Fordham",
+"massey": "Fordham",
+"bpi": "Fordham Rams"
+},
+"2751": {
+"master": "Wyoming",
+"kenpom": "Wyoming",
+"torvik": "Wyoming",
+"evanmiya": "Wyoming",
+"massey": "Wyoming",
+"bpi": "Wyoming Cowboys"
+},
+"2429": {
+"master": "Charlotte",
+"kenpom": "Charlotte",
+"torvik": "Charlotte",
+"evanmiya": "Charlotte",
+"massey": "Charlotte",
+"bpi": "Charlotte 49ers"
+},
+"2306": {
+"master": "Kansas St.",
+"kenpom": "Kansas St.",
+"torvik": "Kansas St.",
+"evanmiya": "Kansas State",
+"massey": "Kansas St",
+"bpi": "Kansas State Wildcats"
+},
+"2750": {
+"master": "Wright St.",
+"kenpom": "Wright St.",
+"torvik": "Wright St.",
+"evanmiya": "Wright State",
+"massey": "Wright St",
+"bpi": "Wright State Raiders"
+},
+"2674": {
+"master": "Valparaiso",
+"kenpom": "Valparaiso",
+"torvik": "Valparaiso",
+"evanmiya": "Valparaiso",
+"massey": "Valparaiso",
+"bpi": "Valparaiso Beacons"
+},
+"3084": {
+"master": "Utah Valley",
+"kenpom": "Utah Valley",
+"torvik": "Utah Valley",
+"evanmiya": "Utah Valley",
+"massey": "Utah Valley",
+"bpi": "Utah Valley Wolverines"
+},
+"2350": {
+"master": "Loyola Chicago",
+"kenpom": "Loyola Chicago",
+"torvik": "Loyola Chicago",
+"evanmiya": "Loyola Chicago",
+"massey": "Loyola-Chicago",
+"bpi": "Loyola Chicago Ramblers"
+},
+"193": {
+"master": "Miami OH",
+"kenpom": "Miami OH",
+"torvik": "Miami OH",
+"evanmiya": "Miami (OH)",
+"massey": "Miami OH",
+"bpi": "Miami (OH) RedHawks"
+},
+"279": {
+"master": "Pacific",
+"kenpom": "Pacific",
+"torvik": "Pacific",
+"evanmiya": "Pacific",
+"massey": "Pacific",
+"bpi": "Pacific Tigers"
+},
+"98": {
+"master": "Western Kentucky",
+"kenpom": "Western Kentucky",
+"torvik": "Western Kentucky",
+"evanmiya": "Western Kentucky",
+"massey": "WKU",
+"bpi": "Western Kentucky Hilltoppers"
+},
+"232": {
+"master": "Charleston",
+"kenpom": "Charleston",
+"torvik": "Charleston",
+"evanmiya": "College of Charleston",
+"massey": "Col Charleston",
+"bpi": "Charleston Cougars"
+},
+"2184": {
+"master": "Duquesne",
+"kenpom": "Duquesne",
+"torvik": "Duquesne",
+"evanmiya": "Duquesne",
+"massey": "Duquesne",
+"bpi": "Duquesne Dukes"
+},
+"231": {
+"master": "Furman",
+"kenpom": "Furman",
+"torvik": "Furman",
+"evanmiya": "Furman",
+"massey": "Furman",
+"bpi": "Furman Paladins"
+},
+"147": {
+"master": "Montana St.",
+"kenpom": "Montana St.",
+"torvik": "Montana St.",
+"evanmiya": "Montana State",
+"massey": "Montana St",
+"bpi": "Montana State Bobcats"
+},
+"43": {
+"master": "Yale",
+"kenpom": "Yale",
+"torvik": "Yale",
+"evanmiya": "Yale",
+"massey": "Yale",
+"bpi": "Yale Bulldogs"
+},
+"62": {
+"master": "Hawaii",
+"kenpom": "Hawaii",
+"torvik": "Hawaii",
+"evanmiya": "Hawaii",
+"massey": "Hawaii",
+"bpi": "Hawai'i Rainbow Warriors"
+},
+"2603": {
+"master": "Saint Joseph's",
+"kenpom": "Saint Joseph's",
+"torvik": "Saint Joseph's",
+"evanmiya": "Saint Joseph's",
+"massey": "St Joseph's PA",
+"bpi": "Saint Joseph's Hawks"
+},
+"265": {
+"master": "Washington St.",
+"kenpom": "Washington St.",
+"torvik": "Washington St.",
+"evanmiya": "Washington State",
+"massey": "Washington St",
+"bpi": "Washington State Cougars"
+},
+"219": {
+"master": "Penn",
+"kenpom": "Penn",
+"torvik": "Penn",
+"evanmiya": "Penn",
+"massey": "Penn",
+"bpi": "Pennsylvania Quakers"
+},
+"108": {
+"master": "Harvard",
+"kenpom": "Harvard",
+"torvik": "Harvard",
+"evanmiya": "Harvard",
+"massey": "Harvard",
+"bpi": "Harvard Crimson"
+},
+"2057": {
+"master": "Belmont",
+"kenpom": "Belmont",
+"torvik": "Belmont",
+"evanmiya": "Belmont",
+"massey": "Belmont",
+"bpi": "Belmont Bruins"
+},
+"2649": {
+"master": "Toledo",
+"kenpom": "Toledo",
+"torvik": "Toledo",
+"evanmiya": "Toledo",
+"massey": "Toledo",
+"bpi": "Toledo Rockets"
+},
+"195": {
+"master": "Ohio",
+"kenpom": "Ohio",
+"torvik": "Ohio",
+"evanmiya": "Ohio",
+"massey": "Ohio",
+"bpi": "Ohio Bobcats"
+},
+"2226": {
+"master": "Florida Atlantic",
+"kenpom": "Florida Atlantic",
+"torvik": "Florida Atlantic",
+"evanmiya": "Florida Atlantic",
+"massey": "FL Atlantic",
+"bpi": "Florida Atlantic Owls"
+},
+"166": {
+"master": "New Mexico St.",
+"kenpom": "New Mexico St.",
+"torvik": "New Mexico St.",
+"evanmiya": "New Mexico State",
+"massey": "New Mexico St",
+"bpi": "New Mexico State Aggies"
+},
+"2309": {
+"master": "Kent St.",
+"kenpom": "Kent St.",
+"torvik": "Kent St.",
+"evanmiya": "Kent State",
+"massey": "Kent",
+"bpi": "Kent State Golden Flashes"
+},
+"2275": {
+"master": "Hofstra",
+"kenpom": "Hofstra",
+"torvik": "Hofstra",
+"evanmiya": "Hofstra",
+"massey": "Hofstra",
+"bpi": "Hofstra Pride"
+},
+"23": {
+"master": "San Jose St.",
+"kenpom": "San Jose St.",
+"torvik": "San Jose St.",
+"evanmiya": "San Jose State",
+"massey": "San Jose St",
+"bpi": "San Jos\u00e9 State Spartans"
+},
+"5": {
+"master": "UAB",
+"kenpom": "UAB",
+"torvik": "UAB",
+"evanmiya": "UAB",
+"massey": "UAB",
+"bpi": "UAB Blazers"
+},
+"256": {
+"master": "James Madison",
+"kenpom": "James Madison",
+"torvik": "James Madison",
+"evanmiya": "James Madison",
+"massey": "James Madison",
+"bpi": "James Madison Dukes"
+},
+"2181": {
+"master": "Drake",
+"kenpom": "Drake",
+"torvik": "Drake",
+"evanmiya": "Drake",
+"massey": "Drake",
+"bpi": "Drake Bulldogs"
+},
+"2335": {
+"master": "Liberty",
+"kenpom": "Liberty",
+"torvik": "Liberty",
+"evanmiya": "Liberty",
+"massey": "Liberty",
+"bpi": "Liberty Flames"
+},
+"2539": {
+"master": "San Francisco",
+"kenpom": "San Francisco",
+"torvik": "San Francisco",
+"evanmiya": "San Francisco",
+"massey": "San Francisco",
+"bpi": "San Francisco Dons"
+},
+"13": {
+"master": "Cal Poly",
+"kenpom": "Cal Poly",
+"torvik": "Cal Poly",
+"evanmiya": "Cal Poly",
+"massey": "Cal Poly",
+"bpi": "Cal Poly Mustangs"
+},
+"218": {
+"master": "Temple",
+"kenpom": "Temple",
+"torvik": "Temple",
+"evanmiya": "Temple",
+"massey": "Temple",
+"bpi": "Temple Owls"
+},
+"2617": {
+"master": "Stephen F. Austin",
+"kenpom": "Stephen F. Austin",
+"torvik": "Stephen F. Austin",
+"evanmiya": "Stephen F. Austin",
+"massey": "SF Austin",
+"bpi": "Stephen F. Austin Lumberjacks"
+},
+"2351": {
+"master": "Loyola Marymount",
+"kenpom": "Loyola Marymount",
+"torvik": "Loyola Marymount",
+"evanmiya": "Loyola Marymount",
+"massey": "Loy Marymount",
+"bpi": "Loyola Marymount Lions"
+},
+"2460": {
+"master": "Northern Iowa",
+"kenpom": "Northern Iowa",
+"torvik": "Northern Iowa",
+"evanmiya": "Northern Iowa",
+"massey": "Northern Iowa",
+"bpi": "Northern Iowa Panthers"
+},
+"331": {
+"master": "Eastern Washington",
+"kenpom": "Eastern Washington",
+"torvik": "Eastern Washington",
+"evanmiya": "Eastern Washington",
+"massey": "E Washington",
+"bpi": "Eastern Washington Eagles"
+},
+"2110": {
+"master": "Central Arkansas",
+"kenpom": "Central Arkansas",
+"torvik": "Central Arkansas",
+"evanmiya": "Central Arkansas",
+"massey": "Cent Arkansas",
+"bpi": "Central Arkansas Bears"
+},
+"338": {
+"master": "Kennesaw St.",
+"kenpom": "Kennesaw St.",
+"torvik": "Kennesaw St.",
+"evanmiya": "Kennesaw State",
+"massey": "Kennesaw",
+"bpi": "Kennesaw State Owls"
+},
+"295": {
+"master": "Old Dominion",
+"kenpom": "Old Dominion",
+"torvik": "Old Dominion",
+"evanmiya": "Old Dominion",
+"massey": "Old Dominion",
+"bpi": "Old Dominion Monarchs"
+},
+"179": {
+"master": "St. Bonaventure",
+"kenpom": "St. Bonaventure",
+"torvik": "St. Bonaventure",
+"evanmiya": "Saint Bonaventure",
+"massey": "St Bonaventure",
+"bpi": "St. Bonaventure Bonnies"
+},
+"113": {
+"master": "Massachusetts",
+"kenpom": "Massachusetts",
+"torvik": "Massachusetts",
+"evanmiya": "Massachusetts",
+"massey": "Massachusetts",
+"bpi": "Massachusetts Minutemen"
+},
+"2492": {
+"master": "Pepperdine",
+"kenpom": "Pepperdine",
+"torvik": "Pepperdine",
+"evanmiya": "Pepperdine",
+"massey": "Pepperdine",
+"bpi": "Pepperdine Waves"
+},
+"2463": {
+"master": "CSUN",
+"kenpom": "CSUN",
+"torvik": "Cal St. Northridge",
+"evanmiya": "Cal State Northridge",
+"massey": "CS Northridge",
+"bpi": "Cal State Northridge Matadors"
+},
+"2717": {
+"master": "Western Carolina",
+"kenpom": "Western Carolina",
+"torvik": "Western Carolina",
+"evanmiya": "Western Carolina",
+"massey": "W Carolina",
+"bpi": "Western Carolina Catamounts"
+},
+"2032": {
+"master": "Arkansas St.",
+"kenpom": "Arkansas St.",
+"torvik": "Arkansas St.",
+"evanmiya": "Arkansas State",
+"massey": "Arkansas St",
+"bpi": "Arkansas State Red Wolves"
+},
+"2534": {
+"master": "Sam Houston St.",
+"kenpom": "Sam Houston St.",
+"torvik": "Sam Houston St.",
+"evanmiya": "Sam Houston State",
+"massey": "Sam Houston St",
+"bpi": "Sam Houston Bearkats"
+},
+"16": {
+"master": "Sacramento St.",
+"kenpom": "Sacramento St.",
+"torvik": "Sacramento St.",
+"evanmiya": "Sacramento State",
+"massey": "CS Sacramento",
+"bpi": "Sacramento State Hornets"
+},
+"2729": {
+"master": "William & Mary",
+"kenpom": "William & Mary",
+"torvik": "William & Mary",
+"evanmiya": "William & Mary",
+"massey": "William & Mary",
+"bpi": "William & Mary Tribe"
+},
+"2193": {
+"master": "East Tennessee St.",
+"kenpom": "East Tennessee St.",
+"torvik": "East Tennessee St.",
+"evanmiya": "East Tennessee State",
+"massey": "ETSU",
+"bpi": "East Tennessee State Buccaneers"
+},
+"2638": {
+"master": "UTEP",
+"kenpom": "UTEP",
+"torvik": "UTEP",
+"evanmiya": "UTEP",
+"massey": "UTEP",
+"bpi": "UTEP Miners"
+},
+"79": {
+"master": "Southern Illinois",
+"kenpom": "Southern Illinois",
+"torvik": "Southern Illinois",
+"evanmiya": "Southern Illinois",
+"massey": "S Illinois",
+"bpi": "Southern Illinois Salukis"
+},
+"151": {
+"master": "East Carolina",
+"kenpom": "East Carolina",
+"torvik": "East Carolina",
+"evanmiya": "East Carolina",
+"massey": "East Carolina",
+"bpi": "East Carolina Pirates"
+},
+"55": {
+"master": "Jacksonville St.",
+"kenpom": "Jacksonville St.",
+"torvik": "Jacksonville St.",
+"evanmiya": "Jacksonville State",
+"massey": "Jacksonville St",
+"bpi": "Jacksonville State Gamecocks"
+},
+"276": {
+"master": "Marshall",
+"kenpom": "Marshall",
+"torvik": "Marshall",
+"evanmiya": "Marshall",
+"massey": "Marshall",
+"bpi": "Marshall Thundering Herd"
+},
+"261": {
+"master": "Vermont",
+"kenpom": "Vermont",
+"torvik": "Vermont",
+"evanmiya": "Vermont",
+"massey": "Vermont",
+"bpi": "Vermont Catamounts"
+},
+"2210": {
+"master": "Elon",
+"kenpom": "Elon",
+"torvik": "Elon",
+"evanmiya": "Elon",
+"massey": "Elon",
+"bpi": "Elon Phoenix"
+},
+"301": {
+"master": "San Diego",
+"kenpom": "San Diego",
+"torvik": "San Diego",
+"evanmiya": "San Diego",
+"massey": "San Diego",
+"bpi": "San Diego Toreros"
+},
+"2325": {
+"master": "La Salle",
+"kenpom": "La Salle",
+"torvik": "La Salle",
+"evanmiya": "La Salle",
+"massey": "La Salle",
+"bpi": "La Salle Explorers"
+},
+"2900": {
+"master": "St. Thomas",
+"kenpom": "St. Thomas",
+"torvik": "St. Thomas",
+"evanmiya": "St. Thomas (MN)",
+"massey": "St Thomas MN",
+"bpi": "St. Thomas Tommies"
+},
+"47": {
+"master": "Howard",
+"kenpom": "Howard",
+"torvik": "Howard",
+"evanmiya": "Howard",
+"massey": "Howard",
+"bpi": "Howard Bison"
+},
+"2655": {
+"master": "Tulane",
+"kenpom": "Tulane",
+"torvik": "Tulane",
+"evanmiya": "Tulane",
+"massey": "Tulane",
+"bpi": "Tulane Green Wave"
+},
+"2739": {
+"master": "Green Bay",
+"kenpom": "Green Bay",
+"torvik": "Green Bay",
+"evanmiya": "Green Bay",
+"massey": "WI Green Bay",
+"bpi": "Green Bay Phoenix"
+},
+"2199": {
+"master": "Eastern Michigan",
+"kenpom": "Eastern Michigan",
+"torvik": "Eastern Michigan",
+"evanmiya": "Eastern Michigan",
+"massey": "E Michigan",
+"bpi": "Eastern Michigan Eagles"
+},
+"2393": {
+"master": "Middle Tennessee",
+"kenpom": "Middle Tennessee",
+"torvik": "Middle Tennessee",
+"evanmiya": "Middle Tennessee",
+"massey": "MTSU",
+"bpi": "Middle Tennessee Blue Raiders"
+},
+"163": {
+"master": "Princeton",
+"kenpom": "Princeton",
+"torvik": "Princeton",
+"evanmiya": "Princeton",
+"massey": "Princeton",
+"bpi": "Princeton Tigers"
+},
+"278": {
+"master": "Fresno St.",
+"kenpom": "Fresno St.",
+"torvik": "Fresno St.",
+"evanmiya": "Fresno State",
+"massey": "Fresno St",
+"bpi": "Fresno State Bulldogs"
+},
+"189": {
+"master": "Bowling Green",
+"kenpom": "Bowling Green",
+"torvik": "Bowling Green",
+"evanmiya": "Bowling Green",
+"massey": "Bowling Green",
+"bpi": "Bowling Green Falcons"
+},
+"119": {
+"master": "Towson",
+"kenpom": "Towson",
+"torvik": "Towson",
+"evanmiya": "Towson",
+"massey": "Towson",
+"bpi": "Towson Tigers"
+},
+"94": {
+"master": "Northern Kentucky",
+"kenpom": "Northern Kentucky",
+"torvik": "Northern Kentucky",
+"evanmiya": "Northern Kentucky",
+"massey": "N Kentucky",
+"bpi": "Northern Kentucky Norse"
+},
+"2511": {
+"master": "Queens",
+"kenpom": "Queens",
+"torvik": "Queens",
+"evanmiya": "Queens",
+"massey": "Queens NC",
+"bpi": "Queens University Royals"
+},
+"2571": {
+"master": "South Dakota St.",
+"kenpom": "South Dakota St.",
+"torvik": "South Dakota St.",
+"evanmiya": "South Dakota State",
+"massey": "S Dakota St",
+"bpi": "South Dakota State Jackrabbits"
+},
+"2754": {
+"master": "Youngstown St.",
+"kenpom": "Youngstown St.",
+"torvik": "Youngstown St.",
+"evanmiya": "Youngstown State",
+"massey": "Youngstown St",
+"bpi": "Youngstown State Penguins"
+},
+"44": {
+"master": "American",
+"kenpom": "American",
+"torvik": "American",
+"evanmiya": "American",
+"massey": "American Univ",
+"bpi": "American University Eagles"
+},
+"2711": {
+"master": "Western Michigan",
+"kenpom": "Western Michigan",
+"torvik": "Western Michigan",
+"evanmiya": "Western Michigan",
+"massey": "W Michigan",
+"bpi": "Western Michigan Broncos"
+},
+"357": {
+"master": "Texas A&M Corpus Chris",
+"kenpom": "Texas A&M Corpus Chris",
+"torvik": "Texas A&M Corpus Chris",
+"evanmiya": "Texas A&M-Corpus Christi",
+"massey": "TAM C. Christi",
+"bpi": "Texas A&M-Corpus Christi Islanders"
+},
+"2501": {
+"master": "Portland",
+"kenpom": "Portland",
+"torvik": "Portland",
+"evanmiya": "Portland",
+"massey": "Portland",
+"bpi": "Portland Pilots"
+},
+"282": {
+"master": "Indiana St.",
+"kenpom": "Indiana St.",
+"torvik": "Indiana St.",
+"evanmiya": "Indiana State",
+"massey": "Indiana St",
+"bpi": "Indiana State Sycamores"
+},
+"2046": {
+"master": "Austin Peay",
+"kenpom": "Austin Peay",
+"torvik": "Austin Peay",
+"evanmiya": "Austin Peay",
+"massey": "Austin Peay",
+"bpi": "Austin Peay Governors"
+},
+"2653": {
+"master": "Troy",
+"kenpom": "Troy",
+"torvik": "Troy",
+"evanmiya": "Troy",
+"massey": "Troy",
+"bpi": "Troy Trojans"
+},
+"2065": {
+"master": "Bethune Cookman",
+"kenpom": "Bethune Cookman",
+"torvik": "Bethune Cookman",
+"evanmiya": "Bethune-Cookman",
+"massey": "Bethune-Cookman",
+"bpi": "Bethune-Cookman Wildcats"
+},
+"2635": {
+"master": "Tennessee Tech",
+"kenpom": "Tennessee Tech",
+"torvik": "Tennessee Tech",
+"evanmiya": "Tennessee Tech",
+"massey": "Tennessee Tech",
+"bpi": "Tennessee Tech Golden Eagles"
+},
+"2535": {
+"master": "Samford",
+"kenpom": "Samford",
+"torvik": "Samford",
+"evanmiya": "Samford",
+"massey": "Samford",
+"bpi": "Samford Bulldogs"
+},
+"2239": {
+"master": "Cal St. Fullerton",
+"kenpom": "Cal St. Fullerton",
+"torvik": "Cal St. Fullerton",
+"evanmiya": "Cal State Fullerton",
+"massey": "CS Fullerton",
+"bpi": "Cal State Fullerton Titans"
+},
+"2229": {
+"master": "FIU",
+"kenpom": "FIU",
+"torvik": "FIU",
+"evanmiya": "Florida International",
+"massey": "Florida Intl",
+"bpi": "Florida International Panthers"
+},
+"27": {
+"master": "UC Riverside",
+"kenpom": "UC Riverside",
+"torvik": "UC Riverside",
+"evanmiya": "UC Riverside",
+"massey": "UC Riverside",
+"bpi": "UC Riverside Highlanders"
+},
+"2405": {
+"master": "Monmouth",
+"kenpom": "Monmouth",
+"torvik": "Monmouth",
+"evanmiya": "Monmouth",
+"massey": "Monmouth NJ",
+"bpi": "Monmouth Hawks"
+},
+"2172": {
+"master": "Denver",
+"kenpom": "Denver",
+"torvik": "Denver",
+"evanmiya": "Denver",
+"massey": "Denver",
+"bpi": "Denver Pioneers"
+},
+"71": {
+"master": "Bradley",
+"kenpom": "Bradley",
+"torvik": "Bradley",
+"evanmiya": "Bradley",
+"massey": "Bradley",
+"bpi": "Bradley Braves"
+},
+"314": {
+"master": "Iona",
+"kenpom": "Iona",
+"torvik": "Iona",
+"evanmiya": "Iona",
+"massey": "Iona",
+"bpi": "Iona Gaels"
+},
+"2026": {
+"master": "Appalachian St.",
+"kenpom": "Appalachian St.",
+"torvik": "Appalachian St.",
+"evanmiya": "Appalachian State",
+"massey": "Appalachian St",
+"bpi": "App State Mountaineers"
+},
+"172": {
+"master": "Cornell",
+"kenpom": "Cornell",
+"torvik": "Cornell",
+"evanmiya": "Cornell",
+"massey": "Cornell",
+"bpi": "Cornell Big Red"
+},
+"250": {
+"master": "UT Arlington",
+"kenpom": "UT Arlington",
+"torvik": "UT Arlington",
+"evanmiya": "UT Arlington",
+"massey": "UT Arlington",
+"bpi": "UT Arlington Mavericks"
+},
+"2458": {
+"master": "Northern Colorado",
+"kenpom": "Northern Colorado",
+"torvik": "Northern Colorado",
+"evanmiya": "Northern Colorado",
+"massey": "N Colorado",
+"bpi": "Northern Colorado Bears"
+},
+"2473": {
+"master": "Oakland",
+"kenpom": "Oakland",
+"torvik": "Oakland",
+"evanmiya": "Oakland",
+"massey": "Oakland",
+"bpi": "Oakland Golden Grizzlies"
+},
+"302": {
+"master": "UC Davis",
+"kenpom": "UC Davis",
+"torvik": "UC Davis",
+"evanmiya": "UC Davis",
+"massey": "UC Davis",
+"bpi": "UC Davis Aggies"
+},
+"2344": {
+"master": "Longwood",
+"kenpom": "Longwood",
+"torvik": "Longwood",
+"evanmiya": "Longwood",
+"massey": "Longwood",
+"bpi": "Longwood Lancers"
+},
+"2142": {
+"master": "Colgate",
+"kenpom": "Colgate",
+"torvik": "Colgate",
+"evanmiya": "Colgate",
+"massey": "Colgate",
+"bpi": "Colgate Raiders"
+},
+"2031": {
+"master": "Little Rock",
+"kenpom": "Little Rock",
+"torvik": "Little Rock",
+"evanmiya": "Arkansas-Little Rock",
+"massey": "Ark Little Rock",
+"bpi": "Little Rock Trojans"
+},
+"2619": {
+"master": "Stony Brook",
+"kenpom": "Stony Brook",
+"torvik": "Stony Brook",
+"evanmiya": "Stony Brook",
+"massey": "Stony Brook",
+"bpi": "Stony Brook Seawolves"
+},
+"2837": {
+"master": "East Texas A&M",
+"kenpom": "East Texas A&M",
+"torvik": "East Texas A&M",
+"evanmiya": "East Texas A&M",
+"massey": "East Texas A&M",
+"bpi": "East Texas A&M Lions"
+},
+"2523": {
+"master": "Robert Morris",
+"kenpom": "Robert Morris",
+"torvik": "Robert Morris",
+"evanmiya": "Robert Morris",
+"massey": "Robert Morris",
+"bpi": "Robert Morris Colonials"
+},
+"48": {
+"master": "Delaware",
+"kenpom": "Delaware",
+"torvik": "Delaware",
+"evanmiya": "Delaware",
+"massey": "Delaware",
+"bpi": "Delaware Blue Hens"
+},
+"2247": {
+"master": "Georgia St.",
+"kenpom": "Georgia St.",
+"torvik": "Georgia St.",
+"evanmiya": "Georgia State",
+"massey": "Georgia St",
+"bpi": "Georgia State Panthers"
+},
+"288": {
+"master": "Lipscomb",
+"kenpom": "Lipscomb",
+"torvik": "Lipscomb",
+"evanmiya": "Lipscomb",
+"massey": "Lipscomb",
+"bpi": "Lipscomb Bisons"
+},
+"2627": {
+"master": "Tarleton St.",
+"kenpom": "Tarleton St.",
+"torvik": "Tarleton St.",
+"evanmiya": "Tarleton State",
+"massey": "Tarleton St",
+"bpi": "Tarleton State Texans"
+},
+"236": {
+"master": "Chattanooga",
+"kenpom": "Chattanooga",
+"torvik": "Chattanooga",
+"evanmiya": "Chattanooga",
+"massey": "Chattanooga",
+"bpi": "Chattanooga Mocs"
+},
+"2050": {
+"master": "Ball St.",
+"kenpom": "Ball St.",
+"torvik": "Ball St.",
+"evanmiya": "Ball State",
+"massey": "Ball St",
+"bpi": "Ball State Cardinals"
+},
+"294": {
+"master": "Jacksonville",
+"kenpom": "Jacksonville",
+"torvik": "Jacksonville",
+"evanmiya": "Jacksonville",
+"massey": "Jacksonville",
+"bpi": "Jacksonville Dolphins"
+},
+"526": {
+"master": "Florida Gulf Coast",
+"kenpom": "Florida Gulf Coast",
+"torvik": "Florida Gulf Coast",
+"evanmiya": "Florida Gulf Coast",
+"massey": "FGCU",
+"bpi": "Florida Gulf Coast Eagles"
+},
+"2382": {
+"master": "Mercer",
+"kenpom": "Mercer",
+"torvik": "Mercer",
+"evanmiya": "Mercer",
+"massey": "Mercer",
+"bpi": "Mercer Bears"
+},
+"2084": {
+"master": "Buffalo",
+"kenpom": "Buffalo",
+"torvik": "Buffalo",
+"evanmiya": "Buffalo",
+"massey": "Buffalo",
+"bpi": "Buffalo Bulls"
+},
+"2572": {
+"master": "Southern Miss",
+"kenpom": "Southern Miss",
+"torvik": "Southern Miss",
+"evanmiya": "Southern Mississippi",
+"massey": "Southern Miss",
+"bpi": "Southern Miss Golden Eagles"
+},
+"2506": {
+"master": "Presbyterian",
+"kenpom": "Presbyterian",
+"torvik": "Presbyterian",
+"evanmiya": "Presbyterian",
+"massey": "Presbyterian",
+"bpi": "Presbyterian Blue Hose"
+},
+"2502": {
+"master": "Portland St.",
+"kenpom": "Portland St.",
+"torvik": "Portland St.",
+"evanmiya": "Portland State",
+"massey": "Portland St",
+"bpi": "Portland State Vikings"
+},
+"2634": {
+"master": "Tennessee St.",
+"kenpom": "Tennessee St.",
+"torvik": "Tennessee St.",
+"evanmiya": "Tennessee State",
+"massey": "Tennessee St",
+"bpi": "Tennessee State Tigers"
+},
+"2277": {
+"master": "Houston Christian",
+"kenpom": "Houston Christian",
+"torvik": "Houston Christian",
+"evanmiya": "Houston Christian",
+"massey": "Houston Chr",
+"bpi": "Houston Christian Huskies"
+},
+"2934": {
+"master": "Cal St. Bakersfield",
+"kenpom": "Cal St. Bakersfield",
+"torvik": "Cal St. Bakersfield",
+"evanmiya": "Cal State Bakersfield",
+"massey": "CS Bakersfield",
+"bpi": "Cal State Bakersfield Roadrunners"
+},
+"2000": {
+"master": "Abilene Christian",
+"kenpom": "Abilene Christian",
+"torvik": "Abilene Christian",
+"evanmiya": "Abilene Christian",
+"massey": "Abilene Chr",
+"bpi": "Abilene Christian Wildcats"
+},
+"2182": {
+"master": "Drexel",
+"kenpom": "Drexel",
+"torvik": "Drexel",
+"evanmiya": "Drexel",
+"massey": "Drexel",
+"bpi": "Drexel Dragons"
+},
+"2514": {
+"master": "Quinnipiac",
+"kenpom": "Quinnipiac",
+"torvik": "Quinnipiac",
+"evanmiya": "Quinnipiac",
+"massey": "Quinnipiac",
+"bpi": "Quinnipiac Bobcats"
+},
+"242": {
+"master": "Rice",
+"kenpom": "Rice",
+"torvik": "Rice",
+"evanmiya": "Rice",
+"massey": "Rice",
+"bpi": "Rice Owls"
+},
+"299": {
+"master": "Long Beach St.",
+"kenpom": "Long Beach St.",
+"torvik": "Long Beach St.",
+"evanmiya": "Long Beach State",
+"massey": "Long Beach St",
+"bpi": "Long Beach State Beach"
+},
+"2348": {
+"master": "Louisiana Tech",
+"kenpom": "Louisiana Tech",
+"torvik": "Louisiana Tech",
+"evanmiya": "Louisiana Tech",
+"massey": "Louisiana Tech",
+"bpi": "Louisiana Tech Bulldogs"
+},
+"112358": {
+"master": "LIU",
+"kenpom": "LIU",
+"torvik": "LIU",
+"evanmiya": "Long Island",
+"massey": "LIU Brooklyn",
+"bpi": "Long Island University Sharks"
+},
+"149": {
+"master": "Montana",
+"kenpom": "Montana",
+"torvik": "Montana",
+"evanmiya": "Montana",
+"massey": "Montana",
+"bpi": "Montana Grizzlies"
+},
+"253": {
+"master": "Southern Utah",
+"kenpom": "Southern Utah",
+"torvik": "Southern Utah",
+"evanmiya": "Southern Utah",
+"massey": "Southern Utah",
+"bpi": "Southern Utah Thunderbirds"
+},
+"70": {
+"master": "Idaho",
+"kenpom": "Idaho",
+"torvik": "Idaho",
+"evanmiya": "Idaho",
+"massey": "Idaho",
+"bpi": "Idaho Vandals"
+},
+"2737": {
+"master": "Winthrop",
+"kenpom": "Winthrop",
+"torvik": "Winthrop",
+"evanmiya": "Winthrop",
+"massey": "Winthrop",
+"bpi": "Winthrop Eagles"
+},
+"292": {
+"master": "UT Rio Grande Valley",
+"kenpom": "UT Rio Grande Valley",
+"torvik": "UT Rio Grande Valley",
+"evanmiya": "Texas-Rio Grande Valley",
+"massey": "UTRGV",
+"bpi": "UT Rio Grande Valley Vaqueros"
+},
+"225": {
+"master": "Brown",
+"kenpom": "Brown",
+"torvik": "Brown",
+"evanmiya": "Brown",
+"massey": "Brown",
+"bpi": "Brown Bears"
+},
+"6": {
+"master": "South Alabama",
+"kenpom": "South Alabama",
+"torvik": "South Alabama",
+"evanmiya": "South Alabama",
+"massey": "South Alabama",
+"bpi": "South Alabama Jaguars"
+},
+"2217": {
+"master": "Fairfield",
+"kenpom": "Fairfield",
+"torvik": "Fairfield",
+"evanmiya": "Fairfield",
+"massey": "Fairfield",
+"bpi": "Fairfield Stags"
+},
+"309": {
+"master": "Louisiana",
+"kenpom": "Louisiana",
+"torvik": "Louisiana",
+"evanmiya": "Louisiana-Lafayette",
+"massey": "Louisiana",
+"bpi": "Louisiana Ragin' Cajuns"
+},
+"2449": {
+"master": "North Dakota St.",
+"kenpom": "North Dakota St.",
+"torvik": "North Dakota St.",
+"evanmiya": "North Dakota State",
+"massey": "N Dakota St",
+"bpi": "North Dakota State Bison"
+},
+"3101": {
+"master": "Utah Tech",
+"kenpom": "Utah Tech",
+"torvik": "Utah Tech",
+"evanmiya": "Utah Tech",
+"massey": "Utah Tech",
+"bpi": "Utah Tech Trailblazers"
+},
+"2623": {
+"master": "Missouri St.",
+"kenpom": "Missouri St.",
+"torvik": "Missouri St.",
+"evanmiya": "Missouri State",
+"massey": "Missouri St",
+"bpi": "Missouri State Bears"
+},
+"2545": {
+"master": "Southeastern Louisiana",
+"kenpom": "Southeastern Louisiana",
+"torvik": "Southeastern Louisiana",
+"evanmiya": "Southeastern Louisiana",
+"massey": "SE Louisiana",
+"bpi": "SE Louisiana Lions"
+},
+"290": {
+"master": "Georgia Southern",
+"kenpom": "Georgia Southern",
+"torvik": "Georgia Southern",
+"evanmiya": "Georgia Southern",
+"massey": "Ga Southern",
+"bpi": "Georgia Southern Eagles"
+},
+"2261": {
+"master": "Hampton",
+"kenpom": "Hampton",
+"torvik": "Hampton",
+"evanmiya": "Hampton",
+"massey": "Hampton",
+"bpi": "Hampton Pirates"
+},
+"2771": {
+"master": "Merrimack",
+"kenpom": "Merrimack",
+"torvik": "Merrimack",
+"evanmiya": "Merrimack",
+"massey": "Merrimack",
+"bpi": "Merrimack Warriors"
+},
+"171": {
+"master": "Columbia",
+"kenpom": "Columbia",
+"torvik": "Columbia",
+"evanmiya": "Columbia",
+"massey": "Columbia",
+"bpi": "Columbia Lions"
+},
+"324": {
+"master": "Coastal Carolina",
+"kenpom": "Coastal Carolina",
+"torvik": "Coastal Carolina",
+"evanmiya": "Coastal Carolina",
+"massey": "Coastal Car",
+"bpi": "Coastal Carolina Chanticleers"
+},
+"140": {
+"master": "Kansas City",
+"kenpom": "Kansas City",
+"torvik": "UMKC",
+"evanmiya": "Missouri-Kansas City",
+"massey": "Missouri KC",
+"bpi": "Kansas City Roos"
+},
+"2546": {
+"master": "Southeast Missouri",
+"kenpom": "Southeast Missouri",
+"torvik": "Southeast Missouri St.",
+"evanmiya": "Southeast Missouri State",
+"massey": "SE Missouri St",
+"bpi": "Southeast Missouri State Redhawks"
+},
+"2459": {
+"master": "Northern Illinois",
+"kenpom": "Northern Illinois",
+"torvik": "Northern Illinois",
+"evanmiya": "Northern Illinois",
+"massey": "N Illinois",
+"bpi": "Northern Illinois Huskies"
+},
+"2320": {
+"master": "Lamar",
+"kenpom": "Lamar",
+"torvik": "Lamar",
+"evanmiya": "Lamar",
+"massey": "Lamar",
+"bpi": "Lamar Cardinals"
+},
+"2870": {
+"master": "Purdue Fort Wayne",
+"kenpom": "Purdue Fort Wayne",
+"torvik": "Purdue Fort Wayne",
+"evanmiya": "Fort Wayne",
+"massey": "PFW",
+"bpi": "Purdue Fort Wayne Mastodons"
+},
+"111": {
+"master": "Northeastern",
+"kenpom": "Northeastern",
+"torvik": "Northeastern",
+"evanmiya": "Northeastern",
+"massey": "Northeastern",
+"bpi": "Northeastern Huskies"
+},
+"2515": {
+"master": "Radford",
+"kenpom": "Radford",
+"torvik": "Radford",
+"evanmiya": "Radford",
+"massey": "Radford",
+"bpi": "Radford Highlanders"
+},
+"2561": {
+"master": "Siena",
+"kenpom": "Siena",
+"torvik": "Siena",
+"evanmiya": "Siena",
+"massey": "Siena",
+"bpi": "Siena Saints"
+},
+"2117": {
+"master": "Central Michigan",
+"kenpom": "Central Michigan",
+"torvik": "Central Michigan",
+"evanmiya": "Central Michigan",
+"massey": "C Michigan",
+"bpi": "Central Michigan Chippewas"
+},
+"270": {
+"master": "Milwaukee",
+"kenpom": "Milwaukee",
+"torvik": "Milwaukee",
+"evanmiya": "Milwaukee",
+"massey": "WI Milwaukee",
+"bpi": "Milwaukee Panthers"
+},
+"339": {
+"master": "Evansville",
+"kenpom": "Evansville",
+"torvik": "Evansville",
+"evanmiya": "Evansville",
+"massey": "Evansville",
+"bpi": "Evansville Purple Aces"
+},
+"233": {
+"master": "South Dakota",
+"kenpom": "South Dakota",
+"torvik": "South Dakota",
+"evanmiya": "South Dakota",
+"massey": "South Dakota",
+"bpi": "South Dakota Coyotes"
+},
+"2447": {
+"master": "Nicholls",
+"kenpom": "Nicholls",
+"torvik": "Nicholls St.",
+"evanmiya": "Nicholls State",
+"massey": "Nicholls St",
+"bpi": "Nicholls Colonels"
+},
+"2329": {
+"master": "Lehigh",
+"kenpom": "Lehigh",
+"torvik": "Lehigh",
+"evanmiya": "Lehigh",
+"massey": "Lehigh",
+"bpi": "Lehigh Mountain Hawks"
+},
+"2349": {
+"master": "UMass Lowell",
+"kenpom": "UMass Lowell",
+"torvik": "UMass Lowell",
+"evanmiya": "UMass Lowell",
+"massey": "MA Lowell",
+"bpi": "UMass Lowell River Hawks"
+},
+"2430": {
+"master": "UNC Greensboro",
+"kenpom": "UNC Greensboro",
+"torvik": "UNC Greensboro",
+"evanmiya": "UNC Greensboro",
+"massey": "UNC Greensboro",
+"bpi": "UNC Greensboro Spartans"
+},
+"2582": {
+"master": "Southern",
+"kenpom": "Southern",
+"torvik": "Southern",
+"evanmiya": "Southern",
+"massey": "Southern Univ",
+"bpi": "Southern Jaguars"
+},
+"104": {
+"master": "Boston University",
+"kenpom": "Boston University",
+"torvik": "Boston University",
+"evanmiya": "Boston University",
+"massey": "Boston Univ",
+"bpi": "Boston University Terriers"
+},
+"2198": {
+"master": "Eastern Kentucky",
+"kenpom": "Eastern Kentucky",
+"torvik": "Eastern Kentucky",
+"evanmiya": "Eastern Kentucky",
+"massey": "E Kentucky",
+"bpi": "Eastern Kentucky Colonels"
+},
+"2636": {
+"master": "UTSA",
+"kenpom": "UTSA",
+"torvik": "UTSA",
+"evanmiya": "UTSA",
+"massey": "UT San Antonio",
+"bpi": "UTSA Roadrunners"
+},
+"2011": {
+"master": "Alabama St.",
+"kenpom": "Alabama St.",
+"torvik": "Alabama St.",
+"evanmiya": "Alabama State",
+"massey": "Alabama St",
+"bpi": "Alabama State Hornets"
+},
+"2856": {
+"master": "Cal Baptist",
+"kenpom": "Cal Baptist",
+"torvik": "Cal Baptist",
+"evanmiya": "California Baptist",
+"massey": "Cal Baptist",
+"bpi": "California Baptist Lancers"
+},
+"2443": {
+"master": "LSU New Orleans",
+"kenpom": "LSU New Orleans",
+"torvik": "New Orleans",
+"evanmiya": "New Orleans",
+"massey": "New Orleans",
+"bpi": "LSU New Orleans Privateers"
+},
+"2565": {
+"master": "SIUE",
+"kenpom": "SIUE",
+"torvik": "SIU Edwardsville",
+"evanmiya": "SIU Edwardsville",
+"massey": "SIUE",
+"bpi": "SIU Edwardsville Cougars"
+},
+"2437": {
+"master": "Nebraska Omaha",
+"kenpom": "Nebraska Omaha",
+"torvik": "Nebraska Omaha",
+"evanmiya": "Omaha",
+"massey": "NE Omaha",
+"bpi": "Omaha Mavericks"
+},
+"2097": {
+"master": "Campbell",
+"kenpom": "Campbell",
+"torvik": "Campbell",
+"evanmiya": "Campbell",
+"massey": "Campbell",
+"bpi": "Campbell Fighting Camels"
+},
+"2630": {
+"master": "Tennessee Martin",
+"kenpom": "Tennessee Martin",
+"torvik": "Tennessee Martin",
+"evanmiya": "Tennessee-Martin",
+"massey": "TN Martin",
+"bpi": "UT Martin Skyhawks"
+},
+"2453": {
+"master": "North Alabama",
+"kenpom": "North Alabama",
+"torvik": "North Alabama",
+"evanmiya": "North Alabama",
+"massey": "North Alabama",
+"bpi": "North Alabama Lions"
+},
+"91": {
+"master": "Bellarmine",
+"kenpom": "Bellarmine",
+"torvik": "Bellarmine",
+"evanmiya": "Bellarmine",
+"massey": "Bellarmine",
+"bpi": "Bellarmine Knights"
+},
+"56": {
+"master": "Stetson",
+"kenpom": "Stetson",
+"torvik": "Stetson",
+"evanmiya": "Stetson",
+"massey": "Stetson",
+"bpi": "Stetson Hatters"
+},
+"116": {
+"master": "Mount St. Mary's",
+"kenpom": "Mount St. Mary's",
+"torvik": "Mount St. Mary's",
+"evanmiya": "Mount St. Mary's",
+"massey": "Mt St Mary's",
+"bpi": "Mount St. Mary's Mountaineers"
+},
+"2368": {
+"master": "Marist",
+"kenpom": "Marist",
+"torvik": "Marist",
+"evanmiya": "Marist",
+"massey": "Marist",
+"bpi": "Marist Red Foxes"
+},
+"2005": {
+"master": "Air Force",
+"kenpom": "Air Force",
+"torvik": "Air Force",
+"evanmiya": "Air Force",
+"massey": "Air Force",
+"bpi": "Air Force Falcons"
+},
+"2454": {
+"master": "North Florida",
+"kenpom": "North Florida",
+"torvik": "North Florida",
+"evanmiya": "North Florida",
+"massey": "North Florida",
+"bpi": "North Florida Ospreys"
+},
+"2464": {
+"master": "Northern Arizona",
+"kenpom": "Northern Arizona",
+"torvik": "Northern Arizona",
+"evanmiya": "Northern Arizona",
+"massey": "Northern Arizona",
+"bpi": "Northern Arizona Lumberjacks"
+},
+"325": {
+"master": "Cleveland St.",
+"kenpom": "Cleveland St.",
+"torvik": "Cleveland St.",
+"evanmiya": "Cleveland State",
+"massey": "Cleveland St",
+"bpi": "Cleveland State Vikings"
+},
+"2692": {
+"master": "Weber St.",
+"kenpom": "Weber St.",
+"torvik": "Weber St.",
+"evanmiya": "Weber State",
+"massey": "Weber St",
+"bpi": "Weber State Wildcats"
+},
+"2747": {
+"master": "Wofford",
+"kenpom": "Wofford",
+"torvik": "Wofford",
+"evanmiya": "Wofford",
+"massey": "Wofford",
+"bpi": "Wofford Terriers"
+},
+"2296": {
+"master": "Jackson St.",
+"kenpom": "Jackson St.",
+"torvik": "Jackson St.",
+"evanmiya": "Jackson State",
+"massey": "Jackson St",
+"bpi": "Jackson State Tigers"
+},
+"2755": {
+"master": "Grambling St.",
+"kenpom": "Grambling St.",
+"torvik": "Grambling St.",
+"evanmiya": "Grambling",
+"massey": "Grambling",
+"bpi": "Grambling Tigers"
+},
+"198": {
+"master": "Oral Roberts",
+"kenpom": "Oral Roberts",
+"torvik": "Oral Roberts",
+"evanmiya": "Oral Roberts",
+"massey": "Oral Roberts",
+"bpi": "Oral Roberts Golden Eagles"
+},
+"2378": {
+"master": "UMBC",
+"kenpom": "UMBC",
+"torvik": "UMBC",
+"evanmiya": "UMBC",
+"massey": "UMBC",
+"bpi": "UMBC Retrievers"
+},
+"2448": {
+"master": "North Carolina A&T",
+"kenpom": "North Carolina A&T",
+"torvik": "North Carolina A&T",
+"evanmiya": "North Carolina A&T",
+"massey": "NC A&T",
+"bpi": "North Carolina A&T Aggies"
+},
+"2174": {
+"master": "Detroit Mercy",
+"kenpom": "Detroit Mercy",
+"torvik": "Detroit Mercy",
+"evanmiya": "Detroit",
+"massey": "Detroit",
+"bpi": "Detroit Mercy Titans"
+},
+"2815": {
+"master": "Lindenwood",
+"kenpom": "Lindenwood",
+"torvik": "Lindenwood",
+"evanmiya": "Lindenwood",
+"massey": "Lindenwood",
+"bpi": "Lindenwood Lions"
+},
+"159": {
+"master": "Dartmouth",
+"kenpom": "Dartmouth",
+"torvik": "Dartmouth",
+"evanmiya": "Dartmouth",
+"massey": "Dartmouth",
+"bpi": "Dartmouth Big Green"
+},
+"2010": {
+"master": "Alabama A&M",
+"kenpom": "Alabama A&M",
+"torvik": "Alabama A&M",
+"evanmiya": "Alabama A&M",
+"massey": "Alabama A&M",
+"bpi": "Alabama A&M Bulldogs"
+},
+"2504": {
+"master": "Prairie View A&M",
+"kenpom": "Prairie View A&M",
+"torvik": "Prairie View A&M",
+"evanmiya": "Prairie View",
+"massey": "Prairie View",
+"bpi": "Prairie View A&M Panthers"
+},
+"85": {
+"master": "IU Indy",
+"kenpom": "IU Indy",
+"torvik": "IU Indy",
+"evanmiya": "IU Indy",
+"massey": "IU Indy",
+"bpi": "IU Indianapolis Jaguars"
+},
+"2529": {
+"master": "Sacred Heart",
+"kenpom": "Sacred Heart",
+"torvik": "Sacred Heart",
+"evanmiya": "Sacred Heart",
+"massey": "Sacred Heart",
+"bpi": "Sacred Heart Pioneers"
+},
+"88": {
+"master": "Southern Indiana",
+"kenpom": "Southern Indiana",
+"torvik": "Southern Indiana",
+"evanmiya": "Southern Indiana",
+"massey": "Southern Indiana",
+"bpi": "Southern Indiana Screaming Eagles"
+},
+"2385": {
+"master": "Mercyhurst",
+"kenpom": "Mercyhurst",
+"torvik": "Mercyhurst",
+"evanmiya": "Mercyhurst",
+"massey": "Mercyhurst",
+"bpi": "Mercyhurst Lakers"
+},
+"2427": {
+"master": "UNC Asheville",
+"kenpom": "UNC Asheville",
+"torvik": "UNC Asheville",
+"evanmiya": "UNC Asheville",
+"massey": "UNC Asheville",
+"bpi": "UNC Asheville Bulldogs"
+},
+"2330": {
+"master": "Le Moyne",
+"kenpom": "Le Moyne",
+"torvik": "Le Moyne",
+"evanmiya": "Le Moyne",
+"massey": "Le Moyne",
+"bpi": "Le Moyne Dolphins"
+},
+"2127": {
+"master": "Charleston Southern",
+"kenpom": "Charleston Southern",
+"torvik": "Charleston Southern",
+"evanmiya": "Charleston Southern",
+"massey": "Charleston So",
+"bpi": "Charleston Southern Buccaneers"
+},
+"2426": {
+"master": "Navy",
+"kenpom": "Navy",
+"torvik": "Navy",
+"evanmiya": "Navy",
+"massey": "Navy",
+"bpi": "Navy Midshipmen"
+},
+"2466": {
+"master": "Northwestern St.",
+"kenpom": "Northwestern St.",
+"torvik": "Northwestern St.",
+"evanmiya": "Northwestern State",
+"massey": "Northwestern LA",
+"bpi": "Northwestern State Demons"
+},
+"155": {
+"master": "North Dakota",
+"kenpom": "North Dakota",
+"torvik": "North Dakota",
+"evanmiya": "North Dakota",
+"massey": "North Dakota",
+"bpi": "North Dakota Fighting Hawks"
+},
+"2363": {
+"master": "Manhattan",
+"kenpom": "Manhattan",
+"torvik": "Manhattan",
+"evanmiya": "Manhattan",
+"massey": "Manhattan",
+"bpi": "Manhattan Jaspers"
+},
+"2803": {
+"master": "Bryant",
+"kenpom": "Bryant",
+"torvik": "Bryant",
+"evanmiya": "Bryant",
+"massey": "Bryant",
+"bpi": "Bryant Bulldogs"
+},
+"2450": {
+"master": "Norfolk St.",
+"kenpom": "Norfolk St.",
+"torvik": "Norfolk St.",
+"evanmiya": "Norfolk State",
+"massey": "Norfolk St",
+"bpi": "Norfolk State Spartans"
+},
+"2130": {
+"master": "Chicago St.",
+"kenpom": "Chicago St.",
+"torvik": "Chicago St.",
+"evanmiya": "Chicago State",
+"massey": "Chicago St",
+"bpi": "Chicago State Cougars"
+},
+"2643": {
+"master": "The Citadel",
+"kenpom": "The Citadel",
+"torvik": "The Citadel",
+"evanmiya": "The Citadel",
+"massey": "Citadel",
+"bpi": "The Citadel Bulldogs"
+},
+"2678": {
+"master": "VMI",
+"kenpom": "VMI",
+"torvik": "VMI",
+"evanmiya": "VMI",
+"massey": "VMI",
+"bpi": "VMI Keydets"
+},
+"2698": {
+"master": "West Georgia",
+"kenpom": "West Georgia",
+"torvik": "West Georgia",
+"evanmiya": "West Georgia",
+"massey": "West Georgia",
+"bpi": "West Georgia Wolves"
+},
+"160": {
+"master": "New Hampshire",
+"kenpom": "New Hampshire",
+"torvik": "New Hampshire",
+"evanmiya": "New Hampshire",
+"massey": "New Hampshire",
+"bpi": "New Hampshire Wildcats"
+},
+"2612": {
+"master": "Saint Peter's",
+"kenpom": "Saint Peter's",
+"torvik": "Saint Peter's",
+"evanmiya": "Saint Peter's",
+"massey": "St Peter's",
+"bpi": "Saint Peter's Peacocks"
+},
+"2066": {
+"master": "Binghamton",
+"kenpom": "Binghamton",
+"torvik": "Binghamton",
+"evanmiya": "Binghamton",
+"massey": "Binghamton",
+"bpi": "Binghamton Bearcats"
+},
+"50": {
+"master": "Florida A&M",
+"kenpom": "Florida A&M",
+"torvik": "Florida A&M",
+"evanmiya": "Florida A&M",
+"massey": "Florida A&M",
+"bpi": "Florida A&M Rattlers"
+},
+"2681": {
+"master": "Wagner",
+"kenpom": "Wagner",
+"torvik": "Wagner",
+"evanmiya": "Wagner",
+"massey": "Wagner",
+"bpi": "Wagner Seahawks"
+},
+"2016": {
+"master": "Alcorn St.",
+"kenpom": "Alcorn St.",
+"torvik": "Alcorn St.",
+"evanmiya": "Alcorn State",
+"massey": "Alcorn St",
+"bpi": "Alcorn State Braves"
+},
+"349": {
+"master": "Army",
+"kenpom": "Army",
+"torvik": "Army",
+"evanmiya": "Army",
+"massey": "Army",
+"bpi": "Army Black Knights"
+},
+"2916": {
+"master": "Incarnate Word",
+"kenpom": "Incarnate Word",
+"torvik": "Incarnate Word",
+"evanmiya": "Incarnate Word",
+"massey": "Incarnate Word",
+"bpi": "Incarnate Word Cardinals"
+},
+"2640": {
+"master": "Texas Southern",
+"kenpom": "Texas Southern",
+"torvik": "Texas Southern",
+"evanmiya": "Texas Southern",
+"massey": "TX Southern",
+"bpi": "Texas Southern Tigers"
+},
+"315": {
+"master": "Niagara",
+"kenpom": "Niagara",
+"torvik": "Niagara",
+"evanmiya": "Niagara",
+"massey": "Niagara",
+"bpi": "Niagara Purple Eagles"
+},
+"322": {
+"master": "Lafayette",
+"kenpom": "Lafayette",
+"torvik": "Lafayette",
+"evanmiya": "Lafayette",
+"massey": "Lafayette",
+"bpi": "Lafayette Leopards"
+},
+"2433": {
+"master": "Louisiana Monroe",
+"kenpom": "Louisiana Monroe",
+"torvik": "Louisiana Monroe",
+"evanmiya": "Louisiana-Monroe",
+"massey": "ULM",
+"bpi": "UL Monroe Warhawks"
+},
+"2115": {
+"master": "Central Connecticut",
+"kenpom": "Central Connecticut",
+"torvik": "Central Connecticut",
+"evanmiya": "Central Connecticut",
+"massey": "Central Conn",
+"bpi": "Central Connecticut Blue Devils"
+},
+"2413": {
+"master": "Morehead St.",
+"kenpom": "Morehead St.",
+"torvik": "Morehead St.",
+"evanmiya": "Morehead State",
+"massey": "Morehead St",
+"bpi": "Morehead State Eagles"
+},
+"304": {
+"master": "Idaho St.",
+"kenpom": "Idaho St.",
+"torvik": "Idaho St.",
+"evanmiya": "Idaho State",
+"massey": "Idaho St",
+"bpi": "Idaho State Bengals"
+},
+"311": {
+"master": "Maine",
+"kenpom": "Maine",
+"torvik": "Maine",
+"evanmiya": "Maine",
+"massey": "Maine",
+"bpi": "Maine Black Bears"
+},
+"2415": {
+"master": "Morgan St.",
+"kenpom": "Morgan St.",
+"torvik": "Morgan St.",
+"evanmiya": "Morgan State",
+"massey": "Morgan St",
+"bpi": "Morgan State Bears"
+},
+"2083": {
+"master": "Bucknell",
+"kenpom": "Bucknell",
+"torvik": "Bucknell",
+"evanmiya": "Bucknell",
+"massey": "Bucknell",
+"bpi": "Bucknell Bison"
+},
+"399": {
+"master": "Albany",
+"kenpom": "Albany",
+"torvik": "Albany",
+"evanmiya": "Albany",
+"massey": "SUNY Albany",
+"bpi": "UAlbany Great Danes"
+},
+"284": {
+"master": "Stonehill",
+"kenpom": "Stonehill",
+"torvik": "Stonehill",
+"evanmiya": "Stonehill",
+"massey": "Stonehill",
+"bpi": "Stonehill Skyhawks"
+},
+"2428": {
+"master": "North Carolina Central",
+"kenpom": "North Carolina Central",
+"torvik": "North Carolina Central",
+"evanmiya": "North Carolina Central",
+"massey": "NC Central",
+"bpi": "North Carolina Central Eagles"
+},
+"161": {
+"master": "Fairleigh Dickinson",
+"kenpom": "Fairleigh Dickinson",
+"torvik": "Fairleigh Dickinson",
+"evanmiya": "Fairleigh Dickinson",
+"massey": "F Dickinson",
+"bpi": "Fairleigh Dickinson Knights"
+},
+"2908": {
+"master": "USC Upstate",
+"kenpom": "USC Upstate",
+"torvik": "USC Upstate",
+"evanmiya": "South Carolina Upstate",
+"massey": "SC Upstate",
+"bpi": "South Carolina Upstate Spartans"
+},
+"2569": {
+"master": "South Carolina St.",
+"kenpom": "South Carolina St.",
+"torvik": "South Carolina St.",
+"evanmiya": "South Carolina State",
+"massey": "S Carolina St",
+"bpi": "South Carolina State Bulldogs"
+},
+"2241": {
+"master": "Gardner Webb",
+"kenpom": "Gardner Webb",
+"torvik": "Gardner Webb",
+"evanmiya": "Gardner-Webb",
+"massey": "Gardner Webb",
+"bpi": "Gardner-Webb Runnin' Bulldogs"
+},
+"2352": {
+"master": "Loyola MD",
+"kenpom": "Loyola MD",
+"torvik": "Loyola MD",
+"evanmiya": "Loyola Maryland",
+"massey": "Loyola MD",
+"bpi": "Loyola Maryland Greyhounds"
+},
+"2697": {
+"master": "West Florida",
+"kenpom": "West Florida",
+"torvik": "West Florida",
+"evanmiya": "West Florida",
+"massey": "West Florida",
+"bpi": "West Florida Argonauts"
+},
+"2885": {
+"master": "NJIT",
+"kenpom": "NJIT",
+"torvik": "NJIT",
+"evanmiya": "NJIT",
+"massey": "NJIT",
+"bpi": "NJIT Highlanders"
+},
+"2441": {
+"master": "New Haven",
+"kenpom": "New Haven",
+"torvik": "New Haven",
+"evanmiya": "New Haven",
+"massey": "New Haven",
+"bpi": "New Haven Chargers"
+},
+"2379": {
+"master": "Maryland Eastern Shore",
+"kenpom": "Maryland Eastern Shore",
+"torvik": "Maryland Eastern Shore",
+"evanmiya": "Maryland-Eastern Shore",
+"massey": "MD E Shore",
+"bpi": "Maryland Eastern Shore Hawks"
+},
+"2029": {
+"master": "Arkansas Pine Bluff",
+"kenpom": "Arkansas Pine Bluff",
+"torvik": "Arkansas Pine Bluff",
+"evanmiya": "Arkansas-Pine Bluff",
+"massey": "Ark Pine Bluff",
+"bpi": "Arkansas-Pine Bluff Golden Lions"
+},
+"2520": {
+"master": "Rider",
+"kenpom": "Rider",
+"torvik": "Rider",
+"evanmiya": "Rider",
+"massey": "Rider",
+"bpi": "Rider Broncs"
+},
+"2154": {
+"master": "Coppin St.",
+"kenpom": "Coppin St.",
+"torvik": "Coppin St.",
+"evanmiya": "Coppin State",
+"massey": "Coppin St",
+"bpi": "Coppin State Eagles"
+},
+"2099": {
+"master": "Canisius",
+"kenpom": "Canisius",
+"torvik": "Canisius",
+"evanmiya": "Canisius",
+"massey": "Canisius",
+"bpi": "Canisius Golden Griffins"
+},
+"107": {
+"master": "Holy Cross",
+"kenpom": "Holy Cross",
+"torvik": "Holy Cross",
+"evanmiya": "Holy Cross",
+"massey": "Holy Cross",
+"bpi": "Holy Cross Crusaders"
+},
+"2197": {
+"master": "Eastern Illinois",
+"kenpom": "Eastern Illinois",
+"torvik": "Eastern Illinois",
+"evanmiya": "Eastern Illinois",
+"massey": "E Illinois",
+"bpi": "Eastern Illinois Panthers"
+},
+"2710": {
+"master": "Western Illinois",
+"kenpom": "Western Illinois",
+"torvik": "Western Illinois",
+"evanmiya": "Western Illinois",
+"massey": "W Illinois",
+"bpi": "Western Illinois Leathernecks"
+},
+"2169": {
+"master": "Delaware St.",
+"kenpom": "Delaware St.",
+"torvik": "Delaware St.",
+"evanmiya": "Delaware State",
+"massey": "Delaware St",
+"bpi": "Delaware State Hornets"
+},
+"2400": {
+"master": "Mississippi Valley St.",
+"kenpom": "Mississippi Valley St.",
+"torvik": "Mississippi Valley St.",
+"evanmiya": "Mississippi Valley State",
+"massey": "MS Valley St",
+"bpi": "Mississippi Valley State Delta Devils"
+}
+}
