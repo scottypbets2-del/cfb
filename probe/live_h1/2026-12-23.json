@@ -37,7 +37,37 @@
   "away": "NJIT Highlanders",
   "home": "Wagner Seahawks",
   "kickoff": "2026-12-23T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T17:55:08+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "NJIT Highlanders": [
+        2.5,
+        -105
+       ],
+       "Wagner Seahawks": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T17:54:11Z",
+      "total": {
+       "Over": [
+        60.5,
+        -110
+       ],
+       "Under": [
+        60.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "cd2bcb6ae9f9859c55a181aef0ea047d": {
   "sport": "basketball_ncaab",
