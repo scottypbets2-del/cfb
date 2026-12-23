@@ -561,8 +561,31 @@
     "1H: Over by 7 (78 pts vs 71)",
     "2H O/U: UC San Diego 7-2, San Jos\u00e9 St 7-5"
    ]
+  },
+  {
+   "id": "401911354",
+   "date": "2026-12-23T01:00Z",
+   "game": "UMBC @ Grand Canyon",
+   "away_id": "2378",
+   "home_id": "2253",
+   "half": "UMBC 32, Grand Canyon 51",
+   "posted": "2026-12-23T01:51+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 10.5 (83 pts vs 72.5)",
+    "Table \"Over by 10.5\": O 294 - U 242, +27.8u",
+    "2H O/U: UMBC 3-5, Grand Canyon 6-4"
+   ]
   }
  ],
- "updated": "2026-12-23T01:41+00:00",
+ "updated": "2026-12-23T01:51+00:00",
  "season": 2026
 }
