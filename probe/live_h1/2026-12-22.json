@@ -17888,6 +17888,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T02:57:00+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -110
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:56:45Z",
+      "total": {
+       "Over": [
+        78.5,
+        -110
+       ],
+       "Under": [
+        78.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -111
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T02:56:56Z",
+      "total": {
+       "Over": [
+        77.5,
+        -112
+       ],
+       "Under": [
+        77.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -110
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:56:31Z",
+      "total": {
+       "Over": [
+        77.5,
+        -110
+       ],
+       "Under": [
+        77.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:59:05+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -110
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:58:33Z",
+      "total": {
+       "Over": [
+        78.0,
+        -110
+       ],
+       "Under": [
+        78.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.0,
+        -111
+       ],
+       "North Dakota St Bison": [
+        3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-23T02:58:04Z",
+      "total": {
+       "Over": [
+        77.5,
+        -112
+       ],
+       "Under": [
+        77.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -3.5,
+        -105
+       ],
+       "North Dakota St Bison": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:59:02Z",
+      "total": {
+       "Over": [
+        77.5,
+        -115
+       ],
+       "Under": [
+        77.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -17968,6 +18118,156 @@
        "Under": [
         79.5,
         -101
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:57:00+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.5,
+        -110
+       ],
+       "UNLV Rebels": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:56:45Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.0,
+        -105
+       ],
+       "UNLV Rebels": [
+        -6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:56:28Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.0,
+        -105
+       ],
+       "UNLV Rebels": [
+        -6.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T02:56:56Z",
+      "total": {
+       "Over": [
+        79.0,
+        -109
+       ],
+       "Under": [
+        79.0,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:59:05+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.5,
+        -110
+       ],
+       "UNLV Rebels": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:58:33Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.0,
+        -105
+       ],
+       "UNLV Rebels": [
+        -6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:58:42Z",
+      "total": {
+       "Over": [
+        79.0,
+        -110
+       ],
+       "Under": [
+        79.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cal Poly Mustangs": [
+        6.0,
+        -105
+       ],
+       "UNLV Rebels": [
+        -6.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T02:58:04Z",
+      "total": {
+       "Over": [
+        79.0,
+        -109
+       ],
+       "Under": [
+        79.0,
+        -111
        ]
       }
      }
@@ -18056,6 +18356,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T02:57:00+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        2.5,
+        -110
+       ],
+       "Washington St Cougars": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:56:45Z",
+      "total": {
+       "Over": [
+        70.0,
+        100
+       ],
+       "Under": [
+        70.0,
+        -120
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        3.0,
+        -115
+       ],
+       "Washington St Cougars": [
+        -3.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T02:56:25Z",
+      "total": {
+       "Over": [
+        69.5,
+        -108
+       ],
+       "Under": [
+        69.5,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        2.5,
+        -105
+       ],
+       "Washington St Cougars": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:57:00Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:59:05+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        2.5,
+        -110
+       ],
+       "Washington St Cougars": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:58:33Z",
+      "total": {
+       "Over": [
+        70.0,
+        100
+       ],
+       "Under": [
+        70.0,
+        -120
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        3.0,
+        -115
+       ],
+       "Washington St Cougars": [
+        -3.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T02:58:38Z",
+      "total": {
+       "Over": [
+        69.5,
+        -108
+       ],
+       "Under": [
+        69.5,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Eastern Washington Eagles": [
+        2.5,
+        -105
+       ],
+       "Washington St Cougars": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:58:07Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -18140,6 +18590,156 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T02:57:00+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -110
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:56:45Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -105
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-23T02:56:06Z",
+      "total": {
+       "Over": [
+        68.5,
+        -113
+       ],
+       "Under": [
+        68.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -105
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:56:46Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:59:05+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -110
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:58:33Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -106
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-23T02:58:19Z",
+      "total": {
+       "Over": [
+        70.0,
+        -102
+       ],
+       "Under": [
+        70.0,
+        -119
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Pacific Tigers": [
+        -0.5,
+        -105
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:57:56Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -18212,6 +18812,156 @@
        ]
       },
       "updated": "2026-12-23T02:29:48Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:57:00+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Seattle Redhawks": [
+        -8.0,
+        -110
+       ],
+       "UC Davis Aggies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:56:45Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Seattle Redhawks": [
+        -9.0,
+        -105
+       ],
+       "UC Davis Aggies": [
+        9.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T02:56:56Z",
+      "total": {
+       "Over": [
+        66.5,
+        -111
+       ],
+       "Under": [
+        66.5,
+        -109
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Seattle Redhawks": [
+        -9.0,
+        -105
+       ],
+       "UC Davis Aggies": [
+        9.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:56:10Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:59:05+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Seattle Redhawks": [
+        -8.0,
+        -110
+       ],
+       "UC Davis Aggies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:58:33Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Seattle Redhawks": [
+        -9.0,
+        -105
+       ],
+       "UC Davis Aggies": [
+        9.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T02:58:04Z",
+      "total": {
+       "Over": [
+        66.5,
+        -111
+       ],
+       "Under": [
+        66.5,
+        -109
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Seattle Redhawks": [
+        -9.0,
+        -105
+       ],
+       "UC Davis Aggies": [
+        9.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:57:16Z",
       "total": {
        "Over": [
         66.5,
@@ -18303,6 +19053,156 @@
        ],
        "Under": [
         71.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:57:00+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "USC Trojans": [
+        -12.5,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:56:45Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -107
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-23T02:57:00Z",
+      "total": {
+       "Over": [
+        70.5,
+        -113
+       ],
+       "Under": [
+        70.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:55:55Z",
+      "total": {
+       "Over": [
+        70.5,
+        -115
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:59:05+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "USC Trojans": [
+        -12.5,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T02:58:33Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -107
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-23T02:58:04Z",
+      "total": {
+       "Over": [
+        70.5,
+        -113
+       ],
+       "Under": [
+        70.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "USC Trojans": [
+        -13.0,
+        -105
+       ],
+       "Western Michigan Broncos": [
+        13.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T02:58:22Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
         -110
        ]
       }

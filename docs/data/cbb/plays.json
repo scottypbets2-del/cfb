@@ -674,8 +674,30 @@
     "1H: Saint Mary's covered by 7.5 (Harvard 35, Saint Mary's 53, Harvard +10.5)",
     "2H ATS: Saint Mary's 8-5, Harvard 3-7"
    ]
+  },
+  {
+   "id": "401922520",
+   "date": "2026-12-23T02:00Z",
+   "game": "Evansville @ Valparaiso",
+   "away_id": "339",
+   "home_id": "2674",
+   "half": "Evansville 45, Valparaiso 40",
+   "posted": "2026-12-23T02:59+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 15.5 (85 pts vs 69.5)",
+    "2H O/U: Evansville 7-2, Valparaiso 6-3"
+   ]
   }
  ],
- "updated": "2026-12-23T02:48+00:00",
+ "updated": "2026-12-23T02:59+00:00",
  "season": 2026
 }
