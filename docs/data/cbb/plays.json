@@ -9,7 +9,7 @@
    "half": "Texas Southern 35, Rice 36",
    "posted": "2026-12-22T21:12+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2640",
    "pick": "Texas Southern 2H",
@@ -21,7 +21,10 @@
     "1H: Texas Southern covered by 6.5 (Texas Southern 35, Rice 36, Texas Southern +7.5)",
     "Table \"Cover by 6.5\": 796-708, +17.2u \u2192 ride",
     "2H ATS: Texas Southern 4-5, Rice 7-2"
-   ]
+   ],
+   "h2_line": 7,
+   "final": "83-79",
+   "result": 1
   },
   {
    "id": "401921040",
@@ -32,7 +35,7 @@
    "half": "Jackson St 19, Louisiana Tech 27",
    "posted": "2026-12-22T21:12+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2348",
    "pick": "Louisiana Tech 2H",
@@ -44,7 +47,10 @@
     "1H: Louisiana Tech covered by 0.5 (Jackson St 19, Louisiana Tech 27, Jackson St +7.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Louisiana Tech 6-6, Jackson St 6-4"
-   ]
+   ],
+   "h2_line": -5.5,
+   "final": "52-65",
+   "result": -1.1
   },
   {
    "id": "401909724",
@@ -55,7 +61,7 @@
    "half": "Binghamton 23, Syracuse 38",
    "posted": "2026-12-22T21:45+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2066",
    "pick": "Binghamton 2H",
@@ -67,7 +73,10 @@
     "1H: Binghamton covered by 0.5 (Binghamton 23, Syracuse 38, Binghamton +15.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Binghamton 6-3, Syracuse 6-6"
-   ]
+   ],
+   "h2_line": 15.5,
+   "final": "44-92",
+   "result": -1.1
   },
   {
    "id": "401917584",
@@ -78,7 +87,7 @@
    "half": "Bakersfield 32, San Diego 42",
    "posted": "2026-12-22T21:51+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -89,7 +98,10 @@
    "why": [
     "1H: Over by 6 (74 pts vs 68)",
     "2H O/U: Bakersfield 3-6, San Diego 3-7"
-   ]
+   ],
+   "h2_line": 77.5,
+   "final": "72-76",
+   "result": 1
   },
   {
    "id": "401926139",
@@ -100,7 +112,7 @@
    "half": "UC Riverside 15, UCLA 37",
    "posted": "2026-12-22T21:53+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -111,7 +123,10 @@
    "why": [
     "1H: Under by 20 (52 pts vs 72)",
     "2H O/U: UC Riverside 6-3, UCLA 8-3"
-   ]
+   ],
+   "h2_line": 78.5,
+   "final": "50-82",
+   "result": 1
   },
   {
    "id": "401929376",
@@ -122,7 +137,7 @@
    "half": "Southern Miss 25, Ole Miss 45",
    "posted": "2026-12-22T21:55+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -133,7 +148,10 @@
    "why": [
     "1H: Under by 0.5 (70 pts vs 70.5)",
     "2H O/U: Southern Miss 6-4, Ole Miss 7-4"
-   ]
+   ],
+   "h2_line": 75.5,
+   "final": "56-85",
+   "result": -1.1
   },
   {
    "id": "401909736",
@@ -144,7 +162,7 @@
    "half": "Presbyterian 40, Wake Forest 51",
    "posted": "2026-12-22T21:57+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "154",
    "pick": "Wake Forest 2H",
@@ -156,7 +174,10 @@
     "1H: Wake Forest covered by 0.5 (Presbyterian 40, Wake Forest 51, Presbyterian +10.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Wake Forest 7-5, Presbyterian 6-4"
-   ]
+   ],
+   "h2_line": -8.5,
+   "final": "76-94",
+   "result": -1.1
   },
   {
    "id": "401917587",
@@ -167,7 +188,7 @@
    "half": "Portland 28, Long Beach St 21",
    "posted": "2026-12-22T22:51+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -178,7 +199,10 @@
    "why": [
     "1H: Under by 18.5 (49 pts vs 67.5)",
     "2H O/U: Portland 4-7, Long Beach St 4-6"
-   ]
+   ],
+   "h2_line": 76,
+   "final": "83-75",
+   "result": -1.1
   },
   {
    "id": "401921164",
@@ -189,7 +213,7 @@
    "half": "NC A&T 33, Charlotte 46",
    "posted": "2026-12-22T23:46+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -201,7 +225,10 @@
     "1H: Over by 11 (79 pts vs 68)",
     "Table \"Over by 11\": O 255 - U 207, +27.3u",
     "2H O/U: NC A&T 3-4, Charlotte 7-5"
-   ]
+   ],
+   "h2_line": 75.5,
+   "final": "70-89",
+   "result": 1
   },
   {
    "id": "401909794",
@@ -212,7 +239,7 @@
    "half": "Indiana St 26, Kansas 46",
    "posted": "2026-12-22T23:48+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2305",
    "pick": "Kansas 2H",
@@ -223,7 +250,10 @@
    "why": [
     "1H: Kansas covered by 1.5 (Indiana St 26, Kansas 46, Indiana St +18.5)",
     "2H ATS: Kansas 9-3, Indiana St 4-7"
-   ]
+   ],
+   "h2_line": -13.5,
+   "final": "61-91",
+   "result": -1.1
   },
   {
    "id": "401911833",
@@ -234,7 +264,7 @@
    "half": "W Carolina 48, Wofford 33",
    "posted": "2026-12-22T23:55+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -245,7 +275,10 @@
    "why": [
     "1H: Over by 9.5 (81 pts vs 71.5)",
     "2H O/U: W Carolina 5-3, Wofford 7-4"
-   ]
+   ],
+   "h2_line": 81,
+   "final": "84-72",
+   "result": -1.1
   },
   {
    "id": "401925759",
@@ -256,7 +289,7 @@
    "half": "Oakland 23, Michigan St 51",
    "posted": "2026-12-22T23:56+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "127",
    "pick": "Michigan St 2H",
@@ -267,7 +300,10 @@
    "why": [
     "1H: Michigan St covered by 13 (Oakland 23, Michigan St 51, Oakland +15)",
     "2H ATS: Michigan St 7-5, Oakland 5-8"
-   ]
+   ],
+   "h2_line": -11.5,
+   "final": "57-100",
+   "result": 1
   },
   {
    "id": "401925759",
@@ -278,7 +314,7 @@
    "half": "Oakland 23, Michigan St 51",
    "posted": "2026-12-22T23:56+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -289,7 +325,10 @@
    "why": [
     "1H: Over by 6 (74 pts vs 68)",
     "2H O/U: Oakland 8-5, Michigan St 7-5"
-   ]
+   ],
+   "h2_line": 76,
+   "final": "57-100",
+   "result": 1
   },
   {
    "id": "401912219",
@@ -300,7 +339,7 @@
    "half": "American 29, Penn 33",
    "posted": "2026-12-22T23:56+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "219",
    "pick": "Penn 2H",
@@ -312,7 +351,10 @@
     "1H: Penn covered by 0.5 (American 29, Penn 33, American +3.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Penn 3-6, American 9-3"
-   ]
+   ],
+   "h2_line": -2.5,
+   "final": "57-73",
+   "result": 1
   },
   {
    "id": "401920575",
@@ -323,7 +365,7 @@
    "half": "Providence 23, Villanova 29",
    "posted": "2026-12-23T00:29+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -334,7 +376,10 @@
    "why": [
     "1H: Under by 16 (52 pts vs 68)",
     "2H O/U: Providence 4-7, Villanova 4-6"
-   ]
+   ],
+   "h2_line": 76,
+   "final": "64-73",
+   "result": -1.1
   },
   {
    "id": "401928355",
@@ -345,7 +390,7 @@
    "half": "Santa Barbara 22, Fresno St 37",
    "posted": "2026-12-23T00:50+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2540",
    "pick": "Santa Barbara 2H",
@@ -357,7 +402,10 @@
     "1H: Fresno St covered by 18 (Santa Barbara 22, Fresno St 37, Santa Barbara -3)",
     "Table \"Cover by 18\": 105-131, +15.5u \u2192 fade",
     "2H ATS: Fresno St 3-8, Santa Barbara 5-4"
-   ]
+   ],
+   "h2_line": -6,
+   "final": "56-68",
+   "result": -1.1
   },
   {
    "id": "401921751",
@@ -368,7 +416,7 @@
    "half": "Marist 21, Cincinnati 28",
    "posted": "2026-12-23T00:50+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2368",
    "pick": "Marist 2H",
@@ -380,7 +428,10 @@
     "1H: Marist covered by 10 (Marist 21, Cincinnati 28, Marist +17)",
     "Table \"Cover by 10\": 502-444, +13.6u \u2192 ride",
     "2H ATS: Marist 5-5, Cincinnati 7-5"
-   ]
+   ],
+   "h2_line": 14.5,
+   "final": "55-73",
+   "result": 1
   },
   {
    "id": "401920082",
@@ -391,7 +442,7 @@
    "half": "Bryant 18, George Mason 36",
    "posted": "2026-12-23T00:50+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -402,7 +453,10 @@
    "why": [
     "1H: Under by 8.5 (54 pts vs 62.5)",
     "2H O/U: Bryant 2-7, George Mason 3-8"
-   ]
+   ],
+   "h2_line": 69,
+   "final": "63-77",
+   "result": -1.1
   },
   {
    "id": "401919000",
@@ -413,7 +467,7 @@
    "half": "South Florida 44, Charleston 45",
    "posted": "2026-12-23T00:50+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -424,7 +478,10 @@
    "why": [
     "1H: Over by 7 (89 pts vs 82)",
     "2H O/U: South Florida 7-5, Charleston 7-3"
-   ]
+   ],
+   "h2_line": 90.5,
+   "final": "86-81",
+   "result": -1.1
   },
   {
    "id": "401911830",
@@ -435,7 +492,7 @@
    "half": "Furman 45, ETSU 43",
    "posted": "2026-12-23T00:50+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "231",
    "pick": "Furman 2H",
@@ -446,7 +503,10 @@
    "why": [
     "1H: Furman covered by 2.5 (Furman 45, ETSU 43, Furman +0.5)",
     "2H ATS: Furman 6-4, ETSU 4-8"
-   ]
+   ],
+   "h2_line": 0.0,
+   "final": "84-86",
+   "result": -1.1
   },
   {
    "id": "401911830",
@@ -457,7 +517,7 @@
    "half": "Furman 45, ETSU 43",
    "posted": "2026-12-23T00:50+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -469,7 +529,10 @@
     "1H: Over by 19 (88 pts vs 69)",
     "Table \"Over by 19\": O 89 - U 72, +9.8u",
     "2H O/U: Furman 5-5, ETSU 4-7"
-   ]
+   ],
+   "h2_line": 77.5,
+   "final": "84-86",
+   "result": 1
   },
   {
    "id": "401911064",
@@ -480,7 +543,7 @@
    "half": "Wright St 32, Miami OH 28",
    "posted": "2026-12-23T00:52+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2750",
    "pick": "Wright St 2H",
@@ -492,7 +555,10 @@
     "1H: Wright St covered by 6.5 (Wright St 32, Miami OH 28, Wright St +2.5)",
     "Table \"Cover by 6.5\": 796-708, +17.2u \u2192 ride",
     "2H ATS: Wright St 5-5, Miami OH 6-3"
-   ]
+   ],
+   "h2_line": 2.5,
+   "final": "61-70",
+   "result": -1.1
   },
   {
    "id": "401921147",
@@ -503,7 +569,7 @@
    "half": "Elon 29, Radford 29",
    "posted": "2026-12-23T00:54+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2210",
    "pick": "Elon 2H",
@@ -515,7 +581,10 @@
     "1H: Elon covered by 0.5 (Elon 29, Radford 29, Elon +0.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Elon 5-6, Radford 3-5"
-   ]
+   ],
+   "h2_line": 1.5,
+   "final": "73-77",
+   "result": -1.1
   },
   {
    "id": "401911478",
@@ -526,7 +595,7 @@
    "half": "UC San Diego 29, San Jos\u00e9 St 49",
    "posted": "2026-12-23T01:18+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "28",
    "pick": "UC San Diego 2H",
@@ -538,7 +607,10 @@
     "1H: San Jos\u00e9 St covered by 16 (UC San Diego 29, San Jos\u00e9 St 49, UC San Diego +4)",
     "Table \"Cover by 16\": 161-195, +17.9u \u2192 fade",
     "2H ATS: San Jos\u00e9 St 6-6, UC San Diego 3-6"
-   ]
+   ],
+   "h2_line": 0.0,
+   "final": "67-83",
+   "result": 1
   },
   {
    "id": "401911478",
@@ -549,7 +621,7 @@
    "half": "UC San Diego 29, San Jos\u00e9 St 49",
    "posted": "2026-12-23T01:18+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -560,7 +632,10 @@
    "why": [
     "1H: Over by 7 (78 pts vs 71)",
     "2H O/U: UC San Diego 7-2, San Jos\u00e9 St 7-5"
-   ]
+   ],
+   "h2_line": 79.5,
+   "final": "67-83",
+   "result": -1.1
   },
   {
    "id": "401911354",
@@ -571,7 +646,7 @@
    "half": "UMBC 32, Grand Canyon 51",
    "posted": "2026-12-23T01:51+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -583,7 +658,10 @@
     "1H: Over by 10.5 (83 pts vs 72.5)",
     "Table \"Over by 10.5\": O 294 - U 242, +27.8u",
     "2H O/U: UMBC 3-5, Grand Canyon 6-4"
-   ]
+   ],
+   "h2_line": 80.5,
+   "final": "54-94",
+   "result": -1.1
   },
   {
    "id": "401918990",
@@ -594,7 +672,7 @@
    "half": "Little Rock 36, Memphis 57",
    "posted": "2026-12-23T01:58+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "235",
    "pick": "Memphis 2H",
@@ -605,7 +683,10 @@
    "why": [
     "1H: Memphis covered by 11.5 (Little Rock 36, Memphis 57, Little Rock +9.5)",
     "2H ATS: Memphis 7-4, Little Rock 4-6"
-   ]
+   ],
+   "h2_line": -4.5,
+   "final": "67-102",
+   "result": 1
   },
   {
    "id": "401920804",
@@ -616,7 +697,7 @@
    "half": "Lehigh 27, Auburn 43",
    "posted": "2026-12-23T02:19+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2329",
    "pick": "Lehigh 2H",
@@ -628,7 +709,10 @@
     "1H: Lehigh covered by 0.5 (Lehigh 27, Auburn 43, Lehigh +16.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: Lehigh 4-5, Auburn 6-5"
-   ]
+   ],
+   "h2_line": 13.5,
+   "final": "59-90",
+   "result": -1.1
   },
   {
    "id": "401906813",
@@ -639,7 +723,7 @@
    "half": "Oklahoma 26, SMU 28",
    "posted": "2026-12-23T02:19+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2567",
    "pick": "SMU 2H",
@@ -651,7 +735,10 @@
     "1H: SMU covered by 0.5 (Oklahoma 26, SMU 28, Oklahoma +1.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: SMU 3-9, Oklahoma 6-4"
-   ]
+   ],
+   "h2_line": -1,
+   "final": "51-73",
+   "result": 1
   },
   {
    "id": "401917585",
@@ -662,7 +749,7 @@
    "half": "Harvard 35, Saint Mary's 53",
    "posted": "2026-12-23T02:46+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2608",
    "pick": "Saint Mary's 2H",
@@ -673,7 +760,10 @@
    "why": [
     "1H: Saint Mary's covered by 7.5 (Harvard 35, Saint Mary's 53, Harvard +10.5)",
     "2H ATS: Saint Mary's 8-5, Harvard 3-7"
-   ]
+   ],
+   "h2_line": -6.5,
+   "final": "72-87",
+   "result": -1.1
   },
   {
    "id": "401922520",
@@ -684,7 +774,7 @@
    "half": "Evansville 45, Valparaiso 40",
    "posted": "2026-12-23T02:59+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -695,7 +785,10 @@
    "why": [
     "1H: Over by 15.5 (85 pts vs 69.5)",
     "2H O/U: Evansville 7-2, Valparaiso 6-3"
-   ]
+   ],
+   "h2_line": 82,
+   "final": "75-82",
+   "result": -1.1
   },
   {
    "id": "401920303",
@@ -706,7 +799,7 @@
    "half": "N Dakota St 35, CSU Northridge 55",
    "posted": "2026-12-23T03:46+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -719,7 +812,10 @@
     "1H: Over by 12 (90 pts vs 78)",
     "Table \"Over by 12\": O 265 - U 213, +30.7u",
     "2H O/U: N Dakota St 8-6, CSU Northridge 5-3"
-   ]
+   ],
+   "h2_line": 87,
+   "final": "74-90",
+   "result": -2.2
   },
   {
    "id": "401917586",
@@ -730,7 +826,7 @@
    "half": "Pacific 36, Sacramento St 26",
    "posted": "2026-12-23T03:46+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -741,7 +837,10 @@
    "why": [
     "1H: Under by 6.5 (62 pts vs 68.5)",
     "2H O/U: Pacific 4-7, Sacramento St 1-7"
-   ]
+   ],
+   "h2_line": 80,
+   "final": "83-75",
+   "result": -1.1
   },
   {
    "id": "401911529",
@@ -752,7 +851,7 @@
    "half": "UC Davis 42, Seattle U 37",
    "posted": "2026-12-23T03:48+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -764,7 +863,10 @@
     "1H: Over by 12.5 (79 pts vs 66.5)",
     "Table \"Over by 12.5\": O 227 - U 184, +24.6u",
     "2H O/U: UC Davis 3-8, Seattle U 6-6"
-   ]
+   ],
+   "h2_line": 76.5,
+   "final": "71-85",
+   "result": 1
   },
   {
    "id": "401920725",
@@ -775,7 +877,7 @@
    "half": "Washington St 31, E Washington 24",
    "posted": "2026-12-23T03:53+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -787,7 +889,10 @@
     "1H: Under by 15 (55 pts vs 70)",
     "Table \"Under by 15\": O 136 - U 160, +10.4u",
     "2H O/U: Washington St 5-7, E Washington 5-5"
-   ]
+   ],
+   "h2_line": 78,
+   "final": "65-59",
+   "result": 1
   },
   {
    "id": "401926775",
@@ -798,7 +903,7 @@
    "half": "W Michigan 25, USC 37",
    "posted": "2026-12-23T04:05+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2711",
    "pick": "W Michigan 2H",
@@ -810,9 +915,12 @@
     "1H: W Michigan covered by 0.5 (W Michigan 25, USC 37, W Michigan +12.5)",
     "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
     "2H ATS: W Michigan 6-3, USC 7-6"
-   ]
+   ],
+   "h2_line": 10,
+   "final": "62-82",
+   "result": 1
   }
  ],
- "updated": "2026-12-23T15:30+00:00",
+ "updated": "2026-12-23T15:41+00:00",
  "season": 2026
 }
