@@ -7,16 +7,19 @@
    "away_id": "195",
    "home_id": "2523",
    "posted": "2026-12-23T17:38+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 70",
    "why": [
     "1st-half O/U this season: Ohio 3-7, Robert Morris 1-11",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 70.0,
+   "result": 1,
+   "final": "Half 37-29"
   },
   {
    "id": "401917589",
@@ -37,7 +40,7 @@
    ]
   }
  ],
- "updated": "2026-12-23T22:26+00:00",
+ "updated": "2026-12-23T22:28+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
