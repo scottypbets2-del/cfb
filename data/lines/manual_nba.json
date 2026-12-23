@@ -2087,5 +2087,213 @@
 "total": 219.5,
 "h1_total": 113,
 "note": "DonBest archive schedule, BetOnline close (read Dec 23 2026)"
+},
+"401937107": {
+"status": "ok",
+"teams": {
+"30": {
+"h2_spread": 2.0
+},
+"18": {
+"h2_spread": -2.0
+}
+},
+"h2_total": 101.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937108": {
+"status": "ok",
+"teams": {
+"19": {
+"h2_spread": -4.5
+},
+"4": {
+"h2_spread": 4.5
+}
+},
+"h2_total": 114.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937109": {
+"status": "ok",
+"teams": {
+"27": {
+"h2_spread": 2.5
+},
+"11": {
+"h2_spread": -2.5
+}
+},
+"h2_total": 121.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401938680": {
+"status": "ok",
+"teams": {
+"20": {
+"h2_spread": -2.0
+},
+"8": {
+"h2_spread": 2.0
+}
+},
+"h2_total": 104.5,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937110": {
+"status": "ok",
+"teams": {
+"17": {
+"h2_spread": 1.0
+},
+"3": {
+"h2_spread": -1.0
+}
+},
+"h2_total": 110.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937111": {
+"status": "ok",
+"teams": {
+"14": {
+"h2_spread": -1.5
+},
+"5": {
+"h2_spread": 1.5
+}
+},
+"h2_total": 119.5,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937112": {
+"status": "ok",
+"teams": {
+"15": {
+"h2_spread": 3.5
+},
+"28": {
+"h2_spread": -3.5
+}
+},
+"h2_total": 118.5,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401938765": {
+"status": "ok",
+"teams": {
+"6": {
+"h2_spread": -1.0
+},
+"22": {
+"h2_spread": 1.0
+}
+},
+"h2_total": 111.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937113": {
+"status": "ok",
+"teams": {
+"21": {
+"h2_spread": 1.5
+},
+"25": {
+"h2_spread": -1.5
+}
+},
+"h2_total": 114.5,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937114": {
+"status": "ok",
+"teams": {
+"9": {
+"h2_spread": 1.5
+},
+"7": {
+"h2_spread": -1.5
+}
+},
+"h2_total": 120.5,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937115": {
+"status": "ok",
+"teams": {
+"13": {
+"h2_spread": -2.5
+},
+"26": {
+"h2_spread": 2.5
+}
+},
+"h2_total": 115.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937116": {
+"status": "ok",
+"teams": {
+"23": {
+"h2_spread": 5.0
+},
+"16": {
+"h2_spread": -5.0
+}
+},
+"h2_total": 112.0,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
+},
+"401937117": {
+"status": "ok",
+"teams": {
+"12": {
+"h2_spread": 4.0
+},
+"10": {
+"h2_spread": -4.0
+}
+},
+"h2_total": 108.5,
+"estimated": [
+"h2"
+],
+"note": "2nd half ESTIMATED (full game minus 1st half closers) - DonBest has no Dec 10 2026 data"
 }
 }
