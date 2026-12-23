@@ -584,8 +584,30 @@
     "Table \"Over by 10.5\": O 294 - U 242, +27.8u",
     "2H O/U: UMBC 3-5, Grand Canyon 6-4"
    ]
+  },
+  {
+   "id": "401918990",
+   "date": "2026-12-23T01:00Z",
+   "game": "Little Rock @ Memphis",
+   "away_id": "2031",
+   "home_id": "235",
+   "half": "Little Rock 36, Memphis 57",
+   "posted": "2026-12-23T01:58+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "235",
+   "pick": "Memphis 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Memphis covered by 11.5 (Little Rock 36, Memphis 57, Little Rock +9.5)",
+    "2H ATS: Memphis 7-4, Little Rock 4-6"
+   ]
   }
  ],
- "updated": "2026-12-23T01:51+00:00",
+ "updated": "2026-12-23T02:02+00:00",
  "season": 2026
 }

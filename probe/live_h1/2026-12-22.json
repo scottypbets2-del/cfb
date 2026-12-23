@@ -16427,6 +16427,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T01:56:08+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -105
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:55:53Z",
+      "total": {
+       "Over": [
+        77.0,
+        -110
+       ],
+       "Under": [
+        77.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -105
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:56:05Z",
+      "total": {
+       "Over": [
+        76.0,
+        -110
+       ],
+       "Under": [
+        76.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -104
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T01:55:09Z",
+      "total": {
+       "Over": [
+        76.0,
+        -114
+       ],
+       "Under": [
+        76.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:58:13+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "betus": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -105
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:57:36Z",
+      "total": {
+       "Over": [
+        77.0,
+        -110
+       ],
+       "Under": [
+        77.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -105
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:57:17Z",
+      "total": {
+       "Over": [
+        76.0,
+        -110
+       ],
+       "Under": [
+        76.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -104
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T01:57:34Z",
+      "total": {
+       "Over": [
+        76.0,
+        -114
+       ],
+       "Under": [
+        76.0,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:00:17+00:00",
+    "mins_to_ko": -0.3,
+    "books": {
+     "betus": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -105
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:59:31Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -105
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:59:43Z",
+      "total": {
+       "Over": [
+        76.0,
+        -110
+       ],
+       "Under": [
+        76.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "BYU Cougars": [
+        -16.5,
+        -104
+       ],
+       "La Salle Explorers": [
+        16.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T02:00:01Z",
+      "total": {
+       "Over": [
+        76.0,
+        -114
+       ],
+       "Under": [
+        76.0,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -16582,6 +16807,231 @@
        "Under": [
         70.0,
         -108
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:56:08+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -105
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T01:55:45Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -115
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T01:55:53Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -107
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-23T01:55:43Z",
+      "total": {
+       "Over": [
+        70.5,
+        -109
+       ],
+       "Under": [
+        70.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:58:13+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -110
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:58:12Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -115
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T01:57:36Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -107
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-23T01:58:09Z",
+      "total": {
+       "Over": [
+        70.5,
+        -109
+       ],
+       "Under": [
+        70.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:00:17+00:00",
+    "mins_to_ko": -0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -110
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:59:24Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -115
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T01:59:31Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Evansville Purple Aces": [
+        6.0,
+        -107
+       ],
+       "Valparaiso Beacons": [
+        -6.0,
+        -112
+       ]
+      },
+      "updated": "2026-12-23T01:59:21Z",
+      "total": {
+       "Over": [
+        70.5,
+        -109
+       ],
+       "Under": [
+        70.5,
+        -111
        ]
       }
      }
@@ -16745,6 +17195,231 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T01:56:08+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:56:06Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:55:53Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T01:55:09Z",
+      "total": {
+       "Over": [
+        66.5,
+        -102
+       ],
+       "Under": [
+        66.5,
+        -119
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:58:13+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:57:17Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:57:36Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T01:57:34Z",
+      "total": {
+       "Over": [
+        66.5,
+        -102
+       ],
+       "Under": [
+        66.5,
+        -119
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:00:17+00:00",
+    "mins_to_ko": -0.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:59:42Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:59:31Z",
+      "total": {
+       "Over": [
+        66.5,
+        -110
+       ],
+       "Under": [
+        66.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Harvard Crimson": [
+        10.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -10.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T02:00:00Z",
+      "total": {
+       "Over": [
+        66.5,
+        -102
+       ],
+       "Under": [
+        66.5,
+        -119
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -16892,6 +17567,231 @@
        ]
       },
       "updated": "2026-12-23T01:30:15Z",
+      "total": {
+       "Over": [
+        69.5,
+        -109
+       ],
+       "Under": [
+        69.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:56:08+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:55:53Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:56:03Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T01:56:01Z",
+      "total": {
+       "Over": [
+        69.5,
+        -109
+       ],
+       "Under": [
+        69.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T01:58:13+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "betus": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:57:36Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:57:17Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T01:57:13Z",
+      "total": {
+       "Over": [
+        69.5,
+        -109
+       ],
+       "Under": [
+        69.5,
+        -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T02:00:17+00:00",
+    "mins_to_ko": -0.3,
+    "books": {
+     "betus": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:59:31Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T01:58:30Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Southern Utah Thunderbirds": [
+        8.5,
+        -110
+       ],
+       "Utah Utes": [
+        -8.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-23T01:59:40Z",
       "total": {
        "Over": [
         69.5,
