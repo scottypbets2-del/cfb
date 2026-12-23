@@ -13830,6 +13830,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T00:56:32+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        9.5,
+        -105
+       ],
+       "Memphis Tigers": [
+        -9.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:55:50Z",
+      "total": {
+       "Over": [
+        77.5,
+        -110
+       ],
+       "Under": [
+        77.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        9.5,
+        -105
+       ],
+       "Memphis Tigers": [
+        -9.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:56:11Z",
+      "total": {
+       "Over": [
+        78.0,
+        -110
+       ],
+       "Under": [
+        78.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        10.0,
+        -115
+       ],
+       "Memphis Tigers": [
+        -10.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T00:56:07Z",
+      "total": {
+       "Over": [
+        77.0,
+        -118
+       ],
+       "Under": [
+        77.0,
+        -103
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -13943,6 +14018,58 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T00:56:32+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "betus": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        20.5,
+        -110
+       ],
+       "DePaul Blue Demons": [
+        -20.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:56:11Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        21.0,
+        -116
+       ],
+       "DePaul Blue Demons": [
+        -21.0,
+        -102
+       ]
+      },
+      "updated": "2026-12-23T00:56:07Z",
+      "total": {
+       "Over": [
+        66.5,
+        -111
+       ],
+       "Under": [
+        66.5,
+        -109
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -13998,6 +14125,35 @@
        ]
       },
       "updated": "2026-12-23T00:30:56Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:56:32+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Chicago St Cougars": [
+        16.5,
+        -115
+       ],
+       "Missouri Tigers": [
+        -16.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:55:22Z",
       "total": {
        "Over": [
         67.5,
@@ -14169,6 +14325,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T00:56:32+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -105
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:56:30Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.0,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -15.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:56:11Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fort Wayne Mastodons": [
+        15.5,
+        -116
+       ],
+       "Wisconsin Badgers": [
+        -15.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T00:56:27Z",
+      "total": {
+       "Over": [
+        68.0,
+        -113
+       ],
+       "Under": [
+        68.0,
+        -107
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -14236,6 +14467,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-23T00:56:32+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Grand Canyon Antelopes": [
+        -16.5,
+        -105
+       ],
+       "UMBC Retrievers": [
+        16.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T00:56:32Z",
+      "total": {
+       "Over": [
+        72.5,
+        -105
+       ],
+       "Under": [
+        72.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -14291,6 +14551,35 @@
        ]
       },
       "updated": "2026-12-23T00:31:33Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:56:32+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Houston Christian Huskies": [
+        12.5,
+        -110
+       ],
+       "TCU Horned Frogs": [
+        -12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:56:32Z",
       "total": {
        "Over": [
         70.5,
@@ -14458,6 +14747,81 @@
        "Under": [
         67.5,
         -111
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-23T00:56:32+00:00",
+    "mins_to_ko": 3.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        5.5,
+        -115
+       ],
+       "Stanford Cardinal": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:56:10Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        6.0,
+        -110
+       ],
+       "Stanford Cardinal": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T00:56:11Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "St. Thomas (MN) Tommies": [
+        5.5,
+        -113
+       ],
+       "Stanford Cardinal": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T00:55:46Z",
+      "total": {
+       "Over": [
+        67.0,
+        -106
+       ],
+       "Under": [
+        67.0,
+        -114
        ]
       }
      }

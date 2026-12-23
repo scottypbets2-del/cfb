@@ -335,8 +335,189 @@
     "1H: Under by 16 (52 pts vs 68)",
     "2H O/U: Providence 4-7, Villanova 4-6"
    ]
+  },
+  {
+   "id": "401928355",
+   "date": "2026-12-23T00:00Z",
+   "game": "Santa Barbara @ Fresno St",
+   "away_id": "2540",
+   "home_id": "278",
+   "half": "Santa Barbara 22, Fresno St 37",
+   "posted": "2026-12-23T00:50+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2540",
+   "pick": "Santa Barbara 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Fresno St covered by 18 (Santa Barbara 22, Fresno St 37, Santa Barbara -3)",
+    "Table \"Cover by 18\": 105-131, +15.5u \u2192 fade",
+    "2H ATS: Fresno St 3-8, Santa Barbara 5-4"
+   ]
+  },
+  {
+   "id": "401921751",
+   "date": "2026-12-23T00:00Z",
+   "game": "Marist @ Cincinnati",
+   "away_id": "2368",
+   "home_id": "2132",
+   "half": "Marist 21, Cincinnati 28",
+   "posted": "2026-12-23T00:50+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2368",
+   "pick": "Marist 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Marist covered by 10 (Marist 21, Cincinnati 28, Marist +17)",
+    "Table \"Cover by 10\": 502-444, +13.6u \u2192 ride",
+    "2H ATS: Marist 5-5, Cincinnati 7-5"
+   ]
+  },
+  {
+   "id": "401920082",
+   "date": "2026-12-23T00:00Z",
+   "game": "Bryant @ George Mason",
+   "away_id": "2803",
+   "home_id": "2244",
+   "half": "Bryant 18, George Mason 36",
+   "posted": "2026-12-23T00:50+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 8.5 (54 pts vs 62.5)",
+    "2H O/U: Bryant 2-7, George Mason 3-8"
+   ]
+  },
+  {
+   "id": "401919000",
+   "date": "2026-12-23T00:00Z",
+   "game": "South Florida @ Charleston",
+   "away_id": "58",
+   "home_id": "232",
+   "half": "South Florida 44, Charleston 45",
+   "posted": "2026-12-23T00:50+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 7 (89 pts vs 82)",
+    "2H O/U: South Florida 7-5, Charleston 7-3"
+   ]
+  },
+  {
+   "id": "401911830",
+   "date": "2026-12-23T00:00Z",
+   "game": "Furman @ ETSU",
+   "away_id": "231",
+   "home_id": "2193",
+   "half": "Furman 45, ETSU 43",
+   "posted": "2026-12-23T00:50+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "231",
+   "pick": "Furman 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Furman covered by 2.5 (Furman 45, ETSU 43, Furman +0.5)",
+    "2H ATS: Furman 6-4, ETSU 4-8"
+   ]
+  },
+  {
+   "id": "401911830",
+   "date": "2026-12-23T00:00Z",
+   "game": "Furman @ ETSU",
+   "away_id": "231",
+   "home_id": "2193",
+   "half": "Furman 45, ETSU 43",
+   "posted": "2026-12-23T00:50+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 19 (88 pts vs 69)",
+    "Table \"Over by 19\": O 89 - U 72, +9.8u",
+    "2H O/U: Furman 5-5, ETSU 4-7"
+   ]
+  },
+  {
+   "id": "401911064",
+   "date": "2026-12-23T00:00Z",
+   "game": "Wright St @ Miami OH",
+   "away_id": "2750",
+   "home_id": "193",
+   "half": "Wright St 32, Miami OH 28",
+   "posted": "2026-12-23T00:52+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2750",
+   "pick": "Wright St 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Wright St covered by 6.5 (Wright St 32, Miami OH 28, Wright St +2.5)",
+    "Table \"Cover by 6.5\": 796-708, +17.2u \u2192 ride",
+    "2H ATS: Wright St 5-5, Miami OH 6-3"
+   ]
+  },
+  {
+   "id": "401921147",
+   "date": "2026-12-23T00:00Z",
+   "game": "Elon @ Radford",
+   "away_id": "2210",
+   "home_id": "2515",
+   "half": "Elon 29, Radford 29",
+   "posted": "2026-12-23T00:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2210",
+   "pick": "Elon 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Elon covered by 0.5 (Elon 29, Radford 29, Elon +0.5)",
+    "Table \"Cover by 0.5\": 985-884, +12.6u \u2192 ride",
+    "2H ATS: Elon 5-6, Radford 3-5"
+   ]
   }
  ],
- "updated": "2026-12-23T00:46+00:00",
+ "updated": "2026-12-23T00:56+00:00",
  "season": 2026
 }
