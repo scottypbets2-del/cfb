@@ -919,8 +919,30 @@
    "h2_line": 10,
    "final": "62-82",
    "result": 1
+  },
+  {
+   "id": "401920874",
+   "date": "2026-12-23T18:00Z",
+   "game": "NJIT @ Wagner",
+   "away_id": "2885",
+   "home_id": "2681",
+   "half": "NJIT 28, Wagner 40",
+   "posted": "2026-12-23T18:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 7.5 (68 pts vs 60.5)",
+    "2H O/U: NJIT 4-7, Wagner 1-4"
+   ]
   }
  ],
- "updated": "2026-12-23T18:38+00:00",
+ "updated": "2026-12-23T18:49+00:00",
  "season": 2026
 }
