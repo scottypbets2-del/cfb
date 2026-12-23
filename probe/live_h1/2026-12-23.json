@@ -2342,7 +2342,83 @@
   "away": "Detroit Pistons",
   "home": "Atlanta Hawks",
   "kickoff": "2026-12-24T00:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T23:40:40+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Atlanta Hawks": [
+        -1.0,
+        -115
+       ],
+       "Detroit Pistons": [
+        1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T23:39:16Z",
+      "total": {
+       "Over": [
+        113.0,
+        -110
+       ],
+       "Under": [
+        113.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Atlanta Hawks": [
+        -1.0,
+        -110
+       ],
+       "Detroit Pistons": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T23:40:00Z",
+      "total": {
+       "Over": [
+        112.5,
+        -110
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Atlanta Hawks": [
+        -1.0,
+        -110
+       ],
+       "Detroit Pistons": [
+        1.0,
+        -102
+       ]
+      },
+      "updated": "2026-12-23T23:40:39Z",
+      "total": {
+       "Over": [
+        112.5,
+        -115
+       ],
+       "Under": [
+        112.5,
+        100
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "338167cb668384462a7a143b13009b8f": {
   "sport": "basketball_nba",
@@ -2350,7 +2426,83 @@
   "away": "Charlotte Hornets",
   "home": "Orlando Magic",
   "kickoff": "2026-12-24T00:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T23:40:40+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Charlotte Hornets": [
+        1.5,
+        101
+       ],
+       "Orlando Magic": [
+        -1.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-23T23:40:39Z",
+      "total": {
+       "Over": [
+        108.5,
+        -109
+       ],
+       "Under": [
+        108.5,
+        -107
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte Hornets": [
+        1.5,
+        -105
+       ],
+       "Orlando Magic": [
+        -1.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-23T23:40:00Z",
+      "total": {
+       "Over": [
+        108.0,
+        -110
+       ],
+       "Under": [
+        108.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charlotte Hornets": [
+        2.0,
+        -110
+       ],
+       "Orlando Magic": [
+        -2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-23T23:39:15Z",
+      "total": {
+       "Over": [
+        108.5,
+        -110
+       ],
+       "Under": [
+        108.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "eb98535bebbe883e46240dc1f45a5edb": {
   "sport": "basketball_nba",
@@ -2358,7 +2510,83 @@
   "away": "Cleveland Cavaliers",
   "home": "Washington Wizards",
   "kickoff": "2026-12-24T00:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-23T23:40:40+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Cleveland Cavaliers": [
+        -5.0,
+        -115
+       ],
+       "Washington Wizards": [
+        5.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T23:38:57Z",
+      "total": {
+       "Over": [
+        110.5,
+        -105
+       ],
+       "Under": [
+        110.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cleveland Cavaliers": [
+        -5.0,
+        -115
+       ],
+       "Washington Wizards": [
+        5.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-23T23:40:00Z",
+      "total": {
+       "Over": [
+        110.0,
+        -105
+       ],
+       "Under": [
+        110.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cleveland Cavaliers": [
+        -5.0,
+        -110
+       ],
+       "Washington Wizards": [
+        5.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-23T23:40:38Z",
+      "total": {
+       "Over": [
+        110.5,
+        -107
+       ],
+       "Under": [
+        110.5,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "69f628aec5d6e8c8d01f3ed078188c6e": {
   "sport": "basketball_nba",
