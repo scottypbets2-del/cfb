@@ -23,8 +23,30 @@
     "Table \"Cover by 4\": 220-192, +8.8u \u2192 ride",
     "2H ATS: GA Southern 8-5, Toledo 4-8"
    ]
+  },
+  {
+   "id": "401874411",
+   "date": "2026-12-23T01:40Z",
+   "game": "Arizona St @ Washington",
+   "away_id": "9",
+   "home_id": "264",
+   "half": "Arizona St 14, Washington 31",
+   "posted": "2026-12-23T03:21+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 21 (45 pts vs 24)",
+    "2H O/U: Arizona St 5-7, Washington 3-9"
+   ]
   }
  ],
- "updated": "2026-12-23T03:19+00:00",
+ "updated": "2026-12-23T03:30+00:00",
  "season": 2026
 }
