@@ -174,7 +174,11 @@ def main():
         db = json.load(open(dp)) if os.path.exists(dp) else {}
         mp = os.path.join(LINES, "manual_nba.json")                 # lines Scotty gives by hand fill first
         if os.path.exists(mp):
-            db = {**db, **json.load(open(mp))}
+            for gid, m in json.load(open(mp)).items():         # merge field by field (keeps DonBest's other lines)
+                e = db.setdefault(gid, {"status": "ok", "teams": {}})
+                for tid, v in (m.get("teams") or {}).items():
+                    e.setdefault("teams", {}).setdefault(tid, {}).update(v)
+                e.update({k: v for k, v in m.items() if k not in ("teams", "status", "note")})
         for e in games:
             if len(e["comps"]) != 2:
                 continue
