@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:31+00:00",
+"updated": "2026-12-23T15:01+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-23.json",
 "sources_asof": {
@@ -58,10 +58,10 @@
 "flags": [],
 "market": {
 "home_spread": 3.5,
-"total": 49.0
+"total": 48.0
 },
 "edge_spread": 2.89,
-"edge_total": 3.44
+"edge_total": 4.44
 },
 {
 "id": "401874413",
@@ -952,10 +952,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": 8.0,
+"home_spread": 8.5,
 "total": 56.0
 },
-"edge_spread": 5.46,
+"edge_spread": 5.96,
 "edge_total": 4.96
 },
 {
