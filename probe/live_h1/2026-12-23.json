@@ -1307,6 +1307,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T01:57:02+00:00",
+    "mins_to_ko": 3.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Liberty Flames": [
+        -0.5,
+        100
+       ],
+       "New Mexico Lobos": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-24T01:56:45Z",
+      "total": {
+       "Over": [
+        22.5,
+        -120
+       ],
+       "Under": [
+        22.5,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Liberty Flames": [
+        -2.5,
+        102
+       ],
+       "New Mexico Lobos": [
+        2.5,
+        -124
+       ]
+      },
+      "updated": "2026-12-24T01:56:26Z",
+      "total": {
+       "Over": [
+        22.5,
+        -116
+       ],
+       "Under": [
+        22.5,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Liberty Flames": [
+        -0.5,
+        -108
+       ],
+       "New Mexico Lobos": [
+        0.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-24T01:56:24Z",
+      "total": {
+       "Over": [
+        22.5,
+        -115
+       ],
+       "Under": [
+        22.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
