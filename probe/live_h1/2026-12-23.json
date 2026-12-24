@@ -9308,6 +9308,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T03:41:57+00:00",
+    "mins_to_ko": -1.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Golden State Warriors": [
+        -3.0,
+        -110
+       ],
+       "Los Angeles Clippers": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T03:41:00Z",
+      "total": {
+       "Over": [
+        117.0,
+        -115
+       ],
+       "Under": [
+        117.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Golden State Warriors": [
+        -3.0,
+        -110
+       ],
+       "Los Angeles Clippers": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T03:39:43Z",
+      "total": {
+       "Over": [
+        117.5,
+        -110
+       ],
+       "Under": [
+        117.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Golden State Warriors": [
+        -3.0,
+        -115
+       ],
+       "Los Angeles Clippers": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T03:41:28Z",
+      "total": {
+       "Over": [
+        117.0,
+        -115
+       ],
+       "Under": [
+        117.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Golden State Warriors": [
+        -3.0,
+        -104
+       ],
+       "Los Angeles Clippers": [
+        3.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-24T03:40:57Z",
+      "total": {
+       "Over": [
+        116.5,
+        -117
+       ],
+       "Under": [
+        116.5,
+        100
+       ]
+      }
+     }
+    }
    }
   ]
  }
