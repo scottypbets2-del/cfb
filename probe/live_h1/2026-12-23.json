@@ -7736,6 +7736,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T02:11:47+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Indiana Pacers": [
+        1.0,
+        -115
+       ],
+       "Phoenix Suns": [
+        -1.0,
+        102
+       ]
+      },
+      "updated": "2026-12-24T02:11:24Z",
+      "total": {
+       "Over": [
+        109.0,
+        100
+       ],
+       "Under": [
+        109.0,
+        -114
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Indiana Pacers": [
+        1.0,
+        -115
+       ],
+       "Phoenix Suns": [
+        -1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T02:11:07Z",
+      "total": {
+       "Over": [
+        109.0,
+        -115
+       ],
+       "Under": [
+        109.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Indiana Pacers": [
+        0.5,
+        -110
+       ],
+       "Phoenix Suns": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:08:10Z",
+      "total": {
+       "Over": [
+        108.5,
+        -110
+       ],
+       "Under": [
+        108.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
