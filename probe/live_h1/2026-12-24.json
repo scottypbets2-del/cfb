@@ -5,7 +5,106 @@
   "away": "Wyoming Cowboys",
   "home": "Tulane Green Wave",
   "kickoff": "2026-12-24T19:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-24T19:00:18+00:00",
+    "mins_to_ko": 29.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Tulane Green Wave": [
+        0.5,
+        -120
+       ],
+       "Wyoming Cowboys": [
+        -0.5,
+        100
+       ]
+      },
+      "updated": "2026-12-24T18:59:22Z",
+      "total": {
+       "Over": [
+        23.5,
+        105
+       ],
+       "Under": [
+        23.5,
+        -125
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Tulane Green Wave": [
+        0.0,
+        -105
+       ],
+       "Wyoming Cowboys": [
+        0.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T18:59:52Z",
+      "total": {
+       "Over": [
+        23.0,
+        -110
+       ],
+       "Under": [
+        23.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Tulane Green Wave": [
+        0.5,
+        -129
+       ],
+       "Wyoming Cowboys": [
+        -0.5,
+        106
+       ]
+      },
+      "updated": "2026-12-24T19:00:07Z",
+      "total": {
+       "Over": [
+        23.0,
+        -111
+       ],
+       "Under": [
+        23.0,
+        -109
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Tulane Green Wave": [
+        0.5,
+        -127
+       ],
+       "Wyoming Cowboys": [
+        -0.5,
+        107
+       ]
+      },
+      "updated": "2026-12-24T18:59:44Z",
+      "total": {
+       "Over": [
+        23.0,
+        -120
+       ],
+       "Under": [
+        23.0,
+        100
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "6fd97de30fbff4a569670f4fd117c34f": {
   "sport": "americanfootball_ncaaf",
