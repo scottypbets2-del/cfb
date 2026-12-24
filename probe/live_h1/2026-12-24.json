@@ -210,6 +210,105 @@
   "away": "San Diego State Aztecs",
   "home": "UNLV Rebels",
   "kickoff": "2026-12-25T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-24T23:29:39+00:00",
+    "mins_to_ko": 30.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "San Diego State Aztecs": [
+        4.0,
+        -105
+       ],
+       "UNLV Rebels": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T23:28:39Z",
+      "total": {
+       "Over": [
+        24.5,
+        -125
+       ],
+       "Under": [
+        24.5,
+        105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Diego State Aztecs": [
+        4.0,
+        -105
+       ],
+       "UNLV Rebels": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T23:29:24Z",
+      "total": {
+       "Over": [
+        24.5,
+        -125
+       ],
+       "Under": [
+        24.5,
+        105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Diego State Aztecs": [
+        3.5,
+        -104
+       ],
+       "UNLV Rebels": [
+        -3.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-24T23:29:25Z",
+      "total": {
+       "Over": [
+        24.5,
+        -121
+       ],
+       "Under": [
+        24.5,
+        100
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "San Diego State Aztecs": [
+        4.0,
+        -115
+       ],
+       "UNLV Rebels": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T23:28:13Z",
+      "total": {
+       "Over": [
+        24.5,
+        -120
+       ],
+       "Under": [
+        24.5,
+        100
+       ]
+      }
+     }
+    }
+   }
+  ]
  }
 }
