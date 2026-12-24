@@ -3081,6 +3081,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T00:57:57+00:00",
+    "mins_to_ko": 2.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Arizona St Sun Devils": [
+        -11.5,
+        -110
+       ],
+       "Idaho Vandals": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:57:29Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona St Sun Devils": [
+        -12.5,
+        -110
+       ],
+       "Idaho Vandals": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:57:42Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona St Sun Devils": [
+        -12.5,
+        -107
+       ],
+       "Idaho Vandals": [
+        12.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-24T00:57:08Z",
+      "total": {
+       "Over": [
+        68.0,
+        -108
+       ],
+       "Under": [
+        68.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -3228,6 +3303,81 @@
        ]
       },
       "updated": "2026-12-24T00:55:14Z",
+      "total": {
+       "Over": [
+        65.5,
+        -104
+       ],
+       "Under": [
+        65.5,
+        -117
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-24T00:57:57+00:00",
+    "mins_to_ko": 2.0,
+    "books": {
+     "betus": {
+      "spread": {
+       "Seton Hall Pirates": [
+        4.0,
+        -110
+       ],
+       "St. John's Red Storm": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:57:29Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Seton Hall Pirates": [
+        4.0,
+        -115
+       ],
+       "St. John's Red Storm": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T00:57:10Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Seton Hall Pirates": [
+        3.5,
+        -101
+       ],
+       "St. John's Red Storm": [
+        -3.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-24T00:57:24Z",
       "total": {
        "Over": [
         65.5,
