@@ -1157,7 +1157,83 @@
   "away": "Liberty Flames",
   "home": "New Mexico Lobos",
   "kickoff": "2026-12-24T02:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-24T01:29:33+00:00",
+    "mins_to_ko": 30.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Liberty Flames": [
+        -1.5,
+        -110
+       ],
+       "New Mexico Lobos": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T01:29:16Z",
+      "total": {
+       "Over": [
+        22.5,
+        -120
+       ],
+       "Under": [
+        22.5,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Liberty Flames": [
+        -2.5,
+        -109
+       ],
+       "New Mexico Lobos": [
+        2.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-24T01:29:31Z",
+      "total": {
+       "Over": [
+        22.5,
+        -118
+       ],
+       "Under": [
+        22.5,
+        -103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Liberty Flames": [
+        -1.5,
+        -110
+       ],
+       "New Mexico Lobos": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T01:28:03Z",
+      "total": {
+       "Over": [
+        22.5,
+        -117
+       ],
+       "Under": [
+        22.5,
+        -103
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c5b1174bdca532ceb0d71703e9d99fcb": {
   "sport": "basketball_ncaab",
