@@ -7820,7 +7820,106 @@
   "away": "Dallas Mavericks",
   "home": "Sacramento Kings",
   "kickoff": "2026-12-24T03:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-24T02:39:01+00:00",
+    "mins_to_ko": 31.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Dallas Mavericks": [
+        -3.5,
+        -110
+       ],
+       "Sacramento Kings": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:38:48Z",
+      "total": {
+       "Over": [
+        117.5,
+        -115
+       ],
+       "Under": [
+        117.5,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Dallas Mavericks": [
+        -3.5,
+        -110
+       ],
+       "Sacramento Kings": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:37:17Z",
+      "total": {
+       "Over": [
+        117.5,
+        -110
+       ],
+       "Under": [
+        117.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Dallas Mavericks": [
+        -3.5,
+        -110
+       ],
+       "Sacramento Kings": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:38:34Z",
+      "total": {
+       "Over": [
+        117.5,
+        -115
+       ],
+       "Under": [
+        117.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Dallas Mavericks": [
+        -3.5,
+        -107
+       ],
+       "Sacramento Kings": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T02:38:07Z",
+      "total": {
+       "Over": [
+        117.5,
+        -108
+       ],
+       "Under": [
+        117.5,
+        -106
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "1331ce0cfba4f97459eee111124cdf66": {
   "sport": "basketball_nba",
@@ -7828,7 +7927,106 @@
   "away": "Denver Nuggets",
   "home": "Los Angeles Lakers",
   "kickoff": "2026-12-24T03:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-24T02:39:01+00:00",
+    "mins_to_ko": 31.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Denver Nuggets": [
+        2.0,
+        -115
+       ],
+       "Los Angeles Lakers": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T02:38:51Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Denver Nuggets": [
+        2.0,
+        -116
+       ],
+       "Los Angeles Lakers": [
+        -2.0,
+        103
+       ]
+      },
+      "updated": "2026-12-24T02:38:35Z",
+      "total": {
+       "Over": [
+        113.0,
+        -112
+       ],
+       "Under": [
+        113.0,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Denver Nuggets": [
+        1.5,
+        -110
+       ],
+       "Los Angeles Lakers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:38:14Z",
+      "total": {
+       "Over": [
+        113.5,
+        -105
+       ],
+       "Under": [
+        113.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Denver Nuggets": [
+        1.5,
+        -110
+       ],
+       "Los Angeles Lakers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:38:34Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "869555c0d043b4f1e82dd6bba2a02ee4": {
   "sport": "basketball_nba",
