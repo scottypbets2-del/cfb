@@ -9,7 +9,7 @@
    "half": "Trail Blazers 51, Celtics 40",
    "posted": "2026-12-24T01:35+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "22",
    "pick": "Trail Blazers 2H",
@@ -20,7 +20,10 @@
    "why": [
     "1H: Trail Blazers covered by 17 (Trail Blazers 51, Celtics 40, Trail Blazers +6)",
     "2H ATS: Trail Blazers 15-13, Celtics 12-16"
-   ]
+   ],
+   "h2_line": 9,
+   "final": "104-107",
+   "result": -1.1
   },
   {
    "id": "401910178",
@@ -31,7 +34,7 @@
    "half": "Jazz 65, Knicks 59",
    "posted": "2026-12-24T01:35+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "26",
    "pick": "Jazz 2H",
@@ -42,7 +45,10 @@
    "why": [
     "1H: Jazz covered by 10.5 (Jazz 65, Knicks 59, Jazz +4.5)",
     "2H ATS: Jazz 15-13, Knicks 10-16"
-   ]
+   ],
+   "h2_line": 8,
+   "final": "127-114",
+   "result": 1
   },
   {
    "id": "401910177",
@@ -53,7 +59,7 @@
    "half": "Bulls 64, Heat 55",
    "posted": "2026-12-24T01:40+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "4",
    "pick": "Bulls 2H",
@@ -64,7 +70,10 @@
    "why": [
     "1H: Bulls covered by 14.5 (Bulls 64, Heat 55, Bulls +5.5)",
     "2H ATS: Bulls 17-11, Heat 10-18"
-   ]
+   ],
+   "h2_line": 7,
+   "final": "143-110",
+   "result": 1
   },
   {
    "id": "401910181",
@@ -75,7 +84,7 @@
    "half": "Timberwolves 51, Bucks 47",
    "posted": "2026-12-24T02:07+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "15",
    "pick": "Bucks 2H",
@@ -87,7 +96,10 @@
     "1H: Bucks covered by 2.5 (Timberwolves 51, Bucks 47, Timberwolves -6.5)",
     "Table \"Cover by 2.5\": 247-215, +10.5u \u2192 ride",
     "2H ATS: Bucks 13-16, Timberwolves 18-11"
-   ]
+   ],
+   "h2_line": 6,
+   "final": "104-96",
+   "result": 1
   },
   {
    "id": "401910182",
@@ -98,7 +110,7 @@
    "half": "Thunder 60, Pelicans 53",
    "posted": "2026-12-24T02:07+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -110,7 +122,10 @@
     "1H: Over by 3 (113 pts vs 110)",
     "Table \"Over by 3\": O 125 - U 101, +13.9u",
     "2H O/U: Thunder 18-10, Pelicans 15-14"
-   ]
+   ],
+   "h2_line": 116,
+   "final": "108-98",
+   "result": -1.1
   },
   {
    "id": "401910180",
@@ -121,7 +136,7 @@
    "half": "Raptors 52, Grizzlies 75",
    "posted": "2026-12-24T02:18+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "29",
    "pick": "Grizzlies 2H",
@@ -132,7 +147,10 @@
    "why": [
     "1H: Grizzlies covered by 19.5 (Raptors 52, Grizzlies 75, Raptors +3.5)",
     "2H ATS: Grizzlies 21-10, Raptors 12-15"
-   ]
+   ],
+   "h2_line": 3,
+   "final": "104-141",
+   "result": 1
   },
   {
    "id": "401910180",
@@ -143,7 +161,7 @@
    "half": "Raptors 52, Grizzlies 75",
    "posted": "2026-12-24T02:18+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -155,7 +173,10 @@
     "1H: Over by 21 (127 pts vs 106)",
     "Table \"Over by 21\": O 37 - U 12, +23.8u",
     "2H O/U: Raptors 12-13, Grizzlies 14-17"
-   ]
+   ],
+   "h2_line": 113,
+   "final": "104-141",
+   "result": 1
   },
   {
    "id": "401910183",
@@ -166,7 +187,7 @@
    "half": "Pacers 52, Suns 49",
    "posted": "2026-12-24T03:12+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -178,7 +199,10 @@
     "1H: Under by 8 (101 pts vs 109)",
     "Table \"Under by 8\": O 82 - U 99, +8.8u",
     "2H O/U: Pacers 11-17, Suns 14-13"
-   ]
+   ],
+   "h2_line": 115,
+   "final": "111-82",
+   "result": 1
   },
   {
    "id": "401910184",
@@ -189,7 +213,7 @@
    "half": "Nuggets 71, Lakers 58",
    "posted": "2026-12-24T04:11+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -200,7 +224,10 @@
    "why": [
     "1H: Over by 15.5 (129 pts vs 113.5)",
     "2H O/U: Nuggets 12-14, Lakers 11-16"
-   ]
+   ],
+   "h2_line": 119.5,
+   "final": "132-110",
+   "result": 1
   },
   {
    "id": "401910185",
@@ -211,7 +238,7 @@
    "half": "Mavericks 62, Kings 59",
    "posted": "2026-12-24T04:17+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -223,9 +250,12 @@
     "1H: Over by 3.5 (121 pts vs 117.5)",
     "Table \"Over by 3.5\": O 103 - U 129, +15.7u",
     "2H O/U: Mavericks 14-13, Kings 11-15"
-   ]
+   ],
+   "h2_line": 110.5,
+   "final": "117-111",
+   "result": 1
   }
  ],
- "updated": "2026-12-24T16:35+00:00",
+ "updated": "2026-12-24T16:37+00:00",
  "season": 2026
 }
