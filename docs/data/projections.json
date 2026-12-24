@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:23+00:00",
+"updated": "2026-12-24T19:55+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-24.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874415",
-"date": "2026-12-24T19:30Z",
-"neutral": true,
-"note": "Isleta New Mexico Bowl",
-"venue": "University Stadium (NM)",
-"away": {
-"id": "2751",
-"short": "Wyoming",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png"
-},
-"home": {
-"id": "2655",
-"short": "Tulane",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": 1.67,
-"total": 43.73,
-"home_score": 21.03,
-"away_score": 22.7
-},
-"flags": [],
-"market": {
-"home_spread": 1.5,
-"total": 45.5
-},
-"edge_spread": -0.17,
-"edge_total": -1.77
-},
 {
 "id": "401874416",
 "date": "2026-12-25T00:00Z",
