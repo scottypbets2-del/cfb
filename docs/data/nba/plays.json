@@ -156,8 +156,31 @@
     "Table \"Over by 21\": O 37 - U 12, +23.8u",
     "2H O/U: Raptors 12-13, Grizzlies 14-17"
    ]
+  },
+  {
+   "id": "401910183",
+   "date": "2026-12-24T02:00Z",
+   "game": "Pacers @ Suns",
+   "away_id": "11",
+   "home_id": "21",
+   "half": "Pacers 52, Suns 49",
+   "posted": "2026-12-24T03:12+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Under by 8 (101 pts vs 109)",
+    "Table \"Under by 8\": O 82 - U 99, +8.8u",
+    "2H O/U: Pacers 11-17, Suns 14-13"
+   ]
   }
  ],
- "updated": "2026-12-24T03:10+00:00",
+ "updated": "2026-12-24T03:12+00:00",
  "season": 2026
 }
