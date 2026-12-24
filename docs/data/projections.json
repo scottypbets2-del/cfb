@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T00:09+00:00",
+"updated": "2026-12-24T00:41+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-23.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401915245",
-"date": "2026-12-24T00:30Z",
-"neutral": true,
-"note": "San Diego County Credit Union Poinsettia Bowl",
-"venue": "Snapdragon Stadium",
-"away": {
-"id": "24",
-"short": "Stanford",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png"
-},
-"home": {
-"id": "204",
-"short": "Oregon St",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -11.73,
-"total": 60.61,
-"home_score": 36.17,
-"away_score": 24.44
-},
-"flags": [],
-"market": {
-"home_spread": -2.0,
-"total": 65.5
-},
-"edge_spread": 9.73,
-"edge_total": -4.89
-},
 {
 "id": "401874414",
 "date": "2026-12-24T02:00Z",
