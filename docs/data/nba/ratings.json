@@ -1,0 +1,289 @@
+{
+"updated": "2026-12-24T18:25+00:00",
+"date": "2026-12-24",
+"hca": 1.091,
+"b2b": 2.87,
+"mu": 112.212,
+"home_pts": 1.236,
+"b2b_pts": -1.294,
+"level_adj": -1.058,
+"half_life": 60,
+"ridge": 1.0,
+"level_half_life": 7,
+"total_bias": -0.8,
+"w_own": 0.5,
+"w_bpi": 0.5,
+"bpi_teams": 30,
+"teams": [
+{
+"id": "2",
+"name": "Boston Celtics",
+"own": 8.52,
+"bpi": 7.67,
+"rating": 8.1,
+"off": 0.76,
+"def": 7.57
+},
+{
+"id": "24",
+"name": "San Antonio Spurs",
+"own": 7.54,
+"bpi": 8.617,
+"rating": 8.08,
+"off": 0.59,
+"def": 6.93
+},
+{
+"id": "10",
+"name": "Houston Rockets",
+"own": 8.17,
+"bpi": 6.81,
+"rating": 7.49,
+"off": 4.39,
+"def": 3.69
+},
+{
+"id": "16",
+"name": "Minnesota Timberwolves",
+"own": 3.98,
+"bpi": 5.968,
+"rating": 4.98,
+"off": 1.59,
+"def": 2.44
+},
+{
+"id": "8",
+"name": "Detroit Pistons",
+"own": 2.67,
+"bpi": 5.858,
+"rating": 4.26,
+"off": -0.66,
+"def": 3.36
+},
+{
+"id": "13",
+"name": "Los Angeles Lakers",
+"own": 3.23,
+"bpi": 4.127,
+"rating": 3.68,
+"off": 2.68,
+"def": 0.58
+},
+{
+"id": "1",
+"name": "Atlanta Hawks",
+"own": 3.05,
+"bpi": 2.113,
+"rating": 2.58,
+"off": 1.97,
+"def": 1.18
+},
+{
+"id": "18",
+"name": "New York Knicks",
+"own": 1.63,
+"bpi": 3.469,
+"rating": 2.55,
+"off": -3.8,
+"def": 5.45
+},
+{
+"id": "25",
+"name": "Oklahoma City Thunder",
+"own": 2.12,
+"bpi": 2.752,
+"rating": 2.43,
+"off": 0.84,
+"def": 1.34
+},
+{
+"id": "29",
+"name": "Memphis Grizzlies",
+"own": 3.92,
+"bpi": 0.908,
+"rating": 2.41,
+"off": 1.18,
+"def": 2.75
+},
+{
+"id": "7",
+"name": "Denver Nuggets",
+"own": 1.62,
+"bpi": 2.365,
+"rating": 1.99,
+"off": 3.88,
+"def": -1.94
+},
+{
+"id": "6",
+"name": "Dallas Mavericks",
+"own": 2.44,
+"bpi": 0.927,
+"rating": 1.68,
+"off": 2.32,
+"def": 0.05
+},
+{
+"id": "22",
+"name": "Portland Trail Blazers",
+"own": 1.42,
+"bpi": 1.688,
+"rating": 1.55,
+"off": -0.3,
+"def": 1.97
+},
+{
+"id": "14",
+"name": "Miami Heat",
+"own": 1.06,
+"bpi": 1.772,
+"rating": 1.42,
+"off": 4.86,
+"def": -3.83
+},
+{
+"id": "11",
+"name": "Indiana Pacers",
+"own": 1.6,
+"bpi": -1.814,
+"rating": -0.1,
+"off": 1.23,
+"def": 0.26
+},
+{
+"id": "5",
+"name": "Cleveland Cavaliers",
+"own": -1.38,
+"bpi": 1.149,
+"rating": -0.11,
+"off": 2.33,
+"def": -3.74
+},
+{
+"id": "19",
+"name": "Orlando Magic",
+"own": 0.03,
+"bpi": -0.623,
+"rating": -0.3,
+"off": -2.67,
+"def": 2.75
+},
+{
+"id": "21",
+"name": "Phoenix Suns",
+"own": -0.63,
+"bpi": -0.984,
+"rating": -0.81,
+"off": -0.83,
+"def": 0.09
+},
+{
+"id": "9",
+"name": "Golden State Warriors",
+"own": -1.16,
+"bpi": -0.793,
+"rating": -0.97,
+"off": 0.09,
+"def": -1.24
+},
+{
+"id": "20",
+"name": "Philadelphia 76ers",
+"own": -2.35,
+"bpi": -0.263,
+"rating": -1.3,
+"off": -2.05,
+"def": -0.36
+},
+{
+"id": "28",
+"name": "Toronto Raptors",
+"own": -1.08,
+"bpi": -2.246,
+"rating": -1.67,
+"off": -0.8,
+"def": -0.38
+},
+{
+"id": "4",
+"name": "Chicago Bulls",
+"own": -0.93,
+"bpi": -2.623,
+"rating": -1.78,
+"off": 3.72,
+"def": -4.73
+},
+{
+"id": "30",
+"name": "Charlotte Hornets",
+"own": -1.96,
+"bpi": -2.085,
+"rating": -2.02,
+"off": -5.42,
+"def": 3.51
+},
+{
+"id": "26",
+"name": "Utah Jazz",
+"own": -4.14,
+"bpi": -3.08,
+"rating": -3.61,
+"off": 0.52,
+"def": -4.6
+},
+{
+"id": "17",
+"name": "Brooklyn Nets",
+"own": -3.36,
+"bpi": -5.007,
+"rating": -4.18,
+"off": -2.54,
+"def": -0.9
+},
+{
+"id": "27",
+"name": "Washington Wizards",
+"own": -5.45,
+"bpi": -4.588,
+"rating": -5.02,
+"off": -2.11,
+"def": -3.35
+},
+{
+"id": "12",
+"name": "LA Clippers",
+"own": -5.88,
+"bpi": -6.048,
+"rating": -5.97,
+"off": -3.69,
+"def": -2.11
+},
+{
+"id": "3",
+"name": "New Orleans Pelicans",
+"own": -6.18,
+"bpi": -6.165,
+"rating": -6.17,
+"off": -0.85,
+"def": -5.44
+},
+{
+"id": "15",
+"name": "Milwaukee Bucks",
+"own": -8.38,
+"bpi": -9.22,
+"rating": -8.8,
+"off": -2.23,
+"def": -6.2
+},
+{
+"id": "23",
+"name": "Sacramento Kings",
+"own": -10.12,
+"bpi": -10.654,
+"rating": -10.39,
+"off": -4.99,
+"def": -5.09
+}
+]
+}
