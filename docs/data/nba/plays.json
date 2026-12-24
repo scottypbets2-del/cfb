@@ -65,8 +65,54 @@
     "1H: Bulls covered by 14.5 (Bulls 64, Heat 55, Bulls +5.5)",
     "2H ATS: Bulls 17-11, Heat 10-18"
    ]
+  },
+  {
+   "id": "401910181",
+   "date": "2026-12-24T01:00Z",
+   "game": "Timberwolves @ Bucks",
+   "away_id": "16",
+   "home_id": "15",
+   "half": "Timberwolves 51, Bucks 47",
+   "posted": "2026-12-24T02:07+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "15",
+   "pick": "Bucks 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Bucks covered by 2.5 (Timberwolves 51, Bucks 47, Timberwolves -6.5)",
+    "Table \"Cover by 2.5\": 247-215, +10.5u \u2192 ride",
+    "2H ATS: Bucks 13-16, Timberwolves 18-11"
+   ]
+  },
+  {
+   "id": "401910182",
+   "date": "2026-12-24T01:00Z",
+   "game": "Thunder @ Pelicans",
+   "away_id": "25",
+   "home_id": "3",
+   "half": "Thunder 60, Pelicans 53",
+   "posted": "2026-12-24T02:07+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 3 (113 pts vs 110)",
+    "Table \"Over by 3\": O 125 - U 101, +13.9u",
+    "2H O/U: Thunder 18-10, Pelicans 15-14"
+   ]
   }
  ],
- "updated": "2026-12-24T02:05+00:00",
+ "updated": "2026-12-24T02:07+00:00",
  "season": 2026
 }
