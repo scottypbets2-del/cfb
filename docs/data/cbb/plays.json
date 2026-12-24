@@ -941,8 +941,31 @@
     "1H: Over by 7.5 (68 pts vs 60.5)",
     "2H O/U: NJIT 4-7, Wagner 1-4"
    ]
+  },
+  {
+   "id": "401920577",
+   "date": "2026-12-24T01:00Z",
+   "game": "St John's @ Seton Hall",
+   "away_id": "2599",
+   "home_id": "2550",
+   "half": "St John's 47, Seton Hall 32",
+   "posted": "2026-12-24T02:01+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 13.5 (79 pts vs 65.5)",
+    "Table \"Over by 13.5\": O 215 - U 187, +9.3u",
+    "2H O/U: St John's 7-6, Seton Hall 5-5"
+   ]
   }
  ],
- "updated": "2026-12-24T01:57+00:00",
+ "updated": "2026-12-24T02:01+00:00",
  "season": 2026
 }

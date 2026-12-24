@@ -1405,7 +1405,7 @@
  },
  "401920577": {
   "status": "ok",
-  "h1_book": "betus",
+  "book": "betus",
   "h1_total": 65.5,
   "teams": {
    "2599": {
