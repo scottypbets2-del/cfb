@@ -118,7 +118,28 @@ def main():
         refresh_market(games, mkt)
         json.dump(mkt, open(MKT, "w"), separators=(",", ":"))
 
-    mlines = {}
+    # the model's number, kept as of its last calculation before tip-off
+    sys.path.insert(0, os.path.dirname(__file__))
+    import nba_model
+    rp = os.path.join(ROOT, "docs", "data", "nba", "ratings.json")
+    R = nba_model.ratings_by_id() if os.path.exists(rp) else None
+    mp = os.path.join(ROOT, "data", "ratings", "nba", f"model_lines_{y}.json")
+    os.makedirs(os.path.dirname(mp), exist_ok=True)
+    mlines = json.load(open(mp)) if os.path.exists(mp) else {}
+    if R:
+        played = nba_model.last_played(nba_model.games())
+        for e in games:
+            if when(e) <= NOW:
+                continue
+            c = {x["ha"]: x for x in e["comps"]}
+            a, h = c.get("away"), c.get("home")
+            if a and h and a["id"] in R["teams"] and h["id"] in R["teams"]:
+                day = nba_model.et_day(e["date"])
+                p = nba_model.project(R, a["id"], h["id"], e["neutral"], nba_model.b2b(played, a["id"], day), nba_model.b2b(played, h["id"], day))
+                mlines[e["id"]] = {"home_spread": round(p["home_spread"], 2), "total": round(p["total"], 2),
+                                   "home_score": round(p["home_score"], 1), "away_score": round(p["away_score"], 1),
+                                   "at": NOW.isoformat(timespec="minutes")}
+        json.dump(mlines, open(mp, "w"), separators=(",", ":"))
     live = live_overlay([today])
     out = []
     for e in sorted(games, key=lambda e: e["date"]):

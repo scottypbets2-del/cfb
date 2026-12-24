@@ -26,13 +26,15 @@ jobs:
         run: LEAGUE=nba python tools/cbb_h1_live.py
       - name: Standings, games and team pages
         run: python scraper/nba.py
+      - name: NBA model (own ratings + ESPN BPI)
+        run: python system/nba_model.py
       - name: Homepage feed
         run: python system/nba_schedule.py
       - name: Save changes
         run: |
           git config user.name "nba-updater"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/data/nba data/history/nba_*.json data/lines/match_report_nba_*.json data/lines/h1_live_nba.json 2>/dev/null || git add docs/data/nba data/history/nba_*.json
+          git add docs/data/nba data/ratings/nba data/history/nba_*.json data/lines/match_report_nba_*.json data/lines/h1_live_nba.json 2>/dev/null || git add docs/data/nba data/ratings/nba data/history/nba_*.json
           if git diff --cached --quiet; then echo "No changes."; else
             git commit -qm "Update NBA $(date -u +'%Y-%m-%d %H:%M UTC')"
             for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
