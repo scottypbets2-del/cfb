@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:10+00:00",
+"updated": "2026-12-24T19:23+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-24.json",
 "sources_asof": {
@@ -57,10 +57,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": 1.0,
+"home_spread": 1.5,
 "total": 45.5
 },
-"edge_spread": -0.67,
+"edge_spread": -0.17,
 "edge_total": -1.77
 },
 {
