@@ -201,8 +201,31 @@
     "1H: Over by 15.5 (129 pts vs 113.5)",
     "2H O/U: Nuggets 12-14, Lakers 11-16"
    ]
+  },
+  {
+   "id": "401910185",
+   "date": "2026-12-24T03:00Z",
+   "game": "Mavericks @ Kings",
+   "away_id": "6",
+   "home_id": "23",
+   "half": "Mavericks 62, Kings 59",
+   "posted": "2026-12-24T04:17+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 3.5 (121 pts vs 117.5)",
+    "Table \"Over by 3.5\": O 103 - U 129, +15.7u",
+    "2H O/U: Mavericks 14-13, Kings 11-15"
+   ]
   }
  ],
- "updated": "2026-12-24T04:11+00:00",
+ "updated": "2026-12-24T04:17+00:00",
  "season": 2026
 }
