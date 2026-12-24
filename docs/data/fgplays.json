@@ -99,7 +99,7 @@
    "away_id": "24",
    "home_id": "204",
    "posted": "2026-12-23T19:31+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.5,
    "model_spread_home": -11.7,
    "model_total": 60.61,
@@ -111,7 +111,9 @@
    "system": "Prediction Model System 2",
    "why": [
     "Model: Oregon St -11.7 \u00b7 Market: Oregon St -1 \u00b7 Difference 10.7"
-   ]
+   ],
+   "result": -1.6500000000000001,
+   "final": "50-35"
   },
   {
    "id": "401915245",
@@ -120,7 +122,7 @@
    "away_id": "24",
    "home_id": "204",
    "posted": "2026-12-23T19:31+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -11.7,
    "model_total": 60.61,
@@ -132,10 +134,12 @@
    "why": [
     "Model total 60.6 \u00b7 Market 65 \u00b7 Difference 4.4",
     "O/U this season: Stanford 10-2, Oregon St 9-3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "50-35"
   }
  ],
- "updated": "2026-12-24T04:07+00:00",
+ "updated": "2026-12-24T04:09+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
