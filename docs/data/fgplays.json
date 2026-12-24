@@ -145,7 +145,7 @@
    "away_id": "2751",
    "home_id": "2655",
    "posted": "2026-12-24T14:31+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 1.7,
    "model_total": 43.73,
@@ -158,10 +158,12 @@
    "why": [
     "Model: Wyoming -1.7 \u00b7 Market: PK \u00b7 Difference 1.7",
     "ATS this season: Wyoming 7-5, Tulane 5-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "34-26"
   }
  ],
- "updated": "2026-12-24T22:58+00:00",
+ "updated": "2026-12-24T23:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
