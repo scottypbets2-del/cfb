@@ -1,5 +1,50 @@
 {
- "plays": [],
- "updated": "2026-12-24T01:33+00:00",
+ "plays": [
+  {
+   "id": "401910175",
+   "date": "2026-12-24T00:30Z",
+   "game": "Trail Blazers @ Celtics",
+   "away_id": "22",
+   "home_id": "2",
+   "half": "Trail Blazers 51, Celtics 40",
+   "posted": "2026-12-24T01:35+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "22",
+   "pick": "Trail Blazers 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Trail Blazers covered by 17 (Trail Blazers 51, Celtics 40, Trail Blazers +6)",
+    "2H ATS: Trail Blazers 15-13, Celtics 12-16"
+   ]
+  },
+  {
+   "id": "401910178",
+   "date": "2026-12-24T00:30Z",
+   "game": "Jazz @ Knicks",
+   "away_id": "26",
+   "home_id": "18",
+   "half": "Jazz 65, Knicks 59",
+   "posted": "2026-12-24T01:35+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "26",
+   "pick": "Jazz 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Jazz covered by 10.5 (Jazz 65, Knicks 59, Jazz +4.5)",
+    "2H ATS: Jazz 15-13, Knicks 10-16"
+   ]
+  }
+ ],
+ "updated": "2026-12-24T01:35+00:00",
  "season": 2026
 }

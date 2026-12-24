@@ -40,7 +40,7 @@
  },
  "401910175": {
   "status": "ok",
-  "h1_book": "betus",
+  "book": "betus",
   "h1_total": 111.5,
   "teams": {
    "22": {
@@ -92,7 +92,7 @@
  },
  "401910178": {
   "status": "ok",
-  "h1_book": "betus",
+  "book": "betus",
   "h1_total": 110.0,
   "teams": {
    "26": {
