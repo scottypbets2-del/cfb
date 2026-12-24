@@ -43,8 +43,30 @@
     "1H: Jazz covered by 10.5 (Jazz 65, Knicks 59, Jazz +4.5)",
     "2H ATS: Jazz 15-13, Knicks 10-16"
    ]
+  },
+  {
+   "id": "401910177",
+   "date": "2026-12-24T00:30Z",
+   "game": "Bulls @ Heat",
+   "away_id": "4",
+   "home_id": "14",
+   "half": "Bulls 64, Heat 55",
+   "posted": "2026-12-24T01:40+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "4",
+   "pick": "Bulls 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Bulls covered by 14.5 (Bulls 64, Heat 55, Bulls +5.5)",
+    "2H ATS: Bulls 17-11, Heat 10-18"
+   ]
   }
  ],
- "updated": "2026-12-24T01:35+00:00",
+ "updated": "2026-12-24T01:40+00:00",
  "season": 2026
 }

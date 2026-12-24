@@ -7286,7 +7286,83 @@
   "away": "Indiana Pacers",
   "home": "Phoenix Suns",
   "kickoff": "2026-12-24T02:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-24T01:40:09+00:00",
+    "mins_to_ko": 29.8,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Indiana Pacers": [
+        1.0,
+        -108
+       ],
+       "Phoenix Suns": [
+        -1.0,
+        -104
+       ]
+      },
+      "updated": "2026-12-24T01:39:01Z",
+      "total": {
+       "Over": [
+        109.0,
+        -104
+       ],
+       "Under": [
+        109.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Indiana Pacers": [
+        1.0,
+        -115
+       ],
+       "Phoenix Suns": [
+        -1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T01:39:46Z",
+      "total": {
+       "Over": [
+        109.0,
+        -115
+       ],
+       "Under": [
+        109.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Indiana Pacers": [
+        1.0,
+        -110
+       ],
+       "Phoenix Suns": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T01:38:23Z",
+      "total": {
+       "Over": [
+        109.0,
+        -105
+       ],
+       "Under": [
+        109.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7ad4333a30fe80a84de777d5dd36bf15": {
   "sport": "basketball_nba",
