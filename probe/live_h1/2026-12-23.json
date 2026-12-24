@@ -1382,6 +1382,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T02:05:26+00:00",
+    "mins_to_ko": 4.6,
+    "books": {
+     "betus": {
+      "spread": {
+       "Liberty Flames": [
+        -0.5,
+        -110
+       ],
+       "New Mexico Lobos": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:04:57Z",
+      "total": {
+       "Over": [
+        22.5,
+        -120
+       ],
+       "Under": [
+        22.5,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Liberty Flames": [
+        -2.5,
+        102
+       ],
+       "New Mexico Lobos": [
+        2.5,
+        -124
+       ]
+      },
+      "updated": "2026-12-24T02:04:37Z",
+      "total": {
+       "Over": [
+        22.5,
+        -116
+       ],
+       "Under": [
+        22.5,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Liberty Flames": [
+        -0.5,
+        -108
+       ],
+       "New Mexico Lobos": [
+        0.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-24T01:58:48Z",
+      "total": {
+       "Over": [
+        22.5,
+        -115
+       ],
+       "Under": [
+        22.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -7432,6 +7507,81 @@
        "Under": [
         109.0,
         -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-24T02:05:26+00:00",
+    "mins_to_ko": 4.6,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Indiana Pacers": [
+        1.0,
+        -116
+       ],
+       "Phoenix Suns": [
+        -1.0,
+        103
+       ]
+      },
+      "updated": "2026-12-24T02:04:38Z",
+      "total": {
+       "Over": [
+        109.0,
+        101
+       ],
+       "Under": [
+        109.0,
+        -116
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Indiana Pacers": [
+        1.0,
+        -115
+       ],
+       "Phoenix Suns": [
+        -1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T02:04:48Z",
+      "total": {
+       "Over": [
+        109.0,
+        -115
+       ],
+       "Under": [
+        109.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Indiana Pacers": [
+        0.5,
+        -110
+       ],
+       "Phoenix Suns": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T02:03:29Z",
+      "total": {
+       "Over": [
+        108.5,
+        -110
+       ],
+       "Under": [
+        108.5,
+        -110
        ]
       }
      }
