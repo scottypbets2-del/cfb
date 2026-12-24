@@ -99,7 +99,7 @@
    "away_id": "269",
    "home_id": "2086",
    "posted": "2026-12-23T18:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 5.9,
    "model_total": 145.23,
@@ -111,7 +111,9 @@
    "why": [
     "Model total 145.2 \u00b7 Market 146 \u00b7 Difference 0.8",
     "O/U this season: Marquette 2-11, Butler 5-8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "80-77"
   },
   {
    "id": "401911194",
@@ -197,7 +199,7 @@
    ]
   }
  ],
- "updated": "2026-12-24T01:08+00:00",
+ "updated": "2026-12-24T01:10+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
