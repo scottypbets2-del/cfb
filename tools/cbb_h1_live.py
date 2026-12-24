@@ -8,13 +8,14 @@ os.environ.setdefault("THEODDSAPI_KEY", "x")
 from cbb_api_fill import sim
 
 LG = os.environ.get("LEAGUE", "cbb")                # LEAGUE=nba: the same for the NBA
-ORDER = ["betonlineag", "betus", "bovada"]
+ORDER = ["betonlineag", "betus", "pinnacle"] if LG == "cfb" else ["betonlineag", "betus", "bovada"]   # football: same order as its 1st Half System
 OUT = os.path.join(ROOT, "data", "lines", f"h1_live_{LG}.json")
 out = json.load(open(OUT)) if os.path.exists(OUT) else {}
 
 hist = {}
 for f in glob.glob(os.path.join(ROOT, "data", "history", f"{LG}_*.json")):
-    for e in json.load(open(f))["games"]:
+    d = json.load(open(f))
+    for e in (d["games"] if isinstance(d, dict) else d):
         if len(e["comps"]) == 2:
             hist[e["id"]] = e
 recent = [e for e in hist.values() if e["date"] and e["date"] >= (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=10)).isoformat()]
@@ -22,7 +23,7 @@ recent = [e for e in hist.values() if e["date"] and e["date"] >= (dt.datetime.no
 n = 0
 for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "*.json")))[-7:]:
     for g in json.load(open(f)).values():
-        if g.get("sport") != ("basketball_nba" if LG == "nba" else "basketball_ncaab"):
+        if g.get("sport") != {"nba": "basketball_nba", "cfb": "americanfootball_ncaaf"}.get(LG, "basketball_ncaab"):
             continue
         pre = [s for s in g["snaps"] if s["mins_to_ko"] >= -1]
         close = None
@@ -51,6 +52,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "*.json")))[-7:
             continue
         home_c = [c for c in best["comps"] if c is not away_c][0]
         bk, sp, tot = close
+        if LG == "cfb" and best["id"] in out:      # football: keep what the halftime check already saved
+            continue
         out[best["id"]] = {"status": "ok", "h1_book": bk, "h1_total": tot,
                            "teams": {away_c["id"]: {"h1_spread": sp}, home_c["id"]: {"h1_spread": -sp}}}
         n += 1

@@ -31,6 +31,8 @@ jobs:
         run: python scraper/espn.py
       - name: Collect every game with quarter scores (past seasons are kept once saved)
         run: python scraper/history.py
+      - name: 1st-half closers from the live capture (any game the halftime check missed)
+        run: LEAGUE=cfb python tools/cbb_h1_live.py
       - name: Add betting lines and build each team's seasons
         run: python scraper/build.py
       - name: Save changes
