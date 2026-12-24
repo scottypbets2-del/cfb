@@ -6283,6 +6283,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T01:12:47+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Memphis Grizzlies": [
+        -3.5,
+        -105
+       ],
+       "Toronto Raptors": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T01:10:06Z",
+      "total": {
+       "Over": [
+        105.5,
+        -110
+       ],
+       "Under": [
+        105.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Memphis Grizzlies": [
+        -3.5,
+        -105
+       ],
+       "Toronto Raptors": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T01:12:42Z",
+      "total": {
+       "Over": [
+        106.0,
+        -110
+       ],
+       "Under": [
+        106.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Memphis Grizzlies": [
+        -3.5,
+        -103
+       ],
+       "Toronto Raptors": [
+        3.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-24T01:12:39Z",
+      "total": {
+       "Over": [
+        106.0,
+        100
+       ],
+       "Under": [
+        106.0,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
