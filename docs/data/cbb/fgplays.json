@@ -122,7 +122,7 @@
    "away_id": "2545",
    "home_id": "2168",
    "posted": "2026-12-23T19:02+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -13.6,
    "model_total": 151.07,
@@ -134,7 +134,9 @@
    "why": [
     "Model total 151.1 \u00b7 Market 142 \u00b7 Difference 9.1",
     "O/U this season: SE Louisiana 8-6, Dayton 8-5"
-   ]
+   ],
+   "result": -2.2,
+   "final": "54-71"
   },
   {
    "id": "401920577",
@@ -199,7 +201,7 @@
    ]
   }
  ],
- "updated": "2026-12-24T01:52+00:00",
+ "updated": "2026-12-24T01:54+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
