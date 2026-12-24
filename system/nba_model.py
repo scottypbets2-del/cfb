@@ -35,7 +35,7 @@ def games():
     """Finished NBA games between two NBA teams, oldest first."""
     teams = set(json.load(open(os.path.join(ROOT, "docs", "data", "nba", "teams.json")))["teams"])
     out = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "data", "history", "nba_*.json"))):
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "history", "nba_20*.json"))):
         for e in json.load(open(f))["games"]:
             c = {x["ha"]: x for x in e["comps"]}
             if not e.get("completed") or len(e["comps"]) != 2 or e.get("stype") not in (2, 3, 5):

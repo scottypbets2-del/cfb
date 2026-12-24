@@ -13,7 +13,7 @@ OUT = os.path.join(ROOT, "data", "lines", f"h1_live_{LG}.json")
 out = json.load(open(OUT)) if os.path.exists(OUT) else {}
 
 hist = {}
-for f in glob.glob(os.path.join(ROOT, "data", "history", f"{LG}_*.json")):
+for f in glob.glob(os.path.join(ROOT, "data", "history", f"{LG}_20*.json")):
     d = json.load(open(f))
     for e in (d["games"] if isinstance(d, dict) else d):
         if len(e["comps"]) == 2:
