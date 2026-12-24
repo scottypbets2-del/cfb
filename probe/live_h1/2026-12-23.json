@@ -923,6 +923,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T00:37:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        -110
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:35:37Z",
+      "total": {
+       "Over": [
+        33.5,
+        -110
+       ],
+       "Under": [
+        33.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        -105
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T00:36:01Z",
+      "total": {
+       "Over": [
+        33.5,
+        -105
+       ],
+       "Under": [
+        33.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        -103
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-24T00:34:04Z",
+      "total": {
+       "Over": [
+        33.5,
+        100
+       ],
+       "Under": [
+        33.5,
+        -120
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -3884,6 +3959,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T00:37:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Boston Celtics": [
+        -6.0,
+        -109
+       ],
+       "Portland Trail Blazers": [
+        6.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-24T00:36:04Z",
+      "total": {
+       "Over": [
+        111.5,
+        -106
+       ],
+       "Under": [
+        111.5,
+        -108
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Boston Celtics": [
+        -6.0,
+        -110
+       ],
+       "Portland Trail Blazers": [
+        6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:36:34Z",
+      "total": {
+       "Over": [
+        111.5,
+        -110
+       ],
+       "Under": [
+        111.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Boston Celtics": [
+        -6.0,
+        -110
+       ],
+       "Portland Trail Blazers": [
+        6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:35:16Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -3956,6 +4106,81 @@
        ]
       },
       "updated": "2026-12-24T00:08:37Z",
+      "total": {
+       "Over": [
+        111.5,
+        -115
+       ],
+       "Under": [
+        111.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-24T00:37:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Brooklyn Nets": [
+        6.5,
+        -102
+       ],
+       "San Antonio Spurs": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:36:55Z",
+      "total": {
+       "Over": [
+        111.5,
+        -110
+       ],
+       "Under": [
+        111.5,
+        -104
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Brooklyn Nets": [
+        6.5,
+        -110
+       ],
+       "San Antonio Spurs": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:36:34Z",
+      "total": {
+       "Over": [
+        111.5,
+        -105
+       ],
+       "Under": [
+        111.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Brooklyn Nets": [
+        6.5,
+        -105
+       ],
+       "San Antonio Spurs": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T00:36:42Z",
       "total": {
        "Over": [
         111.5,
@@ -4052,6 +4277,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T00:37:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "Chicago Bulls": [
+        5.5,
+        -115
+       ],
+       "Miami Heat": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T00:36:34Z",
+      "total": {
+       "Over": [
+        115.5,
+        -110
+       ],
+       "Under": [
+        115.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Chicago Bulls": [
+        5.0,
+        -102
+       ],
+       "Miami Heat": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:36:56Z",
+      "total": {
+       "Over": [
+        115.5,
+        -111
+       ],
+       "Under": [
+        115.5,
+        -103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Chicago Bulls": [
+        5.0,
+        -105
+       ],
+       "Miami Heat": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T00:36:59Z",
+      "total": {
+       "Over": [
+        116.0,
+        -105
+       ],
+       "Under": [
+        116.0,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4136,6 +4436,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T00:37:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Houston Rockets": [
+        -3.5,
+        -105
+       ],
+       "Philadelphia 76ers": [
+        3.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-24T00:36:40Z",
+      "total": {
+       "Over": [
+        109.5,
+        -115
+       ],
+       "Under": [
+        109.5,
+        100
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Houston Rockets": [
+        -3.5,
+        -110
+       ],
+       "Philadelphia 76ers": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:36:34Z",
+      "total": {
+       "Over": [
+        110.0,
+        -110
+       ],
+       "Under": [
+        110.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Houston Rockets": [
+        -3.5,
+        -110
+       ],
+       "Philadelphia 76ers": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:34:58Z",
+      "total": {
+       "Over": [
+        110.0,
+        -110
+       ],
+       "Under": [
+        110.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4208,6 +4583,81 @@
        ]
       },
       "updated": "2026-12-24T00:08:38Z",
+      "total": {
+       "Over": [
+        110.5,
+        -115
+       ],
+       "Under": [
+        110.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-24T00:37:03+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "betus": {
+      "spread": {
+       "New York Knicks": [
+        -4.5,
+        -110
+       ],
+       "Utah Jazz": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:36:34Z",
+      "total": {
+       "Over": [
+        110.0,
+        -110
+       ],
+       "Under": [
+        110.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "New York Knicks": [
+        -4.0,
+        -108
+       ],
+       "Utah Jazz": [
+        4.0,
+        -104
+       ]
+      },
+      "updated": "2026-12-24T00:36:56Z",
+      "total": {
+       "Over": [
+        111.0,
+        -103
+       ],
+       "Under": [
+        111.0,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "New York Knicks": [
+        -4.0,
+        -110
+       ],
+       "Utah Jazz": [
+        4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:36:04Z",
       "total": {
        "Over": [
         110.5,
