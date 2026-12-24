@@ -111,8 +111,53 @@
     "Table \"Over by 3\": O 125 - U 101, +13.9u",
     "2H O/U: Thunder 18-10, Pelicans 15-14"
    ]
+  },
+  {
+   "id": "401910180",
+   "date": "2026-12-24T01:00Z",
+   "game": "Raptors @ Grizzlies",
+   "away_id": "28",
+   "home_id": "29",
+   "half": "Raptors 52, Grizzlies 75",
+   "posted": "2026-12-24T02:18+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "29",
+   "pick": "Grizzlies 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Grizzlies covered by 19.5 (Raptors 52, Grizzlies 75, Raptors +3.5)",
+    "2H ATS: Grizzlies 21-10, Raptors 12-15"
+   ]
+  },
+  {
+   "id": "401910180",
+   "date": "2026-12-24T01:00Z",
+   "game": "Raptors @ Grizzlies",
+   "away_id": "28",
+   "home_id": "29",
+   "half": "Raptors 52, Grizzlies 75",
+   "posted": "2026-12-24T02:18+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 21 (127 pts vs 106)",
+    "Table \"Over by 21\": O 37 - U 12, +23.8u",
+    "2H O/U: Raptors 12-13, Grizzlies 14-17"
+   ]
   }
  ],
- "updated": "2026-12-24T02:11+00:00",
+ "updated": "2026-12-24T02:18+00:00",
  "season": 2026
 }
