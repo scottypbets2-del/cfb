@@ -179,8 +179,30 @@
     "Table \"Under by 8\": O 82 - U 99, +8.8u",
     "2H O/U: Pacers 11-17, Suns 14-13"
    ]
+  },
+  {
+   "id": "401910184",
+   "date": "2026-12-24T03:00Z",
+   "game": "Nuggets @ Lakers",
+   "away_id": "7",
+   "home_id": "13",
+   "half": "Nuggets 71, Lakers 58",
+   "posted": "2026-12-24T04:11+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 15.5 (129 pts vs 113.5)",
+    "2H O/U: Nuggets 12-14, Lakers 11-16"
+   ]
   }
  ],
- "updated": "2026-12-24T04:09+00:00",
+ "updated": "2026-12-24T04:11+00:00",
  "season": 2026
 }
