@@ -698,6 +698,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T00:01:33+00:00",
+    "mins_to_ko": 28.4,
+    "books": {
+     "betus": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        -110
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:01:14Z",
+      "total": {
+       "Over": [
+        33.5,
+        -110
+       ],
+       "Under": [
+        33.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        -101
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -119
+       ]
+      },
+      "updated": "2026-12-24T00:01:00Z",
+      "total": {
+       "Over": [
+        33.5,
+        -102
+       ],
+       "Under": [
+        33.5,
+        -119
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oregon State Beavers": [
+        -0.5,
+        100
+       ],
+       "Stanford Cardinal": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-23T23:59:31Z",
+      "total": {
+       "Over": [
+        33.5,
+        -103
+       ],
+       "Under": [
+        33.5,
+        -117
+       ]
+      }
+     }
+    }
    }
   ]
  },
