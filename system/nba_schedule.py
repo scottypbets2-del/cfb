@@ -135,7 +135,8 @@ def main():
             a, h = c.get("away"), c.get("home")
             if a and h and a["id"] in R["teams"] and h["id"] in R["teams"]:
                 day = nba_model.et_day(e["date"])
-                p = nba_model.project(R, a["id"], h["id"], e["neutral"], nba_model.b2b(played, a["id"], day), nba_model.b2b(played, h["id"], day))
+                p = nba_model.project(R, a["id"], h["id"], e["neutral"], nba_model.b2b(played, a["id"], day), nba_model.b2b(played, h["id"], day),
+                                     nba_model.three_in_four(played, a["id"], day), nba_model.three_in_four(played, h["id"], day))
                 mlines[e["id"]] = {"home_spread": round(p["home_spread"], 2), "total": round(p["total"], 2),
                                    "home_score": round(p["home_score"], 1), "away_score": round(p["away_score"], 1),
                                    "at": NOW.isoformat(timespec="minutes")}

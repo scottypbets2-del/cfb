@@ -22,12 +22,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install numpy
+      - run: pip install -q numpy scipy
       - name: Live 1st-half closers
         run: LEAGUE=nba python tools/cbb_h1_live.py
       - name: Standings, games and team pages
         run: python scraper/nba.py
-      - name: NBA model (own ratings + ESPN BPI)
+      - name: New box scores (who played, minutes)
+        run: MAXMIN=20 python tools/nba_box.py 2027
+      - name: NBA model (players + team ratings + ESPN BPI, with the injury report)
         run: python system/nba_model.py
       - name: Homepage feed
         run: python system/nba_schedule.py
