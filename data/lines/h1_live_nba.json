@@ -1,0 +1,28 @@
+{
+ "401910172": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 112.5,
+  "teams": {
+   "8": {
+    "h1_spread": 1.0
+   },
+   "1": {
+    "h1_spread": -1.0
+   }
+  }
+ },
+ "401910173": {
+  "status": "ok",
+  "book": "betus",
+  "h1_total": 107.5,
+  "teams": {
+   "30": {
+    "h1_spread": 1.5
+   },
+   "19": {
+    "h1_spread": -1.5
+   }
+  }
+ }
+}

@@ -6058,6 +6058,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T01:06:24+00:00",
+    "mins_to_ko": 3.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Memphis Grizzlies": [
+        -3.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T01:05:44Z",
+      "total": {
+       "Over": [
+        105.5,
+        -115
+       ],
+       "Under": [
+        105.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Memphis Grizzlies": [
+        -3.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T01:05:30Z",
+      "total": {
+       "Over": [
+        106.0,
+        -110
+       ],
+       "Under": [
+        106.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Memphis Grizzlies": [
+        -3.5,
+        -105
+       ],
+       "Toronto Raptors": [
+        3.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-24T01:05:53Z",
+      "total": {
+       "Over": [
+        106.0,
+        -102
+       ],
+       "Under": [
+        106.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6217,6 +6292,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T01:06:24+00:00",
+    "mins_to_ko": 3.6,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Milwaukee Bucks": [
+        6.5,
+        -104
+       ],
+       "Minnesota Timberwolves": [
+        -6.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-24T01:05:54Z",
+      "total": {
+       "Over": [
+        111.0,
+        -104
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Milwaukee Bucks": [
+        6.5,
+        -105
+       ],
+       "Minnesota Timberwolves": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T01:04:28Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Milwaukee Bucks": [
+        6.5,
+        -105
+       ],
+       "Minnesota Timberwolves": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T01:05:30Z",
+      "total": {
+       "Over": [
+        110.5,
+        -115
+       ],
+       "Under": [
+        110.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6364,6 +6514,81 @@
        ]
       },
       "updated": "2026-12-24T00:40:09Z",
+      "total": {
+       "Over": [
+        110.5,
+        -108
+       ],
+       "Under": [
+        110.5,
+        -106
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-24T01:06:24+00:00",
+    "mins_to_ko": 3.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "New Orleans Pelicans": [
+        0.5,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T01:04:36Z",
+      "total": {
+       "Over": [
+        110.5,
+        -110
+       ],
+       "Under": [
+        110.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "New Orleans Pelicans": [
+        1.0,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T01:05:30Z",
+      "total": {
+       "Over": [
+        110.0,
+        -115
+       ],
+       "Under": [
+        110.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "New Orleans Pelicans": [
+        0.5,
+        -104
+       ],
+       "Oklahoma City Thunder": [
+        -0.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-24T01:05:53Z",
       "total": {
        "Over": [
         110.5,
