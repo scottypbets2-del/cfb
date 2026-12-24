@@ -166,7 +166,7 @@
    "away_id": "70",
    "home_id": "9",
    "posted": "2026-12-23T20:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -16.1,
    "model_total": 151.28,
@@ -178,7 +178,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Arizona St -16.1 \u00b7 Market: Arizona St -21.5 \u00b7 Difference 5.4"
-   ]
+   ],
+   "result": 1.0,
+   "final": "60-72"
   },
   {
    "id": "401921738",
@@ -187,7 +189,7 @@
    "away_id": "70",
    "home_id": "9",
    "posted": "2026-12-23T20:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -16.1,
    "model_total": 151.28,
@@ -198,10 +200,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 151.3 \u00b7 Market 145 \u00b7 Difference 6.3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "60-72"
   }
  ],
- "updated": "2026-12-24T02:53+00:00",
+ "updated": "2026-12-24T03:04+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
