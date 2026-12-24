@@ -2730,6 +2730,81 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-24T00:07:49+00:00",
+    "mins_to_ko": 2.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Atlanta Hawks": [
+        -1.0,
+        -115
+       ],
+       "Detroit Pistons": [
+        1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T00:07:25Z",
+      "total": {
+       "Over": [
+        113.0,
+        -115
+       ],
+       "Under": [
+        113.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Atlanta Hawks": [
+        -1.0,
+        -115
+       ],
+       "Detroit Pistons": [
+        1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T00:07:04Z",
+      "total": {
+       "Over": [
+        112.5,
+        -110
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Atlanta Hawks": [
+        -1.0,
+        -109
+       ],
+       "Detroit Pistons": [
+        1.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-24T00:07:42Z",
+      "total": {
+       "Over": [
+        112.5,
+        -115
+       ],
+       "Under": [
+        112.5,
+        100
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2862,6 +2937,81 @@
        "Under": [
         107.5,
         -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charlotte Hornets": [
+        2.0,
+        -110
+       ],
+       "Orlando Magic": [
+        -2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-24T00:05:11Z",
+      "total": {
+       "Over": [
+        107.5,
+        -115
+       ],
+       "Under": [
+        107.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-24T00:07:49+00:00",
+    "mins_to_ko": 2.2,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Charlotte Hornets": [
+        2.0,
+        -106
+       ],
+       "Orlando Magic": [
+        -2.0,
+        -106
+       ]
+      },
+      "updated": "2026-12-24T00:07:43Z",
+      "total": {
+       "Over": [
+        108.0,
+        -104
+       ],
+       "Under": [
+        108.0,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte Hornets": [
+        1.5,
+        -105
+       ],
+       "Orlando Magic": [
+        -1.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T00:07:04Z",
+      "total": {
+       "Over": [
+        107.5,
+        100
+       ],
+       "Under": [
+        107.5,
+        -120
        ]
       }
      },
@@ -3036,6 +3186,81 @@
        ]
       },
       "updated": "2026-12-24T00:05:27Z",
+      "total": {
+       "Over": [
+        110.0,
+        -110
+       ],
+       "Under": [
+        110.0,
+        -104
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-24T00:07:49+00:00",
+    "mins_to_ko": 2.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Cleveland Cavaliers": [
+        -5.0,
+        -105
+       ],
+       "Washington Wizards": [
+        5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-24T00:06:50Z",
+      "total": {
+       "Over": [
+        110.0,
+        -115
+       ],
+       "Under": [
+        110.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cleveland Cavaliers": [
+        -5.0,
+        -115
+       ],
+       "Washington Wizards": [
+        5.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-24T00:07:04Z",
+      "total": {
+       "Over": [
+        110.0,
+        -105
+       ],
+       "Under": [
+        110.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cleveland Cavaliers": [
+        -5.0,
+        -109
+       ],
+       "Washington Wizards": [
+        5.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-24T00:07:41Z",
       "total": {
        "Over": [
         110.0,
