@@ -103,6 +103,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-25T16:58:24+00:00",
+    "mins_to_ko": 1.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "New York Knicks": [
+        2.5,
+        -110
+       ],
+       "San Antonio Spurs": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T16:56:35Z",
+      "total": {
+       "Over": [
+        109.0,
+        -110
+       ],
+       "Under": [
+        109.0,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "New York Knicks": [
+        2.5,
+        -110
+       ],
+       "San Antonio Spurs": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T16:57:55Z",
+      "total": {
+       "Over": [
+        108.5,
+        -115
+       ],
+       "Under": [
+        108.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "New York Knicks": [
+        2.5,
+        -108
+       ],
+       "San Antonio Spurs": [
+        -2.5,
+        -104
+       ]
+      },
+      "updated": "2026-12-25T16:57:41Z",
+      "total": {
+       "Over": [
+        108.5,
+        -117
+       ],
+       "Under": [
+        108.5,
+        102
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "New York Knicks": [
+        2.5,
+        -110
+       ],
+       "San Antonio Spurs": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T16:57:41Z",
+      "total": {
+       "Over": [
+        108.5,
+        -115
+       ],
+       "Under": [
+        108.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
