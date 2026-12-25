@@ -1,0 +1,11 @@
+{
+ "plays": [],
+ "updated": "2026-12-25T03:28+00:00",
+ "rules": {
+  "pm1": 5.0,
+  "pm2": 10.0,
+  "record_gap": 2,
+  "window_min": 60,
+  "check_min": 15
+ }
+}
