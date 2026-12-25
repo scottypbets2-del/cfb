@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T23:52+00:00",
+"updated": "2026-12-25T00:58+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-24.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874416",
-"date": "2026-12-25T00:00Z",
-"neutral": true,
-"note": "Sheraton Hawai\u02bbi Bowl",
-"venue": "Clarence T.C. Ching Athletics Complex",
-"away": {
-"id": "21",
-"short": "San Diego St",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
-},
-"home": {
-"id": "2439",
-"short": "UNLV",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -3.46,
-"total": 50.38,
-"home_score": 26.92,
-"away_score": 23.46
-},
-"flags": [],
-"market": {
-"home_spread": -7.0,
-"total": 50.5
-},
-"edge_spread": -3.54,
-"edge_total": -0.12
-},
 {
 "id": "401874417",
 "date": "2026-12-26T17:00Z",
