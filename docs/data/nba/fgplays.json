@@ -1,6 +1,29 @@
 {
- "plays": [],
- "updated": "2026-12-25T13:12+00:00",
+ "plays": [
+  {
+   "stars_out": [],
+   "id": "401909097",
+   "date": "2026-12-25T17:00Z",
+   "game": "Spurs @ Knicks",
+   "away_id": "24",
+   "home_id": "18",
+   "posted": "2026-12-25T16:45+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 5.2,
+   "model_total": 205.77,
+   "market": "total",
+   "side": "under",
+   "line": 212.0,
+   "pick": "Under 212",
+   "system": "Master Play",
+   "why": [
+    "Model total 205.8 \u00b7 Market 212 \u00b7 Difference 6.2",
+    "O/U this season: Spurs 12-20, Knicks 13-17"
+   ]
+  }
+ ],
+ "updated": "2026-12-25T16:45+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T15:57+00:00",
+"updated": "2026-12-25T16:45+00:00",
 "date": "2026-12-25",
 "hca": 1.092,
 "b2b": 2.866,
@@ -1031,10 +1031,24 @@
 "rating": 2.04,
 "off": 2.33,
 "def": 0.04,
-"p_off": 2.61,
-"p_def": 1.13,
-"lineup_adj": 0.34,
-"gtd": null,
+"p_off": 2.55,
+"p_def": 0.64,
+"lineup_adj": -0.37,
+"gtd": {
+"players": [
+"Naji Marshall"
+],
+"in": {
+"p_off": 2.492,
+"p_def": 0.189,
+"lineup_adj": -1.019
+},
+"out": {
+"p_off": 2.613,
+"p_def": 1.131,
+"lineup_adj": 0.343
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1083,7 +1097,7 @@
 "id": "4278594",
 "name": "Naji Marshall",
 "min": 21.3,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4593125",
@@ -1551,9 +1565,9 @@
 "rating": -0.14,
 "off": -2.68,
 "def": 2.75,
-"p_off": -0.9,
-"p_def": 3.86,
-"lineup_adj": -3.38,
+"p_off": -0.84,
+"p_def": 3.52,
+"lineup_adj": -3.28,
 "gtd": null,
 "stars_out": [
 "Franz Wagner"
@@ -1623,7 +1637,7 @@
 "id": "5239561",
 "name": "Jase Richardson",
 "min": 10.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4397204",
@@ -1961,10 +1975,24 @@
 "rating": -1.41,
 "off": -0.8,
 "def": -0.38,
-"p_off": -1.3,
-"p_def": -1.09,
-"lineup_adj": -2.5,
-"gtd": null,
+"p_off": -1.19,
+"p_def": -0.84,
+"lineup_adj": -2.02,
+"gtd": {
+"players": [
+"Jamison Battle"
+],
+"in": {
+"p_off": -1.09,
+"p_def": -0.62,
+"lineup_adj": -1.567
+},
+"out": {
+"p_off": -1.296,
+"p_def": -1.085,
+"lineup_adj": -2.505
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2019,7 +2047,7 @@
 "id": "4431893",
 "name": "Jamison Battle",
 "min": 21.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4279143",
@@ -2067,10 +2095,24 @@
 "rating": -1.42,
 "off": 3.72,
 "def": -4.73,
-"p_off": 3.08,
-"p_def": -1.08,
-"lineup_adj": 0.37,
-"gtd": null,
+"p_off": 2.38,
+"p_def": -1.11,
+"lineup_adj": 1.74,
+"gtd": {
+"players": [
+"Patrick Williams"
+],
+"in": {
+"p_off": 2.03,
+"p_def": -1.091,
+"lineup_adj": 2.316
+},
+"out": {
+"p_off": 2.752,
+"p_def": -1.135,
+"lineup_adj": 1.119
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2119,7 +2161,7 @@
 "id": "4431687",
 "name": "Patrick Williams",
 "min": 20.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "2990984",
@@ -2143,7 +2185,7 @@
 "id": "5242496",
 "name": "Noa Essengue",
 "min": 14.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5044385",
@@ -2312,18 +2354,19 @@
 "rating": -1.95,
 "off": -5.42,
 "def": 3.52,
-"p_off": -3.22,
-"p_def": 3.9,
-"lineup_adj": 0.33,
+"p_off": -4.05,
+"p_def": 4.58,
+"lineup_adj": -0.33,
 "gtd": {
 "players": [
+"Moussa Diabate",
 "Grayson Allen",
 "Coby White"
 ],
 "in": {
-"p_off": -3.098,
-"p_def": 3.794,
-"lineup_adj": -0.184
+"p_off": -4.521,
+"p_def": 4.957,
+"lineup_adj": -1.241
 },
 "out": {
 "p_off": -3.384,
@@ -2349,7 +2392,7 @@
 "id": "4433249",
 "name": "Moussa Diabate",
 "min": 28.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3135045",
@@ -2723,22 +2766,23 @@
 "rating": -5.9,
 "off": -3.7,
 "def": -2.11,
-"p_off": -3.76,
-"p_def": 0.12,
-"lineup_adj": 2.97,
+"p_off": -4.44,
+"p_def": -0.25,
+"lineup_adj": 2.92,
 "gtd": {
 "players": [
-"Darius Garland"
+"Darius Garland",
+"Keaton Wagler"
 ],
 "in": {
-"p_off": -2.861,
-"p_def": -0.475,
-"lineup_adj": 1.659
+"p_off": -4.082,
+"p_def": -1.007,
+"lineup_adj": 1.666
 },
 "out": {
-"p_off": -4.792,
-"p_def": 0.812,
-"lineup_adj": 4.483
+"p_off": -4.885,
+"p_def": 0.694,
+"lineup_adj": 4.477
 }
 },
 "stars_out": [],
@@ -2777,7 +2821,7 @@
 "id": "5254165",
 "name": "Keaton Wagler",
 "min": 22.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4702352",
@@ -2807,7 +2851,7 @@
 "id": "4432170",
 "name": "Isaiah Jackson",
 "min": 14.4,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4398390",
