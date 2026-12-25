@@ -48,9 +48,35 @@
     "Model: Celtics -8.5 \u00b7 Market: Celtics -6.5 \u00b7 Difference 2.0",
     "ATS this season: Heat 12-18, Celtics 16-14"
    ]
+  },
+  {
+   "stars_out": [
+    "Luka Doncic"
+   ],
+   "id": "401909099",
+   "date": "2026-12-25T22:00Z",
+   "game": "76ers @ Lakers",
+   "away_id": "20",
+   "home_id": "13",
+   "posted": "2026-12-25T21:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.2,
+   "model_total": 223.23,
+   "market": "spread",
+   "side": "home",
+   "team_id": "13",
+   "line": -1.0,
+   "pick": "Lakers -1",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Lakers -5.2 \u00b7 Market: Lakers -1 \u00b7 Difference 4.2",
+    "ATS this season: 76ers 13-17, Lakers 19-11",
+    "Game-time decision: LeBron James (play holds with or without)"
+   ]
   }
  ],
- "updated": "2026-12-25T20:50+00:00",
+ "updated": "2026-12-25T21:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
