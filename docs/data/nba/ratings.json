@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T13:08+00:00",
+"updated": "2026-12-25T15:57+00:00",
 "date": "2026-12-25",
 "hca": 1.092,
 "b2b": 2.866,
@@ -29,7 +29,7 @@
 "t34": -0.822,
 "level_adj": -2.392
 },
-"injured_listed": 115,
+"injured_listed": 114,
 "teams": [
 {
 "id": "2",
@@ -745,7 +745,7 @@
 "id": "1",
 "name": "Atlanta Hawks",
 "own": 3.04,
-"bpi": 2.319,
+"bpi": 2.32,
 "rating": 2.82,
 "off": 1.97,
 "def": 1.18,
@@ -1237,10 +1237,24 @@
 "rating": 1.53,
 "off": -0.29,
 "def": 1.97,
-"p_off": -1.23,
-"p_def": 4.71,
-"lineup_adj": -4.34,
-"gtd": null,
+"p_off": -1.32,
+"p_def": 3.83,
+"lineup_adj": -2.67,
+"gtd": {
+"players": [
+"Ja Morant"
+],
+"in": {
+"p_off": -1.402,
+"p_def": 3.04,
+"lineup_adj": -1.186
+},
+"out": {
+"p_off": -1.229,
+"p_def": 4.711,
+"lineup_adj": -4.339
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1259,7 +1273,7 @@
 "id": "4279888",
 "name": "Ja Morant",
 "min": 31.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3995",
@@ -1425,9 +1439,9 @@
 "rating": 0.64,
 "off": 1.23,
 "def": 0.26,
-"p_off": 1.56,
-"p_def": 2.25,
-"lineup_adj": -2.42,
+"p_off": 1.48,
+"p_def": 2.23,
+"lineup_adj": -2.5,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -1495,7 +1509,7 @@
 "id": "5105854",
 "name": "Braden Smith",
 "min": 13.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "2580365",
@@ -2613,17 +2627,31 @@
 "rating": -5.14,
 "off": -2.11,
 "def": -3.35,
-"p_off": -3.04,
-"p_def": -2.4,
+"p_off": -2.49,
+"p_def": -1.51,
 "lineup_adj": -1.09,
-"gtd": null,
+"gtd": {
+"players": [
+"Anthony Davis"
+],
+"in": {
+"p_off": -2.019,
+"p_def": -0.74,
+"lineup_adj": -1.084
+},
+"out": {
+"p_off": -3.041,
+"p_def": -2.401,
+"lineup_adj": -1.087
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "6583",
 "name": "Anthony Davis",
 "min": 34.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5142718",
@@ -2805,21 +2833,35 @@
 "id": "3",
 "name": "New Orleans Pelicans",
 "own": -6.17,
-"bpi": -6.077,
+"bpi": -6.078,
 "rating": -6.14,
 "off": -0.85,
 "def": -5.44,
-"p_off": -3.78,
-"p_def": -1.38,
-"lineup_adj": -0.75,
-"gtd": null,
+"p_off": -2.66,
+"p_def": -1.61,
+"lineup_adj": 0.76,
+"gtd": {
+"players": [
+"Zion Williamson"
+],
+"in": {
+"p_off": -1.686,
+"p_def": -1.81,
+"lineup_adj": 2.083
+},
+"out": {
+"p_off": -3.782,
+"p_def": -1.378,
+"lineup_adj": -0.747
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "4395628",
 "name": "Zion Williamson",
 "min": 34.4,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4278104",
@@ -2893,7 +2935,7 @@
 "id": "15",
 "name": "Milwaukee Bucks",
 "own": -8.37,
-"bpi": -9.012,
+"bpi": -9.013,
 "rating": -8.56,
 "off": -2.23,
 "def": -6.2,
@@ -2999,7 +3041,7 @@
 "id": "23",
 "name": "Sacramento Kings",
 "own": -10.12,
-"bpi": -10.519,
+"bpi": -10.52,
 "rating": -10.24,
 "off": -4.99,
 "def": -5.08,
