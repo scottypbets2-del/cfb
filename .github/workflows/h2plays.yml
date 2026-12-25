@@ -12,6 +12,7 @@ on:
       test_1h_alert: {description: "Send a test 1st Half alert to the phone", type: boolean, default: false}
       test_cbb2h_alert: {description: "Send a test college basketball 2nd Half alert", type: boolean, default: false}
       test_cbbfg_alert: {description: "Send a test college basketball Full Game alert", type: boolean, default: false}
+      test_nbafg_alert: {description: "Send a test NBA Full Game alert", type: boolean, default: false}
       test_nba2h_alert: {description: "Send a test NBA 2nd Half alert", type: boolean, default: false}
       test_cbb1h_alert: {description: "Send a test college basketball 1st Half alert", type: boolean, default: false}
       minutes: {description: "How long to keep checking (minutes)", type: string, default: "300"}
@@ -71,6 +72,16 @@ jobs:
           PY
         env:
           NTFY_TOPIC_CBB1H: ${{ secrets.NTFY_TOPIC_CBB1H }}
+      - name: Test NBA Full Game alert (manual)
+        if: inputs.test_nbafg_alert
+        run: |
+          SPORT=nba python - <<'PY'
+          import sys; sys.path.insert(0, "system")
+          import fgplays
+          fgplays.notify({"pick": "Test alert", "units": 1, "system": "System Plays 1", "game": "NBA Full Game Plays", "why": ["If you see this, the alerts work."]})
+          PY
+        env:
+          NTFY_TOPIC_NBAFG: ${{ secrets.NTFY_TOPIC_NBAFG }}
       - name: Test NBA 2nd Half alert (manual)
         if: inputs.test_nba2h_alert
         run: SPORT=nba python system/h2plays.py
@@ -88,4 +99,5 @@ jobs:
           NTFY_TOPIC_CBBFG: ${{ secrets.NTFY_TOPIC_CBBFG }}
           NTFY_TOPIC_CBB1H: ${{ secrets.NTFY_TOPIC_CBB1H }}
           NTFY_TOPIC_NBA2H: ${{ secrets.NTFY_TOPIC_NBA2H }}
+          NTFY_TOPIC_NBAFG: ${{ secrets.NTFY_TOPIC_NBAFG }}
           LOOP_SECONDS_MIN: ${{ inputs.minutes || '300' }}

@@ -15,8 +15,16 @@ import json, os, glob, datetime as dt, urllib.request
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 PM1, PM2, GAP, WINDOW_MIN = 5.0, 10.0, 2, 300          # alert 5 hours before kickoff
 NOW = dt.datetime.now(dt.timezone.utc)
-CBB = os.environ.get("SPORT", "cfb") == "cbb"          # SPORT=cbb: the same rules for college basketball
-if CBB:
+SPORTNAME = os.environ.get("SPORT", "cfb")
+CBB = SPORTNAME == "cbb"                               # SPORT=cbb: the same rules for college basketball
+NBA = SPORTNAME == "nba"                               # SPORT=nba: the same rules, posted 60 min before tip, checked again at 15
+CHECK_MIN = 15
+if NBA:
+    WINDOW_MIN = 60
+    OUT = os.path.join(ROOT, "docs", "data", "nba", "fgplays.json")
+    TEAMS = os.path.join(ROOT, "docs", "data", "nba", "teams")
+    TOPICS, TAG = ("NTFY_TOPIC_NBAFG",), "basketball"
+elif CBB:
     OUT = os.path.join(ROOT, "docs", "data", "cbb", "fgplays.json")
     TEAMS = os.path.join(ROOT, "docs", "data", "cbb", "teams")
     TOPICS, TAG = ("NTFY_TOPIC_CBBFG",), "basketball"
@@ -27,8 +35,8 @@ else:
 
 
 def cbb_projections():
-    """Basketball: model and market come from the homepage feed (docs/data/cbb/schedule.json)."""
-    S = json.load(open(os.path.join(ROOT, "docs", "data", "cbb", "schedule.json")))
+    """Basketball: model and market come from the homepage feed (docs/data/cbb|nba/schedule.json)."""
+    S = json.load(open(os.path.join(ROOT, "docs", "data", SPORTNAME, "schedule.json")))
     games = []
     for g in S.get("games", []):
         m, k = g.get("model"), g.get("line") or {}
@@ -40,13 +48,13 @@ def cbb_projections():
     return {"updated": S["updated"], "games": games}
 
 
-def notify(p):
+def notify(p, title=None):
     # its own ntfy topic when NTFY_TOPIC_FG is set (secret NTFY_TOPIC_FGCFB); otherwise the 2nd Half System's topic
     topic = next((os.environ[t].strip() for t in TOPICS if os.environ.get(t, "").strip()), "")
     if not topic: return
     body = (f"{p['pick']} ({p['units']:g}u)\n{p['game']}\n" + "\n".join(p["why"])).encode()
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body, method="POST",
-                                 headers={"Title": f"{p['system']} - {p['units']:g} UNIT{'S' if p['units'] != 1 else ''} - {p['pick']}",
+                                 headers={"Title": title or f"{p['system']} - {p['units']:g} UNIT{'S' if p['units'] != 1 else ''} - {p['pick']}",
                                           "Priority": "high", "Tags": TAG})
     try: urllib.request.urlopen(req, timeout=20).read()
     except Exception as e: print("ntfy error", e)
@@ -91,10 +99,15 @@ def decide(edge, sp1_side, model_side):
     return None
 
 
+def recheck(g, market):
+    """NBA: inside the last 15 minutes, a posted play is evaluated again (the result decides confirm / pull)."""
+    return NBA and 0 < g.get("_mins", 999) <= CHECK_MIN
+
+
 def main():
     store = json.load(open(OUT)) if os.path.exists(OUT) else {"plays": []}
     seen = {(p["id"], p["market"]) for p in store["plays"]}
-    P = cbb_projections() if CBB else json.load(open(os.path.join(ROOT, "docs", "data", "projections.json")))
+    P = cbb_projections() if (CBB or NBA) else json.load(open(os.path.join(ROOT, "docs", "data", "projections.json")))
     fresh = (NOW - dt.datetime.fromisoformat(P["updated"].replace("Z", "+00:00"))).total_seconds() < 75 * 60
     ats, ou = season_records()
     new = []
@@ -102,6 +115,7 @@ def main():
         start = dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
         mins = (start - NOW).total_seconds() / 60
         if not (0 < mins <= WINDOW_MIN) or not fresh or not g.get("market"): continue
+        g["_mins"] = mins
         m, k = g["model"], g["market"]
         a, h = g["away"]["short"], g["home"]["short"]
         base = {"id": g["id"], "date": g["date"], "game": f"{a} @ {h}" if not g["neutral"] else f"{a} vs {h}",
@@ -109,7 +123,7 @@ def main():
                 "status": "pending", "units": 1, "model_spread_home": round(m["home_spread"], 1), "model_total": m.get("total")}
         es = g.get("edge_spread")
         ha, hh = ats.get(g["away"]["id"], (0, 0)), ats.get(g["home"]["id"], (0, 0))
-        if es is not None and (g["id"], "spread") not in seen:
+        if es is not None and ((g["id"], "spread") not in seen or recheck(g, "spread")):
             sp1 = "home" if (hh[0] - hh[1] >= GAP and ha[0] - ha[1] <= -GAP) else "away" if (ha[0] - ha[1] >= GAP and hh[0] - hh[1] <= -GAP) else None
             d = decide(es, sp1, "home" if es > 0 else "away")
             if d:
@@ -125,7 +139,7 @@ def main():
                                 pick=f"{team} {fmt(line)}", units=units, system=sysname, why=why))
         et = g.get("edge_total")
         oa, oh = ou.get(g["away"]["id"], (0, 0)), ou.get(g["home"]["id"], (0, 0))
-        if et is not None and (g["id"], "total") not in seen:
+        if et is not None and ((g["id"], "total") not in seen or recheck(g, "total")):
             sp1 = "over" if (oa[0] - oa[1] >= GAP and oh[0] - oh[1] >= GAP) else "under" if (oa[1] - oa[0] >= GAP and oh[1] - oh[0] >= GAP) else None
             d = decide(et, sp1, "over" if et > 0 else "under")
             if d:
@@ -134,11 +148,27 @@ def main():
                 if sp1: why.append(f"O/U this season: {a} {oa[0]}-{oa[1]}, {h} {oh[0]}-{oh[1]}")
                 new.append(dict(base, market="total", side=side, line=k["total"], pick=f"{side.title()} {k['total']:g}",
                                 units=units, system=sysname, why=why))
+    # NBA: plays already posted get one more look 15 minutes before tip (late injury news)
+    if NBA:
+        ingame = {(p["id"], p["market"]): p for p in new}
+        checked = {g["id"] for g in P.get("games", []) if 0 < g.get("_mins", 999) <= CHECK_MIN}
+        for p in store["plays"]:
+            if p["status"] != "pending" or p.get("check") or p["id"] not in checked: continue
+            q = ingame.get((p["id"], p["market"]))
+            if q and q["side"] == p["side"] and q["units"] >= 1:
+                p["check"] = "confirmed"; p["check_note"] = q["why"][0]
+                notify(p, f"CONFIRMED - {p['pick']} ({p['units']:g}u)")
+            else:
+                p["check"] = "pulled"; p["status"] = "pulled"; p["result"] = 0
+                p["check_note"] = (q["why"][0] if q else "No longer fits the system at 15 minutes before tip")
+                notify(dict(p, why=[p["check_note"]]), f"PULLED - {p['pick']}")
+            print("CHECK", p["check"], p["pick"], p["game"])
+        new = [p for p in new if (p["id"], p["market"]) not in seen]
     for p in new:
         print("FULL GAME PLAY", p["pick"], p["game"]); notify(p)
     store["plays"] += new
     # grade with final scores against the line each play was posted at
-    sp = os.path.join(ROOT, "docs", "data", "cbb", "schedule.json") if CBB else os.path.join(ROOT, "docs", "data", "schedule_season.json")
+    sp = os.path.join(ROOT, "docs", "data", SPORTNAME, "schedule.json") if (CBB or NBA) else os.path.join(ROOT, "docs", "data", "schedule_season.json")
     sched = {g["id"]: g for g in json.load(open(sp)).get("games", [])}
     for p in store["plays"]:
         if p["status"] != "pending": continue
@@ -156,7 +186,7 @@ def main():
         p["result"] = 0 if r == 0 else (p["units"] if r > 0 else -1.1 * p["units"])
         p["final"] = f"{int(sa)}-{int(sh)}"
     store["updated"] = NOW.isoformat(timespec="minutes")
-    store["rules"] = {"pm1": PM1, "pm2": PM2, "record_gap": GAP, "window_min": WINDOW_MIN}
+    store["rules"] = {"pm1": PM1, "pm2": PM2, "record_gap": GAP, "window_min": WINDOW_MIN, **({"check_min": CHECK_MIN} if NBA else {})}
     json.dump(store, open(OUT, "w"), indent=1)
     print(f"{len(new)} new full game plays; {sum(p['status'] == 'pending' for p in store['plays'])} pending")
 
