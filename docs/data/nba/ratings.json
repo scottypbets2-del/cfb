@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T21:11+00:00",
+"updated": "2026-12-25T21:26+00:00",
 "date": "2026-12-25",
 "hca": 1.092,
 "b2b": 2.866,
@@ -29,7 +29,7 @@
 "t34": -0.822,
 "level_adj": -2.392
 },
-"injured_listed": 114,
+"injured_listed": 113,
 "teams": [
 {
 "id": "2",
@@ -2213,24 +2213,10 @@
 "rating": -1.68,
 "off": -2.04,
 "def": -0.36,
-"p_off": -2.75,
-"p_def": 0.35,
+"p_off": -3.73,
+"p_def": 1.22,
 "lineup_adj": -2.88,
-"gtd": {
-"players": [
-"LeBron James"
-],
-"in": {
-"p_off": -3.729,
-"p_def": 1.216,
-"lineup_adj": -2.878
-},
-"out": {
-"p_off": -1.636,
-"p_def": -0.628,
-"lineup_adj": -2.884
-}
-},
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2249,7 +2235,7 @@
 "id": "1966",
 "name": "LeBron James",
 "min": 33.2,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "3059318",

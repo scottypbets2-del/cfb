@@ -611,7 +611,106 @@
   "away": "Philadelphia 76ers",
   "home": "Los Angeles Lakers",
   "kickoff": "2026-12-25T22:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-25T21:30:28+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -0.5,
+        -115
+       ],
+       "Philadelphia 76ers": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-25T21:30:28Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -0.5,
+        -110
+       ],
+       "Philadelphia 76ers": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T21:29:20Z",
+      "total": {
+       "Over": [
+        114.0,
+        -105
+       ],
+       "Under": [
+        114.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -0.5,
+        -111
+       ],
+       "Philadelphia 76ers": [
+        0.5,
+        -101
+       ]
+      },
+      "updated": "2026-12-25T21:29:28Z",
+      "total": {
+       "Over": [
+        113.5,
+        -109
+       ],
+       "Under": [
+        113.5,
+        -106
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -0.5,
+        -110
+       ],
+       "Philadelphia 76ers": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T21:29:41Z",
+      "total": {
+       "Over": [
+        114.0,
+        -105
+       ],
+       "Under": [
+        114.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "2b7218aa25cf98318a40e6f2469a5c5d": {
   "sport": "basketball_nba",
