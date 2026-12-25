@@ -504,7 +504,106 @@
   "away": "Miami Heat",
   "home": "Boston Celtics",
   "kickoff": "2026-12-25T19:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-25T19:00:15+00:00",
+    "mins_to_ko": 29.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Boston Celtics": [
+        -3.5,
+        -110
+       ],
+       "Miami Heat": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T18:58:18Z",
+      "total": {
+       "Over": [
+        116.5,
+        -110
+       ],
+       "Under": [
+        116.5,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Boston Celtics": [
+        -3.5,
+        -110
+       ],
+       "Miami Heat": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T18:59:48Z",
+      "total": {
+       "Over": [
+        116.5,
+        -110
+       ],
+       "Under": [
+        116.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Boston Celtics": [
+        -3.5,
+        -102
+       ],
+       "Miami Heat": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T18:59:25Z",
+      "total": {
+       "Over": [
+        117.0,
+        102
+       ],
+       "Under": [
+        117.0,
+        -117
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Boston Celtics": [
+        -3.5,
+        -110
+       ],
+       "Miami Heat": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-25T19:00:14Z",
+      "total": {
+       "Over": [
+        116.5,
+        -110
+       ],
+       "Under": [
+        116.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "dfd908bad3a3bfcae9e08bf128273b18": {
   "sport": "basketball_nba",
