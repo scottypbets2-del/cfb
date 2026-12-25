@@ -116,6 +116,15 @@ def decide_all(g, market, sp1, k):
     return next(r for r in res if r[0] == u)
 
 
+def stars_out(g):
+    """NBA: top-20 on/off players ruled out for either team tonight (tracked to judge star-absence plays)."""
+    try:
+        R = {t["id"]: t for t in json.load(open(os.path.join(ROOT, "docs", "data", "nba", "ratings.json")))["teams"]}
+    except Exception:
+        return []
+    return (R.get(g["away"]["id"]) or {}).get("stars_out", []) + (R.get(g["home"]["id"]) or {}).get("stars_out", [])
+
+
 def recheck(g, market):
     """NBA: inside the last 15 minutes, a posted play is evaluated again (the result decides confirm / pull)."""
     return NBA and 0 < g.get("_mins", 999) <= CHECK_MIN
@@ -135,7 +144,7 @@ def main():
         g["_mins"] = mins
         m, k = g["model"], g["market"]
         a, h = g["away"]["short"], g["home"]["short"]
-        base = {"id": g["id"], "date": g["date"], "game": f"{a} @ {h}" if not g["neutral"] else f"{a} vs {h}",
+        base = {**({"stars_out": stars_out(g)} if NBA else {}), "id": g["id"], "date": g["date"], "game": f"{a} @ {h}" if not g["neutral"] else f"{a} vs {h}",
                 "away_id": g["away"]["id"], "home_id": g["home"]["id"], "posted": NOW.isoformat(timespec="minutes"),
                 "status": "pending", "units": 1, "model_spread_home": round(m["home_spread"], 1), "model_total": m.get("total")}
         es = g.get("edge_spread")

@@ -288,6 +288,8 @@ def main():
         print("injury report not available:", e, file=sys.stderr); inj = {}
     pnames = json.load(open(os.path.join(ROOT, "data", "history", "nba_players.json")))
     V = onoff_values(BG, today + dt.timedelta(days=1)); U = usual_minutes(BG, today + dt.timedelta(days=1))
+    regular = {p for p, m in PM["mins"].items() if m >= 20}
+    top20 = set(sorted((p for p in V if p in regular), key=lambda p: -V[p])[:20])      # for tracking star absences
     LU = lineups(PM, today, inj, pnames, V, U)
     # game-time decisions: each Day-To-Day/Questionable player with 15+ minutes, team priced with all of them in / all out
     gtd = {}
@@ -313,6 +315,7 @@ def main():
                      "off": round(r["off"], 2), "def": round(r["def"], 2),
                      "p_off": round(lu["p_off"], 2) if lu else None, "p_def": round(lu["p_def"], 2) if lu else None,
                      "lineup_adj": round(lu["lineup_adj"], 2) if lu else 0, "gtd": gtd.get(tid),
+                     "stars_out": [p["name"] for p in (lu.get("players") or []) if p["status"] == "Out" and p["id"] in top20],
                      "lineup": lu.get("players", [])})
     rows.sort(key=lambda r: -r["rating"])
     out = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "date": today.isoformat(),
