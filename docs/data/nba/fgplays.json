@@ -73,10 +73,12 @@
     "Model: Lakers -5.2 \u00b7 Market: Lakers -1 \u00b7 Difference 4.2",
     "ATS this season: 76ers 13-17, Lakers 19-11",
     "Game-time decision: LeBron James (play holds with or without)"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model: Lakers -5.3 \u00b7 Market: Lakers -1.5 \u00b7 Difference 3.8"
   }
  ],
- "updated": "2026-12-25T21:43+00:00",
+ "updated": "2026-12-25T21:45+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
