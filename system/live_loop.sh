@@ -24,7 +24,7 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   python system/schedule.py >/dev/null 2>&1 || true
   if [ $((i % 15)) -eq 0 ]; then MARKET=1 python system/cbb_schedule.py || true; else python system/cbb_schedule.py >/dev/null 2>&1 || true; fi   # basketball homepage feed
   if [ $((i % 7)) -eq 0 ]; then python system/nba_model.py >/dev/null 2>&1 || true; fi   # NBA injury report + lineups about every 15 minutes
-  if [ $((i % 15)) -eq 0 ]; then MARKET=1 python system/nba_schedule.py || true; else python system/nba_schedule.py >/dev/null 2>&1 || true; fi   # NBA homepage feed
+  if [ $((i % 7)) -eq 0 ]; then MARKET=1 python system/nba_schedule.py || true; else python system/nba_schedule.py >/dev/null 2>&1 || true; fi   # NBA homepage feed
   SPORT=cbb python system/fgplays.py || true          # college basketball Full Game plays (same rules)
   SPORT=nba python system/fgplays.py || true          # NBA Full Game System: 60 minutes before tip, re-checked at 15
   python system/fgplays.py || true                    # Full Game System: alerts 5 hours before kickoff, grading after
