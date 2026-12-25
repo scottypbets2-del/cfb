@@ -8,7 +8,7 @@
    "away_id": "24",
    "home_id": "18",
    "posted": "2026-12-25T16:45+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": 5.2,
    "model_total": 205.77,
@@ -22,7 +22,9 @@
     "O/U this season: Spurs 12-20, Knicks 13-17"
    ],
    "check": "confirmed",
-   "check_note": "Model total 205.8 \u00b7 Market 212 \u00b7 Difference 6.2"
+   "check_note": "Model total 205.8 \u00b7 Market 212 \u00b7 Difference 6.2",
+   "result": 2.0,
+   "final": "93-91"
   },
   {
    "stars_out": [],
@@ -48,7 +50,7 @@
    ]
   }
  ],
- "updated": "2026-12-25T19:10+00:00",
+ "updated": "2026-12-25T20:42+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
