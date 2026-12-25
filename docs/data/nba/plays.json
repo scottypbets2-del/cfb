@@ -254,8 +254,30 @@
    "h2_line": 110.5,
    "final": "117-111",
    "result": 1
+  },
+  {
+   "id": "401909097",
+   "date": "2026-12-25T17:00Z",
+   "game": "Spurs @ Knicks",
+   "away_id": "24",
+   "home_id": "18",
+   "half": "Spurs 54, Knicks 42",
+   "posted": "2026-12-25T18:14+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "24",
+   "pick": "Spurs 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Spurs covered by 9.5 (Spurs 54, Knicks 42, Spurs -2.5)",
+    "2H ATS: Spurs 17-15, Knicks 10-17"
+   ]
   }
  ],
- "updated": "2026-12-25T18:07+00:00",
+ "updated": "2026-12-25T18:14+00:00",
  "season": 2026
 }
