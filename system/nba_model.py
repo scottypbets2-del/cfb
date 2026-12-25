@@ -25,7 +25,8 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
 
 SET = {"half_life": 60, "ridge": 1.0, "level_half_life": 7, "total_bias": -0.8, "w_own": 0.7, "w_bpi": 0.3,
-       "p_half_life": 120, "p_ridge": 6.0, "p_min_half_life": 20, "p_total_bias": -1.0, "w_player": 0.7}
+       "p_half_life": 120, "p_ridge": 6.0, "p_min_half_life": 20, "p_total_bias": -1.0, "w_player": 0.7,
+       "onoff_half_life": 180, "onoff_prior_min": 400, "w_lineup": 0.25}
 OUT = os.path.join(ROOT, "docs", "data", "nba", "ratings.json")
 
 
@@ -171,6 +172,37 @@ def fit_players(BG, day, played, S=SET):
             "mins": mins, "last_team": last_team}
 
 
+def onoff_values(BG, day, S=SET):
+    """Each player's on/off per 48 minutes: team margin with him on the floor minus with him off,
+    minutes- and recency-weighted, shrunk toward 0 by 400 minutes of average play."""
+    acc = {}
+    for r in BG:
+        if r["day"] >= day: continue
+        w = 0.5 ** ((day - r["day"]).days / S["onoff_half_life"])
+        if w < 0.03: continue
+        for side in ("home", "away"):
+            t = r["box"][r[side]]; Lg = sum(p[1] for p in t["p"]) / 5 or 48
+            margin = (r["hs"] - r["as"]) * (1 if side == "home" else -1)
+            for pid, m, pm, st in t["p"]:
+                if m < 4 or Lg - m < 4: continue
+                oo = pm / m * 48 - (margin - pm) / (Lg - m) * 48
+                a = acc.setdefault(pid, [0.0, 0.0]); a[0] += w * m * oo; a[1] += w * m
+    return {p: a / (b + S["onoff_prior_min"]) for p, (a, b) in acc.items()}
+
+
+def usual_minutes(BG, day, H=20):
+    """team -> {player: recency-weighted minutes per team game, 0 for games he missed} over the last 60 days"""
+    tg, pm_ = {}, {}
+    for r in BG:
+        if r["day"] >= day or (day - r["day"]).days > 60: continue
+        w = 0.5 ** ((day - r["day"]).days / H)
+        for tid, t in r["box"].items():
+            tg[tid] = tg.get(tid, 0) + w
+            d = pm_.setdefault(tid, {})
+            for pid, m, _, _ in t["p"]: d[pid] = d.get(pid, 0) + w * m
+    return {t: {p: v / tg[t] for p, v in d.items()} for t, d in pm_.items()}
+
+
 def injuries():
     from espn import get
     d = get("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries")
@@ -183,13 +215,16 @@ def injuries():
     return out
 
 
-def lineups(PM, day, inj, names):
-    """Each team's expected players tonight with minutes share, and the lineup's offense/defense rating."""
+def lineups(PM, day, inj, names, V=None, U=None, force=None):
+    """Each team's expected players tonight with minutes share, the lineup's offense/defense rating and
+    its on/off adjustment vs the team's usual minutes. force = {player_id: 0 or 1} overrides the injury report."""
     out = {}
+    V, U, force = V or {}, U or {}, force or {}
     for pid, (tid, last) in PM["last_team"].items():
         if (day - last).days > 15 or pid not in PM["off"]: continue
         st = inj.get(pid)
-        if st == "Out": f = 0.0
+        if pid in force: f = float(force[pid])
+        elif st == "Out": f = 0.0
         elif st and st != "Active": f = 0.5
         else: f = 1.0
         out.setdefault(tid, []).append({"id": pid, "name": names.get(pid), "min": round(PM["mins"].get(pid, 0), 1), "status": st, "f": f})
@@ -198,8 +233,12 @@ def lineups(PM, day, inj, names):
         tot = sum(p["min"] * p["f"] for p in pl) or 1
         off = sum(5 * p["min"] * p["f"] / tot * PM["off"][p["id"]] for p in pl)
         de = sum(5 * p["min"] * p["f"] / tot * PM["def"][p["id"]] for p in pl)
+        tonight = {p["id"]: 240 * p["min"] * p["f"] / tot for p in pl}
+        base = U.get(tid, {})
+        adj = sum(V.get(k, 0) * (tonight.get(k, 0) - base.get(k, 0)) / 48 for k in set(base) | set(tonight))
         pl.sort(key=lambda p: -p["min"])
-        res[tid] = {"p_off": off, "p_def": de, "players": [{k: v for k, v in p.items() if k != "f"} for p in pl if p["min"] >= 5]}
+        res[tid] = {"p_off": off, "p_def": de, "lineup_adj": adj,
+                    "players": [{k: v for k, v in p.items() if k != "f"} for p in pl if p["min"] >= 5]}
     return res
 
 
@@ -224,6 +263,7 @@ def project(R, away, home, neutral=False, b2b_away=0, b2b_home=0, t34_away=0, t3
     else:
         o_margin, total = t_margin, t_total
     margin = R["w_own"] * o_margin + R["w_bpi"] * ((H["bpi"] - A["bpi"]) + edges) if have_bpi else o_margin
+    margin += R.get("w_lineup", 0) * ((H.get("lineup_adj") or 0) - (A.get("lineup_adj") or 0))   # who is in or out tonight
     return {"home_spread": -margin, "total": total, "home_score": (total + margin) / 2, "away_score": (total - margin) / 2}
 
 
@@ -247,7 +287,18 @@ def main():
     except Exception as e:
         print("injury report not available:", e, file=sys.stderr); inj = {}
     pnames = json.load(open(os.path.join(ROOT, "data", "history", "nba_players.json")))
-    LU = lineups(PM, today, inj, pnames)
+    V = onoff_values(BG, today + dt.timedelta(days=1)); U = usual_minutes(BG, today + dt.timedelta(days=1))
+    LU = lineups(PM, today, inj, pnames, V, U)
+    # game-time decisions: each Day-To-Day/Questionable player with 15+ minutes, team priced with all of them in / all out
+    gtd = {}
+    for tid, lu in LU.items():
+        ids = [p["id"] for p in lu["players"] if p["status"] and p["status"] not in ("Out", "Active") and p["min"] >= 15]
+        if ids:
+            ins = lineups(PM, today, inj, pnames, V, U, {i: 1 for i in ids}).get(tid)
+            outs = lineups(PM, today, inj, pnames, V, U, {i: 0 for i in ids}).get(tid)
+            gtd[tid] = {"players": [pnames.get(i) for i in ids],
+                        "in": {k: round(ins[k], 3) for k in ("p_off", "p_def", "lineup_adj")},
+                        "out": {k: round(outs[k], 3) for k in ("p_off", "p_def", "lineup_adj")}}
     past = [r for r in G if r["day"] <= today]
     tot = np.array([r["hs"] + r["as"] for r in past], float); age = np.array([(today + dt.timedelta(days=1) - r["day"]).days for r in past], float)
     lv = lambda hl: float((0.5 ** (age / hl) * tot).sum() / (0.5 ** (age / hl)).sum())
@@ -261,6 +312,7 @@ def main():
                      "rating": round(SET["w_own"] * r["own"] + SET["w_bpi"] * b, 2) if b is not None else round(r["own"], 2),
                      "off": round(r["off"], 2), "def": round(r["def"], 2),
                      "p_off": round(lu["p_off"], 2) if lu else None, "p_def": round(lu["p_def"], 2) if lu else None,
+                     "lineup_adj": round(lu["lineup_adj"], 2) if lu else 0, "gtd": gtd.get(tid),
                      "lineup": lu.get("players", [])})
     rows.sort(key=lambda r: -r["rating"])
     out = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "date": today.isoformat(),

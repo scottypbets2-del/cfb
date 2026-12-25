@@ -99,6 +99,23 @@ def decide(edge, sp1_side, model_side):
     return None
 
 
+def decide_all(g, market, sp1, k):
+    """NBA game-time decisions: the play must qualify, on the same side, with each questionable player in and out.
+    Units = the smallest across the versions."""
+    m = g["model"]
+    edges = [k["home_spread"] - m["home_spread"]] if market == "spread" else [m["total"] - k["total"]]
+    for alt in m.get("alt") or []:
+        edges.append(k["home_spread"] - alt["home_spread"] if market == "spread" else alt["total"] - k["total"])
+    res = []
+    for e in edges:
+        side = ("home" if e > 0 else "away") if market == "spread" else ("over" if e > 0 else "under")
+        res.append(decide(e, sp1, side))
+    if any(r is None for r in res) or len({r[2] for r in res}) != 1:
+        return None
+    u = min(r[0] for r in res)
+    return next(r for r in res if r[0] == u)
+
+
 def recheck(g, market):
     """NBA: inside the last 15 minutes, a posted play is evaluated again (the result decides confirm / pull)."""
     return NBA and 0 < g.get("_mins", 999) <= CHECK_MIN
@@ -125,7 +142,7 @@ def main():
         ha, hh = ats.get(g["away"]["id"], (0, 0)), ats.get(g["home"]["id"], (0, 0))
         if es is not None and ((g["id"], "spread") not in seen or recheck(g, "spread")):
             sp1 = "home" if (hh[0] - hh[1] >= GAP and ha[0] - ha[1] <= -GAP) else "away" if (ha[0] - ha[1] >= GAP and hh[0] - hh[1] <= -GAP) else None
-            d = decide(es, sp1, "home" if es > 0 else "away")
+            d = decide_all(g, "spread", sp1, k) if NBA else decide(es, sp1, "home" if es > 0 else "away")
             if d:
                 units, sysname, side = d
                 home = side == "home"
@@ -135,17 +152,19 @@ def main():
                 why = [f"Model: {mfav} -{abs(m['home_spread']):.1f} · Market: " + (f"{h if k['home_spread'] < 0 else a} -{abs(k['home_spread']):g}" if k['home_spread'] else "PK") +
                        f" · Difference {abs(es):.1f}"]
                 if sp1: why.append(f"ATS this season: {a} {ha[0]}-{ha[1]}, {h} {hh[0]}-{hh[1]}")
+                if m.get("gtd"): why.append("Game-time decision: " + ", ".join(m["gtd"]) + " (play holds with or without)")
                 new.append(dict(base, market="spread", side=side, team_id=g["home" if home else "away"]["id"], line=line,
                                 pick=f"{team} {fmt(line)}", units=units, system=sysname, why=why))
         et = g.get("edge_total")
         oa, oh = ou.get(g["away"]["id"], (0, 0)), ou.get(g["home"]["id"], (0, 0))
         if et is not None and ((g["id"], "total") not in seen or recheck(g, "total")):
             sp1 = "over" if (oa[0] - oa[1] >= GAP and oh[0] - oh[1] >= GAP) else "under" if (oa[1] - oa[0] >= GAP and oh[1] - oh[0] >= GAP) else None
-            d = decide(et, sp1, "over" if et > 0 else "under")
+            d = decide_all(g, "total", sp1, k) if NBA else decide(et, sp1, "over" if et > 0 else "under")
             if d:
                 units, sysname, side = d
                 why = [f"Model total {m['total']:.1f} · Market {k['total']:g} · Difference {abs(et):.1f}"]
                 if sp1: why.append(f"O/U this season: {a} {oa[0]}-{oa[1]}, {h} {oh[0]}-{oh[1]}")
+                if m.get("gtd"): why.append("Game-time decision: " + ", ".join(m["gtd"]) + " (play holds with or without)")
                 new.append(dict(base, market="total", side=side, line=k["total"], pick=f"{side.title()} {k['total']:g}",
                                 units=units, system=sysname, why=why))
     # NBA: plays already posted get one more look 15 minutes before tip (late injury news)

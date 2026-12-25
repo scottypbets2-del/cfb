@@ -140,6 +140,20 @@ def main():
                 mlines[e["id"]] = {"home_spread": round(p["home_spread"], 2), "total": round(p["total"], 2),
                                    "home_score": round(p["home_score"], 1), "away_score": round(p["away_score"], 1),
                                    "at": NOW.isoformat(timespec="minutes")}
+                # game-time decisions: price every in/out combination of each team's questionable players
+                ga, gh = R["teams"][a["id"]].get("gtd"), R["teams"][h["id"]].get("gtd")
+                if ga or gh:
+                    alts, who = [], (ga or {}).get("players", []) + (gh or {}).get("players", [])
+                    for sa in (["in", "out"] if ga else [None]):
+                        for sh in (["in", "out"] if gh else [None]):
+                            T = dict(R); T["teams"] = dict(R["teams"])
+                            if sa: T["teams"][a["id"]] = dict(R["teams"][a["id"]], **ga[sa])
+                            if sh: T["teams"][h["id"]] = dict(R["teams"][h["id"]], **gh[sh])
+                            q = nba_model.project(T, a["id"], h["id"], e["neutral"], nba_model.b2b(played, a["id"], day), nba_model.b2b(played, h["id"], day),
+                                                  nba_model.three_in_four(played, a["id"], day), nba_model.three_in_four(played, h["id"], day))
+                            alts.append({"away": sa, "home": sh, "home_spread": round(q["home_spread"], 2), "total": round(q["total"], 2)})
+                    mlines[e["id"]]["gtd"] = who
+                    mlines[e["id"]]["alt"] = alts
         json.dump(mlines, open(mp, "w"), separators=(",", ":"))
     live = live_overlay([today])
     out = []
