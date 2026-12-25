@@ -23,9 +23,32 @@
    ],
    "check": "confirmed",
    "check_note": "Model total 205.8 \u00b7 Market 212 \u00b7 Difference 6.2"
+  },
+  {
+   "stars_out": [],
+   "id": "401909098",
+   "date": "2026-12-25T19:30Z",
+   "game": "Heat @ Celtics",
+   "away_id": "14",
+   "home_id": "2",
+   "posted": "2026-12-25T18:30+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.5,
+   "model_total": 225.84,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2",
+   "line": -6.5,
+   "pick": "Celtics -6.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Celtics -8.5 \u00b7 Market: Celtics -6.5 \u00b7 Difference 2.0",
+    "ATS this season: Heat 12-18, Celtics 16-14"
+   ]
   }
  ],
- "updated": "2026-12-25T18:28+00:00",
+ "updated": "2026-12-25T18:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
