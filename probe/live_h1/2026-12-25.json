@@ -1012,6 +1012,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-26T01:12:20+00:00",
+    "mins_to_ko": 0.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Minnesota Timberwolves": [
+        -2.0,
+        -115
+       ],
+       "Oklahoma City Thunder": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T01:10:56Z",
+      "total": {
+       "Over": [
+        110.0,
+        -120
+       ],
+       "Under": [
+        110.0,
+        100
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Minnesota Timberwolves": [
+        -2.0,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-26T01:10:13Z",
+      "total": {
+       "Over": [
+        109.0,
+        -115
+       ],
+       "Under": [
+        109.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Minnesota Timberwolves": [
+        -2.5,
+        100
+       ],
+       "Oklahoma City Thunder": [
+        2.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-26T01:11:39Z",
+      "total": {
+       "Over": [
+        110.0,
+        -108
+       ],
+       "Under": [
+        110.0,
+        -108
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Minnesota Timberwolves": [
+        -2.0,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-26T01:11:38Z",
+      "total": {
+       "Over": [
+        109.5,
+        -115
+       ],
+       "Under": [
+        109.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
