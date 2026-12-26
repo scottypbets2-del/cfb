@@ -1,7 +1,7 @@
 {
-"updated": "2026-12-26T12:49+00:00",
+"updated": "2026-12-26T14:14+00:00",
 "season": 2026,
-"sources_file": "sources_2026-12-25.json",
+"sources_file": "sources_2026-12-26.json",
 "sources_asof": {
 "sagarin": "December 19 Saturday - Week 16",
 "fpi": null,
@@ -58,10 +58,10 @@
 "flags": [],
 "market": {
 "home_spread": -3.0,
-"total": 43.5
+"total": 44.5
 },
 "edge_spread": 2.17,
-"edge_total": 5.8
+"edge_total": 4.8
 },
 {
 "id": "401874418",
@@ -156,10 +156,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": 3.5,
+"home_spread": 4.0,
 "total": 44.0
 },
-"edge_spread": 4.18,
+"edge_spread": 4.68,
 "edge_total": 5.4
 },
 {
