@@ -132,9 +132,32 @@
    "check_note": "Model total 223.5 \u00b7 Market 221 \u00b7 Difference 2.5",
    "result": -1.1,
    "final": "113-123"
+  },
+  {
+   "stars_out": [],
+   "id": "401910189",
+   "date": "2026-12-26T22:00Z",
+   "game": "Pacers @ Jazz",
+   "away_id": "11",
+   "home_id": "26",
+   "posted": "2026-12-26T21:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.0,
+   "model_total": 231.24,
+   "market": "total",
+   "side": "under",
+   "line": 232.0,
+   "pick": "Under 232",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 231.2 \u00b7 Market 232 \u00b7 Difference 0.8",
+    "O/U this season: Pacers 13-17, Jazz 13-17",
+    "Game-time decision: Lauri Markkanen, Jusuf Nurkic (play holds with or without)"
+   ]
   }
  ],
- "updated": "2026-12-26T20:57+00:00",
+ "updated": "2026-12-26T21:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
