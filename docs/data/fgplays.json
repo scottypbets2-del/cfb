@@ -161,9 +161,29 @@
    ],
    "result": 1.0,
    "final": "34-26"
+  },
+  {
+   "id": "401874417",
+   "date": "2026-12-26T17:00Z",
+   "game": "Virginia vs Northwestern",
+   "away_id": "258",
+   "home_id": "77",
+   "posted": "2026-12-26T12:49+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.2,
+   "model_total": 49.3,
+   "market": "total",
+   "side": "over",
+   "line": 43.5,
+   "pick": "Over 43.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 49.3 \u00b7 Market 43.5 \u00b7 Difference 5.8"
+   ]
   }
  ],
- "updated": "2026-12-26T09:57+00:00",
+ "updated": "2026-12-26T12:49+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
