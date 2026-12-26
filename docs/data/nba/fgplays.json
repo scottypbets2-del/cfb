@@ -34,7 +34,7 @@
    "away_id": "14",
    "home_id": "2",
    "posted": "2026-12-25T18:30+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -8.5,
    "model_total": 225.84,
@@ -47,7 +47,9 @@
    "why": [
     "Model: Celtics -8.5 \u00b7 Market: Celtics -6.5 \u00b7 Difference 2.0",
     "ATS this season: Heat 12-18, Celtics 16-14"
-   ]
+   ],
+   "result": 1.0,
+   "final": "85-131"
   },
   {
    "stars_out": [
@@ -59,7 +61,7 @@
    "away_id": "20",
    "home_id": "13",
    "posted": "2026-12-25T21:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -5.2,
    "model_total": 223.23,
@@ -75,10 +77,35 @@
     "Game-time decision: LeBron James (play holds with or without)"
    ],
    "check": "confirmed",
-   "check_note": "Model: Lakers -5.3 \u00b7 Market: Lakers -1.5 \u00b7 Difference 3.8"
+   "check_note": "Model: Lakers -5.3 \u00b7 Market: Lakers -1.5 \u00b7 Difference 3.8",
+   "result": -1.1,
+   "final": "126-104"
+  },
+  {
+   "stars_out": [],
+   "id": "401909100",
+   "date": "2026-12-26T01:00Z",
+   "game": "Thunder @ Timberwolves",
+   "away_id": "25",
+   "home_id": "16",
+   "posted": "2026-12-26T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.7,
+   "model_total": 221.37,
+   "market": "spread",
+   "side": "home",
+   "team_id": "16",
+   "line": -3.5,
+   "pick": "Timberwolves -3.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Timberwolves -5.7 \u00b7 Market: Timberwolves -3.5 \u00b7 Difference 2.2",
+    "ATS this season: Thunder 12-18, Timberwolves 18-13"
+   ]
   }
  ],
- "updated": "2026-12-25T21:53+00:00",
+ "updated": "2026-12-26T00:59+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
