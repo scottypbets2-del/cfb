@@ -938,7 +938,106 @@
   "away": "Charlotte Hornets",
   "home": "Atlanta Hawks",
   "kickoff": "2026-12-26T20:40:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-26T20:40:57+00:00",
+    "mins_to_ko": -0.6,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Atlanta Hawks": [
+        -2.5,
+        -110
+       ],
+       "Charlotte Hornets": [
+        2.5,
+        -102
+       ]
+      },
+      "updated": "2026-12-26T20:40:41Z",
+      "total": {
+       "Over": [
+        107.5,
+        -116
+       ],
+       "Under": [
+        107.5,
+        101
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Atlanta Hawks": [
+        -2.5,
+        -115
+       ],
+       "Charlotte Hornets": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T20:38:38Z",
+      "total": {
+       "Over": [
+        108.0,
+        -110
+       ],
+       "Under": [
+        108.0,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Atlanta Hawks": [
+        -2.5,
+        -115
+       ],
+       "Charlotte Hornets": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T20:40:26Z",
+      "total": {
+       "Over": [
+        108.5,
+        -110
+       ],
+       "Under": [
+        108.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Atlanta Hawks": [
+        -2.5,
+        -115
+       ],
+       "Charlotte Hornets": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T20:40:53Z",
+      "total": {
+       "Over": [
+        108.5,
+        -110
+       ],
+       "Under": [
+        108.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "6d44f442ccd625d5aa74066003030039": {
   "sport": "basketball_nba",
