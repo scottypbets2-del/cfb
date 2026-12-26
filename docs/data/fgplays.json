@@ -245,9 +245,31 @@
    "why": [
     "Model: North Carolina -1.2 \u00b7 Market: North Carolina -7.5 \u00b7 Difference 6.3"
    ]
+  },
+  {
+   "id": "401874420",
+   "date": "2026-12-26T22:30Z",
+   "game": "Marshall vs C Michigan",
+   "away_id": "276",
+   "home_id": "2117",
+   "posted": "2026-12-26T17:31+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -0.7,
+   "model_total": 49.4,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2117",
+   "line": 4.5,
+   "pick": "C Michigan +4.5",
+   "system": "Master Play",
+   "why": [
+    "Model: C Michigan -0.7 \u00b7 Market: Marshall -4.5 \u00b7 Difference 5.2",
+    "ATS this season: Marshall 4-8, C Michigan 7-5"
+   ]
   }
  ],
- "updated": "2026-12-26T17:29+00:00",
+ "updated": "2026-12-26T17:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
