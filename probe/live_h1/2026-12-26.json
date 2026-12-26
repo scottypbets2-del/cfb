@@ -504,6 +504,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-26T19:03:50+00:00",
+    "mins_to_ko": -0.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "James Madison Dukes": [
+        -6.5,
+        -120
+       ],
+       "Pittsburgh Panthers": [
+        6.5,
+        100
+       ]
+      },
+      "updated": "2026-12-26T19:02:54Z",
+      "total": {
+       "Over": [
+        24.0,
+        -110
+       ],
+       "Under": [
+        24.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "James Madison Dukes": [
+        -6.5,
+        -115
+       ],
+       "Pittsburgh Panthers": [
+        6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T19:03:09Z",
+      "total": {
+       "Over": [
+        24.0,
+        -110
+       ],
+       "Under": [
+        24.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "James Madison Dukes": [
+        -4.5,
+        -123
+       ],
+       "Pittsburgh Panthers": [
+        4.5,
+        106
+       ]
+      },
+      "updated": "2026-12-26T19:02:59Z",
+      "total": {
+       "Over": [
+        26.5,
+        108
+       ],
+       "Under": [
+        26.5,
+        -131
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "James Madison Dukes": [
+        -6.5,
+        -112
+       ],
+       "Pittsburgh Panthers": [
+        6.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-26T19:03:01Z",
+      "total": {
+       "Over": [
+        26.5,
+        110
+       ],
+       "Under": [
+        26.5,
+        -130
+       ]
+      }
+     }
+    }
    }
   ]
  },
