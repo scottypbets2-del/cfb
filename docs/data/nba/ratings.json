@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:39+00:00",
+"updated": "2026-12-26T16:54+00:00",
 "date": "2026-12-26",
 "hca": 1.086,
 "b2b": 2.92,
@@ -3099,10 +3099,24 @@
 "rating": -10.4,
 "off": -4.98,
 "def": -5.25,
-"p_off": -4.48,
-"p_def": -3.16,
-"lineup_adj": -1.44,
-"gtd": null,
+"p_off": -4.52,
+"p_def": -3.13,
+"lineup_adj": -1.61,
+"gtd": {
+"players": [
+"Leaky Black"
+],
+"in": {
+"p_off": -4.557,
+"p_def": -3.114,
+"lineup_adj": -1.764
+},
+"out": {
+"p_off": -4.476,
+"p_def": -3.156,
+"lineup_adj": -1.441
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -3157,7 +3171,7 @@
 "id": "4395650",
 "name": "Leaky Black",
 "min": 15.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4066262",
