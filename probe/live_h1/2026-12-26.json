@@ -406,7 +406,106 @@
   "away": "James Madison Dukes",
   "home": "Pittsburgh Panthers",
   "kickoff": "2026-12-26T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-26T18:30:27+00:00",
+    "mins_to_ko": 29.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "James Madison Dukes": [
+        -6.0,
+        -115
+       ],
+       "Pittsburgh Panthers": [
+        6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T18:29:51Z",
+      "total": {
+       "Over": [
+        24.5,
+        -110
+       ],
+       "Under": [
+        24.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "James Madison Dukes": [
+        -6.0,
+        -115
+       ],
+       "Pittsburgh Panthers": [
+        6.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T18:29:33Z",
+      "total": {
+       "Over": [
+        24.5,
+        -110
+       ],
+       "Under": [
+        24.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "James Madison Dukes": [
+        -4.5,
+        -117
+       ],
+       "Pittsburgh Panthers": [
+        4.5,
+        101
+       ]
+      },
+      "updated": "2026-12-26T18:30:09Z",
+      "total": {
+       "Over": [
+        26.5,
+        103
+       ],
+       "Under": [
+        26.5,
+        -124
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "James Madison Dukes": [
+        -6.0,
+        -112
+       ],
+       "Pittsburgh Panthers": [
+        6.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-26T18:29:14Z",
+      "total": {
+       "Over": [
+        26.5,
+        105
+       ],
+       "Under": [
+        26.5,
+        -125
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "81b0c9d71581164c4ad3a7649eb2eb90": {
   "sport": "americanfootball_ncaaf",
