@@ -299,8 +299,31 @@
     "Table \"Under by 1.5\": O 99 - U 121, +12.1u",
     "2H O/U: Nuggets 12-15, Warriors 17-11"
    ]
+  },
+  {
+   "id": "401910188",
+   "date": "2026-12-26T20:30Z",
+   "game": "Hornets @ Hawks",
+   "away_id": "30",
+   "home_id": "1",
+   "half": "Hornets 62, Hawks 66",
+   "posted": "2026-12-26T21:33+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 19.5 (128 pts vs 108.5)",
+    "Table \"Over by 19.5\": O 27 - U 17, +8.3u",
+    "2H O/U: Hornets 13-13, Hawks 10-18"
+   ]
   }
  ],
- "updated": "2026-12-26T21:29+00:00",
+ "updated": "2026-12-26T21:33+00:00",
  "season": 2026
 }
