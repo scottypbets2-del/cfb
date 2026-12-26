@@ -1,0 +1,106 @@
+{
+ "e69eb022c3cc916714a48e311539e72e": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Virginia Cavaliers @ Northwestern Wildcats",
+  "away": "Virginia Cavaliers",
+  "home": "Northwestern Wildcats",
+  "kickoff": "2026-12-26T17:00:00Z",
+  "snaps": []
+ },
+ "59f9bd5bf7d7825ad41dc7ac9d7a331d": {
+  "sport": "americanfootball_ncaaf",
+  "game": "James Madison Dukes @ Pittsburgh Panthers",
+  "away": "James Madison Dukes",
+  "home": "Pittsburgh Panthers",
+  "kickoff": "2026-12-26T19:00:00Z",
+  "snaps": []
+ },
+ "81b0c9d71581164c4ad3a7649eb2eb90": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Illinois Fighting Illini @ North Carolina Tar Heels",
+  "away": "Illinois Fighting Illini",
+  "home": "North Carolina Tar Heels",
+  "kickoff": "2026-12-26T20:30:00Z",
+  "snaps": []
+ },
+ "68a4f15bd92b2fba6805710e62db9180": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Marshall Thundering Herd @ Central Michigan Chippewas",
+  "away": "Marshall Thundering Herd",
+  "home": "Central Michigan Chippewas",
+  "kickoff": "2026-12-26T22:30:00Z",
+  "snaps": []
+ },
+ "91cd365f6b05c2b79cfade8a41549b89": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Minnesota Golden Gophers @ UCF Knights",
+  "away": "Minnesota Golden Gophers",
+  "home": "UCF Knights",
+  "kickoff": "2026-12-27T00:30:00Z",
+  "snaps": []
+ },
+ "de67d90d643a0a3e7b6c41da95a1a0a5": {
+  "sport": "basketball_nba",
+  "game": "Portland Trail Blazers @ Washington Wizards",
+  "away": "Portland Trail Blazers",
+  "home": "Washington Wizards",
+  "kickoff": "2026-12-26T18:10:00Z",
+  "snaps": []
+ },
+ "9309de3312832381732f0c61d63dbf50": {
+  "sport": "basketball_nba",
+  "game": "Charlotte Hornets @ Atlanta Hawks",
+  "away": "Charlotte Hornets",
+  "home": "Atlanta Hawks",
+  "kickoff": "2026-12-26T20:40:00Z",
+  "snaps": []
+ },
+ "6d44f442ccd625d5aa74066003030039": {
+  "sport": "basketball_nba",
+  "game": "Indiana Pacers @ Utah Jazz",
+  "away": "Indiana Pacers",
+  "home": "Utah Jazz",
+  "kickoff": "2026-12-26T22:10:00Z",
+  "snaps": []
+ },
+ "d9c0710852c86a326f1fc450fb4c25cd": {
+  "sport": "basketball_nba",
+  "game": "New Orleans Pelicans @ Brooklyn Nets",
+  "away": "New Orleans Pelicans",
+  "home": "Brooklyn Nets",
+  "kickoff": "2026-12-26T23:10:00Z",
+  "snaps": []
+ },
+ "a6fc2e76df6f3a0287aa5dd686ed7adf": {
+  "sport": "basketball_nba",
+  "game": "Toronto Raptors @ Orlando Magic",
+  "away": "Toronto Raptors",
+  "home": "Orlando Magic",
+  "kickoff": "2026-12-27T00:10:00Z",
+  "snaps": []
+ },
+ "3301eda55963f5f3b07831c63daf38c8": {
+  "sport": "basketball_nba",
+  "game": "Detroit Pistons @ Chicago Bulls",
+  "away": "Detroit Pistons",
+  "home": "Chicago Bulls",
+  "kickoff": "2026-12-27T01:10:00Z",
+  "snaps": []
+ },
+ "c93e7c4124dedbbbdae8c014f49b46ce": {
+  "sport": "basketball_nba",
+  "game": "Phoenix Suns @ Dallas Mavericks",
+  "away": "Phoenix Suns",
+  "home": "Dallas Mavericks",
+  "kickoff": "2026-12-27T01:10:00Z",
+  "snaps": []
+ },
+ "ab2c8ee57af001c27ae4db05e15e3b00": {
+  "sport": "basketball_nba",
+  "game": "Memphis Grizzlies @ Los Angeles Clippers",
+  "away": "Memphis Grizzlies",
+  "home": "Los Angeles Clippers",
+  "kickoff": "2026-12-27T03:40:00Z",
+  "snaps": []
+ }
+}
