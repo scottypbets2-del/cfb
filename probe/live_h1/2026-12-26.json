@@ -536,6 +536,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-26T18:05:21+00:00",
+    "mins_to_ko": 4.6,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Portland Trail Blazers": [
+        -3.5,
+        -111
+       ],
+       "Washington Wizards": [
+        3.5,
+        -101
+       ]
+      },
+      "updated": "2026-12-26T18:04:49Z",
+      "total": {
+       "Over": [
+        114.5,
+        -101
+       ],
+       "Under": [
+        114.5,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Portland Trail Blazers": [
+        -3.5,
+        -120
+       ],
+       "Washington Wizards": [
+        3.5,
+        100
+       ]
+      },
+      "updated": "2026-12-26T18:03:15Z",
+      "total": {
+       "Over": [
+        114.0,
+        -110
+       ],
+       "Under": [
+        114.0,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Portland Trail Blazers": [
+        -3.5,
+        -115
+       ],
+       "Washington Wizards": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T18:05:21Z",
+      "total": {
+       "Over": [
+        113.0,
+        -115
+       ],
+       "Under": [
+        113.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Portland Trail Blazers": [
+        -3.5,
+        -115
+       ],
+       "Washington Wizards": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T18:04:40Z",
+      "total": {
+       "Over": [
+        114.0,
+        -110
+       ],
+       "Under": [
+        114.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
