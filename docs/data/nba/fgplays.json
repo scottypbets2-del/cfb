@@ -89,7 +89,7 @@
    "away_id": "25",
    "home_id": "16",
    "posted": "2026-12-26T00:59+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -5.7,
    "model_total": 221.37,
@@ -102,10 +102,12 @@
    "why": [
     "Model: Timberwolves -5.7 \u00b7 Market: Timberwolves -3.5 \u00b7 Difference 2.2",
     "ATS this season: Thunder 12-18, Timberwolves 18-13"
-   ]
+   ],
+   "result": -1.1,
+   "final": "114-107"
   }
  ],
- "updated": "2026-12-26T01:29+00:00",
+ "updated": "2026-12-26T04:49+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

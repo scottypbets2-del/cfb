@@ -276,8 +276,31 @@
     "1H: Spurs covered by 9.5 (Spurs 54, Knicks 42, Spurs -2.5)",
     "2H ATS: Spurs 17-15, Knicks 10-17"
    ]
+  },
+  {
+   "id": "401909101",
+   "date": "2026-12-26T03:30Z",
+   "game": "Nuggets @ Warriors",
+   "away_id": "7",
+   "home_id": "9",
+   "half": "Nuggets 55, Warriors 59",
+   "posted": "2026-12-26T04:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Under by 1.5 (114 pts vs 115.5)",
+    "Table \"Under by 1.5\": O 99 - U 121, +12.1u",
+    "2H O/U: Nuggets 12-15, Warriors 17-11"
+   ]
   }
  ],
- "updated": "2026-12-26T01:29+00:00",
+ "updated": "2026-12-26T04:49+00:00",
  "season": 2026
 }
