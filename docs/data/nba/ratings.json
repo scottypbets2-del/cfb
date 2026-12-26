@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:54+00:00",
+"updated": "2026-12-26T17:08+00:00",
 "date": "2026-12-26",
 "hca": 1.086,
 "b2b": 2.92,
@@ -1605,9 +1605,9 @@
 "rating": -0.02,
 "off": -2.56,
 "def": 2.86,
-"p_off": -0.75,
-"p_def": 3.61,
-"lineup_adj": -3.28,
+"p_off": -0.8,
+"p_def": 3.95,
+"lineup_adj": -3.38,
 "gtd": null,
 "stars_out": [
 "Franz Wagner"
@@ -1677,7 +1677,7 @@
 "id": "5239561",
 "name": "Jase Richardson",
 "min": 10.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4397204",
