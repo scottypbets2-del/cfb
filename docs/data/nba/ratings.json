@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T21:08+00:00",
+"updated": "2026-12-26T21:22+00:00",
 "date": "2026-12-26",
 "hca": 1.086,
 "b2b": 2.92,
@@ -29,7 +29,7 @@
 "t34": -0.785,
 "level_adj": -2.951
 },
-"injured_listed": 108,
+"injured_listed": 107,
 "teams": [
 {
 "id": "2",
@@ -2551,25 +2551,10 @@
 "rating": -3.9,
 "off": 0.53,
 "def": -4.77,
-"p_off": 2.13,
-"p_def": -5.04,
-"lineup_adj": -0.36,
-"gtd": {
-"players": [
-"Lauri Markkanen",
-"Jusuf Nurkic"
-],
-"in": {
-"p_off": 2.789,
-"p_def": -5.467,
-"lineup_adj": 0.821
-},
-"out": {
-"p_off": 1.307,
-"p_def": -4.507,
-"lineup_adj": -1.81
-}
-},
+"p_off": 1.77,
+"p_def": -5.12,
+"lineup_adj": 0.79,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2582,7 +2567,7 @@
 "id": "4066336",
 "name": "Lauri Markkanen",
 "min": 31.3,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4873138",
@@ -2618,7 +2603,7 @@
 "id": "3102530",
 "name": "Jusuf Nurkic",
 "min": 21.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4277961",
