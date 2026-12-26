@@ -154,10 +154,12 @@
     "Model total 231.2 \u00b7 Market 232 \u00b7 Difference 0.8",
     "O/U this season: Pacers 13-17, Jazz 13-17",
     "Game-time decision: Lauri Markkanen, Jusuf Nurkic (play holds with or without)"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 231.0 \u00b7 Market 232.5 \u00b7 Difference 1.5"
   }
  ],
- "updated": "2026-12-26T21:41+00:00",
+ "updated": "2026-12-26T21:46+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
