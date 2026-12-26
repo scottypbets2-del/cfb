@@ -201,6 +201,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-26T17:04:40+00:00",
+    "mins_to_ko": 2.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Northwestern Wildcats": [
+        0.5,
+        -125
+       ],
+       "Virginia Cavaliers": [
+        -0.5,
+        105
+       ]
+      },
+      "updated": "2026-12-26T17:02:25Z",
+      "total": {
+       "Over": [
+        23.0,
+        -125
+       ],
+       "Under": [
+        23.0,
+        105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Northwestern Wildcats": [
+        0.5,
+        -125
+       ],
+       "Virginia Cavaliers": [
+        -0.5,
+        105
+       ]
+      },
+      "updated": "2026-12-26T17:03:57Z",
+      "total": {
+       "Over": [
+        23.0,
+        -110
+       ],
+       "Under": [
+        23.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Northwestern Wildcats": [
+        -0.5,
+        109
+       ],
+       "Virginia Cavaliers": [
+        0.5,
+        -128
+       ]
+      },
+      "updated": "2026-12-26T17:04:06Z",
+      "total": {
+       "Over": [
+        21.5,
+        -129
+       ],
+       "Under": [
+        21.5,
+        107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Northwestern Wildcats": [
+        -0.5,
+        110
+       ],
+       "Virginia Cavaliers": [
+        0.5,
+        -130
+       ]
+      },
+      "updated": "2026-12-26T17:04:24Z",
+      "total": {
+       "Over": [
+        21.5,
+        -127
+       ],
+       "Under": [
+        21.5,
+        107
+       ]
+      }
+     }
+    }
    }
   ]
  },
