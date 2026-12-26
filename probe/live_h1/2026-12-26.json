@@ -5,7 +5,106 @@
   "away": "Virginia Cavaliers",
   "home": "Northwestern Wildcats",
   "kickoff": "2026-12-26T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-26T17:00:28+00:00",
+    "mins_to_ko": 4.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Northwestern Wildcats": [
+        0.5,
+        -125
+       ],
+       "Virginia Cavaliers": [
+        -0.5,
+        105
+       ]
+      },
+      "updated": "2026-12-26T16:57:49Z",
+      "total": {
+       "Over": [
+        23.0,
+        -120
+       ],
+       "Under": [
+        23.0,
+        100
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Northwestern Wildcats": [
+        0.5,
+        -125
+       ],
+       "Virginia Cavaliers": [
+        -0.5,
+        105
+       ]
+      },
+      "updated": "2026-12-26T17:00:23Z",
+      "total": {
+       "Over": [
+        23.0,
+        -110
+       ],
+       "Under": [
+        23.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Northwestern Wildcats": [
+        -0.5,
+        109
+       ],
+       "Virginia Cavaliers": [
+        0.5,
+        -128
+       ]
+      },
+      "updated": "2026-12-26T16:59:30Z",
+      "total": {
+       "Over": [
+        21.5,
+        -129
+       ],
+       "Under": [
+        21.5,
+        107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Northwestern Wildcats": [
+        -0.5,
+        110
+       ],
+       "Virginia Cavaliers": [
+        0.5,
+        -130
+       ]
+      },
+      "updated": "2026-12-26T16:59:42Z",
+      "total": {
+       "Over": [
+        21.5,
+        -127
+       ],
+       "Under": [
+        21.5,
+        107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "59f9bd5bf7d7825ad41dc7ac9d7a331d": {
   "sport": "americanfootball_ncaaf",

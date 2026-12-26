@@ -105,9 +105,32 @@
    ],
    "result": -1.1,
    "final": "114-107"
+  },
+  {
+   "stars_out": [],
+   "id": "401910187",
+   "date": "2026-12-26T18:00Z",
+   "game": "Trail Blazers @ Wizards",
+   "away_id": "22",
+   "home_id": "27",
+   "posted": "2026-12-26T17:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 5.1,
+   "model_total": 221.85,
+   "market": "total",
+   "side": "under",
+   "line": 219.5,
+   "pick": "Under 219.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 221.8 \u00b7 Market 219.5 \u00b7 Difference 2.3",
+    "O/U this season: Trail Blazers 10-19, Wizards 13-17",
+    "Game-time decision: Anthony Davis, Kyshawn George (play holds with or without)"
+   ]
   }
  ],
- "updated": "2026-12-26T16:58+00:00",
+ "updated": "2026-12-26T17:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
