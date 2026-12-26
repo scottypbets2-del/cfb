@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T17:52+00:00",
+"updated": "2026-12-26T18:07+00:00",
 "date": "2026-12-26",
 "hca": 1.086,
 "b2b": 2.92,
@@ -29,7 +29,7 @@
 "t34": -0.785,
 "level_adj": -2.951
 },
-"injured_listed": 111,
+"injured_listed": 108,
 "teams": [
 {
 "id": "2",
@@ -2233,24 +2233,10 @@
 "rating": -1.51,
 "off": 3.82,
 "def": -4.86,
-"p_off": 2.46,
-"p_def": -1.18,
-"lineup_adj": 1.74,
-"gtd": {
-"players": [
-"Patrick Williams"
-],
-"in": {
-"p_off": 2.109,
-"p_def": -1.162,
-"lineup_adj": 2.311
-},
-"out": {
-"p_off": 2.828,
-"p_def": -1.199,
-"lineup_adj": 1.116
-}
-},
+"p_off": 2.83,
+"p_def": -1.2,
+"lineup_adj": 1.12,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2299,7 +2285,7 @@
 "id": "4431687",
 "name": "Patrick Williams",
 "min": 20.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "2990984",
@@ -2694,9 +2680,9 @@
 "rating": -5.04,
 "off": -1.95,
 "def": -3.33,
-"p_off": -1.91,
-"p_def": -4.57,
-"lineup_adj": -1.62,
+"p_off": -1.83,
+"p_def": -4.31,
+"lineup_adj": -2.82,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -2752,7 +2738,7 @@
 "id": "4278129",
 "name": "Deandre Ayton",
 "min": 13.3,
-"status": "Out"
+"status": null
 },
 {
 "id": "6609",
