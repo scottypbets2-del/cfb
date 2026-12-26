@@ -267,9 +267,29 @@
     "Model: C Michigan -0.7 \u00b7 Market: Marshall -4.5 \u00b7 Difference 5.2",
     "ATS this season: Marshall 4-8, C Michigan 7-5"
    ]
+  },
+  {
+   "id": "401874418",
+   "date": "2026-12-26T19:00Z",
+   "game": "James Madison vs Pitt",
+   "away_id": "256",
+   "home_id": "221",
+   "posted": "2026-12-26T17:42+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 6.4,
+   "model_total": 53.64,
+   "market": "total",
+   "side": "over",
+   "line": 48.5,
+   "pick": "Over 48.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 53.6 \u00b7 Market 48.5 \u00b7 Difference 5.1"
+   ]
   }
  ],
- "updated": "2026-12-26T17:40+00:00",
+ "updated": "2026-12-26T17:42+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
