@@ -114,7 +114,7 @@
    "away_id": "22",
    "home_id": "27",
    "posted": "2026-12-26T17:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 5.1,
    "model_total": 221.85,
@@ -129,10 +129,12 @@
     "Game-time decision: Anthony Davis, Kyshawn George (play holds with or without)"
    ],
    "check": "confirmed",
-   "check_note": "Model total 223.5 \u00b7 Market 221 \u00b7 Difference 2.5"
+   "check_note": "Model total 223.5 \u00b7 Market 221 \u00b7 Difference 2.5",
+   "result": -1.1,
+   "final": "113-123"
   }
  ],
- "updated": "2026-12-26T19:03+00:00",
+ "updated": "2026-12-26T20:38+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -169,7 +169,7 @@
    "away_id": "258",
    "home_id": "77",
    "posted": "2026-12-26T12:49+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -5.2,
    "model_total": 49.3,
@@ -180,7 +180,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 49.3 \u00b7 Market 43.5 \u00b7 Difference 5.8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "14-20"
   },
   {
    "id": "401874417",
@@ -189,7 +191,7 @@
    "away_id": "258",
    "home_id": "77",
    "posted": "2026-12-26T16:39+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -5.2,
    "model_total": 49.3,
@@ -201,7 +203,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Northwestern -5.2 \u00b7 Market: Virginia -1 \u00b7 Difference 6.2"
-   ]
+   ],
+   "result": 1.0,
+   "final": "14-20"
   },
   {
    "id": "401874418",
@@ -287,9 +291,29 @@
    "why": [
     "Model total 53.6 \u00b7 Market 48.5 \u00b7 Difference 5.1"
    ]
+  },
+  {
+   "id": "401874422",
+   "date": "2026-12-27T00:30Z",
+   "game": "Minnesota vs UCF",
+   "away_id": "135",
+   "home_id": "2116",
+   "posted": "2026-12-26T20:38+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -2.2,
+   "model_total": 47.83,
+   "market": "total",
+   "side": "over",
+   "line": 41.5,
+   "pick": "Over 41.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 47.8 \u00b7 Market 41.5 \u00b7 Difference 6.3"
+   ]
   }
  ],
- "updated": "2026-12-26T19:03+00:00",
+ "updated": "2026-12-26T20:38+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

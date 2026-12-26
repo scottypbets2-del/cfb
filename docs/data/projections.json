@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T18:45+00:00",
+"updated": "2026-12-26T20:38+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-26.json",
 "sources_asof": {
@@ -31,72 +31,6 @@
 },
 "games": [
 {
-"id": "401874418",
-"date": "2026-12-26T19:00Z",
-"neutral": true,
-"note": "Wasabi Fenway Bowl",
-"venue": "Fenway Park",
-"away": {
-"id": "256",
-"short": "James Madison",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png"
-},
-"home": {
-"id": "221",
-"short": "Pitt",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": 6.42,
-"total": 53.64,
-"home_score": 23.61,
-"away_score": 30.03
-},
-"flags": [],
-"market": {
-"home_spread": 11.0,
-"total": 48.5
-},
-"edge_spread": 4.58,
-"edge_total": 5.14
-},
-{
-"id": "401874419",
-"date": "2026-12-26T20:30Z",
-"neutral": true,
-"note": "Duke's Mayo Bowl",
-"venue": "Bank of America Stadium",
-"away": {
-"id": "356",
-"short": "Illinois",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
-},
-"home": {
-"id": "153",
-"short": "North Carolina",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -1.22,
-"total": 50.08,
-"home_score": 25.65,
-"away_score": 24.43
-},
-"flags": [],
-"market": {
-"home_spread": -7.5,
-"total": 46.5
-},
-"edge_spread": -6.28,
-"edge_total": 3.58
-},
-{
 "id": "401874420",
 "date": "2026-12-26T22:30Z",
 "neutral": true,
@@ -123,10 +57,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": 5.5,
+"home_spread": 7.0,
 "total": 43.0
 },
-"edge_spread": 6.18,
+"edge_spread": 7.68,
 "edge_total": 6.4
 },
 {
@@ -156,10 +90,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -3.5,
+"home_spread": -3.0,
 "total": 41.5
 },
-"edge_spread": -1.27,
+"edge_spread": -0.77,
 "edge_total": 6.33
 },
 {
@@ -324,10 +258,10 @@
 "flags": [],
 "market": {
 "home_spread": -3.0,
-"total": 58.0
+"total": 58.5
 },
 "edge_spread": 4.35,
-"edge_total": 0.35
+"edge_total": -0.15
 },
 {
 "id": "401874427",
@@ -519,13 +453,7 @@
 "home_score": 30.16,
 "away_score": 29.12
 },
-"flags": [],
-"market": {
-"home_spread": 0.0,
-"total": 63.0
-},
-"edge_spread": 1.04,
-"edge_total": -3.72
+"flags": []
 },
 {
 "id": "401874431",
