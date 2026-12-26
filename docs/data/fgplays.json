@@ -181,9 +181,73 @@
    "why": [
     "Model total 49.3 \u00b7 Market 43.5 \u00b7 Difference 5.8"
    ]
+  },
+  {
+   "id": "401874417",
+   "date": "2026-12-26T17:00Z",
+   "game": "Virginia vs Northwestern",
+   "away_id": "258",
+   "home_id": "77",
+   "posted": "2026-12-26T16:39+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.2,
+   "model_total": 49.3,
+   "market": "spread",
+   "side": "home",
+   "team_id": "77",
+   "line": 1.0,
+   "pick": "Northwestern +1",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Northwestern -5.2 \u00b7 Market: Virginia -1 \u00b7 Difference 6.2"
+   ]
+  },
+  {
+   "id": "401874418",
+   "date": "2026-12-26T19:00Z",
+   "game": "James Madison vs Pitt",
+   "away_id": "256",
+   "home_id": "221",
+   "posted": "2026-12-26T16:39+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 6.4,
+   "model_total": 53.64,
+   "market": "spread",
+   "side": "away",
+   "team_id": "256",
+   "line": -9.5,
+   "pick": "James Madison -9.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: James Madison -6.4 \u00b7 Market: James Madison -9.5 \u00b7 Difference 3.1",
+    "ATS this season: James Madison 8-4, Pitt 5-7"
+   ]
+  },
+  {
+   "id": "401874419",
+   "date": "2026-12-26T20:30Z",
+   "game": "Illinois vs North Carolina",
+   "away_id": "356",
+   "home_id": "153",
+   "posted": "2026-12-26T16:39+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.2,
+   "model_total": 50.08,
+   "market": "spread",
+   "side": "away",
+   "team_id": "356",
+   "line": 7.5,
+   "pick": "Illinois +7.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: North Carolina -1.2 \u00b7 Market: North Carolina -7.5 \u00b7 Difference 6.3"
+   ]
   }
  ],
- "updated": "2026-12-26T13:08+00:00",
+ "updated": "2026-12-26T16:39+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T15:50+00:00",
+"updated": "2026-12-26T16:39+00:00",
 "date": "2026-12-26",
 "hca": 1.086,
 "b2b": 2.92,
@@ -39,9 +39,9 @@
 "rating": 9.59,
 "off": 1.33,
 "def": 8.5,
-"p_off": 1.41,
-"p_def": 9.31,
-"lineup_adj": -1.5,
+"p_off": 1.4,
+"p_def": 9.26,
+"lineup_adj": -1.62,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -245,10 +245,24 @@
 "rating": 7.8,
 "off": 4.44,
 "def": 3.64,
-"p_off": 3.6,
-"p_def": 5.86,
-"lineup_adj": -1.51,
-"gtd": null,
+"p_off": 3.51,
+"p_def": 5.7,
+"lineup_adj": -1.68,
+"gtd": {
+"players": [
+"Jabari Smith Jr."
+],
+"in": {
+"p_off": 3.431,
+"p_def": 5.552,
+"lineup_adj": -1.827
+},
+"out": {
+"p_off": 3.599,
+"p_def": 5.865,
+"lineup_adj": -1.508
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -273,7 +287,7 @@
 "id": "4432639",
 "name": "Jabari Smith Jr.",
 "min": 29.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "2991230",
@@ -831,13 +845,25 @@
 "rating": 2.55,
 "off": 2.21,
 "def": -0.16,
-"p_off": 1.61,
-"p_def": 1.33,
-"lineup_adj": -7.52,
-"gtd": null,
-"stars_out": [
+"p_off": 2.72,
+"p_def": 0.9,
+"lineup_adj": -3.7,
+"gtd": {
+"players": [
 "Luka Doncic"
 ],
+"in": {
+"p_off": 3.699,
+"p_def": 0.527,
+"lineup_adj": -0.352
+},
+"out": {
+"p_off": 1.606,
+"p_def": 1.332,
+"lineup_adj": -7.518
+}
+},
+"stars_out": [],
 "lineup": [
 {
 "id": "4066457",
@@ -849,7 +875,7 @@
 "id": "3945274",
 "name": "Luka Doncic",
 "min": 35.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4433136",
@@ -1039,10 +1065,24 @@
 "rating": 2.03,
 "off": 3.79,
 "def": -1.66,
-"p_off": 4.03,
-"p_def": 1.53,
-"lineup_adj": 0.15,
-"gtd": null,
+"p_off": 3.62,
+"p_def": 1.97,
+"lineup_adj": -1.75,
+"gtd": {
+"players": [
+"Rui Hachimura"
+],
+"in": {
+"p_off": 3.241,
+"p_def": 2.371,
+"lineup_adj": -3.456
+},
+"out": {
+"p_off": 4.032,
+"p_def": 1.532,
+"lineup_adj": 0.146
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1067,7 +1107,7 @@
 "id": "4066648",
 "name": "Rui Hachimura",
 "min": 29.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3138196",
@@ -2939,10 +2979,24 @@
 "rating": -8.56,
 "off": -2.12,
 "def": -6.26,
-"p_off": -2.31,
-"p_def": -2.64,
-"lineup_adj": 0.25,
-"gtd": null,
+"p_off": -2.42,
+"p_def": -2.74,
+"lineup_adj": -0.45,
+"gtd": {
+"players": [
+"Nate Ament"
+],
+"in": {
+"p_off": -2.518,
+"p_def": -2.825,
+"lineup_adj": -1.085
+},
+"out": {
+"p_off": -2.314,
+"p_def": -2.643,
+"lineup_adj": 0.245
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2997,7 +3051,7 @@
 "id": "5164559",
 "name": "Nate Ament",
 "min": 20.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4397475",

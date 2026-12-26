@@ -59,9 +59,28 @@
     "1st-half O/U this season: Virginia 3-9, Northwestern 4-8",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401874419",
+   "date": "2026-12-26T20:30Z",
+   "game": "Illinois vs North Carolina",
+   "away_id": "356",
+   "home_id": "153",
+   "posted": "2026-12-26T16:39+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "153",
+   "pick": "North Carolina 1H",
+   "why": [
+    "1st-half ATS this season: Illinois 4-8, North Carolina 8-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-26T13:08+00:00",
+ "updated": "2026-12-26T16:39+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
