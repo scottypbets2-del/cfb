@@ -127,10 +127,12 @@
     "Model total 221.8 \u00b7 Market 219.5 \u00b7 Difference 2.3",
     "O/U this season: Trail Blazers 10-19, Wizards 13-17",
     "Game-time decision: Anthony Davis, Kyshawn George (play holds with or without)"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 223.5 \u00b7 Market 221 \u00b7 Difference 2.5"
   }
  ],
- "updated": "2026-12-26T17:42+00:00",
+ "updated": "2026-12-26T17:46+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
