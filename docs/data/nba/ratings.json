@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T17:08+00:00",
+"updated": "2026-12-26T17:23+00:00",
 "date": "2026-12-26",
 "hca": 1.086,
 "b2b": 2.92,
@@ -29,7 +29,7 @@
 "t34": -0.785,
 "level_adj": -2.951
 },
-"injured_listed": 110,
+"injured_listed": 111,
 "teams": [
 {
 "id": "2",
@@ -2694,32 +2694,17 @@
 "rating": -5.04,
 "off": -1.95,
 "def": -3.33,
-"p_off": -1.87,
-"p_def": -2.23,
-"lineup_adj": -1.83,
-"gtd": {
-"players": [
-"Anthony Davis",
-"Kyshawn George"
-],
-"in": {
-"p_off": -1.902,
-"p_def": -0.681,
-"lineup_adj": -1.083
-},
-"out": {
-"p_off": -1.832,
-"p_def": -4.311,
-"lineup_adj": -2.823
-}
-},
+"p_off": -1.91,
+"p_def": -4.57,
+"lineup_adj": -1.62,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
 "id": "6583",
 "name": "Anthony Davis",
 "min": 34.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5142718",
@@ -2731,7 +2716,7 @@
 "id": "5174563",
 "name": "Kyshawn George",
 "min": 33.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4277905",
@@ -2767,7 +2752,7 @@
 "id": "4278129",
 "name": "Deandre Ayton",
 "min": 13.3,
-"status": null
+"status": "Out"
 },
 {
 "id": "6609",
