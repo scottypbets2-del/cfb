@@ -1143,6 +1143,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-26T21:41:48+00:00",
+    "mins_to_ko": 28.2,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Indiana Pacers": [
+        -1.0,
+        -102
+       ],
+       "Utah Jazz": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-26T21:40:39Z",
+      "total": {
+       "Over": [
+        112.5,
+        -104
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Indiana Pacers": [
+        -1.0,
+        -110
+       ],
+       "Utah Jazz": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-26T21:40:34Z",
+      "total": {
+       "Over": [
+        113.0,
+        -105
+       ],
+       "Under": [
+        113.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Indiana Pacers": [
+        -0.5,
+        -115
+       ],
+       "Utah Jazz": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-26T21:41:35Z",
+      "total": {
+       "Over": [
+        112.5,
+        -110
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Indiana Pacers": [
+        -1.0,
+        -110
+       ],
+       "Utah Jazz": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-26T21:41:18Z",
+      "total": {
+       "Over": [
+        113.0,
+        -105
+       ],
+       "Under": [
+        113.0,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
