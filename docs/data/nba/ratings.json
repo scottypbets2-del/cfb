@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T21:23+00:00",
+"updated": "2026-12-27T21:38+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -894,9 +894,9 @@
 "rating": 2.36,
 "off": -4.14,
 "def": 5.93,
-"p_off": -3.82,
-"p_def": 7.25,
-"lineup_adj": -3.0,
+"p_off": -2.96,
+"p_def": 7.67,
+"lineup_adj": -1.55,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -934,7 +934,7 @@
 "id": "3914044",
 "name": "Landry Shamet",
 "min": 29.7,
-"status": "Out"
+"status": null
 },
 {
 "id": "4277869",
@@ -2932,10 +2932,24 @@
 "rating": -6.57,
 "off": -3.95,
 "def": -2.61,
-"p_off": -4.92,
-"p_def": -2.9,
-"lineup_adj": 6.85,
-"gtd": null,
+"p_off": -4.97,
+"p_def": -2.68,
+"lineup_adj": 8.07,
+"gtd": {
+"players": [
+"Baba Miller"
+],
+"in": {
+"p_off": -4.917,
+"p_def": -2.903,
+"lineup_adj": 6.853
+},
+"out": {
+"p_off": -5.02,
+"p_def": -2.434,
+"lineup_adj": 9.399
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2984,7 +2998,7 @@
 "id": "5075626",
 "name": "Baba Miller",
 "min": 17.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4398390",

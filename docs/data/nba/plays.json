@@ -357,8 +357,31 @@
    "h2_line": 112,
    "final": "84-94",
    "result": 1
+  },
+  {
+   "id": "401910195",
+   "date": "2026-12-27T20:30Z",
+   "game": "Thunder @ Rockets",
+   "away_id": "25",
+   "home_id": "10",
+   "half": "Thunder 56, Rockets 60",
+   "posted": "2026-12-27T21:40+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "25",
+   "pick": "Thunder 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Thunder covered by 7 (Thunder 56, Rockets 60, Thunder +11)",
+    "Table \"Cover by 7\": 184-156, +12.4u \u2192 ride",
+    "2H ATS: Thunder 12-17, Rockets 12-16"
+   ]
   }
  ],
- "updated": "2026-12-27T21:29+00:00",
+ "updated": "2026-12-27T21:40+00:00",
  "season": 2026
 }
