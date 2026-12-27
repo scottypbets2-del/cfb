@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T18:59+00:00",
+"updated": "2026-12-27T19:00+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -29,7 +29,7 @@
 "t34": -0.721,
 "level_adj": -3.308
 },
-"injured_listed": 112,
+"injured_listed": 111,
 "teams": [
 {
 "id": "2",
@@ -241,24 +241,10 @@
 "rating": 7.69,
 "off": 4.49,
 "def": 3.53,
-"p_off": 3.57,
-"p_def": 5.6,
-"lineup_adj": -1.75,
-"gtd": {
-"players": [
-"Jabari Smith Jr."
-],
-"in": {
 "p_off": 3.47,
-"p_def": 5.475,
-"lineup_adj": -1.903
-},
-"out": {
-"p_off": 3.677,
-"p_def": 5.744,
-"lineup_adj": -1.584
-}
-},
+"p_def": 5.48,
+"lineup_adj": -1.9,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -283,7 +269,7 @@
 "id": "4432639",
 "name": "Jabari Smith Jr.",
 "min": 29.8,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "2991230",
