@@ -1,6 +1,26 @@
 {
- "plays": [],
- "updated": "2026-12-27T19:21+00:00",
+ "plays": [
+  {
+   "id": "401910195",
+   "date": "2026-12-27T20:30Z",
+   "game": "Thunder @ Rockets",
+   "away_id": "25",
+   "home_id": "10",
+   "posted": "2026-12-27T19:30+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "10",
+   "pick": "Rockets 1H",
+   "why": [
+    "1st-half ATS this season: Thunder 12-18, Rockets 21-9",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  }
+ ],
+ "updated": "2026-12-27T19:30+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,

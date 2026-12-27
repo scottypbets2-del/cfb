@@ -207,9 +207,33 @@
    ],
    "result": 1.0,
    "final": "109-117"
+  },
+  {
+   "stars_out": [
+    "Alex Caruso"
+   ],
+   "id": "401910195",
+   "date": "2026-12-27T20:30Z",
+   "game": "Thunder @ Rockets",
+   "away_id": "25",
+   "home_id": "10",
+   "posted": "2026-12-27T19:30+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -12.0,
+   "model_total": 221.09,
+   "market": "total",
+   "side": "over",
+   "line": 219.5,
+   "pick": "Over 219.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 221.1 \u00b7 Market 219.5 \u00b7 Difference 1.6",
+    "O/U this season: Thunder 17-13, Rockets 18-11"
+   ]
   }
  ],
- "updated": "2026-12-27T19:21+00:00",
+ "updated": "2026-12-27T19:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
