@@ -158,6 +158,17 @@ def main():
     index = {r["id"]: {"name": r["name"], "short": r["short"], "abbr": r["abbr"], "logo": r["logo"],
                        "conf": t["name"], "conf_id": t["id"], "division": r.get("division"), "level": "NHL", "standing": r}
              for t in tables for r in t["teams"]}
+    # former franchises still in the history (Arizona Coyotes, moved to Utah in 2024): own page, no standings row
+    FORMER = {"24"}
+    for y in range(FIRST, cur + 1):
+        hp = os.path.join(HIST, f"nhl_{y}.json")
+        if not os.path.exists(hp): continue
+        for e in json.load(open(hp))["games"]:
+            for c in e["comps"]:
+                if c["id"] in FORMER and c["id"] not in index:
+                    index[c["id"]] = {"name": c["name"], "short": c["short"], "abbr": c["abbr"], "logo": c.get("logo"),
+                                      "conf": None, "conf_id": None, "division": None, "level": "NHL (former)",
+                                      "standing": {"overall": None}}
     nba = set(index)
 
     per_team = {tid: {} for tid in index}
@@ -205,7 +216,7 @@ def main():
         seasons = [{"season": y - 1, "games": sorted(g, key=lambda x: x["date"] or "")}
                    for y, g in sorted(per_team[tid].items(), reverse=True)]
         st = info["standing"]
-        summary = f"{info['division']} Division" if info.get("division") else None
+        summary = (info['division'] if " Division" in (info.get('division') or "") else f"{info['division']} Division") if info.get("division") else ("Former franchise" if tid in FORMER else None)
         team = {"id": tid, **{k: info[k] for k in ("name", "short", "abbr", "logo", "conf", "conf_id", "division", "level")},
                 "color": m.get("color"), "standing_summary": summary, "standing": st,
                 "updated": now, "seasons": seasons}
