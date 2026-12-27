@@ -103,6 +103,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-27T20:11:25+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Houston Rockets": [
+        -11.0,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        11.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-27T20:10:40Z",
+      "total": {
+       "Over": [
+        112.5,
+        -115
+       ],
+       "Under": [
+        112.5,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Houston Rockets": [
+        -10.5,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-27T20:10:15Z",
+      "total": {
+       "Over": [
+        113.5,
+        -105
+       ],
+       "Under": [
+        113.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Houston Rockets": [
+        -10.5,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-27T20:11:18Z",
+      "total": {
+       "Over": [
+        112.5,
+        -110
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Houston Rockets": [
+        -10.0,
+        -116
+       ],
+       "Oklahoma City Thunder": [
+        10.0,
+        103
+       ]
+      },
+      "updated": "2026-12-27T20:10:30Z",
+      "total": {
+       "Over": [
+        112.5,
+        -107
+       ],
+       "Under": [
+        112.5,
+        -107
+       ]
+      }
+     }
+    }
    }
   ]
  },
