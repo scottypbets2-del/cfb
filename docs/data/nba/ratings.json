@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T17:38+00:00",
+"updated": "2026-12-27T17:53+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -2754,23 +2754,22 @@
 "rating": -4.42,
 "off": -1.23,
 "def": -3.38,
-"p_off": -0.85,
-"p_def": -2.06,
-"lineup_adj": -1.54,
+"p_off": 0.3,
+"p_def": -1.57,
+"lineup_adj": -2.77,
 "gtd": {
 "players": [
-"Anthony Davis",
-"Kyshawn George"
+"Will Riley"
 ],
 "in": {
-"p_off": -1.286,
-"p_def": -0.781,
-"lineup_adj": -0.881
+"p_off": 0.25,
+"p_def": -1.854,
+"lineup_adj": -2.244
 },
 "out": {
-"p_off": -0.273,
-"p_def": -3.743,
-"lineup_adj": -2.42
+"p_off": 0.358,
+"p_def": -1.266,
+"lineup_adj": -3.344
 }
 },
 "stars_out": [],
@@ -2779,7 +2778,7 @@
 "id": "6583",
 "name": "Anthony Davis",
 "min": 34.9,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "5142718",
@@ -2791,7 +2790,7 @@
 "id": "5174563",
 "name": "Kyshawn George",
 "min": 33.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4277905",
@@ -2815,7 +2814,7 @@
 "id": "5144126",
 "name": "Will Riley",
 "min": 19.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5238230",
