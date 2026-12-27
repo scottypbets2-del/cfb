@@ -261,7 +261,7 @@
    "away_id": "276",
    "home_id": "2117",
    "posted": "2026-12-26T17:31+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -0.7,
    "model_total": 49.4,
@@ -274,7 +274,9 @@
    "why": [
     "Model: C Michigan -0.7 \u00b7 Market: Marshall -4.5 \u00b7 Difference 5.2",
     "ATS this season: Marshall 4-8, C Michigan 7-5"
-   ]
+   ],
+   "result": -2.2,
+   "final": "41-24"
   },
   {
    "id": "401874418",
@@ -305,7 +307,7 @@
    "away_id": "135",
    "home_id": "2116",
    "posted": "2026-12-26T20:38+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -2.2,
    "model_total": 47.83,
@@ -316,10 +318,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 47.8 \u00b7 Market 41.5 \u00b7 Difference 6.3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "3-24"
   }
  ],
- "updated": "2026-12-27T01:28+00:00",
+ "updated": "2026-12-27T04:52+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

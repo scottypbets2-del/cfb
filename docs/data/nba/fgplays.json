@@ -168,7 +168,7 @@
    "away_id": "21",
    "home_id": "6",
    "posted": "2026-12-27T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -1.6,
    "model_total": 226.04,
@@ -181,7 +181,9 @@
    "why": [
     "Model: Mavericks -1.6 \u00b7 Market: Mavericks -2.5 \u00b7 Difference 0.9",
     "ATS this season: Suns 12-18, Mavericks 18-10"
-   ]
+   ],
+   "result": 1.0,
+   "final": "109-117"
   },
   {
    "stars_out": [],
@@ -191,7 +193,7 @@
    "away_id": "21",
    "home_id": "6",
    "posted": "2026-12-27T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -1.6,
    "model_total": 226.04,
@@ -202,10 +204,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 226.0 \u00b7 Market 220.5 \u00b7 Difference 5.5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "109-117"
   }
  ],
- "updated": "2026-12-27T01:28+00:00",
+ "updated": "2026-12-27T04:52+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

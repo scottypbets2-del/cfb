@@ -264,7 +264,7 @@
    "half": "Spurs 54, Knicks 42",
    "posted": "2026-12-25T18:14+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "24",
    "pick": "Spurs 2H",
@@ -275,7 +275,10 @@
    "why": [
     "1H: Spurs covered by 9.5 (Spurs 54, Knicks 42, Spurs -2.5)",
     "2H ATS: Spurs 17-15, Knicks 10-17"
-   ]
+   ],
+   "h2_line": 2.5,
+   "final": "93-91",
+   "result": -1.1
   },
   {
    "id": "401909101",
@@ -286,7 +289,7 @@
    "half": "Nuggets 55, Warriors 59",
    "posted": "2026-12-26T04:49+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -298,7 +301,10 @@
     "1H: Under by 1.5 (114 pts vs 115.5)",
     "Table \"Under by 1.5\": O 99 - U 121, +12.1u",
     "2H O/U: Nuggets 12-15, Warriors 17-11"
-   ]
+   ],
+   "h2_line": 121,
+   "final": "116-108",
+   "result": 1
   },
   {
    "id": "401910188",
@@ -347,6 +353,6 @@
    ]
   }
  ],
- "updated": "2026-12-27T01:28+00:00",
+ "updated": "2026-12-27T04:52+00:00",
  "season": 2026
 }
