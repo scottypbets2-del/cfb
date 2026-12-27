@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T14:15+00:00",
+"updated": "2026-12-27T15:35+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-27.json",
 "sources_asof": {
@@ -59,11 +59,11 @@
 "Virginia Tech pace estimated"
 ],
 "market": {
-"home_spread": 0.0,
-"total": 45.5
+"home_spread": 1.0,
+"total": 44.5
 },
-"edge_spread": 1.32,
-"edge_total": 9.15
+"edge_spread": 2.32,
+"edge_total": 10.15
 },
 {
 "id": "401915453",
