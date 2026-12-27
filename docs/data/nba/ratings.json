@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T13:48+00:00",
+"updated": "2026-12-27T15:50+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -2161,19 +2161,18 @@
 "rating": -1.32,
 "off": -4.98,
 "def": 3.7,
-"p_off": -4.34,
-"p_def": 4.89,
-"lineup_adj": -2.44,
+"p_off": -4.74,
+"p_def": 5.25,
+"lineup_adj": -2.47,
 "gtd": {
 "players": [
 "Moussa Diabate",
-"Grayson Allen",
-"Coby White"
+"Grayson Allen"
 ],
 "in": {
-"p_off": -4.836,
-"p_def": 5.067,
-"lineup_adj": -2.907
+"p_off": -5.592,
+"p_def": 5.731,
+"lineup_adj": -2.994
 },
 "out": {
 "p_off": -3.655,
@@ -2211,7 +2210,7 @@
 "id": "4395651",
 "name": "Coby White",
 "min": 26.8,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "3032979",
@@ -2641,10 +2640,24 @@
 "rating": -3.89,
 "off": 0.56,
 "def": -4.82,
-"p_off": 1.75,
+"p_off": 2.27,
+"p_def": -4.96,
+"lineup_adj": 0.87,
+"gtd": {
+"players": [
+"Jusuf Nurkic"
+],
+"in": {
+"p_off": 2.762,
+"p_def": -5.173,
+"lineup_adj": 0.899
+},
+"out": {
+"p_off": 1.747,
 "p_def": -4.74,
-"lineup_adj": 0.84,
-"gtd": null,
+"lineup_adj": 0.84
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2693,7 +2706,7 @@
 "id": "3102530",
 "name": "Jusuf Nurkic",
 "min": 21.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4277961",
