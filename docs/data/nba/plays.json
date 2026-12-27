@@ -322,8 +322,31 @@
     "Table \"Over by 19.5\": O 27 - U 17, +8.3u",
     "2H O/U: Hornets 13-13, Hawks 10-18"
    ]
+  },
+  {
+   "id": "401910191",
+   "date": "2026-12-27T00:00Z",
+   "game": "Raptors @ Magic",
+   "away_id": "28",
+   "home_id": "19",
+   "half": "Raptors 53, Magic 43",
+   "posted": "2026-12-27T01:14+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Under by 8.5 (96 pts vs 104.5)",
+    "Table \"Under by 8.5\": O 82 - U 103, +12.8u",
+    "2H O/U: Raptors 13-13, Magic 14-14"
+   ]
   }
  ],
- "updated": "2026-12-27T01:09+00:00",
+ "updated": "2026-12-27T01:14+00:00",
  "season": 2026
 }
