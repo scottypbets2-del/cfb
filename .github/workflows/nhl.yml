@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "nhl-updater"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/data/nhl data/history/nhl_*.json data/ratings/nhl data/lines/match_report_nhl_*.json 2>/dev/null || git add docs/data/nhl data/history/nhl_*.json
+          for f in docs/data/nhl data/history/nhl_*.json data/ratings/nhl data/lines/match_report_nhl_*.json; do [ -e "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "No changes."; else
             git commit -qm "Update NHL $(date -u +'%Y-%m-%d %H:%M UTC')"
             for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
