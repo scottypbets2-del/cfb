@@ -170,7 +170,7 @@ def espn_goalies(gid):
     for it in items:
         if not isinstance(it, dict):
             continue
-        tid = str((it.get("team") or {}).get("id") or "")
+        tid = str(it.get("teamId") or (it.get("team") or {}).get("id") or "")
         aths = it.get("athletes") or []
         if tid and aths:
             a = aths[0].get("athlete", aths[0])
