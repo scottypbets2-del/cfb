@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T18:36+00:00",
+"updated": "2026-12-27T18:51+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -29,7 +29,7 @@
 "t34": -0.721,
 "level_adj": -3.308
 },
-"injured_listed": 110,
+"injured_listed": 112,
 "teams": [
 {
 "id": "2",
@@ -151,9 +151,9 @@
 "rating": 7.83,
 "off": 0.18,
 "def": 7.2,
-"p_off": 0.3,
-"p_def": 7.08,
-"lineup_adj": -13.86,
+"p_off": 0.18,
+"p_def": 7.04,
+"lineup_adj": -12.97,
 "gtd": null,
 "stars_out": [
 "Victor Wembanyama"
@@ -217,7 +217,7 @@
 "id": "3134916",
 "name": "Jordan McLaughlin",
 "min": 11.1,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5107968",
@@ -349,10 +349,24 @@
 "rating": 3.71,
 "off": -0.45,
 "def": 3.64,
-"p_off": 0.57,
-"p_def": 5.66,
-"lineup_adj": 1.87,
-"gtd": null,
+"p_off": 0.83,
+"p_def": 5.7,
+"lineup_adj": 2.34,
+"gtd": {
+"players": [
+"Tolu Smith"
+],
+"in": {
+"p_off": 0.566,
+"p_def": 5.655,
+"lineup_adj": 1.87
+},
+"out": {
+"p_off": 1.114,
+"p_def": 5.752,
+"lineup_adj": 2.834
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -419,7 +433,7 @@
 "id": "4397882",
 "name": "Tolu Smith",
 "min": 15.0,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5258459",
