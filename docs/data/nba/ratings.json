@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T20:39+00:00",
+"updated": "2026-12-27T20:54+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -29,7 +29,7 @@
 "t34": -0.721,
 "level_adj": -3.308
 },
-"injured_listed": 116,
+"injured_listed": 117,
 "teams": [
 {
 "id": "2",
@@ -245,10 +245,24 @@
 "rating": 7.38,
 "off": 0.18,
 "def": 7.2,
-"p_off": 0.18,
-"p_def": 7.04,
-"lineup_adj": -12.97,
-"gtd": null,
+"p_off": 0.23,
+"p_def": 6.88,
+"lineup_adj": -13.13,
+"gtd": {
+"players": [
+"Stephon Castle"
+],
+"in": {
+"p_off": 0.058,
+"p_def": 7.004,
+"lineup_adj": -12.027
+},
+"out": {
+"p_off": 0.429,
+"p_def": 6.725,
+"lineup_adj": -14.429
+}
+},
 "stars_out": [
 "Victor Wembanyama"
 ],
@@ -263,7 +277,7 @@
 "id": "4845367",
 "name": "Stephon Castle",
 "min": 32.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4395630",
@@ -311,7 +325,7 @@
 "id": "3134916",
 "name": "Jordan McLaughlin",
 "min": 11.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5107968",
