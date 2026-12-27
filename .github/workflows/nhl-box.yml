@@ -1,0 +1,37 @@
+name: NHL box scores
+
+# Downloads every NHL box score since 2022-23 (resumable). Also runs daily for yesterday's games.
+on:
+  schedule:
+    - cron: "51 11 * * *"
+  workflow_dispatch:
+    inputs:
+      years: {description: "ESPN years (2027 = 2026-27); blank = all", default: ""}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhl-box
+  cancel-in-progress: false
+
+jobs:
+  box:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Box scores
+        run: MAXMIN=300 python tools/nhl_box.py ${{ inputs.years }}
+      - name: Save
+        run: |
+          git config user.name "nhl-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/history/nhl_box_*.json data/history/nhl_players.json
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -qm "NHL box scores $(date -u +'%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+          fi
