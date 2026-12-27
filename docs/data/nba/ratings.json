@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T16:54+00:00",
+"updated": "2026-12-27T17:09+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -29,7 +29,7 @@
 "t34": -0.721,
 "level_adj": -3.308
 },
-"injured_listed": 111,
+"injured_listed": 109,
 "teams": [
 {
 "id": "2",
@@ -1531,22 +1531,22 @@
 "rating": 0.61,
 "off": -3.18,
 "def": 3.85,
-"p_off": -2.19,
-"p_def": 5.22,
-"lineup_adj": -2.97,
+"p_off": -2.31,
+"p_def": 5.64,
+"lineup_adj": -3.07,
 "gtd": {
 "players": [
 "Kevin Porter Jr."
 ],
 "in": {
-"p_off": -2.085,
-"p_def": 5.365,
-"lineup_adj": -2.99
+"p_off": -2.202,
+"p_def": 5.781,
+"lineup_adj": -3.09
 },
 "out": {
-"p_off": -2.3,
-"p_def": 5.055,
-"lineup_adj": -2.939
+"p_off": -2.432,
+"p_def": 5.497,
+"lineup_adj": -3.045
 }
 },
 "stars_out": [
@@ -1617,7 +1617,7 @@
 "id": "5239561",
 "name": "Jase Richardson",
 "min": 10.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4397204",
@@ -3059,24 +3059,10 @@
 "rating": -8.5,
 "off": -2.01,
 "def": -6.37,
-"p_off": -1.82,
-"p_def": -5.43,
-"lineup_adj": 5.76,
-"gtd": {
-"players": [
-"Kel'el Ware"
-],
-"in": {
-"p_off": -1.272,
-"p_def": -5.101,
-"lineup_adj": 4.714
-},
-"out": {
-"p_off": -2.436,
-"p_def": -5.814,
-"lineup_adj": 6.956
-}
-},
+"p_off": -0.94,
+"p_def": -4.78,
+"lineup_adj": 3.09,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -3113,7 +3099,7 @@
 "id": "5105623",
 "name": "Kel'el Ware",
 "min": 26.6,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4397233",
@@ -3155,7 +3141,7 @@
 "id": "2991043",
 "name": "Caris LeVert",
 "min": 12.3,
-"status": "Out"
+"status": null
 },
 {
 "id": "4397114",
