@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T18:07+00:00",
+"updated": "2026-12-27T18:22+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -2161,32 +2161,17 @@
 "rating": -1.32,
 "off": -4.98,
 "def": 3.7,
-"p_off": -4.74,
-"p_def": 5.25,
-"lineup_adj": -2.47,
-"gtd": {
-"players": [
-"Moussa Diabate",
-"Grayson Allen"
-],
-"in": {
-"p_off": -5.592,
-"p_def": 5.731,
-"lineup_adj": -2.994
-},
-"out": {
-"p_off": -3.655,
-"p_def": 4.651,
-"lineup_adj": -1.797
-}
-},
+"p_off": -3.88,
+"p_def": 5.58,
+"lineup_adj": -4.58,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
 "id": "4396971",
 "name": "Naz Reid",
 "min": 34.8,
-"status": null
+"status": "Out"
 },
 {
 "id": "4433287",
@@ -2198,13 +2183,13 @@
 "id": "4433249",
 "name": "Moussa Diabate",
 "min": 28.8,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "3135045",
 "name": "Grayson Allen",
 "min": 28.7,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4395651",
@@ -2640,24 +2625,10 @@
 "rating": -3.89,
 "off": 0.56,
 "def": -4.82,
-"p_off": 2.27,
-"p_def": -4.96,
-"lineup_adj": 0.87,
-"gtd": {
-"players": [
-"Jusuf Nurkic"
-],
-"in": {
-"p_off": 2.762,
-"p_def": -5.173,
-"lineup_adj": 0.899
-},
-"out": {
-"p_off": 1.747,
+"p_off": 1.75,
 "p_def": -4.74,
-"lineup_adj": 0.84
-}
-},
+"lineup_adj": 0.84,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2706,7 +2677,7 @@
 "id": "3102530",
 "name": "Jusuf Nurkic",
 "min": 21.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4277961",
