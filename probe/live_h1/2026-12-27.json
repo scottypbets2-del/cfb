@@ -1,0 +1,98 @@
+{
+ "1d08c42d1c7e9e05aa7999caa59e843d": {
+  "sport": "basketball_nba",
+  "game": "Oklahoma City Thunder @ Houston Rockets",
+  "away": "Oklahoma City Thunder",
+  "home": "Houston Rockets",
+  "kickoff": "2026-12-27T20:40:00Z",
+  "snaps": []
+ },
+ "0bc6f06ce733090aebc162502efa0d7d": {
+  "sport": "basketball_nba",
+  "game": "Brooklyn Nets @ New York Knicks",
+  "away": "Brooklyn Nets",
+  "home": "New York Knicks",
+  "kickoff": "2026-12-27T23:10:00Z",
+  "snaps": []
+ },
+ "6096ed1bf26268622d4bc6f3da0f0c7d": {
+  "sport": "basketball_nba",
+  "game": "Charlotte Hornets @ Miami Heat",
+  "away": "Charlotte Hornets",
+  "home": "Miami Heat",
+  "kickoff": "2026-12-27T23:10:00Z",
+  "snaps": []
+ },
+ "c5c7e995033853dc33d3f59eec77f0d5": {
+  "sport": "basketball_nba",
+  "game": "Washington Wizards @ Cleveland Cavaliers",
+  "away": "Washington Wizards",
+  "home": "Cleveland Cavaliers",
+  "kickoff": "2026-12-27T23:10:00Z",
+  "snaps": []
+ },
+ "5629844b64f516e3ac845e724ab277ff": {
+  "sport": "basketball_nba",
+  "game": "Milwaukee Bucks @ Orlando Magic",
+  "away": "Milwaukee Bucks",
+  "home": "Orlando Magic",
+  "kickoff": "2026-12-27T23:10:00Z",
+  "snaps": []
+ },
+ "c9278850beae8cad061017701480f1cd": {
+  "sport": "basketball_nba",
+  "game": "Utah Jazz @ Sacramento Kings",
+  "away": "Utah Jazz",
+  "home": "Sacramento Kings",
+  "kickoff": "2026-12-27T23:10:00Z",
+  "snaps": []
+ },
+ "f6dae664b09deb354075b57032fdf18c": {
+  "sport": "basketball_nba",
+  "game": "Atlanta Hawks @ San Antonio Spurs",
+  "away": "Atlanta Hawks",
+  "home": "San Antonio Spurs",
+  "kickoff": "2026-12-28T00:10:00Z",
+  "snaps": []
+ },
+ "c15b99332759d26013dbcfb249f371cb": {
+  "sport": "basketball_nba",
+  "game": "Portland Trail Blazers @ Detroit Pistons",
+  "away": "Portland Trail Blazers",
+  "home": "Detroit Pistons",
+  "kickoff": "2026-12-28T00:10:00Z",
+  "snaps": []
+ },
+ "169054107e05e46cd457492d878e90fe": {
+  "sport": "basketball_nba",
+  "game": "Indiana Pacers @ Denver Nuggets",
+  "away": "Indiana Pacers",
+  "home": "Denver Nuggets",
+  "kickoff": "2026-12-28T01:10:00Z",
+  "snaps": []
+ },
+ "0c4be7559b2ad55500930c8d4fb66a9f": {
+  "sport": "basketball_nba",
+  "game": "Minnesota Timberwolves @ Golden State Warriors",
+  "away": "Minnesota Timberwolves",
+  "home": "Golden State Warriors",
+  "kickoff": "2026-12-28T01:40:00Z",
+  "snaps": []
+ },
+ "905903cb978f25e3d19378be9f4d166a": {
+  "sport": "basketball_nba",
+  "game": "Philadelphia 76ers @ Los Angeles Clippers",
+  "away": "Philadelphia 76ers",
+  "home": "Los Angeles Clippers",
+  "kickoff": "2026-12-28T02:10:00Z",
+  "snaps": []
+ },
+ "63b6ce78d173fb2b424ca34daf663502": {
+  "sport": "basketball_nba",
+  "game": "Memphis Grizzlies @ Los Angeles Lakers",
+  "away": "Memphis Grizzlies",
+  "home": "Los Angeles Lakers",
+  "kickoff": "2026-12-28T02:10:00Z",
+  "snaps": []
+ }
+}
