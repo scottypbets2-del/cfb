@@ -1266,7 +1266,106 @@
   "away": "Detroit Pistons",
   "home": "Chicago Bulls",
   "kickoff": "2026-12-27T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-27T01:05:37+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Chicago Bulls": [
+        2.0,
+        -105
+       ],
+       "Detroit Pistons": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-27T01:04:55Z",
+      "total": {
+       "Over": [
+        116.0,
+        -115
+       ],
+       "Under": [
+        116.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Chicago Bulls": [
+        2.0,
+        -105
+       ],
+       "Detroit Pistons": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-27T01:04:17Z",
+      "total": {
+       "Over": [
+        117.0,
+        -110
+       ],
+       "Under": [
+        117.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Chicago Bulls": [
+        2.0,
+        -102
+       ],
+       "Detroit Pistons": [
+        -2.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-27T01:05:01Z",
+      "total": {
+       "Over": [
+        117.0,
+        -107
+       ],
+       "Under": [
+        117.0,
+        -107
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Chicago Bulls": [
+        2.0,
+        -105
+       ],
+       "Detroit Pistons": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-27T01:05:07Z",
+      "total": {
+       "Over": [
+        116.0,
+        -115
+       ],
+       "Under": [
+        116.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c93e7c4124dedbbbdae8c014f49b46ce": {
   "sport": "basketball_nba",
@@ -1274,7 +1373,106 @@
   "away": "Phoenix Suns",
   "home": "Dallas Mavericks",
   "kickoff": "2026-12-27T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-27T01:05:37+00:00",
+    "mins_to_ko": 4.4,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Dallas Mavericks": [
+        -1.5,
+        -106
+       ],
+       "Phoenix Suns": [
+        1.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-27T01:05:35Z",
+      "total": {
+       "Over": [
+        114.0,
+        -101
+       ],
+       "Under": [
+        114.0,
+        -113
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Dallas Mavericks": [
+        -1.5,
+        -110
+       ],
+       "Phoenix Suns": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-27T01:05:22Z",
+      "total": {
+       "Over": [
+        114.0,
+        -105
+       ],
+       "Under": [
+        114.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Dallas Mavericks": [
+        -1.5,
+        -110
+       ],
+       "Phoenix Suns": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-27T01:05:20Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Dallas Mavericks": [
+        -1.5,
+        -110
+       ],
+       "Phoenix Suns": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-27T01:05:07Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ab2c8ee57af001c27ae4db05e15e3b00": {
   "sport": "basketball_nba",
