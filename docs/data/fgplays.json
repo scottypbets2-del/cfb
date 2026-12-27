@@ -214,7 +214,7 @@
    "away_id": "256",
    "home_id": "221",
    "posted": "2026-12-26T16:39+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 6.4,
    "model_total": 53.64,
@@ -227,7 +227,9 @@
    "why": [
     "Model: James Madison -6.4 \u00b7 Market: James Madison -9.5 \u00b7 Difference 3.1",
     "ATS this season: James Madison 8-4, Pitt 5-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "31-17"
   },
   {
    "id": "401874419",
@@ -236,7 +238,7 @@
    "away_id": "356",
    "home_id": "153",
    "posted": "2026-12-26T16:39+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -1.2,
    "model_total": 50.08,
@@ -248,7 +250,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: North Carolina -1.2 \u00b7 Market: North Carolina -7.5 \u00b7 Difference 6.3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "35-14"
   },
   {
    "id": "401874420",
@@ -279,7 +283,7 @@
    "away_id": "256",
    "home_id": "221",
    "posted": "2026-12-26T17:42+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 6.4,
    "model_total": 53.64,
@@ -290,7 +294,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 53.6 \u00b7 Market 48.5 \u00b7 Difference 5.1"
-   ]
+   ],
+   "result": -1.1,
+   "final": "31-17"
   },
   {
    "id": "401874422",
@@ -313,7 +319,7 @@
    ]
   }
  ],
- "updated": "2026-12-26T21:50+00:00",
+ "updated": "2026-12-27T00:59+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

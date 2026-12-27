@@ -49,16 +49,19 @@
    "away_id": "258",
    "home_id": "77",
    "posted": "2026-12-26T12:49+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 23",
    "why": [
     "1st-half O/U this season: Virginia 3-9, Northwestern 4-8",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 23.0,
+   "result": 1,
+   "final": "Half 7-7"
   },
   {
    "id": "401874419",
@@ -80,7 +83,7 @@
    ]
   }
  ],
- "updated": "2026-12-26T21:50+00:00",
+ "updated": "2026-12-27T00:59+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

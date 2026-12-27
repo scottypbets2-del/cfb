@@ -141,7 +141,7 @@
    "away_id": "11",
    "home_id": "26",
    "posted": "2026-12-26T21:01+00:00",
-   "status": "pending",
+   "status": "P",
    "units": 1.0,
    "model_spread_home": 3.0,
    "model_total": 231.24,
@@ -156,10 +156,56 @@
     "Game-time decision: Lauri Markkanen, Jusuf Nurkic (play holds with or without)"
    ],
    "check": "confirmed",
-   "check_note": "Model total 231.0 \u00b7 Market 232.5 \u00b7 Difference 1.5"
+   "check_note": "Model total 231.0 \u00b7 Market 232.5 \u00b7 Difference 1.5",
+   "result": 0,
+   "final": "118-114"
+  },
+  {
+   "stars_out": [],
+   "id": "401910193",
+   "date": "2026-12-27T01:00Z",
+   "game": "Suns @ Mavericks",
+   "away_id": "21",
+   "home_id": "6",
+   "posted": "2026-12-27T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.6,
+   "model_total": 226.04,
+   "market": "spread",
+   "side": "home",
+   "team_id": "6",
+   "line": -2.5,
+   "pick": "Mavericks -2.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Mavericks -1.6 \u00b7 Market: Mavericks -2.5 \u00b7 Difference 0.9",
+    "ATS this season: Suns 12-18, Mavericks 18-10"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910193",
+   "date": "2026-12-27T01:00Z",
+   "game": "Suns @ Mavericks",
+   "away_id": "21",
+   "home_id": "6",
+   "posted": "2026-12-27T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.6,
+   "model_total": 226.04,
+   "market": "total",
+   "side": "over",
+   "line": 220.5,
+   "pick": "Over 220.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 226.0 \u00b7 Market 220.5 \u00b7 Difference 5.5"
+   ]
   }
  ],
- "updated": "2026-12-26T21:50+00:00",
+ "updated": "2026-12-27T00:59+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

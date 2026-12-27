@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T21:49+00:00",
+"updated": "2026-12-27T00:59+00:00",
 "date": "2026-12-26",
 "hca": 1.122,
 "b2b": 2.947,
@@ -151,17 +151,31 @@
 "rating": 7.85,
 "off": 0.1,
 "def": 7.31,
-"p_off": -1.69,
-"p_def": 10.29,
-"lineup_adj": -0.02,
-"gtd": null,
+"p_off": -0.8,
+"p_def": 8.85,
+"lineup_adj": -6.56,
+"gtd": {
+"players": [
+"Victor Wembanyama"
+],
+"in": {
+"p_off": -1.691,
+"p_def": 10.288,
+"lineup_adj": -0.016
+},
+"out": {
+"p_off": 0.211,
+"p_def": 7.207,
+"lineup_adj": -14.037
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "5104157",
 "name": "Victor Wembanyama",
 "min": 33.2,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4845367",
@@ -751,17 +765,19 @@
 "rating": 2.68,
 "off": 0.91,
 "def": 1.51,
-"p_off": 0.34,
-"p_def": 2.62,
-"lineup_adj": -0.42,
+"p_off": -2.6,
+"p_def": 0.44,
+"lineup_adj": -10.32,
 "gtd": null,
-"stars_out": [],
+"stars_out": [
+"Alex Caruso"
+],
 "lineup": [
 {
 "id": "4278073",
 "name": "Shai Gilgeous-Alexander",
 "min": 35.2,
-"status": null
+"status": "Out"
 },
 {
 "id": "4683778",
@@ -773,7 +789,7 @@
 "id": "4222252",
 "name": "Isaiah Hartenstein",
 "min": 29.3,
-"status": null
+"status": "Out"
 },
 {
 "id": "4900671",
@@ -797,7 +813,7 @@
 "id": "2991350",
 "name": "Alex Caruso",
 "min": 23.4,
-"status": null
+"status": "Out"
 },
 {
 "id": "5241364",
@@ -1191,24 +1207,10 @@
 "rating": 1.93,
 "off": 2.41,
 "def": -0.01,
-"p_off": 2.63,
-"p_def": 0.71,
-"lineup_adj": -0.37,
-"gtd": {
-"players": [
-"Naji Marshall"
-],
-"in": {
-"p_off": 2.587,
-"p_def": 0.278,
-"lineup_adj": -1.017
-},
-"out": {
-"p_off": 2.673,
-"p_def": 1.181,
-"lineup_adj": 0.343
-}
-},
+"p_off": 2.59,
+"p_def": 0.28,
+"lineup_adj": -1.02,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -1257,7 +1259,7 @@
 "id": "4278594",
 "name": "Naji Marshall",
 "min": 21.3,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4593125",
@@ -1925,9 +1927,9 @@
 "rating": -0.86,
 "off": -0.86,
 "def": -0.0,
-"p_off": -0.67,
-"p_def": 3.33,
-"lineup_adj": 0.35,
+"p_off": 0.27,
+"p_def": 1.89,
+"lineup_adj": 3.89,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -1953,7 +1955,7 @@
 "id": "4278585",
 "name": "Collin Gillespie",
 "min": 26.5,
-"status": "Out"
+"status": null
 },
 {
 "id": "3907497",
@@ -2013,10 +2015,24 @@
 "rating": -1.24,
 "off": -0.24,
 "def": -1.27,
-"p_off": 1.0,
-"p_def": 0.48,
-"lineup_adj": 1.45,
-"gtd": null,
+"p_off": -0.6,
+"p_def": 0.24,
+"lineup_adj": -0.2,
+"gtd": {
+"players": [
+"Stephen Curry"
+],
+"in": {
+"p_off": 1.001,
+"p_def": 0.483,
+"lineup_adj": 1.446
+},
+"out": {
+"p_off": -2.393,
+"p_def": -0.026,
+"lineup_adj": -2.057
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2035,7 +2051,7 @@
 "id": "3975",
 "name": "Stephen Curry",
 "min": 29.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "6589",
@@ -2119,24 +2135,10 @@
 "rating": -1.34,
 "off": -0.66,
 "def": -0.39,
-"p_off": -1.11,
-"p_def": -0.84,
-"lineup_adj": -2.02,
-"gtd": {
-"players": [
-"Jamison Battle"
-],
-"in": {
-"p_off": -1.018,
-"p_def": -0.595,
-"lineup_adj": -1.568
-},
-"out": {
-"p_off": -1.217,
-"p_def": -1.098,
-"lineup_adj": -2.504
-}
-},
+"p_off": -1.24,
+"p_def": 0.2,
+"lineup_adj": -3.81,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2167,7 +2169,7 @@
 "id": "3134908",
 "name": "Jakob Poeltl",
 "min": 26.8,
-"status": "Out"
+"status": null
 },
 {
 "id": "5093267",
@@ -2191,7 +2193,7 @@
 "id": "4431893",
 "name": "Jamison Battle",
 "min": 21.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4279143",
@@ -2239,9 +2241,9 @@
 "rating": -1.48,
 "off": 3.83,
 "def": -4.82,
-"p_off": 2.83,
-"p_def": -1.2,
-"lineup_adj": 1.12,
+"p_off": 2.52,
+"p_def": -1.24,
+"lineup_adj": 1.83,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -2315,7 +2317,7 @@
 "id": "5242496",
 "name": "Noa Essengue",
 "min": 14.0,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "5044385",
@@ -2357,10 +2359,26 @@
 "rating": -1.82,
 "off": -5.32,
 "def": 3.63,
-"p_off": -3.23,
-"p_def": 4.17,
-"lineup_adj": 0.98,
-"gtd": null,
+"p_off": -3.93,
+"p_def": 4.72,
+"lineup_adj": -0.33,
+"gtd": {
+"players": [
+"Moussa Diabate",
+"Grayson Allen",
+"Coby White"
+],
+"in": {
+"p_off": -4.411,
+"p_def": 5.103,
+"lineup_adj": -1.239
+},
+"out": {
+"p_off": -3.229,
+"p_def": 4.167,
+"lineup_adj": 0.98
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2379,19 +2397,19 @@
 "id": "4433249",
 "name": "Moussa Diabate",
 "min": 28.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3135045",
 "name": "Grayson Allen",
 "min": 28.7,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4395651",
 "name": "Coby White",
 "min": 26.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3032979",
@@ -2657,17 +2675,32 @@
 "rating": -4.59,
 "off": -1.41,
 "def": -3.23,
-"p_off": -0.36,
-"p_def": -3.67,
-"lineup_adj": -2.39,
-"gtd": null,
+"p_off": -0.96,
+"p_def": -1.95,
+"lineup_adj": -1.51,
+"gtd": {
+"players": [
+"Anthony Davis",
+"Kyshawn George"
+],
+"in": {
+"p_off": -1.41,
+"p_def": -0.655,
+"lineup_adj": -0.845
+},
+"out": {
+"p_off": -0.355,
+"p_def": -3.667,
+"lineup_adj": -2.386
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "6583",
 "name": "Anthony Davis",
 "min": 34.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5142718",
@@ -2679,7 +2712,7 @@
 "id": "5174563",
 "name": "Kyshawn George",
 "min": 33.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4277905",
@@ -2933,22 +2966,22 @@
 "rating": -8.56,
 "off": -2.13,
 "def": -6.25,
-"p_off": -2.43,
-"p_def": -2.65,
-"lineup_adj": 0.66,
+"p_off": -1.87,
+"p_def": -5.43,
+"lineup_adj": 5.79,
 "gtd": {
 "players": [
-"Nate Ament"
+"Kel'el Ware"
 ],
 "in": {
-"p_off": -2.539,
-"p_def": -2.747,
-"lineup_adj": -0.066
+"p_off": -1.322,
+"p_def": -5.1,
+"lineup_adj": 4.738
 },
 "out": {
-"p_off": -2.321,
-"p_def": -2.542,
-"lineup_adj": 1.46
+"p_off": -2.5,
+"p_def": -5.805,
+"lineup_adj": 6.983
 }
 },
 "stars_out": [],
@@ -2957,13 +2990,13 @@
 "id": "4395725",
 "name": "Tyler Herro",
 "min": 31.8,
-"status": "Out"
+"status": null
 },
 {
 "id": "3134907",
 "name": "Kyle Kuzma",
 "min": 28.1,
-"status": null
+"status": "Out"
 },
 {
 "id": "4591725",
@@ -2987,7 +3020,7 @@
 "id": "5105623",
 "name": "Kel'el Ware",
 "min": 26.6,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4397233",
@@ -2999,13 +3032,13 @@
 "id": "4997526",
 "name": "Ousmane Dieng",
 "min": 20.6,
-"status": null
+"status": "Out"
 },
 {
 "id": "5164559",
 "name": "Nate Ament",
 "min": 20.1,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4397475",
@@ -3047,24 +3080,10 @@
 "rating": -10.44,
 "off": -5.02,
 "def": -5.26,
-"p_off": -4.53,
-"p_def": -3.14,
-"lineup_adj": -1.61,
-"gtd": {
-"players": [
-"Leaky Black"
-],
-"in": {
-"p_off": -4.583,
-"p_def": -3.128,
-"lineup_adj": -1.764
-},
-"out": {
-"p_off": -4.479,
+"p_off": -4.48,
 "p_def": -3.16,
-"lineup_adj": -1.441
-}
-},
+"lineup_adj": -1.44,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -3119,7 +3138,7 @@
 "id": "4395650",
 "name": "Leaky Black",
 "min": 15.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4066262",
