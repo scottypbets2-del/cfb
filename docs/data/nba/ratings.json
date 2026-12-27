@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T05:51+00:00",
+"updated": "2026-12-27T06:06+00:00",
 "date": "2026-12-27",
 "hca": 1.105,
 "b2b": 2.935,
@@ -2397,10 +2397,24 @@
 "rating": -1.74,
 "off": 3.57,
 "def": -4.8,
-"p_off": 1.6,
-"p_def": -3.29,
-"lineup_adj": 2.93,
-"gtd": null,
+"p_off": 1.35,
+"p_def": -3.21,
+"lineup_adj": 3.41,
+"gtd": {
+"players": [
+"Patrick Williams"
+],
+"in": {
+"p_off": 1.118,
+"p_def": -3.146,
+"lineup_adj": 3.863
+},
+"out": {
+"p_off": 1.596,
+"p_def": -3.285,
+"lineup_adj": 2.932
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2455,7 +2469,7 @@
 "id": "4431687",
 "name": "Patrick Williams",
 "min": 20.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "2990984",
@@ -2830,17 +2844,31 @@
 "rating": -6.07,
 "off": -3.67,
 "def": -2.36,
-"p_off": -5.66,
-"p_def": -0.35,
-"lineup_adj": 4.0,
-"gtd": null,
+"p_off": -4.66,
+"p_def": -0.95,
+"lineup_adj": 2.65,
+"gtd": {
+"players": [
+"Darius Garland"
+],
+"in": {
+"p_off": -3.783,
+"p_def": -1.475,
+"lineup_adj": 1.467
+},
+"out": {
+"p_off": -5.657,
+"p_def": -0.353,
+"lineup_adj": 3.998
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "4396907",
 "name": "Darius Garland",
 "min": 29.5,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3913176",
