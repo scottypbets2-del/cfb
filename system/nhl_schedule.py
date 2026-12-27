@@ -118,7 +118,11 @@ def main():
         refresh_market(games, mkt)
         json.dump(mkt, open(MKT, "w"), separators=(",", ":"))
 
-    mlines = {}
+    y_ = espn_year()
+    mp = os.path.join(ROOT, "data", "ratings", "nhl", f"model_lines_{y_}.json")
+    ml_all = json.load(open(mp)) if os.path.exists(mp) else {}
+    mlines = {k: {"ml_home": v["ml_home"], "ml_away": v["ml_away"], "total": v["total"], "p_home": v["p_home"],
+                  "g_home": v.get("g_home"), "g_away": v.get("g_away"), "g_src": v.get("g_src")} for k, v in ml_all.items()}
     live = live_overlay([today])
     out = []
     for e in sorted(games, key=lambda e: e["date"]):
