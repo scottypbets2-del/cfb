@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T05:36+00:00",
+"updated": "2026-12-27T05:51+00:00",
 "date": "2026-12-27",
 "hca": 1.105,
 "b2b": 2.935,
@@ -361,10 +361,24 @@
 "rating": 3.66,
 "off": -0.46,
 "def": 3.63,
-"p_off": 0.56,
-"p_def": 5.65,
-"lineup_adj": 1.87,
-"gtd": null,
+"p_off": 0.41,
+"p_def": 5.3,
+"lineup_adj": 0.89,
+"gtd": {
+"players": [
+"John Collins"
+],
+"in": {
+"p_off": 0.286,
+"p_def": 4.975,
+"lineup_adj": 0.001
+},
+"out": {
+"p_off": 0.556,
+"p_def": 5.649,
+"lineup_adj": 1.87
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -401,7 +415,7 @@
 "id": "3908845",
 "name": "John Collins",
 "min": 24.4,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4278562",
@@ -1517,10 +1531,24 @@
 "rating": 0.52,
 "off": -3.18,
 "def": 3.84,
-"p_off": -2.44,
-"p_def": 5.49,
-"lineup_adj": -3.05,
-"gtd": null,
+"p_off": -2.2,
+"p_def": 5.21,
+"lineup_adj": -2.97,
+"gtd": {
+"players": [
+"Kevin Porter Jr."
+],
+"in": {
+"p_off": -2.095,
+"p_def": 5.358,
+"lineup_adj": -2.99
+},
+"out": {
+"p_off": -2.311,
+"p_def": 5.047,
+"lineup_adj": -2.939
+}
+},
 "stars_out": [
 "Franz Wagner"
 ],
@@ -1577,7 +1605,7 @@
 "id": "4397140",
 "name": "Kevin Porter Jr.",
 "min": 16.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3133635",
@@ -1589,7 +1617,7 @@
 "id": "5239561",
 "name": "Jase Richardson",
 "min": 10.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4397204",
@@ -2249,10 +2277,24 @@
 "rating": -1.38,
 "off": -1.56,
 "def": 0.25,
-"p_off": -3.01,
+"p_off": -2.67,
 "p_def": 1.58,
-"lineup_adj": -3.51,
-"gtd": null,
+"lineup_adj": -3.02,
+"gtd": {
+"players": [
+"Jamison Battle"
+],
+"in": {
+"p_off": -2.361,
+"p_def": 1.574,
+"lineup_adj": -2.573
+},
+"out": {
+"p_off": -3.009,
+"p_def": 1.582,
+"lineup_adj": -3.51
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2307,7 +2349,7 @@
 "id": "4431893",
 "name": "Jamison Battle",
 "min": 21.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4279143",
