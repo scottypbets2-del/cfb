@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T21:08+00:00",
+"updated": "2026-12-27T21:23+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -29,7 +29,7 @@
 "t34": -0.721,
 "level_adj": -3.308
 },
-"injured_listed": 117,
+"injured_listed": 121,
 "teams": [
 {
 "id": "2",
@@ -577,10 +577,25 @@
 "rating": 3.42,
 "off": 1.45,
 "def": 2.82,
-"p_off": 2.93,
-"p_def": 3.79,
-"lineup_adj": -2.98,
-"gtd": null,
+"p_off": 3.49,
+"p_def": 3.16,
+"lineup_adj": -3.5,
+"gtd": {
+"players": [
+"Kris Murray",
+"Scotty Pippen Jr."
+],
+"in": {
+"p_off": 2.931,
+"p_def": 3.787,
+"lineup_adj": -2.983
+},
+"out": {
+"p_off": 4.153,
+"p_def": 2.425,
+"lineup_adj": -4.106
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -611,7 +626,7 @@
 "id": "4594326",
 "name": "Kris Murray",
 "min": 23.5,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "2991070",
@@ -641,7 +656,7 @@
 "id": "4431785",
 "name": "Scotty Pippen Jr.",
 "min": 17.0,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4781746",
@@ -1843,9 +1858,9 @@
 "rating": -0.63,
 "off": -1.14,
 "def": 0.01,
-"p_off": -2.65,
-"p_def": 1.79,
-"lineup_adj": -2.66,
+"p_off": -0.72,
+"p_def": -0.17,
+"lineup_adj": -2.35,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -1865,7 +1880,7 @@
 "id": "1966",
 "name": "LeBron James",
 "min": 33.0,
-"status": null
+"status": "Out"
 },
 {
 "id": "3059318",
@@ -2917,37 +2932,23 @@
 "rating": -6.57,
 "off": -3.95,
 "def": -2.61,
-"p_off": -5.2,
-"p_def": -1.25,
-"lineup_adj": 2.18,
-"gtd": {
-"players": [
-"Darius Garland"
-],
-"in": {
-"p_off": -4.27,
-"p_def": -1.712,
-"lineup_adj": 1.048
-},
-"out": {
-"p_off": -6.253,
-"p_def": -0.733,
-"lineup_adj": 3.456
-}
-},
+"p_off": -4.92,
+"p_def": -2.9,
+"lineup_adj": 6.85,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
 "id": "4396907",
 "name": "Darius Garland",
 "min": 29.5,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "3913176",
 "name": "Brandon Ingram",
 "min": 29.3,
-"status": null
+"status": "Out"
 },
 {
 "id": "3064290",
