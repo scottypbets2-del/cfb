@@ -17,9 +17,10 @@ import build
 KEY = os.environ.get("THEODDSAPI_KEY", "").strip()
 BASE = "https://api.the-odds-api.com/v4"
 LG = os.environ.get("LEAGUE", "cbb")                      # LEAGUE=nba: the same backfill for the NBA
-SPORT = "basketball_nba" if LG == "nba" else "basketball_ncaab"
+SPORT = {"nba": "basketball_nba", "nhl": "icehockey_nhl"}.get(LG, "basketball_ncaab")
+PER = "p1" if LG == "nhl" else "h1"          # NHL: the 1st period takes the 1st-half slot (h1_spread / h1_total)
 BOOKS = ["betonlineag", "betus", "bovada"]
-MARKETS = "h2h,spreads,totals,spreads_h1,totals_h1"
+MARKETS = f"h2h,spreads,totals,spreads_{PER},totals_{PER}"
 RESERVE = 50000
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 left = None
@@ -130,14 +131,15 @@ def lines_from(odds, e, flip):
     if b2:
         for o in m2["h2h"]:
             if o["name"] in tid: res["teams"][tid[o["name"]]]["ml"] = o.get("price")
-    b3, m3 = pick(bks, ["spreads_h1", "totals_h1"])
+    sh, th = f"spreads_{PER}", f"totals_{PER}"
+    b3, m3 = pick(bks, [sh, th])
     if not b3:
-        b3, m3 = pick(bks, ["spreads_h1"]) if pick(bks, ["spreads_h1"])[0] else pick(bks, ["totals_h1"])
+        b3, m3 = pick(bks, [sh]) if pick(bks, [sh])[0] else pick(bks, [th])
     if b3:
         res["h1_book"] = b3
-        for o in m3.get("spreads_h1", []):
+        for o in m3.get(sh, []):
             if o["name"] in tid: res["teams"][tid[o["name"]]]["h1_spread"] = o.get("point")
-        for o in m3.get("totals_h1", [])[:1]:
+        for o in m3.get(th, [])[:1]:
             res["h1_total"] = o.get("point")
     return res
 
