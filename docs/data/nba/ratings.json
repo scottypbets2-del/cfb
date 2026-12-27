@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T20:07+00:00",
+"updated": "2026-12-27T20:21+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -29,7 +29,7 @@
 "t34": -0.721,
 "level_adj": -3.308
 },
-"injured_listed": 112,
+"injured_listed": 114,
 "teams": [
 {
 "id": "2",
@@ -1393,9 +1393,9 @@
 "rating": 0.65,
 "off": 1.24,
 "def": 0.2,
-"p_off": 1.13,
-"p_def": 2.22,
-"lineup_adj": -2.53,
+"p_off": 2.05,
+"p_def": 1.96,
+"lineup_adj": -5.22,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -1409,7 +1409,7 @@
 "id": "3149673",
 "name": "Pascal Siakam",
 "min": 31.2,
-"status": null
+"status": "Out"
 },
 {
 "id": "4396909",
@@ -1487,7 +1487,7 @@
 "id": "5157066",
 "name": "Johnny Furphy",
 "min": 9.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4431752",
