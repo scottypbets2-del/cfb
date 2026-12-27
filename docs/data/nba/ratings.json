@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T19:02+00:00",
+"updated": "2026-12-27T19:17+00:00",
 "date": "2026-12-27",
 "hca": 1.065,
 "b2b": 2.946,
@@ -29,7 +29,7 @@
 "t34": -0.721,
 "level_adj": -3.308
 },
-"injured_listed": 111,
+"injured_listed": 112,
 "teams": [
 {
 "id": "2",
@@ -663,9 +663,9 @@
 "rating": 2.67,
 "off": 1.99,
 "def": 0.92,
-"p_off": 2.44,
-"p_def": 2.33,
-"lineup_adj": -2.03,
+"p_off": 2.79,
+"p_def": 1.68,
+"lineup_adj": -1.89,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -715,7 +715,7 @@
 "id": "4280151",
 "name": "Corey Kispert",
 "min": 20.0,
-"status": null
+"status": "Out"
 },
 {
 "id": "5106262",
