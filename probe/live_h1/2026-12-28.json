@@ -103,6 +103,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-28T19:01:55+00:00",
+    "mins_to_ko": 3.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Army Black Knights": [
+        -3.0,
+        -110
+       ],
+       "Virginia Tech Hokies": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-28T18:58:41Z",
+      "total": {
+       "Over": [
+        19.5,
+        -112
+       ],
+       "Under": [
+        19.5,
+        -108
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Army Black Knights": [
+        -3.0,
+        -110
+       ],
+       "Virginia Tech Hokies": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-28T19:01:19Z",
+      "total": {
+       "Over": [
+        19.5,
+        -110
+       ],
+       "Under": [
+        19.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Army Black Knights": [
+        -2.5,
+        -117
+       ],
+       "Virginia Tech Hokies": [
+        2.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-28T19:00:22Z",
+      "total": {
+       "Over": [
+        20.5,
+        110
+       ],
+       "Under": [
+        20.5,
+        -130
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Army Black Knights": [
+        -3.0,
+        -103
+       ],
+       "Virginia Tech Hokies": [
+        3.0,
+        -113
+       ]
+      },
+      "updated": "2026-12-28T19:01:19Z",
+      "total": {
+       "Over": [
+        20.5,
+        109
+       ],
+       "Under": [
+        20.5,
+        -132
+       ]
+      }
+     }
+    }
    }
   ]
  },

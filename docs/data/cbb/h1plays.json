@@ -41,9 +41,27 @@
    "line": 79.5,
    "result": 1,
    "final": "Half 37-46"
+  },
+  {
+   "id": "401921041",
+   "date": "2026-12-29T00:00Z",
+   "game": "Jackson St @ Ole Miss",
+   "away_id": "2296",
+   "home_id": "145",
+   "posted": "2026-12-28T19:02+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Jackson St 3-7, Ole Miss 5-7",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-28T18:59+00:00",
+ "updated": "2026-12-28T19:02+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

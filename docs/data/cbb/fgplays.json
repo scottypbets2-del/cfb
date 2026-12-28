@@ -248,9 +248,49 @@
     "Model total 146.7 \u00b7 Market 144.5 \u00b7 Difference 2.2",
     "O/U this season: Charleston So 7-5, Old Dominion 7-5"
    ]
+  },
+  {
+   "id": "401921041",
+   "date": "2026-12-29T00:00Z",
+   "game": "Jackson St @ Ole Miss",
+   "away_id": "2296",
+   "home_id": "145",
+   "posted": "2026-12-28T19:02+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -31.3,
+   "model_total": 145.17,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 145.2 \u00b7 Market 139.5 \u00b7 Difference 5.7"
+   ]
+  },
+  {
+   "id": "401911400",
+   "date": "2026-12-29T00:00Z",
+   "game": "Gardner-Webb @ Kentucky",
+   "away_id": "2241",
+   "home_id": "96",
+   "posted": "2026-12-28T19:02+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -28.7,
+   "model_total": 154.83,
+   "market": "total",
+   "side": "over",
+   "line": 146.5,
+   "pick": "Over 146.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 154.8 \u00b7 Market 146.5 \u00b7 Difference 8.3"
+   ]
   }
  ],
- "updated": "2026-12-28T18:59+00:00",
+ "updated": "2026-12-28T19:02+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
