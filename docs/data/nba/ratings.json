@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T18:38+00:00",
+"updated": "2026-12-28T18:53+00:00",
 "date": "2026-12-28",
 "hca": 1.236,
 "b2b": 3.264,
@@ -3124,17 +3124,18 @@
 "rating": -9.06,
 "off": -2.54,
 "def": -6.31,
-"p_off": -2.35,
-"p_def": -4.36,
-"lineup_adj": 2.69,
+"p_off": -2.04,
+"p_def": -4.1,
+"lineup_adj": 1.56,
 "gtd": {
 "players": [
+"Kyle Kuzma",
 "Ousmane Dieng"
 ],
 "in": {
-"p_off": -2.364,
-"p_def": -4.399,
-"lineup_adj": 2.183
+"p_off": -1.794,
+"p_def": -3.925,
+"lineup_adj": 0.172
 },
 "out": {
 "p_off": -2.339,
@@ -3154,7 +3155,7 @@
 "id": "3134907",
 "name": "Kyle Kuzma",
 "min": 28.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4591725",
