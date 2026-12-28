@@ -5,7 +5,106 @@
   "away": "Army Black Knights",
   "home": "Virginia Tech Hokies",
   "kickoff": "2026-12-28T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-28T18:30:08+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Army Black Knights": [
+        -3.0,
+        -118
+       ],
+       "Virginia Tech Hokies": [
+        3.0,
+        -102
+       ]
+      },
+      "updated": "2026-12-28T18:29:21Z",
+      "total": {
+       "Over": [
+        20.0,
+        100
+       ],
+       "Under": [
+        20.0,
+        -120
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Army Black Knights": [
+        -3.0,
+        -120
+       ],
+       "Virginia Tech Hokies": [
+        3.0,
+        100
+       ]
+      },
+      "updated": "2026-12-28T18:29:29Z",
+      "total": {
+       "Over": [
+        20.0,
+        100
+       ],
+       "Under": [
+        20.0,
+        -120
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Army Black Knights": [
+        -3.0,
+        -110
+       ],
+       "Virginia Tech Hokies": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-28T18:29:58Z",
+      "total": {
+       "Over": [
+        20.5,
+        107
+       ],
+       "Under": [
+        20.5,
+        -127
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Army Black Knights": [
+        -3.0,
+        -107
+       ],
+       "Virginia Tech Hokies": [
+        3.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-28T18:29:51Z",
+      "total": {
+       "Over": [
+        20.5,
+        107
+       ],
+       "Under": [
+        20.5,
+        -130
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "300f25965fc41a09de342864c6acebca": {
   "sport": "americanfootball_ncaaf",
