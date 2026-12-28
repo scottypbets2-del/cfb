@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:55+00:00",
+"updated": "2026-12-28T17:09+00:00",
 "date": "2026-12-28",
 "hca": 1.236,
 "b2b": 3.264,
@@ -29,7 +29,7 @@
 "t34": -0.568,
 "level_adj": -3.275
 },
-"injured_listed": 120,
+"injured_listed": 121,
 "teams": [
 {
 "id": "2",
@@ -2333,22 +2333,22 @@
 "rating": -1.54,
 "off": -1.46,
 "def": 0.22,
-"p_off": -2.52,
-"p_def": 1.46,
-"lineup_adj": -3.02,
+"p_off": -2.49,
+"p_def": 1.6,
+"lineup_adj": -3.43,
 "gtd": {
 "players": [
 "Jamison Battle"
 ],
 "in": {
-"p_off": -2.238,
-"p_def": 1.46,
-"lineup_adj": -2.572
+"p_off": -2.2,
+"p_def": 1.599,
+"lineup_adj": -2.96
 },
 "out": {
-"p_off": -2.824,
-"p_def": 1.459,
-"lineup_adj": -3.508
+"p_off": -2.795,
+"p_def": 1.61,
+"lineup_adj": -3.948
 }
 },
 "stars_out": [],
@@ -2423,7 +2423,7 @@
 "id": "4432586",
 "name": "Nate Bittle",
 "min": 10.5,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4397784",
