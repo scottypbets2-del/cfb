@@ -25,5 +25,14 @@
   "total": 104.5,
   "flip": false,
   "book": "betonlineag"
+ },
+ "f6dae664b09deb354075b57032fdf18c": {
+  "away": "Atlanta Hawks",
+  "home": "San Antonio Spurs",
+  "kickoff": "2026-12-28T00:11:00Z",
+  "spread_away": 2.5,
+  "total": 112.5,
+  "flip": false,
+  "book": "betonlineag"
  }
 }

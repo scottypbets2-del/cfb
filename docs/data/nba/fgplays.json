@@ -218,7 +218,7 @@
    "away_id": "25",
    "home_id": "10",
    "posted": "2026-12-27T19:30+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -12.0,
    "model_total": 221.09,
@@ -232,10 +232,101 @@
     "O/U this season: Thunder 17-13, Rockets 18-11"
    ],
    "check": "confirmed",
-   "check_note": "Model total 221.1 \u00b7 Market 219.5 \u00b7 Difference 1.6"
+   "check_note": "Model total 221.1 \u00b7 Market 219.5 \u00b7 Difference 1.6",
+   "result": 1.0,
+   "final": "119-102"
+  },
+  {
+   "stars_out": [],
+   "id": "401910204",
+   "date": "2026-12-28T01:30Z",
+   "game": "Timberwolves @ Warriors",
+   "away_id": "16",
+   "home_id": "9",
+   "posted": "2026-12-28T01:07+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.3,
+   "model_total": 222.51,
+   "market": "spread",
+   "side": "away",
+   "team_id": "16",
+   "line": 1.0,
+   "pick": "Timberwolves +1",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Timberwolves -3.3 \u00b7 Market: Warriors -1 \u00b7 Difference 4.3",
+    "ATS this season: Timberwolves 18-14, Warriors 13-18"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910204",
+   "date": "2026-12-28T01:30Z",
+   "game": "Timberwolves @ Warriors",
+   "away_id": "16",
+   "home_id": "9",
+   "posted": "2026-12-28T01:07+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 3.3,
+   "model_total": 222.51,
+   "market": "total",
+   "side": "under",
+   "line": 230.0,
+   "pick": "Under 230",
+   "system": "Master Play",
+   "why": [
+    "Model total 222.5 \u00b7 Market 230 \u00b7 Difference 7.5",
+    "O/U this season: Timberwolves 14-18, Warriors 14-17"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910205",
+   "date": "2026-12-28T02:00Z",
+   "game": "76ers @ Clippers",
+   "away_id": "20",
+   "home_id": "12",
+   "posted": "2026-12-28T01:07+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 4.3,
+   "model_total": 220.8,
+   "market": "spread",
+   "side": "home",
+   "team_id": "12",
+   "line": 11.0,
+   "pick": "Clippers +11",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: 76ers -4.3 \u00b7 Market: 76ers -11 \u00b7 Difference 6.7"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910205",
+   "date": "2026-12-28T02:00Z",
+   "game": "76ers @ Clippers",
+   "away_id": "20",
+   "home_id": "12",
+   "posted": "2026-12-28T01:07+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 4.3,
+   "model_total": 220.8,
+   "market": "total",
+   "side": "under",
+   "line": 220.5,
+   "pick": "Under 220.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 220.8 \u00b7 Market 220.5 \u00b7 Difference 0.3",
+    "O/U this season: 76ers 14-17, Clippers 13-17"
+   ]
   }
  ],
- "updated": "2026-12-27T21:50+00:00",
+ "updated": "2026-12-28T01:07+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
