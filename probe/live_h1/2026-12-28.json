@@ -1,0 +1,138 @@
+{
+ "a4b7793adf371b39719d8a86e500e038": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Army Black Knights @ Virginia Tech Hokies",
+  "away": "Army Black Knights",
+  "home": "Virginia Tech Hokies",
+  "kickoff": "2026-12-28T19:00:00Z",
+  "snaps": []
+ },
+ "300f25965fc41a09de342864c6acebca": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Duke Blue Devils @ Arizona Wildcats",
+  "away": "Duke Blue Devils",
+  "home": "Arizona Wildcats",
+  "kickoff": "2026-12-28T22:00:00Z",
+  "snaps": []
+ },
+ "b0d271e9ede8a6cbda8abe843811259f": {
+  "sport": "basketball_ncaab",
+  "game": "Charleston Southern Buccaneers @ Old Dominion Monarchs",
+  "away": "Charleston Southern Buccaneers",
+  "home": "Old Dominion Monarchs",
+  "kickoff": "2026-12-28T22:00:00Z",
+  "snaps": []
+ },
+ "d326057374497f1602ae8d72ef618254": {
+  "sport": "basketball_ncaab",
+  "game": "Gardner-Webb Bulldogs @ Kentucky Wildcats",
+  "away": "Gardner-Webb Bulldogs",
+  "home": "Kentucky Wildcats",
+  "kickoff": "2026-12-29T00:00:00Z",
+  "snaps": []
+ },
+ "1c01d567fb86e496895ccc9337c1f16f": {
+  "sport": "basketball_ncaab",
+  "game": "Jackson St Tigers @ Ole Miss Rebels",
+  "away": "Jackson St Tigers",
+  "home": "Ole Miss Rebels",
+  "kickoff": "2026-12-29T00:00:00Z",
+  "snaps": []
+ },
+ "6e25088f50cd8557f2fbf145a870ad55": {
+  "sport": "basketball_ncaab",
+  "game": "Campbell Fighting Camels @ Mississippi St Bulldogs",
+  "away": "Campbell Fighting Camels",
+  "home": "Mississippi St Bulldogs",
+  "kickoff": "2026-12-29T00:30:00Z",
+  "snaps": []
+ },
+ "a356d27c94681d440ff9b7d7b815acdf": {
+  "sport": "basketball_ncaab",
+  "game": "Stetson Hatters @ Central Arkansas Bears",
+  "away": "Stetson Hatters",
+  "home": "Central Arkansas Bears",
+  "kickoff": "2026-12-29T00:30:00Z",
+  "snaps": []
+ },
+ "8bd1b32adc46d36cd86f9811570feed0": {
+  "sport": "basketball_ncaab",
+  "game": "Miss Valley St Delta Devils @ Texas Tech Red Raiders",
+  "away": "Miss Valley St Delta Devils",
+  "home": "Texas Tech Red Raiders",
+  "kickoff": "2026-12-29T00:30:00Z",
+  "snaps": []
+ },
+ "5842eba937740ae02ed257b67881dc26": {
+  "sport": "basketball_ncaab",
+  "game": "Washington St Cougars @ LSU Tigers",
+  "away": "Washington St Cougars",
+  "home": "LSU Tigers",
+  "kickoff": "2026-12-29T01:00:00Z",
+  "snaps": []
+ },
+ "7fefbb55e86ca0d1c686e91830da7017": {
+  "sport": "basketball_ncaab",
+  "game": "UL Monroe Warhawks @ Oklahoma Sooners",
+  "away": "UL Monroe Warhawks",
+  "home": "Oklahoma Sooners",
+  "kickoff": "2026-12-29T01:00:00Z",
+  "snaps": []
+ },
+ "187caecaf091f8458d10647c13cb7c38": {
+  "sport": "basketball_ncaab",
+  "game": "West Florida Argonauts @ Tarleton State Texans",
+  "away": "West Florida Argonauts",
+  "home": "Tarleton State Texans",
+  "kickoff": "2026-12-29T01:00:00Z",
+  "snaps": []
+ },
+ "d98dd78f86ea6c6296b9191a1f193391": {
+  "sport": "basketball_ncaab",
+  "game": "Incarnate Word Cardinals @ Arizona Wildcats",
+  "away": "Incarnate Word Cardinals",
+  "home": "Arizona Wildcats",
+  "kickoff": "2026-12-29T02:00:00Z",
+  "snaps": []
+ },
+ "05df94b23600bcb58539bac252393ba0": {
+  "sport": "basketball_ncaab",
+  "game": "Cornell Big Red @ Washington Huskies",
+  "away": "Cornell Big Red",
+  "home": "Washington Huskies",
+  "kickoff": "2026-12-29T03:00:00Z",
+  "snaps": []
+ },
+ "ceaad85f17bd8cb38c3d891b53f18dc7": {
+  "sport": "basketball_nba",
+  "game": "New Orleans Pelicans @ Toronto Raptors",
+  "away": "New Orleans Pelicans",
+  "home": "Toronto Raptors",
+  "kickoff": "2026-12-29T00:40:00Z",
+  "snaps": []
+ },
+ "c8af0d9a043ca46ba977a5446546b950": {
+  "sport": "basketball_nba",
+  "game": "Cleveland Cavaliers @ Boston Celtics",
+  "away": "Cleveland Cavaliers",
+  "home": "Boston Celtics",
+  "kickoff": "2026-12-29T01:10:00Z",
+  "snaps": []
+ },
+ "df23cf6e2b3e81783be2f4e3a763b484": {
+  "sport": "basketball_nba",
+  "game": "Golden State Warriors @ Phoenix Suns",
+  "away": "Golden State Warriors",
+  "home": "Phoenix Suns",
+  "kickoff": "2026-12-29T02:10:00Z",
+  "snaps": []
+ },
+ "0089ab0a60332be8537d525b8b1f2d65": {
+  "sport": "basketball_nba",
+  "game": "Minnesota Timberwolves @ Denver Nuggets",
+  "away": "Minnesota Timberwolves",
+  "home": "Denver Nuggets",
+  "kickoff": "2026-12-29T03:40:00Z",
+  "snaps": []
+ }
+}

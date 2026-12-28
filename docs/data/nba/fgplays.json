@@ -244,7 +244,7 @@
    "away_id": "16",
    "home_id": "9",
    "posted": "2026-12-28T01:07+00:00",
-   "status": "pending",
+   "status": "P",
    "units": 1.0,
    "model_spread_home": 3.3,
    "model_total": 222.51,
@@ -259,7 +259,9 @@
     "ATS this season: Timberwolves 18-14, Warriors 13-18"
    ],
    "check": "confirmed",
-   "check_note": "Model: Timberwolves -3.3 \u00b7 Market: Warriors -1 \u00b7 Difference 4.3"
+   "check_note": "Model: Timberwolves -3.3 \u00b7 Market: Warriors -1 \u00b7 Difference 4.3",
+   "result": 0,
+   "final": "104-105"
   },
   {
    "stars_out": [],
@@ -269,7 +271,7 @@
    "away_id": "16",
    "home_id": "9",
    "posted": "2026-12-28T01:07+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": 3.3,
    "model_total": 222.51,
@@ -283,7 +285,9 @@
     "O/U this season: Timberwolves 14-18, Warriors 14-17"
    ],
    "check": "confirmed",
-   "check_note": "Model total 222.5 \u00b7 Market 230 \u00b7 Difference 7.5"
+   "check_note": "Model total 222.5 \u00b7 Market 230 \u00b7 Difference 7.5",
+   "result": 2.0,
+   "final": "104-105"
   },
   {
    "stars_out": [],
@@ -330,7 +334,7 @@
    ]
   }
  ],
- "updated": "2026-12-28T01:35+00:00",
+ "updated": "2026-12-28T05:10+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
