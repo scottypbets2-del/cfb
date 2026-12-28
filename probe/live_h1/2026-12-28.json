@@ -308,6 +308,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-28T21:55:57+00:00",
+    "mins_to_ko": 4.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -115
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-28T21:53:35Z",
+      "total": {
+       "Over": [
+        25.0,
+        -110
+       ],
+       "Under": [
+        25.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -115
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-28T21:55:33Z",
+      "total": {
+       "Over": [
+        25.0,
+        -110
+       ],
+       "Under": [
+        25.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -111
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-28T21:54:56Z",
+      "total": {
+       "Over": [
+        25.5,
+        -113
+       ],
+       "Under": [
+        25.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -112
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-28T21:55:37Z",
+      "total": {
+       "Over": [
+        25.5,
+        -112
+       ],
+       "Under": [
+        25.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
