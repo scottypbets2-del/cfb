@@ -288,9 +288,114 @@
    "why": [
     "Model total 154.8 \u00b7 Market 146.5 \u00b7 Difference 8.3"
    ]
+  },
+  {
+   "id": "401921138",
+   "date": "2026-12-29T00:30Z",
+   "game": "Miss Valley St @ Texas Tech",
+   "away_id": "2400",
+   "home_id": "2641",
+   "posted": "2026-12-28T20:44+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -30.9,
+   "model_total": 138.95,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2400",
+   "line": 38.0,
+   "pick": "Miss Valley St +38",
+   "system": "Master Play",
+   "why": [
+    "Model: Texas Tech -30.9 \u00b7 Market: Texas Tech -38 \u00b7 Difference 7.1",
+    "ATS this season: Miss Valley St 9-3, Texas Tech 5-7"
+   ]
+  },
+  {
+   "id": "401921814",
+   "date": "2026-12-29T01:00Z",
+   "game": "Washington St @ LSU",
+   "away_id": "265",
+   "home_id": "99",
+   "posted": "2026-12-28T20:44+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -21.7,
+   "model_total": 156.74,
+   "market": "total",
+   "side": "over",
+   "line": 151.0,
+   "pick": "Over 151",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 156.7 \u00b7 Market 151 \u00b7 Difference 5.7"
+   ]
+  },
+  {
+   "id": "401922258",
+   "date": "2026-12-29T01:00Z",
+   "game": "West Florida @ Tarleton St",
+   "away_id": "2697",
+   "home_id": "2627",
+   "posted": "2026-12-28T20:44+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -9.8,
+   "model_total": 149.03,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2627",
+   "line": -8.5,
+   "pick": "Tarleton St -8.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Tarleton St -9.8 \u00b7 Market: Tarleton St -8.5 \u00b7 Difference 1.3",
+    "ATS this season: West Florida 4-8, Tarleton St 6-3"
+   ]
+  },
+  {
+   "id": "401922258",
+   "date": "2026-12-29T01:00Z",
+   "game": "West Florida @ Tarleton St",
+   "away_id": "2697",
+   "home_id": "2627",
+   "posted": "2026-12-28T20:44+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -9.8,
+   "model_total": 149.03,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 149.0 \u00b7 Market 139.5 \u00b7 Difference 9.5"
+   ]
+  },
+  {
+   "id": "401906814",
+   "date": "2026-12-29T01:00Z",
+   "game": "UL Monroe @ Oklahoma",
+   "away_id": "2433",
+   "home_id": "201",
+   "posted": "2026-12-28T20:44+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -22.4,
+   "model_total": 145.63,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2433",
+   "line": 27.5,
+   "pick": "UL Monroe +27.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Oklahoma -22.4 \u00b7 Market: Oklahoma -27.5 \u00b7 Difference 5.1"
+   ]
   }
  ],
- "updated": "2026-12-28T19:21+00:00",
+ "updated": "2026-12-28T20:44+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

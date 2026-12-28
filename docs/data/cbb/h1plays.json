@@ -59,9 +59,27 @@
     "1st-half O/U this season: Jackson St 3-7, Ole Miss 5-7",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401921138",
+   "date": "2026-12-29T00:30Z",
+   "game": "Miss Valley St @ Texas Tech",
+   "away_id": "2400",
+   "home_id": "2641",
+   "posted": "2026-12-28T20:44+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Miss Valley St 3-5, Texas Tech 1-9",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-28T19:21+00:00",
+ "updated": "2026-12-28T20:44+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
