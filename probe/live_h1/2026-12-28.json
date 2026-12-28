@@ -406,6 +406,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-28T22:00:10+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -115
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-28T21:59:23Z",
+      "total": {
+       "Over": [
+        25.0,
+        -110
+       ],
+       "Under": [
+        25.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -115
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-28T22:00:10Z",
+      "total": {
+       "Over": [
+        25.0,
+        -110
+       ],
+       "Under": [
+        25.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -111
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -109
+       ]
+      },
+      "updated": "2026-12-28T21:59:17Z",
+      "total": {
+       "Over": [
+        25.5,
+        -113
+       ],
+       "Under": [
+        25.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -112
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-28T21:57:50Z",
+      "total": {
+       "Over": [
+        25.5,
+        -112
+       ],
+       "Under": [
+        25.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -455,6 +553,58 @@
        ]
       },
       "updated": "2026-12-28T21:29:50Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-28T22:00:10+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        7.5,
+        -110
+       ],
+       "Old Dominion Monarchs": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-28T21:59:30Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        7.5,
+        -115
+       ],
+       "Old Dominion Monarchs": [
+        -7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-28T21:59:51Z",
       "total": {
        "Over": [
         68.5,
