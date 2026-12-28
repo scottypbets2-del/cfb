@@ -367,7 +367,7 @@
    "half": "Thunder 56, Rockets 60",
    "posted": "2026-12-27T21:40+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "25",
    "pick": "Thunder 2H",
@@ -379,7 +379,10 @@
     "1H: Thunder covered by 7 (Thunder 56, Rockets 60, Thunder +11)",
     "Table \"Cover by 7\": 184-156, +12.4u \u2192 ride",
     "2H ATS: Thunder 12-17, Rockets 12-16"
-   ]
+   ],
+   "h2_line": 8.5,
+   "final": "119-102",
+   "result": 1
   },
   {
    "id": "401910202",
@@ -390,7 +393,7 @@
    "half": "Hawks 41, Spurs 65",
    "posted": "2026-12-28T01:07+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -401,7 +404,10 @@
    "why": [
     "1H: Under by 6.5 (106 pts vs 112.5)",
     "2H O/U: Hawks 10-19, Spurs 14-19"
-   ]
+   ],
+   "h2_line": 105,
+   "final": "96-132",
+   "result": -1.1
   },
   {
    "id": "401910201",
@@ -412,7 +418,7 @@
    "half": "Trail Blazers 40, Pistons 65",
    "posted": "2026-12-28T01:16+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -423,9 +429,12 @@
    "why": [
     "1H: Under by 7.5 (105 pts vs 112.5)",
     "2H O/U: Trail Blazers 16-14, Pistons 17-12"
-   ]
+   ],
+   "h2_line": 107.5,
+   "final": "97-104",
+   "result": -1.1
   }
  ],
- "updated": "2026-12-28T13:28+00:00",
+ "updated": "2026-12-28T16:54+00:00",
  "season": 2026
 }

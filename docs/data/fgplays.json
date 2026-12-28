@@ -321,9 +321,51 @@
    ],
    "result": -1.1,
    "final": "3-24"
+  },
+  {
+   "id": "401874423",
+   "date": "2026-12-28T19:00Z",
+   "game": "Army vs Virginia Tech",
+   "away_id": "349",
+   "home_id": "259",
+   "posted": "2026-12-28T16:55+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.4,
+   "model_total": 54.65,
+   "market": "spread",
+   "side": "home",
+   "team_id": "259",
+   "line": 6.0,
+   "pick": "Virginia Tech +6",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Virginia Tech -1.4 \u00b7 Market: Army -6 \u00b7 Difference 7.3"
+   ]
+  },
+  {
+   "id": "401874423",
+   "date": "2026-12-28T19:00Z",
+   "game": "Army vs Virginia Tech",
+   "away_id": "349",
+   "home_id": "259",
+   "posted": "2026-12-28T16:55+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -1.4,
+   "model_total": 54.65,
+   "market": "total",
+   "side": "over",
+   "line": 41.5,
+   "pick": "Over 41.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 54.6 \u00b7 Market 41.5 \u00b7 Difference 13.2",
+    "O/U this season: Army 9-3, Virginia Tech 8-4"
+   ]
   }
  ],
- "updated": "2026-12-28T13:28+00:00",
+ "updated": "2026-12-28T16:55+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

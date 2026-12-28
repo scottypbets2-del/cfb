@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:04+00:00",
+"updated": "2026-12-28T16:55+00:00",
 "date": "2026-12-28",
 "hca": 1.236,
 "b2b": 3.264,
@@ -29,7 +29,7 @@
 "t34": -0.568,
 "level_adj": -3.275
 },
-"injured_listed": 119,
+"injured_listed": 120,
 "teams": [
 {
 "id": "2",
@@ -1066,9 +1066,9 @@
 "rating": 2.23,
 "off": -4.03,
 "def": 5.77,
-"p_off": -2.81,
-"p_def": 7.66,
-"lineup_adj": -1.41,
+"p_off": -2.84,
+"p_def": 7.71,
+"lineup_adj": -1.33,
 "gtd": null,
 "stars_out": [],
 "lineup": [
