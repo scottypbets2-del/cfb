@@ -402,8 +402,30 @@
     "1H: Under by 6.5 (106 pts vs 112.5)",
     "2H O/U: Hawks 10-19, Spurs 14-19"
    ]
+  },
+  {
+   "id": "401910201",
+   "date": "2026-12-28T00:00Z",
+   "game": "Trail Blazers @ Pistons",
+   "away_id": "22",
+   "home_id": "8",
+   "half": "Trail Blazers 40, Pistons 65",
+   "posted": "2026-12-28T01:16+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 7.5 (105 pts vs 112.5)",
+    "2H O/U: Trail Blazers 16-14, Pistons 17-12"
+   ]
   }
  ],
- "updated": "2026-12-28T01:10+00:00",
+ "updated": "2026-12-28T01:16+00:00",
  "season": 2026
 }

@@ -257,7 +257,9 @@
    "why": [
     "Model: Timberwolves -3.3 \u00b7 Market: Warriors -1 \u00b7 Difference 4.3",
     "ATS this season: Timberwolves 18-14, Warriors 13-18"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model: Timberwolves -3.3 \u00b7 Market: Warriors -1 \u00b7 Difference 4.3"
   },
   {
    "stars_out": [],
@@ -279,7 +281,9 @@
    "why": [
     "Model total 222.5 \u00b7 Market 230 \u00b7 Difference 7.5",
     "O/U this season: Timberwolves 14-18, Warriors 14-17"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 222.5 \u00b7 Market 230 \u00b7 Difference 7.5"
   },
   {
    "stars_out": [],
@@ -326,7 +330,7 @@
    ]
   }
  ],
- "updated": "2026-12-28T01:10+00:00",
+ "updated": "2026-12-28T01:16+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
