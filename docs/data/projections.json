@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T17:26+00:00",
+"updated": "2026-12-28T17:58+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-28.json",
 "sources_asof": {
@@ -59,11 +59,11 @@
 "Virginia Tech pace estimated"
 ],
 "market": {
-"home_spread": 6.0,
-"total": 41.0
+"home_spread": 6.5,
+"total": 40.5
 },
-"edge_spread": 7.35,
-"edge_total": 13.65
+"edge_spread": 7.85,
+"edge_total": 14.15
 },
 {
 "id": "401915453",
@@ -92,11 +92,11 @@
 },
 "flags": [],
 "market": {
-"home_spread": -11.0,
-"total": 50.5
+"home_spread": -12.0,
+"total": 51.0
 },
-"edge_spread": -4.98,
-"edge_total": 2.79
+"edge_spread": -5.98,
+"edge_total": 2.29
 },
 {
 "id": "401874424",
@@ -390,10 +390,10 @@
 "flags": [],
 "market": {
 "home_spread": 0.0,
-"total": 65.5
+"total": 66.0
 },
 "edge_spread": 0.97,
-"edge_total": -6.25
+"edge_total": -6.75
 },
 {
 "id": "401874431",
@@ -524,10 +524,10 @@
 "flags": [],
 "market": {
 "home_spread": 3.0,
-"total": 48.5
+"total": 48.0
 },
 "edge_spread": 3.47,
-"edge_total": 2.08
+"edge_total": 2.58
 },
 {
 "id": "401874432",
