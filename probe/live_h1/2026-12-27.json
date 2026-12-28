@@ -863,6 +863,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-28T01:35:11+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Golden State Warriors": [
+        -0.5,
+        -105
+       ],
+       "Minnesota Timberwolves": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-28T01:34:22Z",
+      "total": {
+       "Over": [
+        112.5,
+        -105
+       ],
+       "Under": [
+        112.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Golden State Warriors": [
+        0.0,
+        -110
+       ],
+       "Minnesota Timberwolves": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-28T01:34:49Z",
+      "total": {
+       "Over": [
+        113.0,
+        -115
+       ],
+       "Under": [
+        113.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Golden State Warriors": [
+        0.5,
+        -115
+       ],
+       "Minnesota Timberwolves": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-28T01:34:59Z",
+      "total": {
+       "Over": [
+        113.0,
+        -110
+       ],
+       "Under": [
+        113.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Golden State Warriors": [
+        0.5,
+        -116
+       ],
+       "Minnesota Timberwolves": [
+        -0.5,
+        103
+       ]
+      },
+      "updated": "2026-12-28T01:34:16Z",
+      "total": {
+       "Over": [
+        112.5,
+        -107
+       ],
+       "Under": [
+        112.5,
+        -107
+       ]
+      }
+     }
+    }
    }
   ]
  },
