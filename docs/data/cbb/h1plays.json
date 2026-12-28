@@ -77,9 +77,28 @@
     "1st-half O/U this season: Miss Valley St 3-5, Texas Tech 1-9",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401909749",
+   "date": "2026-12-29T02:00Z",
+   "game": "Incarnate Word @ Arizona",
+   "away_id": "2916",
+   "home_id": "12",
+   "posted": "2026-12-28T21:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "12",
+   "pick": "Arizona 1H",
+   "why": [
+    "1st-half ATS this season: Incarnate Word 4-9, Arizona 11-2",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-28T20:52+00:00",
+ "updated": "2026-12-28T21:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
