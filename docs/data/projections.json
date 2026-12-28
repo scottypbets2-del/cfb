@@ -1,7 +1,7 @@
 {
-"updated": "2026-12-28T12:57+00:00",
+"updated": "2026-12-28T14:30+00:00",
 "season": 2026,
-"sources_file": "sources_2026-12-27.json",
+"sources_file": "sources_2026-12-28.json",
 "sources_asof": {
 "sagarin": "December 26 Saturday - Week 18",
 "fpi": null,
@@ -50,10 +50,10 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -1.32,
+"home_spread": -1.35,
 "total": 54.65,
-"home_score": 27.99,
-"away_score": 26.66
+"home_score": 28.0,
+"away_score": 26.65
 },
 "flags": [
 "Virginia Tech pace estimated"
@@ -62,7 +62,7 @@
 "home_spread": 3.5,
 "total": 43.5
 },
-"edge_spread": 4.82,
+"edge_spread": 4.85,
 "edge_total": 11.15
 },
 {
@@ -85,18 +85,18 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -6.08,
-"total": 53.3,
-"home_score": 29.69,
-"away_score": 23.61
+"home_spread": -6.02,
+"total": 53.29,
+"home_score": 29.66,
+"away_score": 23.64
 },
 "flags": [],
 "market": {
 "home_spread": -10.0,
 "total": 50.5
 },
-"edge_spread": -3.92,
-"edge_total": 2.8
+"edge_spread": -3.98,
+"edge_total": 2.79
 },
 {
 "id": "401874424",
@@ -118,17 +118,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -16.77,
+"home_spread": -16.71,
 "total": 48.33,
-"home_score": 32.55,
-"away_score": 15.78
+"home_score": 32.52,
+"away_score": 15.81
 },
 "flags": [],
 "market": {
 "home_spread": -14.5,
 "total": 47.5
 },
-"edge_spread": 2.27,
+"edge_spread": 2.21,
 "edge_total": 0.83
 },
 {
@@ -151,18 +151,18 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": 8.2,
-"total": 54.77,
-"home_score": 23.28,
-"away_score": 31.49
+"home_spread": 8.18,
+"total": 54.76,
+"home_score": 23.29,
+"away_score": 31.47
 },
 "flags": [],
 "market": {
 "home_spread": -2.5,
 "total": 51.0
 },
-"edge_spread": -10.7,
-"edge_total": 3.77
+"edge_spread": -10.68,
+"edge_total": 3.76
 },
 {
 "id": "401874426",
@@ -184,17 +184,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -7.34,
+"home_spread": -7.4,
 "total": 58.31,
-"home_score": 32.83,
-"away_score": 25.49
+"home_score": 32.86,
+"away_score": 25.46
 },
 "flags": [],
 "market": {
 "home_spread": -3.5,
 "total": 60.0
 },
-"edge_spread": 3.84,
+"edge_spread": 3.9,
 "edge_total": -1.69
 },
 {
@@ -217,17 +217,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": 3.9,
+"home_spread": 3.93,
 "total": 54.49,
-"home_score": 25.29,
-"away_score": 29.2
+"home_score": 25.28,
+"away_score": 29.21
 },
 "flags": [],
 "market": {
 "home_spread": -8.5,
 "total": 50.0
 },
-"edge_spread": -12.4,
+"edge_spread": -12.43,
 "edge_total": 4.49
 },
 {
@@ -250,17 +250,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": 2.07,
+"home_spread": 2.04,
 "total": 49.91,
-"home_score": 23.92,
-"away_score": 25.99
+"home_score": 23.93,
+"away_score": 25.97
 },
 "flags": [],
 "market": {
-"home_spread": -4.0,
+"home_spread": -3.5,
 "total": 45.0
 },
-"edge_spread": -6.07,
+"edge_spread": -5.54,
 "edge_total": 4.91
 },
 {
@@ -283,7 +283,7 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": 1.16,
+"home_spread": 1.15,
 "total": 62.01,
 "home_score": 30.43,
 "away_score": 31.58
@@ -293,7 +293,7 @@
 "home_spread": 1.0,
 "total": 59.5
 },
-"edge_spread": -0.16,
+"edge_spread": -0.15,
 "edge_total": 2.51
 },
 {
@@ -316,17 +316,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -1.49,
+"home_spread": -1.55,
 "total": 50.11,
-"home_score": 25.8,
-"away_score": 24.31
+"home_score": 25.83,
+"away_score": 24.28
 },
 "flags": [],
 "market": {
-"home_spread": 2.5,
+"home_spread": 3.0,
 "total": 47.5
 },
-"edge_spread": 3.99,
+"edge_spread": 4.55,
 "edge_total": 2.61
 },
 {
@@ -349,18 +349,18 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -6.52,
+"home_spread": -6.46,
 "total": 51.07,
-"home_score": 28.79,
-"away_score": 22.27
+"home_score": 28.76,
+"away_score": 22.3
 },
 "flags": [],
 "market": {
 "home_spread": -6.5,
-"total": 49.5
+"total": 49.0
 },
-"edge_spread": 0.02,
-"edge_total": 1.57
+"edge_spread": -0.04,
+"edge_total": 2.07
 },
 {
 "id": "401874430",
@@ -382,17 +382,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -1.03,
+"home_spread": -0.97,
 "total": 59.25,
-"home_score": 30.14,
-"away_score": 29.11
+"home_score": 30.11,
+"away_score": 29.14
 },
 "flags": [],
 "market": {
 "home_spread": 1.5,
 "total": 65.0
 },
-"edge_spread": 2.53,
+"edge_spread": 2.47,
 "edge_total": -5.75
 },
 {
@@ -458,10 +458,10 @@
 "flags": [],
 "market": {
 "home_spread": -10.0,
-"total": 43.0
+"total": 44.0
 },
 "edge_spread": -1.51,
-"edge_total": 4.54
+"edge_total": 3.54
 },
 {
 "id": "401874342",
@@ -483,17 +483,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -15.32,
+"home_spread": -15.29,
 "total": 49.52,
-"home_score": 32.42,
-"away_score": 17.1
+"home_score": 32.41,
+"away_score": 17.11
 },
 "flags": [],
 "market": {
 "home_spread": -17.0,
 "total": 49.5
 },
-"edge_spread": -1.68,
+"edge_spread": -1.71,
 "edge_total": 0.02
 },
 {
@@ -516,17 +516,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -0.35,
+"home_spread": -0.47,
 "total": 50.58,
-"home_score": 25.47,
-"away_score": 25.12
+"home_score": 25.53,
+"away_score": 25.06
 },
 "flags": [],
 "market": {
 "home_spread": 3.0,
 "total": 50.5
 },
-"edge_spread": 3.35,
+"edge_spread": 3.47,
 "edge_total": 0.08
 },
 {
@@ -582,18 +582,18 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": 2.46,
-"total": 60.94,
-"home_score": 29.24,
-"away_score": 31.7
+"home_spread": 2.43,
+"total": 60.93,
+"home_score": 29.25,
+"away_score": 31.68
 },
 "flags": [],
 "market": {
 "home_spread": 9.5,
 "total": 56.0
 },
-"edge_spread": 7.04,
-"edge_total": 4.94
+"edge_spread": 7.07,
+"edge_total": 4.93
 },
 {
 "id": "401923399",
@@ -615,17 +615,17 @@
 },
 "matchup": "FBS vs FBS",
 "model": {
-"home_spread": -11.0,
+"home_spread": -11.2,
 "total": 48.13,
-"home_score": 29.56,
-"away_score": 18.57
+"home_score": 29.67,
+"away_score": 18.46
 },
 "flags": [],
 "market": {
-"home_spread": -10.0,
+"home_spread": -10.5,
 "total": 44.5
 },
-"edge_spread": 1.0,
+"edge_spread": 0.7,
 "edge_total": 3.63
 },
 {
@@ -694,7 +694,7 @@
 "id": "61",
 "short": "Georgia",
 "level": "FBS",
-"power": 34.093,
+"power": 34.056,
 "off": 42.619,
 "def": 8.221,
 "pace": 63.769,
@@ -705,7 +705,7 @@
 "id": "87",
 "short": "Notre Dame",
 "level": "FBS",
-"power": 27.921,
+"power": 27.943,
 "off": 39.619,
 "def": 13.945,
 "pace": 66.75,
@@ -716,7 +716,7 @@
 "id": "154",
 "short": "Wake Forest",
 "level": "FBS",
-"power": 24.877,
+"power": 24.959,
 "off": 40.374,
 "def": 16.02,
 "pace": 65.462,
@@ -724,21 +724,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png"
 },
 {
-"id": "251",
-"short": "Texas",
-"level": "FBS",
-"power": 24.525,
-"off": 34.022,
-"def": 10.888,
-"pace": 65.786,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
-},
-{
 "id": "194",
 "short": "Ohio State",
 "level": "FBS",
-"power": 24.504,
+"power": 24.498,
 "off": 39.008,
 "def": 13.889,
 "pace": 68.25,
@@ -746,10 +735,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png"
 },
 {
+"id": "251",
+"short": "Texas",
+"level": "FBS",
+"power": 24.489,
+"off": 34.022,
+"def": 10.888,
+"pace": 65.786,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+},
+{
 "id": "2390",
 "short": "Miami",
 "level": "FBS",
-"power": 23.616,
+"power": 23.609,
 "off": 42.08,
 "def": 19.056,
 "pace": 71.286,
@@ -760,7 +760,7 @@
 "id": "254",
 "short": "Utah",
 "level": "FBS",
-"power": 22.461,
+"power": 22.455,
 "off": 41.163,
 "def": 17.49,
 "pace": 69.615,
@@ -771,7 +771,7 @@
 "id": "333",
 "short": "Alabama",
 "level": "FBS",
-"power": 22.3,
+"power": 22.294,
 "off": 37.496,
 "def": 15.718,
 "pace": 64.385,
@@ -782,7 +782,7 @@
 "id": "2633",
 "short": "Tennessee",
 "level": "FBS",
-"power": 20.86,
+"power": 20.824,
 "off": 32.831,
 "def": 12.203,
 "pace": 70.385,
@@ -793,7 +793,7 @@
 "id": "99",
 "short": "LSU",
 "level": "FBS",
-"power": 20.435,
+"power": 20.428,
 "off": 34.354,
 "def": 13.632,
 "pace": 78.25,
@@ -804,7 +804,7 @@
 "id": "84",
 "short": "Indiana",
 "level": "FBS",
-"power": 20.295,
+"power": 20.26,
 "off": 33.631,
 "def": 12.012,
 "pace": 60.286,
@@ -815,7 +815,7 @@
 "id": "2483",
 "short": "Oregon",
 "level": "FBS",
-"power": 19.703,
+"power": 19.727,
 "off": 35.67,
 "def": 16.584,
 "pace": 69.333,
@@ -826,7 +826,7 @@
 "id": "2294",
 "short": "Iowa",
 "level": "FBS",
-"power": 19.433,
+"power": 19.457,
 "off": 30.368,
 "def": 11.488,
 "pace": 63.923,
@@ -837,7 +837,7 @@
 "id": "252",
 "short": "BYU",
 "level": "FBS",
-"power": 18.77,
+"power": 18.764,
 "off": 34.05,
 "def": 15.618,
 "pace": 64.0,
@@ -848,7 +848,7 @@
 "id": "2641",
 "short": "Texas Tech",
 "level": "FBS",
-"power": 18.488,
+"power": 18.424,
 "off": 38.708,
 "def": 20.065,
 "pace": 67.929,
@@ -859,7 +859,7 @@
 "id": "145",
 "short": "Ole Miss",
 "level": "FBS",
-"power": 18.385,
+"power": 18.349,
 "off": 37.372,
 "def": 20.986,
 "pace": 70.75,
@@ -870,7 +870,7 @@
 "id": "30",
 "short": "USC",
 "level": "FBS",
-"power": 17.359,
+"power": 17.383,
 "off": 37.016,
 "def": 19.823,
 "pace": 68.417,
@@ -881,7 +881,7 @@
 "id": "97",
 "short": "Louisville",
 "level": "FBS",
-"power": 15.695,
+"power": 15.719,
 "off": 38.224,
 "def": 20.881,
 "pace": 65.417,
@@ -892,7 +892,7 @@
 "id": "12",
 "short": "Arizona",
 "level": "FBS",
-"power": 15.522,
+"power": 15.516,
 "off": 36.982,
 "def": 20.744,
 "pace": 67.0,
@@ -903,7 +903,7 @@
 "id": "158",
 "short": "Nebraska",
 "level": "FBS",
-"power": 13.629,
+"power": 13.653,
 "off": 29.854,
 "def": 16.23,
 "pace": 71.167,
@@ -914,7 +914,7 @@
 "id": "201",
 "short": "Oklahoma",
 "level": "FBS",
-"power": 13.367,
+"power": 13.361,
 "off": 25.233,
 "def": 15.139,
 "pace": 67.333,
@@ -925,7 +925,7 @@
 "id": "275",
 "short": "Wisconsin",
 "level": "FBS",
-"power": 13.05,
+"power": 13.044,
 "off": 26.035,
 "def": 13.721,
 "pace": 59.167,
@@ -936,7 +936,7 @@
 "id": "26",
 "short": "UCLA",
 "level": "FBS",
-"power": 12.859,
+"power": 12.853,
 "off": 29.392,
 "def": 15.266,
 "pace": 65.846,
@@ -947,7 +947,7 @@
 "id": "248",
 "short": "Houston",
 "level": "FBS",
-"power": 12.361,
+"power": 12.326,
 "off": 36.241,
 "def": 24.182,
 "pace": 71.5,
@@ -958,18 +958,18 @@
 "id": "77",
 "short": "Northwestern",
 "level": "FBS",
-"power": 12.332,
+"power": 12.298,
 "off": 30.903,
 "def": 19.525,
-"pace": 64.0,
-"pace_est": false,
+"pace": 66.139,
+"pace_est": true,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png"
 },
 {
 "id": "197",
 "short": "Oklahoma St",
 "level": "FBS",
-"power": 12.168,
+"power": 12.134,
 "off": 39.738,
 "def": 27.595,
 "pace": 72.917,
@@ -980,7 +980,7 @@
 "id": "57",
 "short": "Florida",
 "level": "FBS",
-"power": 12.134,
+"power": 12.099,
 "off": 30.439,
 "def": 21.2,
 "pace": 67.167,
@@ -991,7 +991,7 @@
 "id": "142",
 "short": "Missouri",
 "level": "FBS",
-"power": 12.053,
+"power": 12.048,
 "off": 30.626,
 "def": 19.699,
 "pace": 64.167,
@@ -1002,7 +1002,7 @@
 "id": "2",
 "short": "Auburn",
 "level": "FBS",
-"power": 11.791,
+"power": 11.785,
 "off": 29.339,
 "def": 19.663,
 "pace": 68.333,
@@ -1013,7 +1013,7 @@
 "id": "213",
 "short": "Penn State",
 "level": "FBS",
-"power": 10.998,
+"power": 10.964,
 "off": 29.87,
 "def": 18.6,
 "pace": 65.417,
@@ -1024,7 +1024,7 @@
 "id": "264",
 "short": "Washington",
 "level": "FBS",
-"power": 10.476,
+"power": 10.529,
 "off": 29.391,
 "def": 19.531,
 "pace": 65.077,
@@ -1035,10 +1035,10 @@
 "id": "239",
 "short": "Baylor",
 "level": "FBS",
-"power": 10.446,
+"power": 10.44,
 "off": 28.072,
 "def": 18.876,
-"pace": 66.132,
+"pace": 66.139,
 "pace_est": true,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png"
 },
@@ -1046,7 +1046,7 @@
 "id": "167",
 "short": "New Mexico",
 "level": "FBS",
-"power": 9.674,
+"power": 9.993,
 "off": 29.024,
 "def": 15.32,
 "pace": 64.143,
@@ -1057,7 +1057,7 @@
 "id": "150",
 "short": "Duke",
 "level": "FBS",
-"power": 9.443,
+"power": 9.497,
 "off": 28.292,
 "def": 20.08,
 "pace": 65.833,
@@ -1065,21 +1065,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
 },
 {
-"id": "68",
-"short": "Boise St",
+"id": "256",
+"short": "James Madison",
 "level": "FBS",
-"power": 8.976,
-"off": 36.323,
-"def": 26.311,
-"pace": 69.786,
+"power": 9.005,
+"off": 35.086,
+"def": 21.648,
+"pace": 69.385,
 "pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png"
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png"
 },
 {
 "id": "2579",
 "short": "South Carolina",
 "level": "FBS",
-"power": 8.952,
+"power": 8.946,
 "off": 29.347,
 "def": 22.32,
 "pace": 67.917,
@@ -1090,7 +1090,7 @@
 "id": "96",
 "short": "Kentucky",
 "level": "FBS",
-"power": 8.929,
+"power": 8.924,
 "off": 29.65,
 "def": 22.571,
 "pace": 63.917,
@@ -1098,21 +1098,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
 },
 {
-"id": "256",
-"short": "James Madison",
+"id": "68",
+"short": "Boise St",
 "level": "FBS",
-"power": 8.803,
-"off": 35.086,
-"def": 21.648,
-"pace": 70.0,
+"power": 8.882,
+"off": 36.323,
+"def": 26.311,
+"pace": 69.786,
 "pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png"
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png"
 },
 {
 "id": "2335",
 "short": "Liberty",
 "level": "FBS",
-"power": 8.188,
+"power": 7.8,
 "off": 32.868,
 "def": 18.511,
 "pace": 64.071,
@@ -1123,7 +1123,7 @@
 "id": "245",
 "short": "Texas A&M",
 "level": "FBS",
-"power": 7.521,
+"power": 7.487,
 "off": 22.882,
 "def": 18.951,
 "pace": 65.583,
@@ -1134,10 +1134,10 @@
 "id": "258",
 "short": "Virginia",
 "level": "FBS",
-"power": 7.03,
+"power": 7.055,
 "off": 27.852,
 "def": 20.109,
-"pace": 66.917,
+"pace": 67.692,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png"
 },
@@ -1145,7 +1145,7 @@
 "id": "326",
 "short": "Texas St",
 "level": "FBS",
-"power": 6.882,
+"power": 6.965,
 "off": 38.143,
 "def": 28.794,
 "pace": 74.385,
@@ -1153,10 +1153,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png"
 },
 {
+"id": "356",
+"short": "Illinois",
+"level": "FBS",
+"power": 6.911,
+"off": 27.874,
+"def": 23.917,
+"pace": 63.385,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
+},
+{
 "id": "290",
 "short": "GA Southern",
 "level": "FBS",
-"power": 6.752,
+"power": 6.777,
 "off": 30.571,
 "def": 20.676,
 "pace": 65.429,
@@ -1164,21 +1175,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png"
 },
 {
-"id": "356",
-"short": "Illinois",
-"level": "FBS",
-"power": 6.621,
-"off": 27.874,
-"def": 23.917,
-"pace": 62.0,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
-},
-{
 "id": "2567",
 "short": "SMU",
 "level": "FBS",
-"power": 6.339,
+"power": 6.394,
 "off": 31.854,
 "def": 24.545,
 "pace": 68.583,
@@ -1189,7 +1189,7 @@
 "id": "2305",
 "short": "Kansas",
 "level": "FBS",
-"power": 6.05,
+"power": 6.016,
 "off": 29.501,
 "def": 25.193,
 "pace": 74.083,
@@ -1200,10 +1200,10 @@
 "id": "153",
 "short": "North Carolina",
 "level": "FBS",
-"power": 5.812,
+"power": 5.571,
 "off": 28.022,
 "def": 22.868,
-"pace": 63.333,
+"pace": 61.692,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png"
 },
@@ -1211,7 +1211,7 @@
 "id": "2628",
 "short": "TCU",
 "level": "FBS",
-"power": 5.047,
+"power": 5.012,
 "off": 22.699,
 "def": 19.088,
 "pace": 67.75,
@@ -1222,7 +1222,7 @@
 "id": "204",
 "short": "Oregon St",
 "level": "FBS",
-"power": 4.909,
+"power": 4.462,
 "off": 34.329,
 "def": 27.328,
 "pace": 69.462,
@@ -1233,7 +1233,7 @@
 "id": "228",
 "short": "Clemson",
 "level": "FBS",
-"power": 3.963,
+"power": 3.959,
 "off": 19.814,
 "def": 17.969,
 "pace": 69.75,
@@ -1244,7 +1244,7 @@
 "id": "130",
 "short": "Michigan",
 "level": "FBS",
-"power": 3.869,
+"power": 3.835,
 "off": 19.396,
 "def": 15.826,
 "pace": 59.583,
@@ -1255,7 +1255,7 @@
 "id": "2449",
 "short": "N Dakota St",
 "level": "FBS",
-"power": 3.493,
+"power": 3.694,
 "off": 26.496,
 "def": 17.936,
 "pace": 64.462,
@@ -1266,7 +1266,7 @@
 "id": "66",
 "short": "Iowa State",
 "level": "FBS",
-"power": 3.122,
+"power": 3.117,
 "off": 29.019,
 "def": 28.191,
 "pace": 63.5,
@@ -1277,10 +1277,10 @@
 "id": "2116",
 "short": "UCF",
 "level": "FBS",
-"power": 2.821,
+"power": 3.023,
 "off": 27.724,
 "def": 26.324,
-"pace": 63.167,
+"pace": 63.692,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png"
 },
@@ -1288,7 +1288,7 @@
 "id": "235",
 "short": "Memphis",
 "level": "FBS",
-"power": 2.684,
+"power": 2.71,
 "off": 36.478,
 "def": 28.806,
 "pace": 70.417,
@@ -1299,7 +1299,7 @@
 "id": "52",
 "short": "Florida St",
 "level": "FBS",
-"power": 2.677,
+"power": 2.673,
 "off": 27.535,
 "def": 25.968,
 "pace": 64.583,
@@ -1310,7 +1310,7 @@
 "id": "344",
 "short": "Mississippi St",
 "level": "FBS",
-"power": 2.545,
+"power": 2.54,
 "off": 27.116,
 "def": 26.153,
 "pace": 66.0,
@@ -1318,10 +1318,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png"
 },
 {
+"id": "2005",
+"short": "Air Force",
+"level": "FBS",
+"power": 2.228,
+"off": 28.35,
+"def": 25.184,
+"pace": 71.538,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png"
+},
+{
 "id": "249",
 "short": "North Texas",
 "level": "FBS",
-"power": 1.781,
+"power": 1.718,
 "off": 36.143,
 "def": 31.589,
 "pace": 70.429,
@@ -1332,7 +1343,7 @@
 "id": "9",
 "short": "Arizona St",
 "level": "FBS",
-"power": 1.681,
+"power": 1.588,
 "off": 25.685,
 "def": 25.647,
 "pace": 70.615,
@@ -1340,24 +1351,13 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
 },
 {
-"id": "2005",
-"short": "Air Force",
-"level": "FBS",
-"power": 1.644,
-"off": 28.35,
-"def": 25.184,
-"pace": 71.538,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png"
-},
-{
 "id": "221",
 "short": "Pitt",
 "level": "FBS",
-"power": 1.448,
+"power": 1.385,
 "off": 24.836,
 "def": 22.251,
-"pace": 69.333,
+"pace": 69.308,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png"
 },
@@ -1365,7 +1365,7 @@
 "id": "202",
 "short": "Tulsa",
 "level": "FBS",
-"power": 1.357,
+"power": 1.294,
 "off": 29.347,
 "def": 25.026,
 "pace": 65.615,
@@ -1376,7 +1376,7 @@
 "id": "2132",
 "short": "Cincinnati",
 "level": "FBS",
-"power": 0.706,
+"power": 0.702,
 "off": 31.194,
 "def": 32.333,
 "pace": 66.231,
@@ -1387,7 +1387,7 @@
 "id": "2306",
 "short": "Kansas St",
 "level": "FBS",
-"power": 0.638,
+"power": 0.604,
 "off": 27.953,
 "def": 26.935,
 "pace": 68.0,
@@ -1398,7 +1398,7 @@
 "id": "278",
 "short": "Fresno St",
 "level": "FBS",
-"power": 0.628,
+"power": 0.535,
 "off": 27.81,
 "def": 25.052,
 "pace": 62.769,
@@ -1409,7 +1409,7 @@
 "id": "2348",
 "short": "Louisiana Tech",
 "level": "FBS",
-"power": 0.225,
+"power": 0.279,
 "off": 28.681,
 "def": 25.892,
 "pace": 65.615,
@@ -1420,7 +1420,7 @@
 "id": "38",
 "short": "Colorado",
 "level": "FBS",
-"power": 0.16,
+"power": 0.155,
 "off": 25.645,
 "def": 27.144,
 "pace": 68.083,
@@ -1428,21 +1428,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png"
 },
 {
-"id": "8",
-"short": "Arkansas",
-"level": "FBS",
-"power": 0.093,
-"off": 22.561,
-"def": 26.625,
-"pace": 69.167,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png"
-},
-{
 "id": "41",
 "short": "UConn",
 "level": "FBS",
-"power": 0.05,
+"power": 0.134,
 "off": 30.443,
 "def": 27.91,
 "pace": 65.923,
@@ -1450,10 +1439,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
 },
 {
+"id": "8",
+"short": "Arkansas",
+"level": "FBS",
+"power": 0.059,
+"off": 22.561,
+"def": 26.625,
+"pace": 69.167,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png"
+},
+{
 "id": "238",
 "short": "Vanderbilt",
 "level": "FBS",
-"power": -0.046,
+"power": -0.08,
 "off": 22.779,
 "def": 26.273,
 "pace": 63.333,
@@ -1464,7 +1464,7 @@
 "id": "309",
 "short": "Louisiana",
 "level": "FBS",
-"power": -0.591,
+"power": -0.477,
 "off": 30.79,
 "def": 26.204,
 "pace": 64.308,
@@ -1475,40 +1475,18 @@
 "id": "259",
 "short": "Virginia Tech",
 "level": "FBS",
-"power": -0.633,
+"power": -0.549,
 "off": 26.603,
 "def": 27.696,
-"pace": 66.132,
+"pace": 66.139,
 "pace_est": true,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
-},
-{
-"id": "2636",
-"short": "UTSA",
-"level": "FBS",
-"power": -0.896,
-"off": 29.702,
-"def": 27.348,
-"pace": 66.786,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png"
-},
-{
-"id": "135",
-"short": "Minnesota",
-"level": "FBS",
-"power": -1.078,
-"off": 19.903,
-"def": 23.552,
-"pace": 60.833,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
 },
 {
 "id": "127",
 "short": "Michigan St",
 "level": "FBS",
-"power": -1.089,
+"power": -1.064,
 "off": 20.272,
 "def": 24.687,
 "pace": 65.25,
@@ -1519,7 +1497,7 @@
 "id": "277",
 "short": "West Virginia",
 "level": "FBS",
-"power": -1.122,
+"power": -1.156,
 "off": 31.859,
 "def": 36.113,
 "pace": 75.25,
@@ -1527,10 +1505,32 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
 },
 {
+"id": "2636",
+"short": "UTSA",
+"level": "FBS",
+"power": -1.224,
+"off": 29.702,
+"def": 27.348,
+"pace": 66.786,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png"
+},
+{
+"id": "135",
+"short": "Minnesota",
+"level": "FBS",
+"power": -1.318,
+"off": 19.903,
+"def": 23.552,
+"pace": 60.462,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+},
+{
 "id": "120",
 "short": "Maryland",
 "level": "FBS",
-"power": -1.461,
+"power": -1.407,
 "off": 26.423,
 "def": 28.676,
 "pace": 63.583,
@@ -1541,7 +1541,7 @@
 "id": "152",
 "short": "NC State",
 "level": "FBS",
-"power": -1.499,
+"power": -1.414,
 "off": 27.133,
 "def": 29.243,
 "pace": 67.917,
@@ -1549,10 +1549,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png"
 },
 {
+"id": "2439",
+"short": "UNLV",
+"level": "FBS",
+"power": -1.476,
+"off": 26.235,
+"def": 26.387,
+"pace": 66.139,
+"pace_est": true,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png"
+},
+{
 "id": "2649",
 "short": "Toledo",
 "level": "FBS",
-"power": -1.561,
+"power": -1.565,
 "off": 26.009,
 "def": 22.19,
 "pace": 70.714,
@@ -1560,32 +1571,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png"
 },
 {
-"id": "55",
-"short": "Jax State",
-"level": "FBS",
-"power": -1.775,
-"off": 26.806,
-"def": 23.98,
-"pace": 60.643,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png"
-},
-{
-"id": "2439",
-"short": "UNLV",
-"level": "FBS",
-"power": -1.826,
-"off": 26.235,
-"def": 26.387,
-"pace": 66.132,
-"pace_est": true,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png"
-},
-{
 "id": "349",
 "short": "Army",
 "level": "FBS",
-"power": -1.955,
+"power": -1.901,
 "off": 27.927,
 "def": 28.434,
 "pace": 62.25,
@@ -1593,10 +1582,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png"
 },
 {
+"id": "55",
+"short": "Jax State",
+"level": "FBS",
+"power": -1.984,
+"off": 26.806,
+"def": 23.98,
+"pace": 60.643,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png"
+},
+{
 "id": "183",
 "short": "Syracuse",
 "level": "FBS",
-"power": -3.061,
+"power": -3.036,
 "off": 24.781,
 "def": 29.537,
 "pace": 78.25,
@@ -1607,7 +1607,7 @@
 "id": "2509",
 "short": "Purdue",
 "level": "FBS",
-"power": -3.279,
+"power": -3.254,
 "off": 25.232,
 "def": 33.244,
 "pace": 65.5,
@@ -1629,7 +1629,7 @@
 "id": "2226",
 "short": "FAU",
 "level": "FBS",
-"power": -3.725,
+"power": -3.759,
 "off": 32.133,
 "def": 33.012,
 "pace": 77.308,
@@ -1651,7 +1651,7 @@
 "id": "58",
 "short": "South Florida",
 "level": "FBS",
-"power": -3.858,
+"power": -3.92,
 "off": 25.052,
 "def": 25.317,
 "pace": 63.917,
@@ -1659,21 +1659,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png"
 },
 {
-"id": "2711",
-"short": "W Michigan",
-"level": "FBS",
-"power": -4.45,
-"off": 24.442,
-"def": 24.741,
-"pace": 62.769,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png"
-},
-{
 "id": "24",
 "short": "Stanford",
 "level": "FBS",
-"power": -4.816,
+"power": -4.379,
 "off": 26.171,
 "def": 32.133,
 "pace": 67.0,
@@ -1681,10 +1670,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png"
 },
 {
+"id": "2711",
+"short": "W Michigan",
+"level": "FBS",
+"power": -4.748,
+"off": 24.442,
+"def": 24.741,
+"pace": 62.769,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png"
+},
+{
 "id": "2426",
 "short": "Navy",
 "level": "FBS",
-"power": -4.947,
+"power": -4.921,
 "off": 29.468,
 "def": 32.479,
 "pace": 66.333,
@@ -1695,7 +1695,7 @@
 "id": "328",
 "short": "Utah State",
 "level": "FBS",
-"power": -5.041,
+"power": -5.104,
 "off": 18.642,
 "def": 23.723,
 "pace": 63.667,
@@ -1706,7 +1706,7 @@
 "id": "193",
 "short": "Miami OH",
 "level": "FBS",
-"power": -5.938,
+"power": -5.794,
 "off": 24.014,
 "def": 26.045,
 "pace": 59.385,
@@ -1728,7 +1728,7 @@
 "id": "21",
 "short": "San Diego St",
 "level": "FBS",
-"power": -6.997,
+"power": -7.236,
 "off": 21.953,
 "def": 28.654,
 "pace": 62.357,
@@ -1736,21 +1736,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
 },
 {
-"id": "164",
-"short": "Rutgers",
-"level": "FBS",
-"power": -7.415,
-"off": 23.203,
-"def": 34.129,
-"pace": 61.333,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png"
-},
-{
 "id": "2440",
 "short": "Nevada",
 "level": "FBS",
-"power": -7.424,
+"power": -7.31,
 "off": 17.97,
 "def": 23.741,
 "pace": 61.917,
@@ -1761,7 +1750,7 @@
 "id": "103",
 "short": "Boston College",
 "level": "FBS",
-"power": -7.443,
+"power": -7.417,
 "off": 19.421,
 "def": 29.124,
 "pace": 61.917,
@@ -1769,10 +1758,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png"
 },
 {
+"id": "164",
+"short": "Rutgers",
+"level": "FBS",
+"power": -7.419,
+"off": 23.203,
+"def": 34.129,
+"pace": 61.333,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png"
+},
+{
 "id": "195",
 "short": "Ohio",
 "level": "FBS",
-"power": -7.505,
+"power": -7.509,
 "off": 25.203,
 "def": 28.198,
 "pace": 62.917,
@@ -1780,21 +1780,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png"
 },
 {
-"id": "265",
-"short": "Washington St",
-"level": "FBS",
-"power": -7.679,
-"off": 18.332,
-"def": 27.268,
-"pace": 66.5,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png"
-},
-{
 "id": "59",
 "short": "Georgia Tech",
 "level": "FBS",
-"power": -7.688,
+"power": -7.662,
 "off": 23.248,
 "def": 32.558,
 "pace": 62.917,
@@ -1805,7 +1794,7 @@
 "id": "151",
 "short": "East Carolina",
 "level": "FBS",
-"power": -7.817,
+"power": -7.761,
 "off": 18.511,
 "def": 24.134,
 "pace": 70.25,
@@ -1813,10 +1802,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
 },
 {
+"id": "265",
+"short": "Washington St",
+"level": "FBS",
+"power": -7.801,
+"off": 18.332,
+"def": 27.268,
+"pace": 66.5,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png"
+},
+{
 "id": "2247",
 "short": "Georgia St",
 "level": "FBS",
-"power": -8.047,
+"power": -7.904,
 "off": 27.401,
 "def": 34.125,
 "pace": 68.75,
@@ -1827,7 +1827,7 @@
 "id": "2751",
 "short": "Wyoming",
 "level": "FBS",
-"power": -8.171,
+"power": -7.909,
 "off": 18.737,
 "def": 24.758,
 "pace": 58.154,
@@ -1838,7 +1838,7 @@
 "id": "2026",
 "short": "App State",
 "level": "FBS",
-"power": -8.425,
+"power": -7.957,
 "off": 20.672,
 "def": 25.853,
 "pace": 67.308,
@@ -1846,21 +1846,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png"
 },
 {
-"id": "338",
-"short": "Kennesaw St",
-"level": "FBS",
-"power": -8.838,
-"off": 23.593,
-"def": 29.876,
-"pace": 65.231,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png"
-},
-{
 "id": "5",
 "short": "UAB",
 "level": "FBS",
-"power": -9.049,
+"power": -9.023,
 "off": 17.931,
 "def": 24.852,
 "pace": 66.083,
@@ -1868,10 +1857,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png"
 },
 {
+"id": "338",
+"short": "Kennesaw St",
+"level": "FBS",
+"power": -9.048,
+"off": 23.593,
+"def": 29.876,
+"pace": 65.231,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png"
+},
+{
 "id": "2084",
 "short": "Buffalo",
 "level": "FBS",
-"power": -9.343,
+"power": -9.376,
 "off": 19.845,
 "def": 27.435,
 "pace": 69.143,
@@ -1879,21 +1879,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png"
 },
 {
-"id": "48",
-"short": "Delaware",
-"level": "FBS",
-"power": -9.994,
-"off": 26.415,
-"def": 33.648,
-"pace": 68.538,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png"
-},
-{
 "id": "25",
 "short": "California",
 "level": "FBS",
-"power": -10.211,
+"power": -10.097,
 "off": 19.761,
 "def": 31.644,
 "pace": 69.917,
@@ -1901,10 +1890,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png"
 },
 {
+"id": "48",
+"short": "Delaware",
+"level": "FBS",
+"power": -10.38,
+"off": 26.415,
+"def": 33.648,
+"pace": 68.538,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png"
+},
+{
 "id": "2655",
 "short": "Tulane",
 "level": "FBS",
-"power": -10.626,
+"power": -10.717,
 "off": 19.666,
 "def": 29.104,
 "pace": 62.846,
@@ -1915,7 +1915,7 @@
 "id": "6",
 "short": "South Alabama",
 "level": "FBS",
-"power": -11.095,
+"power": -11.01,
 "off": 25.061,
 "def": 35.082,
 "pace": 69.231,
@@ -1926,7 +1926,7 @@
 "id": "62",
 "short": "Hawai'i",
 "level": "FBS",
-"power": -12.129,
+"power": -11.955,
 "off": 15.213,
 "def": 25.61,
 "pace": 70.833,
@@ -1937,7 +1937,7 @@
 "id": "2032",
 "short": "Arkansas St",
 "level": "FBS",
-"power": -12.257,
+"power": -12.201,
 "off": 21.43,
 "def": 30.43,
 "pace": 61.583,
@@ -1948,10 +1948,10 @@
 "id": "218",
 "short": "Temple",
 "level": "FBS",
-"power": -12.282,
+"power": -12.285,
 "off": 23.467,
 "def": 34.648,
-"pace": 66.132,
+"pace": 66.139,
 "pace_est": true,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png"
 },
@@ -1959,7 +1959,7 @@
 "id": "23",
 "short": "San Jos\u00e9 St",
 "level": "FBS",
-"power": -12.587,
+"power": -12.413,
 "off": 15.74,
 "def": 27.746,
 "pace": 63.923,
@@ -1970,10 +1970,10 @@
 "id": "276",
 "short": "Marshall",
 "level": "FBS",
-"power": -12.812,
+"power": -12.58,
 "off": 21.967,
 "def": 32.61,
-"pace": 69.0,
+"pace": 67.692,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png"
 },
@@ -1989,21 +1989,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png"
 },
 {
-"id": "2229",
-"short": "FIU",
-"level": "FBS",
-"power": -13.085,
-"off": 17.314,
-"def": 26.306,
-"pace": 67.25,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png"
-},
-{
 "id": "324",
 "short": "Coastal",
 "level": "FBS",
-"power": -13.175,
+"power": -13.09,
 "off": 21.343,
 "def": 32.772,
 "pace": 64.333,
@@ -2011,13 +2000,24 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png"
 },
 {
+"id": "2229",
+"short": "FIU",
+"level": "FBS",
+"power": -13.294,
+"off": 17.314,
+"def": 26.306,
+"pace": 67.25,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png"
+},
+{
 "id": "2117",
 "short": "C Michigan",
 "level": "FBS",
-"power": -13.949,
+"power": -14.129,
 "off": 16.884,
 "def": 27.877,
-"pace": 63.833,
+"pace": 64.0,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png"
 },
@@ -2025,7 +2025,7 @@
 "id": "2393",
 "short": "MTSU",
 "level": "FBS",
-"power": -13.961,
+"power": -14.524,
 "off": 23.959,
 "def": 35.649,
 "pace": 62.462,
@@ -2047,7 +2047,7 @@
 "id": "113",
 "short": "UMass",
 "level": "FBS",
-"power": -14.949,
+"power": -14.952,
 "off": 17.622,
 "def": 29.076,
 "pace": 60.917,
@@ -2066,21 +2066,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png"
 },
 {
-"id": "98",
-"short": "Western KY",
-"level": "FBS",
-"power": -15.742,
-"off": 21.074,
-"def": 35.436,
-"pace": 74.5,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png"
-},
-{
 "id": "2572",
 "short": "Southern Miss",
 "level": "FBS",
-"power": -15.826,
+"power": -15.741,
 "off": 22.181,
 "def": 35.927,
 "pace": 69.667,
@@ -2088,10 +2077,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png"
 },
 {
+"id": "98",
+"short": "Western KY",
+"level": "FBS",
+"power": -15.951,
+"off": 21.074,
+"def": 35.436,
+"pace": 74.5,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png"
+},
+{
 "id": "36",
 "short": "Colorado St",
 "level": "FBS",
-"power": -16.101,
+"power": -16.192,
 "off": 29.662,
 "def": 44.649,
 "pace": 66.75,
@@ -2099,43 +2099,21 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png"
 },
 {
-"id": "2623",
-"short": "Missouri St",
-"level": "FBS",
-"power": -16.356,
-"off": 19.669,
-"def": 34.113,
-"pace": 63.833,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png"
-},
-{
 "id": "2653",
 "short": "Troy",
 "level": "FBS",
-"power": -16.46,
+"power": -16.433,
 "off": 14.266,
 "def": 30.033,
-"pace": 66.132,
+"pace": 66.139,
 "pace_est": true,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png"
-},
-{
-"id": "242",
-"short": "Rice",
-"level": "FBS",
-"power": -16.52,
-"off": 19.045,
-"def": 34.215,
-"pace": 63.667,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png"
 },
 {
 "id": "295",
 "short": "Old Dominion",
 "level": "FBS",
-"power": -16.588,
+"power": -16.444,
 "off": 13.143,
 "def": 27.623,
 "pace": 66.083,
@@ -2143,10 +2121,32 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png"
 },
 {
+"id": "2623",
+"short": "Missouri St",
+"level": "FBS",
+"power": -16.506,
+"off": 19.669,
+"def": 34.113,
+"pace": 63.833,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png"
+},
+{
+"id": "242",
+"short": "Rice",
+"level": "FBS",
+"power": -16.582,
+"off": 19.045,
+"def": 34.215,
+"pace": 63.667,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png"
+},
+{
 "id": "2199",
 "short": "E Michigan",
 "level": "FBS",
-"power": -18.39,
+"power": -18.422,
 "off": 15.607,
 "def": 32.373,
 "pace": 64.833,
@@ -2168,7 +2168,7 @@
 "id": "189",
 "short": "Bowling Green",
 "level": "FBS",
-"power": -18.569,
+"power": -18.601,
 "off": 13.241,
 "def": 30.246,
 "pace": 57.667,
@@ -2179,7 +2179,7 @@
 "id": "166",
 "short": "New Mexico St",
 "level": "FBS",
-"power": -18.849,
+"power": -18.999,
 "off": 17.555,
 "def": 34.24,
 "pace": 64.417,
@@ -2289,7 +2289,7 @@
 "id": "2050",
 "short": "Ball State",
 "level": "FBS",
-"power": -21.665,
+"power": -21.726,
 "off": 16.434,
 "def": 36.787,
 "pace": 64.25,
@@ -2311,7 +2311,7 @@
 "id": "2429",
 "short": "Charlotte",
 "level": "FBS",
-"power": -22.643,
+"power": -22.586,
 "off": 15.187,
 "def": 39.573,
 "pace": 59.417,
@@ -2322,7 +2322,7 @@
 "id": "2534",
 "short": "Sam Houston",
 "level": "FBS",
-"power": -22.786,
+"power": -22.965,
 "off": 11.824,
 "def": 32.907,
 "pace": 62.583,
@@ -2341,6 +2341,28 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png"
 },
 {
+"id": "2459",
+"short": "N Illinois",
+"level": "FBS",
+"power": -23.368,
+"off": 14.838,
+"def": 38.918,
+"pace": 64.0,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png"
+},
+{
+"id": "2433",
+"short": "UL Monroe",
+"level": "FBS",
+"power": -23.438,
+"off": 14.514,
+"def": 36.596,
+"pace": 65.833,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png"
+},
+{
 "id": "2000",
 "short": "Abilene Chrstn",
 "level": "FCS",
@@ -2352,48 +2374,15 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png"
 },
 {
-"id": "2433",
-"short": "UL Monroe",
-"level": "FBS",
-"power": -23.524,
-"off": 14.514,
-"def": 36.596,
-"pace": 65.833,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png"
-},
-{
-"id": "2459",
-"short": "N Illinois",
-"level": "FBS",
-"power": -23.542,
-"off": 14.838,
-"def": 38.918,
-"pace": 64.0,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png"
-},
-{
 "id": "2006",
 "short": "Akron",
 "level": "FBS",
-"power": -24.308,
+"power": -24.34,
 "off": 14.888,
 "def": 37.374,
 "pace": 62.667,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png"
-},
-{
-"id": "2309",
-"short": "Kent State",
-"level": "FBS",
-"power": -24.662,
-"off": 10.53,
-"def": 32.476,
-"pace": 61.0,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png"
 },
 {
 "id": "2710",
@@ -2405,6 +2394,17 @@
 "pace": 69.923,
 "pace_est": false,
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png"
+},
+{
+"id": "2309",
+"short": "Kent State",
+"level": "FBS",
+"power": -24.694,
+"off": 10.53,
+"def": 32.476,
+"pace": 61.0,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png"
 },
 {
 "id": "70",
@@ -2506,6 +2506,17 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png"
 },
 {
+"id": "2638",
+"short": "UTEP",
+"level": "FBS",
+"power": -27.971,
+"off": 10.813,
+"def": 38.219,
+"pace": 57.25,
+"pace_est": false,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png"
+},
+{
 "id": "2717",
 "short": "W Carolina",
 "level": "FCS",
@@ -2517,21 +2528,10 @@
 "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png"
 },
 {
-"id": "2638",
-"short": "UTEP",
-"level": "FBS",
-"power": -28.117,
-"off": 10.813,
-"def": 38.219,
-"pace": 57.25,
-"pace_est": false,
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png"
-},
-{
 "id": "16",
 "short": "Sacramento St",
 "level": "FBS",
-"power": -28.173,
+"power": -28.174,
 "off": 9.529,
 "def": 34.799,
 "pace": 61.583,
