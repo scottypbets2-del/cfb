@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T20:59+00:00",
+"updated": "2026-12-28T21:13+00:00",
 "date": "2026-12-28",
 "hca": 1.236,
 "b2b": 3.264,
@@ -29,7 +29,7 @@
 "t34": -0.568,
 "level_adj": -3.275
 },
-"injured_listed": 119,
+"injured_listed": 118,
 "teams": [
 {
 "id": "2",
@@ -3108,24 +3108,10 @@
 "rating": -9.02,
 "off": -2.54,
 "def": -6.31,
-"p_off": -2.35,
-"p_def": -4.36,
-"lineup_adj": 2.69,
-"gtd": {
-"players": [
-"Ousmane Dieng"
-],
-"in": {
-"p_off": -2.364,
-"p_def": -4.399,
-"lineup_adj": 2.183
-},
-"out": {
-"p_off": -2.339,
-"p_def": -4.315,
-"lineup_adj": 3.244
-}
-},
+"p_off": -2.36,
+"p_def": -4.4,
+"lineup_adj": 2.18,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -3168,7 +3154,7 @@
 "id": "4997526",
 "name": "Ousmane Dieng",
 "min": 20.6,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "5164559",
