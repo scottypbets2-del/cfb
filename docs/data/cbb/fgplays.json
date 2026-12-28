@@ -205,9 +205,52 @@
    ],
    "result": -1.1,
    "final": "60-72"
+  },
+  {
+   "id": "401911388",
+   "date": "2026-12-28T22:00Z",
+   "game": "Charleston So @ Old Dominion",
+   "away_id": "2127",
+   "home_id": "295",
+   "posted": "2026-12-28T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -12.5,
+   "model_total": 146.72,
+   "market": "spread",
+   "side": "home",
+   "team_id": "295",
+   "line": -12.5,
+   "pick": "Old Dominion -12.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Old Dominion -12.5 \u00b7 Market: Old Dominion -12.5 \u00b7 Difference 0.0",
+    "ATS this season: Charleston So 5-7, Old Dominion 10-2"
+   ]
+  },
+  {
+   "id": "401911388",
+   "date": "2026-12-28T22:00Z",
+   "game": "Charleston So @ Old Dominion",
+   "away_id": "2127",
+   "home_id": "295",
+   "posted": "2026-12-28T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -12.5,
+   "model_total": 146.72,
+   "market": "total",
+   "side": "over",
+   "line": 144.5,
+   "pick": "Over 144.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 146.7 \u00b7 Market 144.5 \u00b7 Difference 2.2",
+    "O/U this season: Charleston So 7-5, Old Dominion 7-5"
+   ]
   }
  ],
- "updated": "2026-12-28T16:55+00:00",
+ "updated": "2026-12-28T17:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

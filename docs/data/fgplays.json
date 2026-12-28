@@ -363,9 +363,31 @@
     "Model total 54.6 \u00b7 Market 41.5 \u00b7 Difference 13.2",
     "O/U this season: Army 9-3, Virginia Tech 8-4"
    ]
+  },
+  {
+   "id": "401915453",
+   "date": "2026-12-28T22:00Z",
+   "game": "Duke vs Arizona",
+   "away_id": "150",
+   "home_id": "12",
+   "posted": "2026-12-28T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.0,
+   "model_total": 53.29,
+   "market": "spread",
+   "side": "away",
+   "team_id": "150",
+   "line": 10.5,
+   "pick": "Duke +10.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Arizona -6.0 \u00b7 Market: Arizona -10.5 \u00b7 Difference 4.5",
+    "ATS this season: Duke 8-4, Arizona 5-7"
+   ]
   }
  ],
- "updated": "2026-12-28T16:55+00:00",
+ "updated": "2026-12-28T17:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
