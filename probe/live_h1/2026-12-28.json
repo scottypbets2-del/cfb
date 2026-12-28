@@ -210,7 +210,106 @@
   "away": "Duke Blue Devils",
   "home": "Arizona Wildcats",
   "kickoff": "2026-12-28T22:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-28T21:30:39+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.5,
+        -105
+       ],
+       "Duke Blue Devils": [
+        7.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-28T21:29:23Z",
+      "total": {
+       "Over": [
+        25.5,
+        -110
+       ],
+       "Under": [
+        25.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.5,
+        -105
+       ],
+       "Duke Blue Devils": [
+        7.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-28T21:30:37Z",
+      "total": {
+       "Over": [
+        25.5,
+        -110
+       ],
+       "Under": [
+        25.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -106
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-28T21:30:34Z",
+      "total": {
+       "Over": [
+        25.5,
+        -112
+       ],
+       "Under": [
+        25.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona Wildcats": [
+        -7.0,
+        -105
+       ],
+       "Duke Blue Devils": [
+        7.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-28T21:29:15Z",
+      "total": {
+       "Over": [
+        25.5,
+        -112
+       ],
+       "Under": [
+        25.5,
+        -108
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b0d271e9ede8a6cbda8abe843811259f": {
   "sport": "basketball_ncaab",
@@ -218,7 +317,60 @@
   "away": "Charleston Southern Buccaneers",
   "home": "Old Dominion Monarchs",
   "kickoff": "2026-12-28T22:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-28T21:30:39+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        7.5,
+        -110
+       ],
+       "Old Dominion Monarchs": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-28T21:29:26Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        7.5,
+        -115
+       ],
+       "Old Dominion Monarchs": [
+        -7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-28T21:29:50Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "d326057374497f1602ae8d72ef618254": {
   "sport": "basketball_ncaab",
