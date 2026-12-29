@@ -556,7 +556,7 @@
    "away_id": "284",
    "home_id": "159",
    "posted": "2026-12-29T16:52+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -6.5,
    "model_total": 145.85,
@@ -567,7 +567,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 145.8 \u00b7 Market 138.5 \u00b7 Difference 7.3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "55-47"
   },
   {
    "id": "401919046",
@@ -1407,7 +1409,7 @@
    ]
   }
  ],
- "updated": "2026-12-29T21:00+00:00",
+ "updated": "2026-12-29T21:07+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
