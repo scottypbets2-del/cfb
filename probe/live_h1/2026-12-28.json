@@ -827,7 +827,106 @@
   "away": "Golden State Warriors",
   "home": "Phoenix Suns",
   "kickoff": "2026-12-29T02:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-29T02:06:37+00:00",
+    "mins_to_ko": 3.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Golden State Warriors": [
+        5.0,
+        -105
+       ],
+       "Phoenix Suns": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-29T02:04:32Z",
+      "total": {
+       "Over": [
+        107.5,
+        -102
+       ],
+       "Under": [
+        107.5,
+        -118
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Golden State Warriors": [
+        5.0,
+        -115
+       ],
+       "Phoenix Suns": [
+        -5.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T02:06:12Z",
+      "total": {
+       "Over": [
+        107.5,
+        -105
+       ],
+       "Under": [
+        107.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Golden State Warriors": [
+        5.5,
+        -114
+       ],
+       "Phoenix Suns": [
+        -5.5,
+        102
+       ]
+      },
+      "updated": "2026-12-29T02:05:50Z",
+      "total": {
+       "Over": [
+        107.5,
+        -102
+       ],
+       "Under": [
+        107.5,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Golden State Warriors": [
+        5.5,
+        -115
+       ],
+       "Phoenix Suns": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T02:06:07Z",
+      "total": {
+       "Over": [
+        107.5,
+        -110
+       ],
+       "Under": [
+        107.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0089ab0a60332be8537d525b8b1f2d65": {
   "sport": "basketball_nba",
