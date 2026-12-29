@@ -578,9 +578,30 @@
    "why": [
     "Model total 163.5 \u00b7 Market 157 \u00b7 Difference 6.5"
    ]
+  },
+  {
+   "id": "401921752",
+   "date": "2026-12-29T22:00Z",
+   "game": "Bethune @ Cincinnati",
+   "away_id": "2065",
+   "home_id": "2132",
+   "posted": "2026-12-29T17:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -18.3,
+   "model_total": 149.72,
+   "market": "total",
+   "side": "under",
+   "line": 147.5,
+   "pick": "Under 147.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 149.7 \u00b7 Market 147.5 \u00b7 Difference 2.2",
+    "O/U this season: Bethune 5-7, Cincinnati 4-9"
+   ]
   }
  ],
- "updated": "2026-12-29T16:56+00:00",
+ "updated": "2026-12-29T17:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
