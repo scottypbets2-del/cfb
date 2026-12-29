@@ -49,7 +49,7 @@ def refresh_market(games, mkt):
     if not key:
         return
     url = ("https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds?" +
-           urllib.parse.urlencode({"apiKey": key, "markets": "spreads,totals", "bookmakers": ",".join(ORDER), "oddsFormat": "american"}))
+           urllib.parse.urlencode({"apiKey": key, "markets": "h2h,spreads,totals", "bookmakers": ",".join(ORDER), "oddsFormat": "american"}))
     try:
         with urllib.request.urlopen(url, timeout=60) as r:
             data = json.load(r); left = r.headers.get("x-requests-remaining")
@@ -83,6 +83,14 @@ def refresh_market(games, mkt):
                 if hs is not None:
                     line = {"home_spread": hs, "total": tot}
                 break
+        for b in ORDER:                                   # moneyline from the first book that has it
+            h2h = bks.get(b, {}).get("h2h")
+            if h2h and line:
+                mh = next((o["price"] for o in h2h if o["name"] == x["home_team"]), None)
+                ma = next((o["price"] for o in h2h if o["name"] == x["away_team"]), None)
+                if mh is not None and ma is not None:
+                    line.update(ml_home=mh, ml_away=ma)
+                break
         if line:
             mkt[best["id"]] = {**line, "at": NOW.isoformat(timespec="minutes")}
             n += 1
@@ -112,6 +120,7 @@ def main():
                 d = closing.setdefault(g["id"], {})
                 if (L.get("spread") or {}).get("close") is not None: d[tid] = L["spread"]["close"]
                 if (L.get("total") or {}).get("close") is not None: d["total"] = L["total"]["close"]
+                if (L.get("ml") or {}).get("close") is not None: d["ml_" + tid] = L["ml"]["close"]
 
     mkt = json.load(open(MKT)) if os.path.exists(MKT) else {}
     if os.environ.get("MARKET") == "1":
@@ -149,8 +158,10 @@ def main():
             line["home_spread"] = cl[h["id"]] if h["id"] in cl else -cl[a["id"]]
         if "total" in cl:
             line["total"] = cl["total"]
+        if ("ml_" + h["id"]) in cl and ("ml_" + a["id"]) in cl:
+            line.update(ml_home=cl["ml_" + h["id"]], ml_away=cl["ml_" + a["id"]])
         if not line and e["id"] in mkt:
-            line = {"home_spread": mkt[e["id"]]["home_spread"], "total": mkt[e["id"]]["total"]}
+            line = {k: mkt[e["id"]][k] for k in ("home_spread", "total", "ml_home", "ml_away") if k in mkt[e["id"]]}
         out.append({"id": e["id"], "date": lv.get("date") or e["date"], "neutral": e["neutral"], "note": e["note"], "tv": e["tv"],
                     "state": state, "completed": done, "detail": lv.get("detail") or e["detail"],
                     "away": side(a, aw), "home": side(h, hw), "line": line,
