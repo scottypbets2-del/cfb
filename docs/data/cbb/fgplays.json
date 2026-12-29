@@ -728,9 +728,217 @@
    "why": [
     "Model total 150.7 \u00b7 Market 144.5 \u00b7 Difference 6.2"
    ]
+  },
+  {
+   "id": "401913534",
+   "date": "2026-12-30T00:00Z",
+   "game": "Seattle U @ Illinois",
+   "away_id": "2547",
+   "home_id": "356",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -24.9,
+   "model_total": 162.77,
+   "market": "total",
+   "side": "under",
+   "line": 168.0,
+   "pick": "Under 168",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 162.8 \u00b7 Market 168 \u00b7 Difference 5.2"
+   ]
+  },
+  {
+   "id": "401906859",
+   "date": "2026-12-30T00:00Z",
+   "game": "Norfolk St @ Tennessee",
+   "away_id": "2450",
+   "home_id": "2633",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -29.0,
+   "model_total": 149.58,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2633",
+   "line": -30.0,
+   "pick": "Tennessee -30",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Tennessee -29.0 \u00b7 Market: Tennessee -30 \u00b7 Difference 1.0",
+    "ATS this season: Norfolk St 5-8, Tennessee 8-5"
+   ]
+  },
+  {
+   "id": "401906859",
+   "date": "2026-12-30T00:00Z",
+   "game": "Norfolk St @ Tennessee",
+   "away_id": "2450",
+   "home_id": "2633",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -29.0,
+   "model_total": 149.58,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 149.6 \u00b7 Market 139.5 \u00b7 Difference 10.1"
+   ]
+  },
+  {
+   "id": "401928839",
+   "date": "2026-12-30T00:00Z",
+   "game": "FDU @ Villanova",
+   "away_id": "161",
+   "home_id": "222",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -20.6,
+   "model_total": 145.86,
+   "market": "spread",
+   "side": "away",
+   "team_id": "161",
+   "line": 27.5,
+   "pick": "FDU +27.5",
+   "system": "Master Play",
+   "why": [
+    "Model: Villanova -20.6 \u00b7 Market: Villanova -27.5 \u00b7 Difference 6.9",
+    "ATS this season: FDU 9-3, Villanova 4-9"
+   ]
+  },
+  {
+   "id": "401924864",
+   "date": "2026-12-30T00:00Z",
+   "game": "Quinnipiac @ Rider",
+   "away_id": "2514",
+   "home_id": "2520",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.1,
+   "model_total": 147.57,
+   "market": "total",
+   "side": "over",
+   "line": 140.5,
+   "pick": "Over 140.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 147.6 \u00b7 Market 140.5 \u00b7 Difference 7.1"
+   ]
+  },
+  {
+   "id": "401922524",
+   "date": "2026-12-30T00:00Z",
+   "game": "Northern Iowa @ Belmont",
+   "away_id": "2460",
+   "home_id": "2057",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.0,
+   "model_total": 150.41,
+   "market": "total",
+   "side": "over",
+   "line": 145.0,
+   "pick": "Over 145",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 150.4 \u00b7 Market 145 \u00b7 Difference 5.4"
+   ]
+  },
+  {
+   "id": "401909758",
+   "date": "2026-12-30T00:00Z",
+   "game": "Miss Valley St @ Baylor",
+   "away_id": "2400",
+   "home_id": "239",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -29.9,
+   "model_total": 146.27,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2400",
+   "line": 37.0,
+   "pick": "Miss Valley St +37",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Baylor -29.9 \u00b7 Market: Baylor -37 \u00b7 Difference 7.1"
+   ]
+  },
+  {
+   "id": "401909758",
+   "date": "2026-12-30T00:00Z",
+   "game": "Miss Valley St @ Baylor",
+   "away_id": "2400",
+   "home_id": "239",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -29.9,
+   "model_total": 146.27,
+   "market": "total",
+   "side": "under",
+   "line": 145.5,
+   "pick": "Under 145.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 146.3 \u00b7 Market 145.5 \u00b7 Difference 0.8",
+    "O/U this season: Miss Valley St 2-10, Baylor 4-6"
+   ]
+  },
+  {
+   "id": "401906790",
+   "date": "2026-12-30T00:00Z",
+   "game": "North Florida @ Georgia",
+   "away_id": "2454",
+   "home_id": "61",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -19.8,
+   "model_total": 161.68,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2454",
+   "line": 25.5,
+   "pick": "North Florida +25.5",
+   "system": "Master Play",
+   "why": [
+    "Model: Georgia -19.8 \u00b7 Market: Georgia -25.5 \u00b7 Difference 5.7",
+    "ATS this season: North Florida 7-5, Georgia 5-8"
+   ]
+  },
+  {
+   "id": "401906790",
+   "date": "2026-12-30T00:00Z",
+   "game": "North Florida @ Georgia",
+   "away_id": "2454",
+   "home_id": "61",
+   "posted": "2026-12-29T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -19.8,
+   "model_total": 161.68,
+   "market": "total",
+   "side": "under",
+   "line": 168.0,
+   "pick": "Under 168",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 161.7 \u00b7 Market 168 \u00b7 Difference 6.3"
+   ]
   }
  ],
- "updated": "2026-12-29T18:58+00:00",
+ "updated": "2026-12-29T19:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
