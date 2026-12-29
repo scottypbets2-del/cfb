@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:35+00:00",
+"updated": "2026-12-29T18:50+00:00",
 "date": "2026-12-29",
 "hca": 1.209,
 "b2b": 3.249,
@@ -29,7 +29,7 @@
 "t34": -0.632,
 "level_adj": -3.303
 },
-"injured_listed": 113,
+"injured_listed": 116,
 "teams": [
 {
 "id": "2",
@@ -1985,12 +1985,13 @@
 "rating": -0.92,
 "off": -0.42,
 "def": -0.86,
-"p_off": -0.69,
-"p_def": 0.65,
-"lineup_adj": 1.01,
+"p_off": -0.27,
+"p_def": 0.7,
+"lineup_adj": 2.14,
 "gtd": {
 "players": [
 "Stephen Curry",
+"Draymond Green",
 "Al Horford",
 "Will Richard"
 ],
@@ -2000,9 +2001,9 @@
 "lineup_adj": 2.001
 },
 "out": {
-"p_off": -2.526,
-"p_def": 0.344,
-"lineup_adj": -0.277
+"p_off": -1.731,
+"p_def": 0.438,
+"lineup_adj": 2.347
 }
 },
 "stars_out": [],
@@ -2029,7 +2030,7 @@
 "id": "6589",
 "name": "Draymond Green",
 "min": 25.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4066436",
@@ -2767,11 +2768,12 @@
 "rating": -4.81,
 "off": -1.68,
 "def": -3.47,
-"p_off": -1.17,
-"p_def": -1.15,
-"lineup_adj": -1.9,
+"p_off": -1.37,
+"p_def": -1.92,
+"lineup_adj": -1.47,
 "gtd": {
 "players": [
+"Anthony Davis",
 "Kyshawn George",
 "Will Riley"
 ],
@@ -2781,9 +2783,9 @@
 "lineup_adj": -0.743
 },
 "out": {
-"p_off": -0.53,
-"p_def": -1.424,
-"lineup_adj": -3.322
+"p_off": -0.895,
+"p_def": -3.38,
+"lineup_adj": -2.53
 }
 },
 "stars_out": [],
@@ -2792,7 +2794,7 @@
 "id": "6583",
 "name": "Anthony Davis",
 "min": 34.8,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5142718",
