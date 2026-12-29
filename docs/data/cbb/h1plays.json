@@ -465,9 +465,28 @@
     "1st-half O/U this season: South Dakota 3-9, Iowa 5-7",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401925019",
+   "date": "2026-12-30T02:00Z",
+   "game": "Lamar @ Boise St",
+   "away_id": "2320",
+   "home_id": "68",
+   "posted": "2026-12-29T21:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "68",
+   "pick": "Boise St 1H",
+   "why": [
+    "1st-half ATS this season: Lamar 2-6, Boise St 8-5",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-29T20:58+00:00",
+ "updated": "2026-12-29T21:00+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
