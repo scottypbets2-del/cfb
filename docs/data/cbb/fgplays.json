@@ -599,9 +599,74 @@
     "Model total 149.7 \u00b7 Market 147.5 \u00b7 Difference 2.2",
     "O/U this season: Bethune 5-7, Cincinnati 4-9"
    ]
+  },
+  {
+   "id": "401921092",
+   "date": "2026-12-29T23:00Z",
+   "game": "Coppin St @ UMBC",
+   "away_id": "2154",
+   "home_id": "2378",
+   "posted": "2026-12-29T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.0,
+   "model_total": 134.11,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2154",
+   "line": 6.0,
+   "pick": "Coppin St +6",
+   "system": "System Plays 1",
+   "why": [
+    "Model: UMBC -5.0 \u00b7 Market: UMBC -6 \u00b7 Difference 1.0",
+    "ATS this season: Coppin St 9-4, UMBC 4-9"
+   ]
+  },
+  {
+   "id": "401921092",
+   "date": "2026-12-29T23:00Z",
+   "game": "Coppin St @ UMBC",
+   "away_id": "2154",
+   "home_id": "2378",
+   "posted": "2026-12-29T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.0,
+   "model_total": 134.11,
+   "market": "total",
+   "side": "under",
+   "line": 134.5,
+   "pick": "Under 134.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 134.1 \u00b7 Market 134.5 \u00b7 Difference 0.4",
+    "O/U this season: Coppin St 5-9, UMBC 2-11"
+   ]
+  },
+  {
+   "id": "401911318",
+   "date": "2026-12-29T23:00Z",
+   "game": "Maine @ Brown",
+   "away_id": "311",
+   "home_id": "225",
+   "posted": "2026-12-29T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.1,
+   "model_total": 138.0,
+   "market": "spread",
+   "side": "away",
+   "team_id": "311",
+   "line": 9.5,
+   "pick": "Maine +9.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Brown -8.1 \u00b7 Market: Brown -9.5 \u00b7 Difference 1.4",
+    "ATS this season: Maine 8-6, Brown 5-7"
+   ]
   }
  ],
- "updated": "2026-12-29T17:53+00:00",
+ "updated": "2026-12-29T18:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
