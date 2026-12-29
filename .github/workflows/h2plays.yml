@@ -16,6 +16,7 @@ on:
       test_nbafg_alert: {description: "Send a test NBA Full Game alert", type: boolean, default: false}
       test_nba2h_alert: {description: "Send a test NBA 2nd Half alert", type: boolean, default: false}
       test_cbb1h_alert: {description: "Send a test college basketball 1st Half alert", type: boolean, default: false}
+      test_nhl_alert: {description: "Send a test NHL System alert", type: boolean, default: false}
       minutes: {description: "How long to keep checking (minutes)", type: string, default: "300"}
 permissions:
   contents: write
@@ -99,6 +100,12 @@ jobs:
         env:
           NTFY_TOPIC_NBA2H: ${{ secrets.NTFY_TOPIC_NBA2H }}
           NTFY_TEST: "1"
+      - name: Test NHL alert (manual)
+        if: inputs.test_nhl_alert
+        run: python system/nhlplays.py
+        env:
+          NTFY_TOPIC_NHL: ${{ secrets.NTFY_TOPIC_NHL }}
+          NTFY_TEST: "1"
       - name: Live loop
         run: bash system/live_loop.sh
         env:
@@ -112,4 +119,5 @@ jobs:
           NTFY_TOPIC_NBA2H: ${{ secrets.NTFY_TOPIC_NBA2H }}
           NTFY_TOPIC_NBAFG: ${{ secrets.NTFY_TOPIC_NBAFG }}
           NTFY_TOPIC_NBA1H: ${{ secrets.NTFY_TOPIC_NBA1H }}
+          NTFY_TOPIC_NHL: ${{ secrets.NTFY_TOPIC_NHL }}
           LOOP_SECONDS_MIN: ${{ inputs.minutes || '300' }}
