@@ -435,9 +435,152 @@
    ],
    "result": -2.2,
    "final": "64-85"
+  },
+  {
+   "id": "401918095",
+   "date": "2026-12-29T17:00Z",
+   "game": "Virginia @ Clemson",
+   "away_id": "258",
+   "home_id": "228",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 11.4,
+   "model_total": 144.69,
+   "market": "total",
+   "side": "over",
+   "line": 138.5,
+   "pick": "Over 138.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 144.7 \u00b7 Market 138.5 \u00b7 Difference 6.2"
+   ]
+  },
+  {
+   "id": "401925102",
+   "date": "2026-12-29T19:00Z",
+   "game": "Texas A&M-CC @ Houston",
+   "away_id": "357",
+   "home_id": "248",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -27.2,
+   "model_total": 146.4,
+   "market": "spread",
+   "side": "away",
+   "team_id": "357",
+   "line": 34.0,
+   "pick": "Texas A&M-CC +34",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Houston -27.2 \u00b7 Market: Houston -34 \u00b7 Difference 6.8"
+   ]
+  },
+  {
+   "id": "401925102",
+   "date": "2026-12-29T19:00Z",
+   "game": "Texas A&M-CC @ Houston",
+   "away_id": "357",
+   "home_id": "248",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -27.2,
+   "model_total": 146.4,
+   "market": "total",
+   "side": "over",
+   "line": 138.0,
+   "pick": "Over 138",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 146.4 \u00b7 Market 138 \u00b7 Difference 8.4"
+   ]
+  },
+  {
+   "id": "401920361",
+   "date": "2026-12-29T19:00Z",
+   "game": "Harvard @ Bryant",
+   "away_id": "108",
+   "home_id": "2803",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 0.4,
+   "model_total": 138.04,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2803",
+   "line": 1.0,
+   "pick": "Bryant +1",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Harvard -0.4 \u00b7 Market: Harvard -1 \u00b7 Difference 0.6",
+    "ATS this season: Harvard 2-8, Bryant 8-5"
+   ]
+  },
+  {
+   "id": "401920361",
+   "date": "2026-12-29T19:00Z",
+   "game": "Harvard @ Bryant",
+   "away_id": "108",
+   "home_id": "2803",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 0.4,
+   "model_total": 138.04,
+   "market": "total",
+   "side": "over",
+   "line": 131.5,
+   "pick": "Over 131.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 138.0 \u00b7 Market 131.5 \u00b7 Difference 6.5"
+   ]
+  },
+  {
+   "id": "401919855",
+   "date": "2026-12-29T19:00Z",
+   "game": "Stonehill @ Dartmouth",
+   "away_id": "284",
+   "home_id": "159",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.5,
+   "model_total": 145.85,
+   "market": "total",
+   "side": "over",
+   "line": 138.5,
+   "pick": "Over 138.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 145.8 \u00b7 Market 138.5 \u00b7 Difference 7.3"
+   ]
+  },
+  {
+   "id": "401919046",
+   "date": "2026-12-29T19:00Z",
+   "game": "Hou Christian @ Oklahoma St",
+   "away_id": "2277",
+   "home_id": "197",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -20.7,
+   "model_total": 163.52,
+   "market": "total",
+   "side": "over",
+   "line": 157.0,
+   "pick": "Over 157",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 163.5 \u00b7 Market 157 \u00b7 Difference 6.5"
+   ]
   }
  ],
- "updated": "2026-12-29T13:26+00:00",
+ "updated": "2026-12-29T16:52+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

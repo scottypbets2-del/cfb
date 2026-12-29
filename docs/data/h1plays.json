@@ -81,9 +81,27 @@
     "1st-half ATS this season: Illinois 4-8, North Carolina 8-4",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401874424",
+   "date": "2026-12-29T19:00Z",
+   "game": "East Carolina vs South Carolina",
+   "away_id": "151",
+   "home_id": "2579",
+   "posted": "2026-12-29T16:52+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: East Carolina 4-7, South Carolina 5-7",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-29T13:26+00:00",
+ "updated": "2026-12-29T16:52+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
