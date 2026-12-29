@@ -391,9 +391,50 @@
    ],
    "result": 1.0,
    "final": "14-24"
+  },
+  {
+   "id": "401874425",
+   "date": "2026-12-29T22:30Z",
+   "game": "Oklahoma St vs Clemson",
+   "away_id": "197",
+   "home_id": "228",
+   "posted": "2026-12-29T17:30+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": 8.3,
+   "model_total": 54.78,
+   "market": "spread",
+   "side": "away",
+   "team_id": "197",
+   "line": 3.0,
+   "pick": "Oklahoma St +3",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model: Oklahoma St -8.3 \u00b7 Market: Clemson -3 \u00b7 Difference 11.3"
+   ]
+  },
+  {
+   "id": "401874425",
+   "date": "2026-12-29T22:30Z",
+   "game": "Oklahoma St vs Clemson",
+   "away_id": "197",
+   "home_id": "228",
+   "posted": "2026-12-29T17:30+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 8.3,
+   "model_total": 54.78,
+   "market": "total",
+   "side": "over",
+   "line": 49.5,
+   "pick": "Over 49.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 54.8 \u00b7 Market 49.5 \u00b7 Difference 5.3"
+   ]
   }
  ],
- "updated": "2026-12-29T17:21+00:00",
+ "updated": "2026-12-29T17:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
