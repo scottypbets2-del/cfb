@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:58+00:00",
+"updated": "2026-12-29T20:47+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-29.json",
 "sources_asof": {
@@ -31,39 +31,6 @@
 },
 "games": [
 {
-"id": "401874424",
-"date": "2026-12-29T19:00Z",
-"neutral": true,
-"note": "JLab Birmingham Bowl",
-"venue": "Protective Stadium",
-"away": {
-"id": "151",
-"short": "East Carolina",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
-},
-"home": {
-"id": "2579",
-"short": "South Carolina",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -16.65,
-"total": 48.33,
-"home_score": 32.49,
-"away_score": 15.84
-},
-"flags": [],
-"market": {
-"home_spread": -14.5,
-"total": 48.0
-},
-"edge_spread": 2.15,
-"edge_total": 0.33
-},
-{
 "id": "401874425",
 "date": "2026-12-29T22:30Z",
 "neutral": true,
@@ -90,11 +57,11 @@
 },
 "flags": [],
 "market": {
-"home_spread": -4.5,
-"total": 50.0
+"home_spread": -5.5,
+"total": 49.0
 },
-"edge_spread": -12.76,
-"edge_total": 4.78
+"edge_spread": -13.76,
+"edge_total": 5.78
 },
 {
 "id": "401874426",
@@ -123,10 +90,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -4.5,
+"home_spread": -6.0,
 "total": 60.5
 },
-"edge_spread": 2.9,
+"edge_spread": 1.4,
 "edge_total": -2.18
 },
 {
@@ -157,10 +124,10 @@
 "flags": [],
 "market": {
 "home_spread": -14.0,
-"total": 49.5
+"total": 50.5
 },
 "edge_spread": -17.91,
-"edge_total": 5.0
+"edge_total": 4.0
 },
 {
 "id": "401874428",
@@ -189,10 +156,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -4.0,
+"home_spread": -3.5,
 "total": 44.0
 },
-"edge_spread": -6.04,
+"edge_spread": -5.54,
 "edge_total": 5.92
 },
 {
@@ -223,10 +190,10 @@
 "flags": [],
 "market": {
 "home_spread": 0.0,
-"total": 61.5
+"total": 62.5
 },
 "edge_spread": -1.07,
-"edge_total": 0.53
+"edge_total": -0.47
 },
 {
 "id": "401874429",
@@ -289,10 +256,10 @@
 "flags": [],
 "market": {
 "home_spread": -8.0,
-"total": 48.5
+"total": 49.0
 },
 "edge_spread": -1.49,
-"edge_total": 2.58
+"edge_total": 2.08
 },
 {
 "id": "401874430",
@@ -489,10 +456,10 @@
 "flags": [],
 "market": {
 "home_spread": 2.5,
-"total": 37.5
+"total": 38.0
 },
 "edge_spread": 2.18,
-"edge_total": 1.79
+"edge_total": 1.29
 },
 {
 "id": "401874433",
@@ -522,10 +489,10 @@
 "flags": [],
 "market": {
 "home_spread": 10.5,
-"total": 55.5
+"total": 56.0
 },
 "edge_spread": 8.04,
-"edge_total": 5.44
+"edge_total": 4.94
 },
 {
 "id": "401923399",

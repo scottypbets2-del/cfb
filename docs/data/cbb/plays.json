@@ -1105,8 +1105,31 @@
     "Table \"Cover by 10\": 503-444, +14.6u \u2192 ride",
     "2H ATS: Clemson 8-5, Virginia 5-7"
    ]
+  },
+  {
+   "id": "401919855",
+   "date": "2026-12-29T19:00Z",
+   "game": "Stonehill @ Dartmouth",
+   "away_id": "284",
+   "home_id": "159",
+   "half": "Stonehill 24, Dartmouth 21",
+   "posted": "2026-12-29T20:47+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "284",
+   "pick": "Stonehill 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Stonehill covered by 6.5 (Stonehill 24, Dartmouth 21, Stonehill +3.5)",
+    "Table \"Cover by 6.5\": 797-709, +17.1u \u2192 ride",
+    "2H ATS: Stonehill 5-4, Dartmouth 4-6"
+   ]
   }
  ],
- "updated": "2026-12-29T19:17+00:00",
+ "updated": "2026-12-29T20:47+00:00",
  "season": 2026
 }

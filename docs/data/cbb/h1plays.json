@@ -113,17 +113,20 @@
    "away_id": "258",
    "home_id": "228",
    "posted": "2026-12-29T12:57+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "away",
    "team_id": "258",
-   "pick": "Virginia 1H",
+   "pick": "Virginia 1H -6",
    "why": [
     "1st-half ATS this season: Virginia 7-5, Clemson 4-9",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -6.0,
+   "result": -1.1,
+   "final": "Half 32-36"
   },
   {
    "id": "401918095",
@@ -132,16 +135,19 @@
    "away_id": "258",
    "home_id": "228",
    "posted": "2026-12-29T12:57+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 65",
    "why": [
     "1st-half O/U this season: Virginia 4-8, Clemson 5-8",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 65.0,
+   "result": -1.1,
+   "final": "Half 32-36"
   },
   {
    "id": "401921824",
@@ -237,12 +243,50 @@
    ]
   },
   {
-   "id": "401920929",
-   "date": "2026-12-30T00:00Z",
-   "game": "Marist @ Mount St Marys",
-   "away_id": "2368",
-   "home_id": "116",
-   "posted": "2026-12-29T19:00+00:00",
+   "id": "401906875",
+   "date": "2026-12-30T01:00Z",
+   "game": "East Texas A&M @ Texas",
+   "away_id": "2837",
+   "home_id": "251",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "251",
+   "pick": "Texas 1H",
+   "why": [
+    "1st-half ATS this season: East Texas A&M 2-8, Texas 7-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401925111",
+   "date": "2026-12-30T01:00Z",
+   "game": "UT Rio Grande @ Arkansas",
+   "away_id": "292",
+   "home_id": "8",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "292",
+   "pick": "UT Rio Grande 1H",
+   "why": [
+    "1st-half ATS this season: UT Rio Grande 6-3, Arkansas 3-10",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401922522",
+   "date": "2026-12-30T01:00Z",
+   "game": "Illinois St @ Evansville",
+   "away_id": "2287",
+   "home_id": "339",
+   "posted": "2026-12-29T20:48+00:00",
    "status": "pending",
    "units": 1,
    "system": "1st Half System",
@@ -250,12 +294,180 @@
    "side": "under",
    "pick": "1H Under",
    "why": [
-    "1st-half O/U this season: Marist 2-9, Mount St Marys 4-6",
+    "1st-half O/U this season: Illinois St 4-7, Evansville 4-6",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401919743",
+   "date": "2026-12-30T01:00Z",
+   "game": "Chicago St @ Northwestern",
+   "away_id": "2130",
+   "home_id": "77",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2130",
+   "pick": "Chicago St 1H",
+   "why": [
+    "1st-half ATS this season: Chicago St 6-4, Northwestern 3-7",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401919055",
+   "date": "2026-12-30T01:00Z",
+   "game": "Oral Roberts @ TCU",
+   "away_id": "198",
+   "home_id": "2628",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "198",
+   "pick": "Oral Roberts 1H",
+   "why": [
+    "1st-half ATS this season: Oral Roberts 6-4, TCU 5-7",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401916312",
+   "date": "2026-12-30T01:00Z",
+   "game": "UTSA @ Minnesota",
+   "away_id": "2636",
+   "home_id": "135",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "135",
+   "pick": "Minnesota 1H",
+   "why": [
+    "1st-half ATS this season: UTSA 4-7, Minnesota 7-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401909770",
+   "date": "2026-12-30T01:00Z",
+   "game": "Denver @ Colorado",
+   "away_id": "2172",
+   "home_id": "38",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2172",
+   "pick": "Denver 1H",
+   "why": [
+    "1st-half ATS this season: Denver 8-3, Colorado 4-8",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401909770",
+   "date": "2026-12-30T01:00Z",
+   "game": "Denver @ Colorado",
+   "away_id": "2172",
+   "home_id": "38",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Denver 3-9, Colorado 5-7",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401920805",
+   "date": "2026-12-30T01:30Z",
+   "game": "Morgan St @ Auburn",
+   "away_id": "2415",
+   "home_id": "2",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2415",
+   "pick": "Morgan St 1H",
+   "why": [
+    "1st-half ATS this season: Morgan St 5-3, Auburn 5-8",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401920805",
+   "date": "2026-12-30T01:30Z",
+   "game": "Morgan St @ Auburn",
+   "away_id": "2415",
+   "home_id": "2",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Morgan St 3-5, Auburn 5-8",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401920731",
+   "date": "2026-12-30T01:30Z",
+   "game": "South Dakota @ Iowa",
+   "away_id": "233",
+   "home_id": "2294",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "233",
+   "pick": "South Dakota 1H",
+   "why": [
+    "1st-half ATS this season: South Dakota 7-4, Iowa 4-8",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401920731",
+   "date": "2026-12-30T01:30Z",
+   "game": "South Dakota @ Iowa",
+   "away_id": "233",
+   "home_id": "2294",
+   "posted": "2026-12-29T20:48+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: South Dakota 3-9, Iowa 5-7",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
   }
  ],
- "updated": "2026-12-29T19:17+00:00",
+ "updated": "2026-12-29T20:48+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

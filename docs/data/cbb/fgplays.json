@@ -506,7 +506,7 @@
    "away_id": "108",
    "home_id": "2803",
    "posted": "2026-12-29T16:52+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 0.4,
    "model_total": 138.04,
@@ -519,7 +519,9 @@
    "why": [
     "Model: Harvard -0.4 \u00b7 Market: Harvard -1 \u00b7 Difference 0.6",
     "ATS this season: Harvard 2-8, Bryant 8-5"
-   ]
+   ],
+   "result": -1.1,
+   "final": "75-51"
   },
   {
    "id": "401920361",
@@ -528,7 +530,7 @@
    "away_id": "108",
    "home_id": "2803",
    "posted": "2026-12-29T16:52+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 0.4,
    "model_total": 138.04,
@@ -539,7 +541,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 138.0 \u00b7 Market 131.5 \u00b7 Difference 6.5"
-   ]
+   ],
+   "result": -1.1,
+   "final": "75-51"
   },
   {
    "id": "401919855",
@@ -938,9 +942,381 @@
    "why": [
     "Model total 161.7 \u00b7 Market 168 \u00b7 Difference 6.3"
    ]
+  },
+  {
+   "id": "401920929",
+   "date": "2026-12-30T00:00Z",
+   "game": "Marist @ Mount St Marys",
+   "away_id": "2368",
+   "home_id": "116",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 1.9,
+   "model_total": 131.51,
+   "market": "total",
+   "side": "under",
+   "line": 127.0,
+   "pick": "Under 127",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 131.5 \u00b7 Market 127 \u00b7 Difference 4.5",
+    "O/U this season: Marist 2-9, Mount St Marys 3-9"
+   ]
+  },
+  {
+   "id": "401925082",
+   "date": "2026-12-30T00:30Z",
+   "game": "N'Western St @ SF Austin",
+   "away_id": "2466",
+   "home_id": "2617",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.0,
+   "model_total": 145.84,
+   "market": "total",
+   "side": "over",
+   "line": 138.5,
+   "pick": "Over 138.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 145.8 \u00b7 Market 138.5 \u00b7 Difference 7.3"
+   ]
+  },
+  {
+   "id": "401906875",
+   "date": "2026-12-30T01:00Z",
+   "game": "East Texas A&M @ Texas",
+   "away_id": "2837",
+   "home_id": "251",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -31.7,
+   "model_total": 156.62,
+   "market": "total",
+   "side": "over",
+   "line": 156.0,
+   "pick": "Over 156",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 156.6 \u00b7 Market 156 \u00b7 Difference 0.6",
+    "O/U this season: East Texas A&M 7-5, Texas 7-5"
+   ]
+  },
+  {
+   "id": "401921190",
+   "date": "2026-12-30T01:00Z",
+   "game": "Penn @ Michigan St",
+   "away_id": "219",
+   "home_id": "127",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -19.5,
+   "model_total": 155.93,
+   "market": "spread",
+   "side": "away",
+   "team_id": "219",
+   "line": 25.0,
+   "pick": "Penn +25",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Michigan St -19.5 \u00b7 Market: Michigan St -25 \u00b7 Difference 5.5"
+   ]
+  },
+  {
+   "id": "401921190",
+   "date": "2026-12-30T01:00Z",
+   "game": "Penn @ Michigan St",
+   "away_id": "219",
+   "home_id": "127",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -19.5,
+   "model_total": 155.93,
+   "market": "total",
+   "side": "over",
+   "line": 152.5,
+   "pick": "Over 152.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 155.9 \u00b7 Market 152.5 \u00b7 Difference 3.4",
+    "O/U this season: Penn 7-5, Michigan St 8-5"
+   ]
+  },
+  {
+   "id": "401921830",
+   "date": "2026-12-30T01:00Z",
+   "game": "Alcorn St @ Vanderbilt",
+   "away_id": "2016",
+   "home_id": "238",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -42.3,
+   "model_total": 160.64,
+   "market": "total",
+   "side": "under",
+   "line": 167.0,
+   "pick": "Under 167",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 160.6 \u00b7 Market 167 \u00b7 Difference 6.4"
+   ]
+  },
+  {
+   "id": "401909795",
+   "date": "2026-12-30T01:00Z",
+   "game": "LSU N Orleans @ Kansas",
+   "away_id": "2443",
+   "home_id": "2305",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -35.9,
+   "model_total": 164.1,
+   "market": "total",
+   "side": "over",
+   "line": 155.0,
+   "pick": "Over 155",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 164.1 \u00b7 Market 155 \u00b7 Difference 9.1"
+   ]
+  },
+  {
+   "id": "401918094",
+   "date": "2026-12-30T01:00Z",
+   "game": "NC State @ Miami",
+   "away_id": "152",
+   "home_id": "2390",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -10.7,
+   "model_total": 158.7,
+   "market": "total",
+   "side": "over",
+   "line": 151.0,
+   "pick": "Over 151",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.7 \u00b7 Market 151 \u00b7 Difference 7.7"
+   ]
+  },
+  {
+   "id": "401920815",
+   "date": "2026-12-30T01:00Z",
+   "game": "Prairie View @ Texas A&M",
+   "away_id": "2504",
+   "home_id": "245",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -28.6,
+   "model_total": 158.56,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2504",
+   "line": 36.5,
+   "pick": "Prairie View +36.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Texas A&M -28.6 \u00b7 Market: Texas A&M -36.5 \u00b7 Difference 7.9"
+   ]
+  },
+  {
+   "id": "401920815",
+   "date": "2026-12-30T01:00Z",
+   "game": "Prairie View @ Texas A&M",
+   "away_id": "2504",
+   "home_id": "245",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -28.6,
+   "model_total": 158.56,
+   "market": "total",
+   "side": "under",
+   "line": 165.5,
+   "pick": "Under 165.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.6 \u00b7 Market 165.5 \u00b7 Difference 6.9"
+   ]
+  },
+  {
+   "id": "401922523",
+   "date": "2026-12-30T01:00Z",
+   "game": "UIC @ Murray St",
+   "away_id": "82",
+   "home_id": "93",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.3,
+   "model_total": 151.16,
+   "market": "spread",
+   "side": "home",
+   "team_id": "93",
+   "line": -11.5,
+   "pick": "Murray St -11.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Murray St -14.3 \u00b7 Market: Murray St -11.5 \u00b7 Difference 2.8",
+    "ATS this season: UIC 4-7, Murray St 9-5"
+   ]
+  },
+  {
+   "id": "401922522",
+   "date": "2026-12-30T01:00Z",
+   "game": "Illinois St @ Evansville",
+   "away_id": "2287",
+   "home_id": "339",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 5.0,
+   "model_total": 152.91,
+   "market": "total",
+   "side": "over",
+   "line": 146.0,
+   "pick": "Over 146",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 152.9 \u00b7 Market 146 \u00b7 Difference 6.9"
+   ]
+  },
+  {
+   "id": "401919743",
+   "date": "2026-12-30T01:00Z",
+   "game": "Chicago St @ Northwestern",
+   "away_id": "2130",
+   "home_id": "77",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.5,
+   "model_total": 141.09,
+   "market": "total",
+   "side": "over",
+   "line": 135.0,
+   "pick": "Over 135",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 141.1 \u00b7 Market 135 \u00b7 Difference 6.1"
+   ]
+  },
+  {
+   "id": "401919055",
+   "date": "2026-12-30T01:00Z",
+   "game": "Oral Roberts @ TCU",
+   "away_id": "198",
+   "home_id": "2628",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -20.6,
+   "model_total": 158.02,
+   "market": "total",
+   "side": "over",
+   "line": 153.0,
+   "pick": "Over 153",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.0 \u00b7 Market 153 \u00b7 Difference 5.0"
+   ]
+  },
+  {
+   "id": "401909806",
+   "date": "2026-12-30T01:00Z",
+   "game": "Omaha @ Kansas St",
+   "away_id": "2437",
+   "home_id": "2306",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.1,
+   "model_total": 148.6,
+   "market": "total",
+   "side": "under",
+   "line": 147.0,
+   "pick": "Under 147",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 148.6 \u00b7 Market 147 \u00b7 Difference 1.6",
+    "O/U this season: Omaha 5-7, Kansas St 5-7"
+   ]
+  },
+  {
+   "id": "401909782",
+   "date": "2026-12-30T01:00Z",
+   "game": "New Hampshire @ Iowa State",
+   "away_id": "160",
+   "home_id": "66",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -29.5,
+   "model_total": 135.14,
+   "market": "spread",
+   "side": "away",
+   "team_id": "160",
+   "line": 36.5,
+   "pick": "New Hampshire +36.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Iowa State -29.5 \u00b7 Market: Iowa State -36.5 \u00b7 Difference 7.0"
+   ]
+  },
+  {
+   "id": "401909782",
+   "date": "2026-12-30T01:00Z",
+   "game": "New Hampshire @ Iowa State",
+   "away_id": "160",
+   "home_id": "66",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -29.5,
+   "model_total": 135.14,
+   "market": "total",
+   "side": "under",
+   "line": 136.5,
+   "pick": "Under 136.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 135.1 \u00b7 Market 136.5 \u00b7 Difference 1.4",
+    "O/U this season: New Hampshire 6-8, Iowa State 3-9"
+   ]
+  },
+  {
+   "id": "401920805",
+   "date": "2026-12-30T01:30Z",
+   "game": "Morgan St @ Auburn",
+   "away_id": "2415",
+   "home_id": "2",
+   "posted": "2026-12-29T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -35.0,
+   "model_total": 153.06,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2",
+   "line": -39.0,
+   "pick": "Auburn -39",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Auburn -35.0 \u00b7 Market: Auburn -39 \u00b7 Difference 4.0",
+    "ATS this season: Morgan St 4-8, Auburn 8-5"
+   ]
   }
  ],
- "updated": "2026-12-29T19:17+00:00",
+ "updated": "2026-12-29T20:47+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
