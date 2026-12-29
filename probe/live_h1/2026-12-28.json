@@ -742,6 +742,58 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-29T02:02:20+00:00",
+    "mins_to_ko": 2.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        -21.5,
+        -115
+       ],
+       "Incarnate Word Cardinals": [
+        21.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T01:59:49Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona Wildcats": [
+        -21.5,
+        -115
+       ],
+       "Incarnate Word Cardinals": [
+        21.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T02:02:17Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
