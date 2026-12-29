@@ -465,7 +465,7 @@
    "away_id": "357",
    "home_id": "248",
    "posted": "2026-12-29T16:52+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -27.2,
    "model_total": 146.4,
@@ -477,7 +477,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Houston -27.2 \u00b7 Market: Houston -34 \u00b7 Difference 6.8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "58-95"
   },
   {
    "id": "401925102",
@@ -486,7 +488,7 @@
    "away_id": "357",
    "home_id": "248",
    "posted": "2026-12-29T16:52+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -27.2,
    "model_total": 146.4,
@@ -497,7 +499,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 146.4 \u00b7 Market 138 \u00b7 Difference 8.4"
-   ]
+   ],
+   "result": 1.0,
+   "final": "58-95"
   },
   {
    "id": "401920361",
@@ -1316,7 +1320,7 @@
    ]
   }
  ],
- "updated": "2026-12-29T20:47+00:00",
+ "updated": "2026-12-29T20:54+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
