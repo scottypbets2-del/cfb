@@ -329,7 +329,7 @@
    "away_id": "349",
    "home_id": "259",
    "posted": "2026-12-28T16:55+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -1.4,
    "model_total": 54.65,
@@ -341,7 +341,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Virginia Tech -1.4 \u00b7 Market: Army -6 \u00b7 Difference 7.3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "34-18"
   },
   {
    "id": "401874423",
@@ -350,7 +352,7 @@
    "away_id": "349",
    "home_id": "259",
    "posted": "2026-12-28T16:55+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": -1.4,
    "model_total": 54.65,
@@ -362,7 +364,9 @@
    "why": [
     "Model total 54.6 \u00b7 Market 41.5 \u00b7 Difference 13.2",
     "O/U this season: Army 9-3, Virginia Tech 8-4"
-   ]
+   ],
+   "result": 2.0,
+   "final": "34-18"
   },
   {
    "id": "401915453",
@@ -371,7 +375,7 @@
    "away_id": "150",
    "home_id": "12",
    "posted": "2026-12-28T17:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -6.0,
    "model_total": 53.29,
@@ -384,10 +388,12 @@
    "why": [
     "Model: Arizona -6.0 \u00b7 Market: Arizona -10.5 \u00b7 Difference 4.5",
     "ATS this season: Duke 8-4, Arizona 5-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "14-24"
   }
  ],
- "updated": "2026-12-28T22:00+00:00",
+ "updated": "2026-12-29T01:49+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

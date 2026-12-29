@@ -970,8 +970,119 @@
    "h2_line": 74.5,
    "final": "75-68",
    "result": -1.1
+  },
+  {
+   "id": "401921814",
+   "date": "2026-12-29T01:00Z",
+   "game": "Washington St @ LSU",
+   "away_id": "265",
+   "home_id": "99",
+   "half": "Washington St 29, LSU 44",
+   "posted": "2026-12-29T01:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "99",
+   "pick": "LSU 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: LSU covered by 4 (Washington St 29, LSU 44, Washington St +11)",
+    "Table \"Cover by 4\": 854-741, +38.9u \u2192 ride",
+    "2H ATS: LSU 8-4, Washington St 6-7"
+   ]
+  },
+  {
+   "id": "401921138",
+   "date": "2026-12-29T00:30Z",
+   "game": "Miss Valley St @ Texas Tech",
+   "away_id": "2400",
+   "home_id": "2641",
+   "half": "Miss Valley St 26, Texas Tech 45",
+   "posted": "2026-12-29T01:49+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2400",
+   "pick": "Miss Valley St 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Miss Valley St covered by 3.5 (Miss Valley St 26, Texas Tech 45, Miss Valley St +22.5)",
+    "2H ATS: Miss Valley St 6-3, Texas Tech 3-9"
+   ]
+  },
+  {
+   "id": "401921138",
+   "date": "2026-12-29T00:30Z",
+   "game": "Miss Valley St @ Texas Tech",
+   "away_id": "2400",
+   "home_id": "2641",
+   "half": "Miss Valley St 26, Texas Tech 45",
+   "posted": "2026-12-29T01:49+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 7.5 (71 pts vs 63.5)",
+    "2H O/U: Miss Valley St 1-7, Texas Tech 2-9"
+   ]
+  },
+  {
+   "id": "401911400",
+   "date": "2026-12-29T00:00Z",
+   "game": "Gardner-Webb @ Kentucky",
+   "away_id": "2241",
+   "home_id": "96",
+   "half": "Gardner-Webb 29, Kentucky 39",
+   "posted": "2026-12-29T01:49+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2241",
+   "pick": "Gardner-Webb 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Gardner-Webb covered by 7.5 (Gardner-Webb 29, Kentucky 39, Gardner-Webb +17.5)",
+    "2H ATS: Gardner-Webb 6-4, Kentucky 5-8"
+   ]
+  },
+  {
+   "id": "401917946",
+   "date": "2026-12-29T00:30Z",
+   "game": "Stetson @ C Arkansas",
+   "away_id": "56",
+   "home_id": "2110",
+   "half": "Stetson 37, C Arkansas 39",
+   "posted": "2026-12-29T01:49+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 1.5 (76 pts vs 74.5)",
+    "2H O/U: Stetson 3-5, C Arkansas 3-5"
+   ]
   }
  ],
- "updated": "2026-12-28T22:00+00:00",
+ "updated": "2026-12-29T01:49+00:00",
  "season": 2026
 }

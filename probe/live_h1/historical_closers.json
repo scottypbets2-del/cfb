@@ -43,5 +43,86 @@
   "total": 112.5,
   "flip": false,
   "book": "betonlineag"
+ },
+ "5842eba937740ae02ed257b67881dc26": {
+  "away": "Washington St Cougars",
+  "home": "LSU Tigers",
+  "kickoff": "2026-12-29T01:01:27Z",
+  "spread_away": 11.0,
+  "total": 71.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "8bd1b32adc46d36cd86f9811570feed0": {
+  "away": "Miss Valley St Delta Devils",
+  "home": "Texas Tech Red Raiders",
+  "kickoff": "2026-12-29T00:30:00Z",
+  "spread_away": 22.5,
+  "total": 63.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "1c01d567fb86e496895ccc9337c1f16f": {
+  "away": "Jackson St Tigers",
+  "home": "Ole Miss Rebels",
+  "kickoff": "2026-12-29T00:01:10Z",
+  "spread_away": 19.0,
+  "total": 66.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "d326057374497f1602ae8d72ef618254": {
+  "away": "Gardner-Webb Bulldogs",
+  "home": "Kentucky Wildcats",
+  "kickoff": "2026-12-29T00:01:27Z",
+  "spread_away": 17.5,
+  "total": 70.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "a356d27c94681d440ff9b7d7b815acdf": {
+  "away": "Stetson Hatters",
+  "home": "Central Arkansas Bears",
+  "kickoff": "2026-12-29T00:33:36Z",
+  "spread_away": 8.0,
+  "total": 74.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "6e25088f50cd8557f2fbf145a870ad55": {
+  "away": "Campbell Fighting Camels",
+  "home": "Mississippi St Bulldogs",
+  "kickoff": "2026-12-29T00:31:48Z",
+  "spread_away": 11.0,
+  "total": 72.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "187caecaf091f8458d10647c13cb7c38": {
+  "away": "West Florida Argonauts",
+  "home": "Tarleton State Texans",
+  "kickoff": "2026-12-29T01:00:00Z",
+  "spread_away": 4.5,
+  "total": 65.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "7fefbb55e86ca0d1c686e91830da7017": {
+  "away": "UL Monroe Warhawks",
+  "home": "Oklahoma Sooners",
+  "kickoff": "2026-12-29T01:01:34Z",
+  "spread_away": 16.5,
+  "total": 68.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "ceaad85f17bd8cb38c3d891b53f18dc7": {
+  "away": "New Orleans Pelicans",
+  "home": "Toronto Raptors",
+  "kickoff": "2026-12-29T00:42:00Z",
+  "spread_away": 2.5,
+  "total": 114.5,
+  "flip": false,
+  "book": "betonlineag"
  }
 }

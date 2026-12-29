@@ -213,7 +213,7 @@
    "away_id": "2127",
    "home_id": "295",
    "posted": "2026-12-28T17:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -12.5,
    "model_total": 146.72,
@@ -226,7 +226,9 @@
    "why": [
     "Model: Old Dominion -12.5 \u00b7 Market: Old Dominion -12.5 \u00b7 Difference 0.0",
     "ATS this season: Charleston So 5-7, Old Dominion 10-2"
-   ]
+   ],
+   "result": -1.1,
+   "final": "83-84"
   },
   {
    "id": "401911388",
@@ -235,7 +237,7 @@
    "away_id": "2127",
    "home_id": "295",
    "posted": "2026-12-28T17:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -12.5,
    "model_total": 146.72,
@@ -247,7 +249,9 @@
    "why": [
     "Model total 146.7 \u00b7 Market 144.5 \u00b7 Difference 2.2",
     "O/U this season: Charleston So 7-5, Old Dominion 7-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "83-84"
   },
   {
    "id": "401921041",
@@ -417,7 +421,7 @@
    ]
   }
  ],
- "updated": "2026-12-28T22:00+00:00",
+ "updated": "2026-12-29T01:49+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
