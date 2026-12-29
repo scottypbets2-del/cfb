@@ -304,7 +304,7 @@
    "away_id": "2400",
    "home_id": "2641",
    "posted": "2026-12-28T20:44+00:00",
-   "status": "pending",
+   "status": "P",
    "units": 2.0,
    "model_spread_home": -30.9,
    "model_total": 138.95,
@@ -317,7 +317,9 @@
    "why": [
     "Model: Texas Tech -30.9 \u00b7 Market: Texas Tech -38 \u00b7 Difference 7.1",
     "ATS this season: Miss Valley St 9-3, Texas Tech 5-7"
-   ]
+   ],
+   "result": 0,
+   "final": "55-93"
   },
   {
    "id": "401921814",
@@ -326,7 +328,7 @@
    "away_id": "265",
    "home_id": "99",
    "posted": "2026-12-28T20:44+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -21.7,
    "model_total": 156.74,
@@ -337,7 +339,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 156.7 \u00b7 Market 151 \u00b7 Difference 5.7"
-   ]
+   ],
+   "result": -1.1,
+   "final": "63-86"
   },
   {
    "id": "401922258",
@@ -346,7 +350,7 @@
    "away_id": "2697",
    "home_id": "2627",
    "posted": "2026-12-28T20:44+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -9.8,
    "model_total": 149.03,
@@ -359,7 +363,9 @@
    "why": [
     "Model: Tarleton St -9.8 \u00b7 Market: Tarleton St -8.5 \u00b7 Difference 1.3",
     "ATS this season: West Florida 4-8, Tarleton St 6-3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "70-77"
   },
   {
    "id": "401922258",
@@ -368,7 +374,7 @@
    "away_id": "2697",
    "home_id": "2627",
    "posted": "2026-12-28T20:44+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -9.8,
    "model_total": 149.03,
@@ -379,7 +385,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 149.0 \u00b7 Market 139.5 \u00b7 Difference 9.5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "70-77"
   },
   {
    "id": "401906814",
@@ -388,7 +396,7 @@
    "away_id": "2433",
    "home_id": "201",
    "posted": "2026-12-28T20:44+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -22.4,
    "model_total": 145.63,
@@ -400,7 +408,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Oklahoma -22.4 \u00b7 Market: Oklahoma -27.5 \u00b7 Difference 5.1"
-   ]
+   ],
+   "result": 1.0,
+   "final": "60-69"
   },
   {
    "id": "401924726",
@@ -409,7 +419,7 @@
    "away_id": "172",
    "home_id": "264",
    "posted": "2026-12-28T22:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -10.6,
    "model_total": 160.77,
@@ -422,10 +432,12 @@
    "why": [
     "Model: Washington -10.6 \u00b7 Market: Washington -16 \u00b7 Difference 5.4",
     "ATS this season: Cornell 6-4, Washington 5-7"
-   ]
+   ],
+   "result": -2.2,
+   "final": "64-85"
   }
  ],
- "updated": "2026-12-29T02:06+00:00",
+ "updated": "2026-12-29T05:53+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

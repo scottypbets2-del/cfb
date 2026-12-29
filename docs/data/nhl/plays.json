@@ -1,0 +1,9 @@
+{
+ "plays": [],
+ "updated": "2026-12-29T05:53+00:00",
+ "season": 2027,
+ "rules": {
+  "window_min": 60,
+  "check_min": 15
+ }
+}

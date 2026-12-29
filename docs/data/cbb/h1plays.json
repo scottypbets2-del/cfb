@@ -49,16 +49,19 @@
    "away_id": "2296",
    "home_id": "145",
    "posted": "2026-12-28T19:02+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 66",
    "why": [
     "1st-half O/U this season: Jackson St 3-7, Ole Miss 5-7",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 66.0,
+   "result": 1,
+   "final": "Half 21-42"
   },
   {
    "id": "401921138",
@@ -67,16 +70,19 @@
    "away_id": "2400",
    "home_id": "2641",
    "posted": "2026-12-28T20:44+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 63.5",
    "why": [
     "1st-half O/U this season: Miss Valley St 3-5, Texas Tech 1-9",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 63.5,
+   "result": -1.1,
+   "final": "Half 26-45"
   },
   {
    "id": "401909749",
@@ -85,20 +91,23 @@
    "away_id": "2916",
    "home_id": "12",
    "posted": "2026-12-28T21:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "12",
-   "pick": "Arizona 1H",
+   "pick": "Arizona 1H -21.5",
    "why": [
     "1st-half ATS this season: Incarnate Word 4-9, Arizona 11-2",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -21.5,
+   "result": 1,
+   "final": "Half 24-55"
   }
  ],
- "updated": "2026-12-29T02:06+00:00",
+ "updated": "2026-12-29T05:53+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

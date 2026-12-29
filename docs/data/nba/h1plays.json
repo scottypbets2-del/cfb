@@ -29,20 +29,23 @@
    "away_id": "9",
    "home_id": "21",
    "posted": "2026-12-29T01:49+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "21",
-   "pick": "Suns 1H",
+   "pick": "Suns 1H -5",
    "why": [
     "1st-half ATS this season: Warriors 14-18, Suns 17-13",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -5.0,
+   "result": 1,
+   "final": "Half 47-60"
   }
  ],
- "updated": "2026-12-29T02:06+00:00",
+ "updated": "2026-12-29T05:53+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,
