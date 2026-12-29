@@ -179,9 +179,27 @@
     "1st-half ATS this season: Syracuse 9-4, Florida St 5-9",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401923321",
+   "date": "2026-12-29T23:30Z",
+   "game": "Columbia @ UAlbany",
+   "away_id": "171",
+   "home_id": "399",
+   "posted": "2026-12-29T18:31+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Columbia 3-6, UAlbany 5-9",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-29T18:29+00:00",
+ "updated": "2026-12-29T18:31+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

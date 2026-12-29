@@ -103,6 +103,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-29T18:31:12+00:00",
+    "mins_to_ko": 28.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "East Carolina Pirates": [
+        7.5,
+        -112
+       ],
+       "South Carolina Gamecocks": [
+        -7.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-29T18:30:19Z",
+      "total": {
+       "Over": [
+        24.0,
+        -120
+       ],
+       "Under": [
+        24.0,
+        100
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "East Carolina Pirates": [
+        7.5,
+        -110
+       ],
+       "South Carolina Gamecocks": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-29T18:30:23Z",
+      "total": {
+       "Over": [
+        24.0,
+        -120
+       ],
+       "Under": [
+        24.0,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "East Carolina Pirates": [
+        7.5,
+        -109
+       ],
+       "South Carolina Gamecocks": [
+        -7.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-29T18:30:17Z",
+      "total": {
+       "Over": [
+        24.0,
+        -116
+       ],
+       "Under": [
+        24.0,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "East Carolina Pirates": [
+        7.5,
+        -110
+       ],
+       "South Carolina Gamecocks": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-29T18:29:24Z",
+      "total": {
+       "Over": [
+        24.0,
+        -115
+       ],
+       "Under": [
+        24.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -264,6 +362,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-29T18:31:12+00:00",
+    "mins_to_ko": 28.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bryant Bulldogs": [
+        0.5,
+        -110
+       ],
+       "Harvard Crimson": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-29T18:30:29Z",
+      "total": {
+       "Over": [
+        61.5,
+        -120
+       ],
+       "Under": [
+        61.5,
+        100
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -290,6 +417,35 @@
        ]
       },
       "updated": "2026-12-29T18:28:27Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-29T18:31:12+00:00",
+    "mins_to_ko": 28.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Dartmouth Big Green": [
+        -3.5,
+        -115
+       ],
+       "Stonehill Skyhawks": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T18:30:45Z",
       "total": {
        "Over": [
         65.5,
@@ -340,6 +496,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-29T18:31:12+00:00",
+    "mins_to_ko": 28.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Houston Christian Huskies": [
+        13.5,
+        -115
+       ],
+       "Oklahoma St Cowboys": [
+        -13.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T18:30:11Z",
+      "total": {
+       "Over": [
+        74.5,
+        -110
+       ],
+       "Under": [
+        74.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -366,6 +551,35 @@
        ]
       },
       "updated": "2026-12-29T18:28:26Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-29T18:31:12+00:00",
+    "mins_to_ko": 28.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Houston Cougars": [
+        -18.5,
+        100
+       ],
+       "Texas A&M-CC Islanders": [
+        18.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-29T18:30:45Z",
       "total": {
        "Over": [
         66.5,
