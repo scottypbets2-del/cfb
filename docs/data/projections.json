@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T14:26+00:00",
+"updated": "2026-12-29T15:50+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-29.json",
 "sources_asof": {
@@ -91,10 +91,10 @@
 "flags": [],
 "market": {
 "home_spread": -3.0,
-"total": 50.0
+"total": 49.5
 },
 "edge_spread": -11.26,
-"edge_total": 4.78
+"edge_total": 5.28
 },
 {
 "id": "401874426",
@@ -156,10 +156,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -12.5,
+"home_spread": -14.0,
 "total": 49.5
 },
-"edge_spread": -16.41,
+"edge_spread": -17.91,
 "edge_total": 5.0
 },
 {
@@ -189,10 +189,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -5.0,
+"home_spread": -6.0,
 "total": 44.0
 },
-"edge_spread": -7.04,
+"edge_spread": -8.04,
 "edge_total": 5.92
 },
 {
@@ -289,10 +289,10 @@
 "flags": [],
 "market": {
 "home_spread": -8.0,
-"total": 48.5
+"total": 48.0
 },
 "edge_spread": -1.49,
-"edge_total": 2.58
+"edge_total": 3.08
 },
 {
 "id": "401874430",
@@ -321,10 +321,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -2.0,
+"home_spread": -3.0,
 "total": 66.5
 },
-"edge_spread": -1.03,
+"edge_spread": -2.03,
 "edge_total": -7.24
 },
 {
@@ -456,10 +456,10 @@
 "flags": [],
 "market": {
 "home_spread": 3.5,
-"total": 44.5
+"total": 44.0
 },
 "edge_spread": 3.93,
-"edge_total": 6.1
+"edge_total": 6.6
 },
 {
 "id": "401874432",
