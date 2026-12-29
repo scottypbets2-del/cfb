@@ -1081,8 +1081,32 @@
     "1H: Over by 1.5 (76 pts vs 74.5)",
     "2H O/U: Stetson 3-5, C Arkansas 3-5"
    ]
+  },
+  {
+   "id": "401918095",
+   "date": "2026-12-29T17:00Z",
+   "game": "Virginia @ Clemson",
+   "away_id": "258",
+   "home_id": "228",
+   "half": "Virginia 32, Clemson 36",
+   "posted": "2026-12-29T17:53+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "228",
+   "pick": "Clemson 2H",
+   "units": 2,
+   "rules": [
+    "Table",
+    "Team records"
+   ],
+   "why": [
+    "1H: Clemson covered by 10 (Virginia 32, Clemson 36, Virginia -6)",
+    "Table \"Cover by 10\": 503-444, +14.6u \u2192 ride",
+    "2H ATS: Clemson 8-5, Virginia 5-7"
+   ]
   }
  ],
- "updated": "2026-12-29T17:42+00:00",
+ "updated": "2026-12-29T17:53+00:00",
  "season": 2026
 }
