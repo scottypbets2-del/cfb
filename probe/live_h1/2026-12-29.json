@@ -29,7 +29,106 @@
   "away": "Virginia Cavaliers",
   "home": "Clemson Tigers",
   "kickoff": "2026-12-29T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-29T16:56:18+00:00",
+    "mins_to_ko": 3.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Clemson Tigers": [
+        6.0,
+        -110
+       ],
+       "Virginia Cavaliers": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-29T16:56:01Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Clemson Tigers": [
+        6.0,
+        -110
+       ],
+       "Virginia Cavaliers": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-29T16:55:27Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Clemson Tigers": [
+        5.5,
+        -105
+       ],
+       "Virginia Cavaliers": [
+        -5.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-29T16:55:42Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Clemson Tigers": [
+        5.5,
+        -102
+       ],
+       "Virginia Cavaliers": [
+        -5.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-29T16:55:35Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -111
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "80cf1893365d9d6196176172432033cb": {
   "sport": "basketball_ncaab",
