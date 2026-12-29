@@ -420,6 +420,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-29T18:58:29+00:00",
+    "mins_to_ko": 1.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bryant Bulldogs": [
+        0.5,
+        -110
+       ],
+       "Harvard Crimson": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-29T18:57:37Z",
+      "total": {
+       "Over": [
+        61.5,
+        -120
+       ],
+       "Under": [
+        61.5,
+        100
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -504,6 +533,35 @@
        ]
       },
       "updated": "2026-12-29T18:55:48Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-29T18:58:29+00:00",
+    "mins_to_ko": 1.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Dartmouth Big Green": [
+        -3.5,
+        -115
+       ],
+       "Stonehill Skyhawks": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T18:58:09Z",
       "total": {
        "Over": [
         65.5,
@@ -612,6 +670,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-29T18:58:29+00:00",
+    "mins_to_ko": 1.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Houston Christian Huskies": [
+        13.5,
+        -115
+       ],
+       "Oklahoma St Cowboys": [
+        -13.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-29T18:57:30Z",
+      "total": {
+       "Over": [
+        74.5,
+        -110
+       ],
+       "Under": [
+        74.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -696,6 +783,35 @@
        ]
       },
       "updated": "2026-12-29T18:56:03Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-29T18:58:29+00:00",
+    "mins_to_ko": 1.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Houston Cougars": [
+        -18.5,
+        100
+       ],
+       "Texas A&M-CC Islanders": [
+        18.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-29T18:57:11Z",
       "total": {
        "Over": [
         66.5,
