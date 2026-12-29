@@ -105,9 +105,46 @@
    "line": -21.5,
    "result": 1,
    "final": "Half 24-55"
+  },
+  {
+   "id": "401918095",
+   "date": "2026-12-29T17:00Z",
+   "game": "Virginia @ Clemson",
+   "away_id": "258",
+   "home_id": "228",
+   "posted": "2026-12-29T12:57+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "258",
+   "pick": "Virginia 1H",
+   "why": [
+    "1st-half ATS this season: Virginia 7-5, Clemson 4-9",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401918095",
+   "date": "2026-12-29T17:00Z",
+   "game": "Virginia @ Clemson",
+   "away_id": "258",
+   "home_id": "228",
+   "posted": "2026-12-29T12:57+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Virginia 4-8, Clemson 5-8",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-29T10:08+00:00",
+ "updated": "2026-12-29T12:57+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
