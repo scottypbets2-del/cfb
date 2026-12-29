@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:26+00:00",
+"updated": "2026-12-29T16:03+00:00",
 "date": "2026-12-29",
 "hca": 1.209,
 "b2b": 3.249,
@@ -347,9 +347,9 @@
 "rating": 3.91,
 "off": 0.99,
 "def": 2.8,
-"p_off": 0.79,
-"p_def": 4.98,
-"lineup_adj": 4.11,
+"p_off": 1.03,
+"p_def": 4.71,
+"lineup_adj": 3.63,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -417,7 +417,7 @@
 "id": "4432247",
 "name": "Jaylen Clark",
 "min": 14.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4592979",
@@ -1985,10 +1985,27 @@
 "rating": -0.92,
 "off": -0.42,
 "def": -0.86,
-"p_off": -1.73,
-"p_def": 0.44,
-"lineup_adj": 2.35,
-"gtd": null,
+"p_off": -0.27,
+"p_def": 0.7,
+"lineup_adj": 2.14,
+"gtd": {
+"players": [
+"Stephen Curry",
+"Draymond Green",
+"Al Horford",
+"Will Richard"
+],
+"in": {
+"p_off": 0.723,
+"p_def": 0.88,
+"lineup_adj": 2.001
+},
+"out": {
+"p_off": -1.731,
+"p_def": 0.438,
+"lineup_adj": 2.347
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2007,13 +2024,13 @@
 "id": "3975",
 "name": "Stephen Curry",
 "min": 30.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "6589",
 "name": "Draymond Green",
 "min": 25.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4066436",
@@ -2049,13 +2066,13 @@
 "id": "3213",
 "name": "Al Horford",
 "min": 16.7,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4897262",
 "name": "Will Richard",
 "min": 16.5,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3134903",
