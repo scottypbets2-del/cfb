@@ -18937,5 +18937,41 @@
 },
 "h2_total": 20,
 "total": 42.5
+},
+"401874423": {
+"status": "ok",
+"teams": {
+"349": {
+"h2_spread": 0.5,
+"spread": -3.5
+},
+"259": {
+"h2_spread": -0.5,
+"spread": 3.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20,
+"total": 39
+},
+"401915453": {
+"status": "ok",
+"teams": {
+"150": {
+"h2_spread": 7,
+"spread": 13.5
+},
+"12": {
+"h2_spread": -7,
+"spread": -13.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 24,
+"total": 50
 }
 }
