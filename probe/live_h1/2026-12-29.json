@@ -1790,7 +1790,106 @@
   "away": "NC State Wolfpack",
   "home": "Miami Hurricanes",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T01:01:56+00:00",
+    "mins_to_ko": 3.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -115
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:01:01Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:30Z",
+      "total": {
+       "Over": [
+        71.0,
+        -105
+       ],
+       "Under": [
+        71.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        71.0,
+        -105
+       ],
+       "Under": [
+        71.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -113
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:01:39Z",
+      "total": {
+       "Over": [
+        70.5,
+        -112
+       ],
+       "Under": [
+        70.5,
+        -108
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c4b75d40451085981ea3c9761d263944": {
   "sport": "basketball_ncaab",
@@ -2269,6 +2368,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T01:01:56+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Auburn Tigers": [
+        -23.5,
+        -110
+       ],
+       "Morgan St Bears": [
+        23.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:01:27Z",
+      "total": {
+       "Over": [
+        74.5,
+        -115
+       ],
+       "Under": [
+        74.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2364,6 +2492,104 @@
        ]
       },
       "updated": "2026-12-30T00:58:37Z",
+      "total": {
+       "Over": [
+        62.0,
+        -113
+       ],
+       "Under": [
+        62.0,
+        -107
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T01:01:56+00:00",
+    "mins_to_ko": 28.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -110
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:01:09Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -105
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:01:08Z",
+      "total": {
+       "Over": [
+        62.0,
+        -115
+       ],
+       "Under": [
+        62.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -110
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:01:17Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -106
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-30T01:01:49Z",
       "total": {
        "Over": [
         62.0,
