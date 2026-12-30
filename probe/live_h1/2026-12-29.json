@@ -3581,6 +3581,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T01:55:09+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona St Sun Devils": [
+        -10.5,
+        -110
+       ],
+       "Southern Illinois Salukis": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:54:44Z",
+      "total": {
+       "Over": [
+        70.0,
+        -115
+       ],
+       "Under": [
+        70.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona St Sun Devils": [
+        -10.5,
+        -110
+       ],
+       "Southern Illinois Salukis": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:54:45Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona St Sun Devils": [
+        -10.5,
+        -110
+       ],
+       "Southern Illinois Salukis": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:54:45Z",
+      "total": {
+       "Over": [
+        70.0,
+        -115
+       ],
+       "Under": [
+        70.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona St Sun Devils": [
+        -10.5,
+        -110
+       ],
+       "Southern Illinois Salukis": [
+        10.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T01:54:45Z",
+      "total": {
+       "Over": [
+        70.0,
+        -101
+       ],
+       "Under": [
+        70.0,
+        -120
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -3636,6 +3734,35 @@
        ]
       },
       "updated": "2026-12-30T01:30:35Z",
+      "total": {
+       "Over": [
+        81.5,
+        -110
+       ],
+       "Under": [
+        81.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T01:55:09+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Boise State Broncos": [
+        -10.5,
+        -110
+       ],
+       "Lamar Cardinals": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:54:12Z",
       "total": {
        "Over": [
         81.5,
@@ -3853,6 +3980,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T01:55:09+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Bradley Braves": [
+        2.5,
+        -105
+       ],
+       "Valparaiso Beacons": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:55:07Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Bradley Braves": [
+        2.5,
+        -110
+       ],
+       "Valparaiso Beacons": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:54:53Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Bradley Braves": [
+        2.5,
+        -105
+       ],
+       "Valparaiso Beacons": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:54:45Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Bradley Braves": [
+        2.5,
+        -109
+       ],
+       "Valparaiso Beacons": [
+        -2.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-30T01:55:03Z",
+      "total": {
+       "Over": [
+        66.0,
+        -120
+       ],
+       "Under": [
+        66.0,
+        -101
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4058,6 +4283,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T01:55:09+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        6.5,
+        -105
+       ],
+       "UC Irvine Anteaters": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:54:11Z",
+      "total": {
+       "Over": [
+        69.5,
+        -102
+       ],
+       "Under": [
+        69.5,
+        -118
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        6.5,
+        -105
+       ],
+       "UC Irvine Anteaters": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:54:59Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        6.5,
+        -105
+       ],
+       "UC Irvine Anteaters": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:54:45Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fresno St Bulldogs": [
+        6.5,
+        -104
+       ],
+       "UC Irvine Anteaters": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:54:58Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4259,6 +4582,104 @@
        "Under": [
         73.0,
         -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T01:55:09+00:00",
+    "mins_to_ko": 4.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Pacific Tigers": [
+        12.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:54:06Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Pacific Tigers": [
+        12.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:55:04Z",
+      "total": {
+       "Over": [
+        73.0,
+        -115
+       ],
+       "Under": [
+        73.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Pacific Tigers": [
+        12.5,
+        -110
+       ],
+       "Utah State Aggies": [
+        -12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:54:45Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Pacific Tigers": [
+        12.5,
+        -107
+       ],
+       "Utah State Aggies": [
+        -12.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T01:54:29Z",
+      "total": {
+       "Over": [
+        73.0,
+        -113
+       ],
+       "Under": [
+        73.0,
+        -107
        ]
       }
      }
