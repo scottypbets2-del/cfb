@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T16:25+00:00",
+"updated": "2026-12-30T16:39+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 107,
+"injured_listed": 108,
 "teams": [
 {
 "id": "2",
@@ -1229,9 +1229,9 @@
 "rating": 1.46,
 "off": 0.16,
 "def": 1.21,
-"p_off": 0.86,
-"p_def": 2.04,
-"lineup_adj": 0.54,
+"p_off": 0.88,
+"p_def": 2.08,
+"lineup_adj": 0.82,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -1311,7 +1311,7 @@
 "id": "4706557",
 "name": "Chris Youngblood",
 "min": 8.1,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4592435",
