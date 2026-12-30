@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T15:09+00:00",
+"updated": "2026-12-30T15:24+00:00",
 "date": "2026-12-30",
 "hca": 1.209,
 "b2b": 3.249,
@@ -29,7 +29,7 @@
 "t34": -0.633,
 "level_adj": -3.303
 },
-"injured_listed": 104,
+"injured_listed": 105,
 "teams": [
 {
 "id": "2",
@@ -667,10 +667,24 @@
 "rating": 3.1,
 "off": 1.03,
 "def": 2.87,
-"p_off": 2.8,
-"p_def": 2.74,
-"lineup_adj": -5.7,
-"gtd": null,
+"p_off": 2.46,
+"p_def": 3.31,
+"lineup_adj": -4.14,
+"gtd": {
+"players": [
+"Kris Murray"
+],
+"in": {
+"p_off": 2.147,
+"p_def": 3.821,
+"lineup_adj": -2.716
+},
+"out": {
+"p_off": 2.796,
+"p_def": 2.741,
+"lineup_adj": -5.703
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -701,7 +715,7 @@
 "id": "4594326",
 "name": "Kris Murray",
 "min": 23.5,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "2991070",
@@ -867,17 +881,31 @@
 "rating": 2.34,
 "off": 2.5,
 "def": 0.07,
-"p_off": 2.67,
-"p_def": 0.63,
-"lineup_adj": -0.92,
-"gtd": null,
+"p_off": 2.55,
+"p_def": 0.67,
+"lineup_adj": -3.77,
+"gtd": {
+"players": [
+"Cooper Flagg"
+],
+"in": {
+"p_off": 2.667,
+"p_def": 0.633,
+"lineup_adj": -0.923
+},
+"out": {
+"p_off": 2.404,
+"p_def": 0.705,
+"lineup_adj": -7.148
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "5041939",
 "name": "Cooper Flagg",
 "min": 36.6,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "6442",
