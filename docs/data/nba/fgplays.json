@@ -345,7 +345,7 @@
    "away_id": "14",
    "home_id": "6",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": -3.4,
    "model_total": 234.66,
@@ -358,7 +358,9 @@
    "why": [
     "Model: Mavericks -3.4 \u00b7 Market: Heat -2 \u00b7 Difference 5.4",
     "ATS this season: Heat 12-20, Mavericks 19-10"
-   ]
+   ],
+   "result": 2.0,
+   "final": "99-115"
   },
   {
    "stars_out": [],
@@ -507,7 +509,7 @@
    "check_note": "Model total 225.6 \u00b7 Market 226 \u00b7 Difference 0.4"
   }
  ],
- "updated": "2026-12-30T03:43+00:00",
+ "updated": "2026-12-30T03:48+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

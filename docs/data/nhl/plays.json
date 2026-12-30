@@ -33,7 +33,7 @@
    "away_id": "18",
    "home_id": "3",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "Rest Edge",
    "market": "moneyline",
@@ -44,7 +44,9 @@
    "check": "n/a",
    "why": [
     "Sharks on the 2nd night of a back-to-back; Flames did not play yesterday"
-   ]
+   ],
+   "result": 0.76,
+   "final": "1-5"
   },
   {
    "id": "401893029",
@@ -74,7 +76,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:43+00:00",
+ "updated": "2026-12-30T03:48+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,
