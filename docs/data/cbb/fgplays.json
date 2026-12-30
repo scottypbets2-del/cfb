@@ -854,7 +854,7 @@
    "away_id": "2514",
    "home_id": "2520",
    "posted": "2026-12-29T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 3.1,
    "model_total": 147.57,
@@ -865,7 +865,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 147.6 \u00b7 Market 140.5 \u00b7 Difference 7.1"
-   ]
+   ],
+   "result": -1.1,
+   "final": "70-61"
   },
   {
    "id": "401922524",
@@ -894,7 +896,7 @@
    "away_id": "2400",
    "home_id": "239",
    "posted": "2026-12-29T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -29.9,
    "model_total": 146.27,
@@ -906,7 +908,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Baylor -29.9 \u00b7 Market: Baylor -37 \u00b7 Difference 7.1"
-   ]
+   ],
+   "result": -1.1,
+   "final": "49-112"
   },
   {
    "id": "401909758",
@@ -915,7 +919,7 @@
    "away_id": "2400",
    "home_id": "239",
    "posted": "2026-12-29T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -29.9,
    "model_total": 146.27,
@@ -927,7 +931,9 @@
    "why": [
     "Model total 146.3 \u00b7 Market 145.5 \u00b7 Difference 0.8",
     "O/U this season: Miss Valley St 2-10, Baylor 4-6"
-   ]
+   ],
+   "result": -1.1,
+   "final": "49-112"
   },
   {
    "id": "401906790",
@@ -1623,7 +1629,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T01:59+00:00",
+ "updated": "2026-12-30T02:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

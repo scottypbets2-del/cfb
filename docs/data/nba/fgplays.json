@@ -426,9 +426,53 @@
     "Model total 225.8 \u00b7 Market 226.5 \u00b7 Difference 0.7",
     "O/U this season: Bucks 17-15, Thunder 18-13"
    ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910217",
+   "date": "2026-12-30T03:00Z",
+   "game": "Nets @ Trail Blazers",
+   "away_id": "17",
+   "home_id": "22",
+   "posted": "2026-12-30T02:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.7,
+   "model_total": 218.22,
+   "market": "total",
+   "side": "under",
+   "line": 223.5,
+   "pick": "Under 223.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 218.2 \u00b7 Market 223.5 \u00b7 Difference 5.3"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910218",
+   "date": "2026-12-30T03:00Z",
+   "game": "76ers @ Kings",
+   "away_id": "20",
+   "home_id": "23",
+   "posted": "2026-12-30T02:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 7.2,
+   "model_total": 223.24,
+   "market": "total",
+   "side": "under",
+   "line": 227.0,
+   "pick": "Under 227",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 223.2 \u00b7 Market 227 \u00b7 Difference 3.8",
+    "O/U this season: 76ers 15-17, Kings 13-15",
+    "Game-time decision: LeBron James, Joel Embiid (play holds with or without)"
+   ]
   }
  ],
- "updated": "2026-12-30T01:59+00:00",
+ "updated": "2026-12-30T02:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

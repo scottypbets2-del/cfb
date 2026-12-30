@@ -43,9 +43,36 @@
    "why": [
     "Sharks on the 2nd night of a back-to-back; Flames did not play yesterday"
    ]
+  },
+  {
+   "id": "401893029",
+   "date": "2026-12-30T03:00Z",
+   "game": "Maple Leafs @ Ducks",
+   "away": "Maple Leafs",
+   "home": "Ducks",
+   "away_id": "21",
+   "home_id": "25",
+   "posted": "2026-12-30T02:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Backup Goalies Over",
+   "market": "total",
+   "side": "over",
+   "line": 6.5,
+   "pick": "Over 6.5",
+   "check": null,
+   "goalies": {
+    "away": "Sergei Bobrovsky",
+    "home": "Lukas Dostal"
+   },
+   "why": [
+    "Maple Leafs: Sergei Bobrovsky starts (usual starter Anthony Stolarz)",
+    "Ducks: Lukas Dostal starts (usual starter Ville Husso)",
+    "Neither team played yesterday"
+   ]
   }
  ],
- "updated": "2026-12-30T01:59+00:00",
+ "updated": "2026-12-30T02:01+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,
