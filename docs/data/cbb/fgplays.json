@@ -1037,7 +1037,7 @@
    "away_id": "2837",
    "home_id": "251",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -31.7,
    "model_total": 156.62,
@@ -1049,7 +1049,9 @@
    "why": [
     "Model total 156.6 \u00b7 Market 156 \u00b7 Difference 0.6",
     "O/U this season: East Texas A&M 7-5, Texas 7-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "66-97"
   },
   {
    "id": "401921190",
@@ -1461,7 +1463,7 @@
    "away_id": "2837",
    "home_id": "251",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -31.7,
    "model_total": 156.62,
@@ -1473,7 +1475,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Texas -31.7 \u00b7 Market: Texas -37.5 \u00b7 Difference 5.8"
-   ]
+   ],
+   "result": 1.0,
+   "final": "66-97"
   },
   {
    "id": "401909806",
@@ -1645,7 +1649,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:01+00:00",
+ "updated": "2026-12-30T03:03+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
