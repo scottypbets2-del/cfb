@@ -2622,6 +2622,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T01:27:28+00:00",
+    "mins_to_ko": 2.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Auburn Tigers": [
+        -23.5,
+        -115
+       ],
+       "Morgan St Bears": [
+        23.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:26:24Z",
+      "total": {
+       "Over": [
+        74.5,
+        -110
+       ],
+       "Under": [
+        74.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2913,6 +2942,104 @@
        ]
       },
       "updated": "2026-12-30T01:24:40Z",
+      "total": {
+       "Over": [
+        62.5,
+        -108
+       ],
+       "Under": [
+        62.5,
+        -112
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T01:27:28+00:00",
+    "mins_to_ko": 2.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -110
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:26:54Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -105
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:27:14Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -110
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:26:31Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.0,
+        -105
+       ],
+       "South Dakota Coyotes": [
+        12.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-30T01:26:47Z",
       "total": {
        "Over": [
         62.5,
