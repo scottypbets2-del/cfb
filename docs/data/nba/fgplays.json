@@ -446,7 +446,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 218.2 \u00b7 Market 223.5 \u00b7 Difference 5.3"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 218.2 \u00b7 Market 223.5 \u00b7 Difference 5.3"
   },
   {
    "stars_out": [],
@@ -469,7 +471,9 @@
     "Model total 223.2 \u00b7 Market 227 \u00b7 Difference 3.8",
     "O/U this season: 76ers 15-17, Kings 13-15",
     "Game-time decision: LeBron James, Joel Embiid (play holds with or without)"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 221.8 \u00b7 Market 228.5 \u00b7 Difference 6.8"
   },
   {
    "stars_out": [],
@@ -495,7 +499,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T02:44+00:00",
+ "updated": "2026-12-30T02:46+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
