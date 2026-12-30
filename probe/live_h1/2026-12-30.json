@@ -3386,6 +3386,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T21:03:56+00:00",
+    "mins_to_ko": 1.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Ohio State Buckeyes": [
+        -5.5,
+        -110
+       ],
+       "Oregon Ducks": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T21:03:03Z",
+      "total": {
+       "Over": [
+        76.0,
+        -110
+       ],
+       "Under": [
+        76.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Ohio State Buckeyes": [
+        -5.5,
+        -110
+       ],
+       "Oregon Ducks": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T21:01:49Z",
+      "total": {
+       "Over": [
+        76.0,
+        -110
+       ],
+       "Under": [
+        76.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Ohio State Buckeyes": [
+        -5.5,
+        -107
+       ],
+       "Oregon Ducks": [
+        5.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T21:03:25Z",
+      "total": {
+       "Over": [
+        76.0,
+        -105
+       ],
+       "Under": [
+        76.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Ohio State Buckeyes": [
+        -5.5,
+        -110
+       ],
+       "Oregon Ducks": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T21:02:27Z",
+      "total": {
+       "Over": [
+        75.5,
+        -115
+       ],
+       "Under": [
+        75.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
