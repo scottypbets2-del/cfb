@@ -1252,8 +1252,30 @@
    "h2_line": 73,
    "final": "66-74",
    "result": 1
+  },
+  {
+   "id": "401921891",
+   "date": "2026-12-30T21:00Z",
+   "game": "Oregon @ Ohio State",
+   "away_id": "2483",
+   "home_id": "194",
+   "half": "Oregon 44, Ohio State 49",
+   "posted": "2026-12-30T21:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 17 (93 pts vs 76)",
+    "2H O/U: Oregon 8-4, Ohio State 8-3"
+   ]
   }
  ],
- "updated": "2026-12-30T21:50+00:00",
+ "updated": "2026-12-30T21:54+00:00",
  "season": 2026
 }
