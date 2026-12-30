@@ -51,6 +51,143 @@
    "h2_line": 24,
    "final": "23-41",
    "result": 1
+  },
+  {
+   "id": "401915245",
+   "date": "2026-12-24T00:30Z",
+   "game": "Stanford @ Oregon St",
+   "away_id": "24",
+   "home_id": "204",
+   "half": "Stanford 30, Oregon St 21",
+   "posted": "2026-12-24T00:30Z",
+   "late": false,
+   "status": "P",
+   "added_late": true,
+   "note": "Added after a system outage (the 2nd Half System was down Dec 23-30); not sent as an alert",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 17.5 (51 pts vs 33.5)",
+    "2H O/U: Stanford 8-3, Oregon St 9-3"
+   ],
+   "h2_line": 34,
+   "final": "50-35",
+   "result": 0
+  },
+  {
+   "id": "401874417",
+   "date": "2026-12-26T17:00Z",
+   "game": "Virginia @ Northwestern",
+   "away_id": "258",
+   "home_id": "77",
+   "half": "Virginia 7, Northwestern 7",
+   "posted": "2026-12-26T17:00Z",
+   "late": false,
+   "status": "L",
+   "added_late": true,
+   "note": "Added after a system outage (the 2nd Half System was down Dec 23-30); not sent as an alert",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 9 (14 pts vs 23)",
+    "2H O/U: Virginia 7-5, Northwestern 7-4"
+   ],
+   "h2_line": 21.5,
+   "final": "14-20",
+   "result": -1.1
+  },
+  {
+   "id": "401874420",
+   "date": "2026-12-26T22:30Z",
+   "game": "Marshall @ C Michigan",
+   "away_id": "276",
+   "home_id": "2117",
+   "half": "Marshall 21, C Michigan 17",
+   "posted": "2026-12-26T22:30Z",
+   "late": false,
+   "status": "L",
+   "added_late": true,
+   "note": "Added after a system outage (the 2nd Half System was down Dec 23-30); not sent as an alert",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 16.5 (38 pts vs 21.5)",
+    "Table \"Over by 16.5\": O 38 - U 59, +17.2u",
+    "2H O/U: Marshall 4-7, C Michigan 6-6"
+   ],
+   "h2_line": 22.5,
+   "final": "41-24",
+   "result": -1.1
+  },
+  {
+   "id": "401874425",
+   "date": "2026-12-29T22:30Z",
+   "game": "Oklahoma St @ Clemson",
+   "away_id": "197",
+   "home_id": "228",
+   "half": "Oklahoma St 24, Clemson 10",
+   "posted": "2026-12-29T22:30Z",
+   "late": false,
+   "status": "L",
+   "added_late": true,
+   "note": "Added after a system outage (the 2nd Half System was down Dec 23-30); not sent as an alert",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 10 (34 pts vs 24)",
+    "Table \"Over by 10\": O 70 - U 97, +20.0u",
+    "2H O/U: Oklahoma St 6-6, Clemson 5-5"
+   ],
+   "h2_line": 23,
+   "final": "44-21",
+   "result": -1.1
+  },
+  {
+   "id": "401874426",
+   "date": "2026-12-30T02:00Z",
+   "game": "Houston @ Oregon",
+   "away_id": "248",
+   "home_id": "2483",
+   "half": "Houston 10, Oregon 17",
+   "posted": "2026-12-30T02:00Z",
+   "late": false,
+   "status": "L",
+   "added_late": true,
+   "note": "Added after a system outage (the 2nd Half System was down Dec 23-30); not sent as an alert",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 3 (27 pts vs 30)",
+    "2H O/U: Houston 9-3, Oregon 9-3"
+   ],
+   "h2_line": 30.5,
+   "final": "16-38",
+   "result": -1.1
   }
  ],
  "updated": "2026-12-30T16:39+00:00",
