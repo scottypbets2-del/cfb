@@ -436,9 +436,31 @@
    ],
    "result": 1.0,
    "final": "44-21"
+  },
+  {
+   "id": "401874427",
+   "date": "2026-12-30T16:30Z",
+   "game": "Louisville vs Auburn",
+   "away_id": "97",
+   "home_id": "2",
+   "posted": "2026-12-30T11:30+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 3.9,
+   "model_total": 54.5,
+   "market": "spread",
+   "side": "away",
+   "team_id": "97",
+   "line": 14.5,
+   "pick": "Louisville +14.5",
+   "system": "Master Play",
+   "why": [
+    "Model: Louisville -3.9 \u00b7 Market: Auburn -14.5 \u00b7 Difference 18.4",
+    "ATS this season: Louisville 7-5, Auburn 4-8"
+   ]
   }
  ],
- "updated": "2026-12-30T11:20+00:00",
+ "updated": "2026-12-30T11:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
