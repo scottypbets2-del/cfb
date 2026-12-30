@@ -234,5 +234,14 @@
   "total": 80.5,
   "flip": false,
   "book": "bovada"
+ },
+ "2e4a59a16f781cbe48729602229c826b": {
+  "away": "Penn State Nittany Lions",
+  "home": "Kentucky Wildcats",
+  "kickoff": "2026-12-30T20:03:14Z",
+  "spread_away": 1.0,
+  "total": 22.5,
+  "flip": false,
+  "book": "betonlineag"
  }
 }

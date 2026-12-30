@@ -211,8 +211,32 @@
     "Table \"Cover by 1\": 166-199, +16.4u \u2192 fade",
     "2H ATS: Louisville 7-4, Auburn 6-6"
    ]
+  },
+  {
+   "id": "401874428",
+   "date": "2026-12-30T20:00Z",
+   "game": "Penn State @ Kentucky",
+   "away_id": "213",
+   "home_id": "96",
+   "half": "Penn State 14, Kentucky 20",
+   "posted": "2026-12-30T21:37+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "96",
+   "pick": "Kentucky 2H",
+   "units": 2,
+   "rules": [
+    "Table",
+    "Team records"
+   ],
+   "why": [
+    "1H: Kentucky covered by 5 (Penn State 14, Kentucky 20, Penn State +1)",
+    "Table \"Cover by 5\": 124-98, +16.2u \u2192 ride",
+    "2H ATS: Kentucky 7-4, Penn State 3-8"
+   ]
   }
  ],
- "updated": "2026-12-30T21:31+00:00",
+ "updated": "2026-12-30T21:37+00:00",
  "season": 2026
 }
