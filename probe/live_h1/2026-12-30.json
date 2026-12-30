@@ -823,6 +823,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T17:55:48+00:00",
+    "mins_to_ko": 4.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Chattanooga Mocs": [
+        1.0,
+        -110
+       ],
+       "Western Carolina Catamounts": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T17:55:44Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Chattanooga Mocs": [
+        1.0,
+        -110
+       ],
+       "Western Carolina Catamounts": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T17:55:11Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Chattanooga Mocs": [
+        1.0,
+        -107
+       ],
+       "Western Carolina Catamounts": [
+        -1.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T17:55:23Z",
+      "total": {
+       "Over": [
+        70.5,
+        -111
+       ],
+       "Under": [
+        70.5,
+        -109
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Chattanooga Mocs": [
+        1.0,
+        -110
+       ],
+       "Western Carolina Catamounts": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T17:55:29Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
