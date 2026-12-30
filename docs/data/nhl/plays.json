@@ -9,7 +9,7 @@
    "away_id": "37",
    "home_id": "4",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "Rest Edge",
    "market": "moneyline",
@@ -20,7 +20,9 @@
    "check": "n/a",
    "why": [
     "Golden Knights on the 2nd night of a back-to-back; Blackhawks did not play yesterday"
-   ]
+   ],
+   "result": -1,
+   "final": "5-2"
   },
   {
    "id": "401893025",
@@ -72,7 +74,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:26+00:00",
+ "updated": "2026-12-30T03:33+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,
