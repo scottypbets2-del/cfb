@@ -1685,9 +1685,30 @@
    ],
    "result": -1.1,
    "final": "64-82"
+  },
+  {
+   "id": "401925736",
+   "date": "2026-12-30T17:00Z",
+   "game": "Toledo @ Michigan",
+   "away_id": "2649",
+   "home_id": "130",
+   "posted": "2026-12-30T12:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -19.1,
+   "model_total": 161.79,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2649",
+   "line": 24.5,
+   "pick": "Toledo +24.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Michigan -19.1 \u00b7 Market: Michigan -24.5 \u00b7 Difference 5.4"
+   ]
   }
  ],
- "updated": "2026-12-30T11:51+00:00",
+ "updated": "2026-12-30T12:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
