@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T01:31+00:00",
+"updated": "2026-12-30T03:53+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-29.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874426",
-"date": "2026-12-30T02:00Z",
-"neutral": true,
-"note": "Valero Alamo Bowl",
-"venue": "Alamodome",
-"away": {
-"id": "248",
-"short": "Houston",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png"
-},
-"home": {
-"id": "2483",
-"short": "Oregon",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -7.4,
-"total": 58.32,
-"home_score": 32.86,
-"away_score": 25.46
-},
-"flags": [],
-"market": {
-"home_spread": -6.5,
-"total": 60.0
-},
-"edge_spread": 0.9,
-"edge_total": -1.68
-},
 {
 "id": "401874427",
 "date": "2026-12-30T16:30Z",
@@ -357,10 +324,10 @@
 "flags": [],
 "market": {
 "home_spread": -17.5,
-"total": 48.5
+"total": 49.0
 },
 "edge_spread": -2.23,
-"edge_total": 1.04
+"edge_total": 0.54
 },
 {
 "id": "401874321",
