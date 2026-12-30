@@ -1876,9 +1876,30 @@
    "why": [
     "Model total 146.6 \u00b7 Market 140.5 \u00b7 Difference 6.1"
    ]
+  },
+  {
+   "id": "401911837",
+   "date": "2026-12-30T18:00Z",
+   "game": "Chattanooga @ W Carolina",
+   "away_id": "236",
+   "home_id": "2717",
+   "posted": "2026-12-30T14:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.7,
+   "model_total": 154.3,
+   "market": "total",
+   "side": "under",
+   "line": 149.5,
+   "pick": "Under 149.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 154.3 \u00b7 Market 149.5 \u00b7 Difference 4.8",
+    "O/U this season: Chattanooga 4-6, W Carolina 4-6"
+   ]
   }
  ],
- "updated": "2026-12-30T14:29+00:00",
+ "updated": "2026-12-30T14:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
