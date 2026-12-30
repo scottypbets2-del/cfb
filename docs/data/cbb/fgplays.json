@@ -1987,9 +1987,113 @@
    "why": [
     "Model total 148.3 \u00b7 Market 143 \u00b7 Difference 5.3"
    ]
+  },
+  {
+   "id": "401920581",
+   "date": "2026-12-30T23:00Z",
+   "game": "St John's @ Providence",
+   "away_id": "2599",
+   "home_id": "2507",
+   "posted": "2026-12-30T18:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 6.3,
+   "model_total": 147.8,
+   "market": "total",
+   "side": "under",
+   "line": 153.0,
+   "pick": "Under 153",
+   "system": "Master Play",
+   "why": [
+    "Model total 147.8 \u00b7 Market 153 \u00b7 Difference 5.2",
+    "O/U this season: St John's 6-8, Providence 4-9"
+   ]
+  },
+  {
+   "id": "401921892",
+   "date": "2026-12-30T23:00Z",
+   "game": "USC @ Purdue",
+   "away_id": "30",
+   "home_id": "2509",
+   "posted": "2026-12-30T18:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 2.0,
+   "model_total": 147.32,
+   "market": "total",
+   "side": "under",
+   "line": 144.5,
+   "pick": "Under 144.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 147.3 \u00b7 Market 144.5 \u00b7 Difference 2.8",
+    "O/U this season: USC 3-11, Purdue 5-9"
+   ]
+  },
+  {
+   "id": "401919216",
+   "date": "2026-12-30T23:00Z",
+   "game": "N Illinois @ Youngstown St",
+   "away_id": "2459",
+   "home_id": "2754",
+   "posted": "2026-12-30T18:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 1.6,
+   "model_total": 153.94,
+   "market": "total",
+   "side": "over",
+   "line": 146.5,
+   "pick": "Over 146.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 153.9 \u00b7 Market 146.5 \u00b7 Difference 7.4"
+   ]
+  },
+  {
+   "id": "401911838",
+   "date": "2026-12-30T23:00Z",
+   "game": "Tennessee Tech @ Wofford",
+   "away_id": "2635",
+   "home_id": "2747",
+   "posted": "2026-12-30T18:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 8.9,
+   "model_total": 175.96,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2635",
+   "line": -11.0,
+   "pick": "Tennessee Tech -11",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Tennessee Tech -8.9 \u00b7 Market: Tennessee Tech -11 \u00b7 Difference 2.1",
+    "ATS this season: Tennessee Tech 8-3, Wofford 5-7"
+   ]
+  },
+  {
+   "id": "401911067",
+   "date": "2026-12-30T23:00Z",
+   "game": "Akron @ UMass",
+   "away_id": "2006",
+   "home_id": "113",
+   "posted": "2026-12-30T18:00+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": 3.6,
+   "model_total": 143.46,
+   "market": "total",
+   "side": "under",
+   "line": 155.0,
+   "pick": "Under 155",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 143.5 \u00b7 Market 155 \u00b7 Difference 11.5"
+   ]
   }
  ],
- "updated": "2026-12-30T17:58+00:00",
+ "updated": "2026-12-30T18:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
