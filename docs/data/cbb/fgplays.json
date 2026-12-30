@@ -1447,7 +1447,7 @@
    "away_id": "278",
    "home_id": "300",
    "posted": "2026-12-29T21:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -10.0,
    "model_total": 152.36,
@@ -1459,7 +1459,9 @@
    "why": [
     "Model total 152.4 \u00b7 Market 147.5 \u00b7 Difference 4.9",
     "O/U this season: Fresno St 8-5, UC Irvine 7-3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "48-94"
   },
   {
    "id": "401925019",
@@ -1679,7 +1681,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:58+00:00",
+ "updated": "2026-12-30T04:09+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
