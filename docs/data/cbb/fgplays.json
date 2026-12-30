@@ -1470,7 +1470,7 @@
    "away_id": "2320",
    "home_id": "68",
    "posted": "2026-12-29T21:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -12.8,
    "model_total": 164.19,
@@ -1482,7 +1482,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Boise St -12.8 \u00b7 Market: Boise St -19 \u00b7 Difference 6.2"
-   ]
+   ],
+   "result": 1.0,
+   "final": "106-118"
   },
   {
    "id": "401906875",
@@ -1681,7 +1683,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T04:09+00:00",
+ "updated": "2026-12-30T04:17+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
