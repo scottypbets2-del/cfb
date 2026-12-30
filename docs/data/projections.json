@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T21:42+00:00",
+"updated": "2026-12-30T00:57+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-29.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874425",
-"date": "2026-12-29T22:30Z",
-"neutral": true,
-"note": "Pop-Tarts Bowl",
-"venue": "Camping World Stadium",
-"away": {
-"id": "197",
-"short": "Oklahoma St",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png"
-},
-"home": {
-"id": "228",
-"short": "Clemson",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": 8.26,
-"total": 54.78,
-"home_score": 23.26,
-"away_score": 31.52
-},
-"flags": [],
-"market": {
-"home_spread": -4.5,
-"total": 49.0
-},
-"edge_spread": -12.76,
-"edge_total": 5.78
-},
 {
 "id": "401874426",
 "date": "2026-12-30T02:00Z",
@@ -156,11 +123,11 @@
 },
 "flags": [],
 "market": {
-"home_spread": -3.5,
-"total": 44.0
+"home_spread": -1.0,
+"total": 43.0
 },
-"edge_spread": -5.54,
-"edge_total": 5.92
+"edge_spread": -3.04,
+"edge_total": 6.92
 },
 {
 "id": "401874299",
@@ -190,10 +157,10 @@
 "flags": [],
 "market": {
 "home_spread": 0.0,
-"total": 62.5
+"total": 63.0
 },
 "edge_spread": -1.07,
-"edge_total": -0.47
+"edge_total": -0.97
 },
 {
 "id": "401874429",
@@ -288,11 +255,11 @@
 },
 "flags": [],
 "market": {
-"home_spread": -3.0,
-"total": 66.5
+"home_spread": -3.5,
+"total": 67.0
 },
-"edge_spread": -2.03,
-"edge_total": -7.24
+"edge_spread": -2.53,
+"edge_total": -7.74
 },
 {
 "id": "401874431",
@@ -456,10 +423,10 @@
 "flags": [],
 "market": {
 "home_spread": 2.5,
-"total": 38.0
+"total": 38.5
 },
 "edge_spread": 2.18,
-"edge_total": 1.29
+"edge_total": 0.79
 },
 {
 "id": "401874433",
