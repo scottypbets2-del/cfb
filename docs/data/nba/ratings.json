@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:49+00:00",
+"updated": "2026-12-30T18:04+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -2664,18 +2664,17 @@
 "rating": -5.56,
 "off": -1.61,
 "def": -3.53,
-"p_off": -1.61,
-"p_def": -2.83,
-"lineup_adj": -0.97,
+"p_off": -0.97,
+"p_def": -3.61,
+"lineup_adj": -1.89,
 "gtd": {
 "players": [
-"Kyshawn George",
 "Will Riley"
 ],
 "in": {
-"p_off": -2.152,
-"p_def": -2.402,
-"lineup_adj": 0.246
+"p_off": -1.019,
+"p_def": -3.826,
+"lineup_adj": -1.302
 },
 "out": {
 "p_off": -0.91,
@@ -2701,7 +2700,7 @@
 "id": "5174563",
 "name": "Kyshawn George",
 "min": 33.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4277905",

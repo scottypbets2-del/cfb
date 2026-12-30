@@ -188,8 +188,31 @@
    "h2_line": 30.5,
    "final": "16-38",
    "result": -1.1
+  },
+  {
+   "id": "401874427",
+   "date": "2026-12-30T16:30Z",
+   "game": "Louisville @ Auburn",
+   "away_id": "97",
+   "home_id": "2",
+   "half": "Louisville 17, Auburn 24",
+   "posted": "2026-12-30T18:12+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2",
+   "pick": "Auburn 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Louisville covered by 1 (Louisville 17, Auburn 24, Louisville +8)",
+    "Table \"Cover by 1\": 166-199, +16.4u \u2192 fade",
+    "2H ATS: Louisville 7-4, Auburn 6-6"
+   ]
   }
  ],
- "updated": "2026-12-30T18:02+00:00",
+ "updated": "2026-12-30T18:12+00:00",
  "season": 2026
 }
