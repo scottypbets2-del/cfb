@@ -1060,7 +1060,7 @@
    "away_id": "219",
    "home_id": "127",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -19.5,
    "model_total": 155.93,
@@ -1072,7 +1072,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Michigan St -19.5 \u00b7 Market: Michigan St -25 \u00b7 Difference 5.5"
-   ]
+   ],
+   "result": -1.1,
+   "final": "65-110"
   },
   {
    "id": "401921190",
@@ -1081,7 +1083,7 @@
    "away_id": "219",
    "home_id": "127",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -19.5,
    "model_total": 155.93,
@@ -1093,7 +1095,9 @@
    "why": [
     "Model total 155.9 \u00b7 Market 152.5 \u00b7 Difference 3.4",
     "O/U this season: Penn 7-5, Michigan St 8-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "65-110"
   },
   {
    "id": "401921830",
@@ -1166,7 +1170,7 @@
    "away_id": "2504",
    "home_id": "245",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -28.6,
    "model_total": 158.56,
@@ -1178,7 +1182,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Texas A&M -28.6 \u00b7 Market: Texas A&M -36.5 \u00b7 Difference 7.9"
-   ]
+   ],
+   "result": -1.1,
+   "final": "70-120"
   },
   {
    "id": "401920815",
@@ -1187,7 +1193,7 @@
    "away_id": "2504",
    "home_id": "245",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -28.6,
    "model_total": 158.56,
@@ -1198,7 +1204,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 158.6 \u00b7 Market 165.5 \u00b7 Difference 6.9"
-   ]
+   ],
+   "result": -1.1,
+   "final": "70-120"
   },
   {
    "id": "401922523",
@@ -1295,7 +1303,7 @@
    "away_id": "2437",
    "home_id": "2306",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -14.1,
    "model_total": 148.6,
@@ -1307,7 +1315,9 @@
    "why": [
     "Model total 148.6 \u00b7 Market 147 \u00b7 Difference 1.6",
     "O/U this season: Omaha 5-7, Kansas St 5-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "59-76"
   },
   {
    "id": "401909782",
@@ -1492,7 +1502,7 @@
    "away_id": "2437",
    "home_id": "2306",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -14.1,
    "model_total": 148.6,
@@ -1504,7 +1514,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Kansas St -14.1 \u00b7 Market: Kansas St -19.5 \u00b7 Difference 5.4"
-   ]
+   ],
+   "result": 1.0,
+   "final": "59-76"
   },
   {
    "id": "401909770",
@@ -1657,7 +1669,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:05+00:00",
+ "updated": "2026-12-30T03:07+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
