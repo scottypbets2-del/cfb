@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:19+00:00",
+"updated": "2026-12-30T18:34+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -39,9 +39,9 @@
 "rating": 9.6,
 "off": 2.1,
 "def": 7.8,
-"p_off": 1.99,
-"p_def": 8.9,
-"lineup_adj": -1.68,
+"p_off": 2.0,
+"p_def": 9.03,
+"lineup_adj": -1.72,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -139,7 +139,7 @@
 "id": "4433188",
 "name": "Devin Carter",
 "min": 5.8,
-"status": "Day-To-Day"
+"status": "Out"
 }
 ]
 },
