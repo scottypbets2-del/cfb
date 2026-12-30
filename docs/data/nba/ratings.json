@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T06:11+00:00",
+"updated": "2026-12-30T06:26+00:00",
 "date": "2026-12-30",
 "hca": 1.209,
 "b2b": 3.249,
@@ -1870,9 +1870,23 @@
 "off": -0.94,
 "def": -0.42,
 "p_off": -1.57,
-"p_def": 1.26,
-"lineup_adj": -0.37,
-"gtd": null,
+"p_def": 1.33,
+"lineup_adj": -1.05,
+"gtd": {
+"players": [
+"Jaylen Brown"
+],
+"in": {
+"p_off": -1.572,
+"p_def": 1.398,
+"lineup_adj": -1.658
+},
+"out": {
+"p_off": -1.573,
+"p_def": 1.264,
+"lineup_adj": -0.37
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1903,7 +1917,7 @@
 "id": "3917376",
 "name": "Jaylen Brown",
 "min": 30.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3912848",
