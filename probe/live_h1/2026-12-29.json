@@ -11547,6 +11547,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T03:43:52+00:00",
+    "mins_to_ko": 1.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Houston Rockets": [
+        -0.5,
+        -110
+       ],
+       "Los Angeles Lakers": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T03:43:05Z",
+      "total": {
+       "Over": [
+        109.5,
+        -107
+       ],
+       "Under": [
+        109.5,
+        -113
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Houston Rockets": [
+        -0.5,
+        -105
+       ],
+       "Los Angeles Lakers": [
+        0.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-30T03:43:06Z",
+      "total": {
+       "Over": [
+        109.5,
+        -103
+       ],
+       "Under": [
+        109.5,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Houston Rockets": [
+        -0.5,
+        -110
+       ],
+       "Los Angeles Lakers": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T03:39:36Z",
+      "total": {
+       "Over": [
+        109.5,
+        -105
+       ],
+       "Under": [
+        109.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Houston Rockets": [
+        -0.5,
+        -110
+       ],
+       "Los Angeles Lakers": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T03:42:08Z",
+      "total": {
+       "Over": [
+        109.5,
+        -105
+       ],
+       "Under": [
+        109.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  }
