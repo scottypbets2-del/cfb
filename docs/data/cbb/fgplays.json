@@ -2379,9 +2379,52 @@
    "why": [
     "Model total 149.6 \u00b7 Market 142.5 \u00b7 Difference 7.1"
    ]
+  },
+  {
+   "id": "401927749",
+   "date": "2026-12-31T02:30Z",
+   "game": "East Carolina @ Memphis",
+   "away_id": "151",
+   "home_id": "235",
+   "posted": "2026-12-30T21:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -19.1,
+   "model_total": 158.41,
+   "market": "spread",
+   "side": "home",
+   "team_id": "235",
+   "line": -16.5,
+   "pick": "Memphis -16.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Memphis -19.1 \u00b7 Market: Memphis -16.5 \u00b7 Difference 2.6",
+    "ATS this season: East Carolina 3-9, Memphis 7-5"
+   ]
+  },
+  {
+   "id": "401927749",
+   "date": "2026-12-31T02:30Z",
+   "game": "East Carolina @ Memphis",
+   "away_id": "151",
+   "home_id": "235",
+   "posted": "2026-12-30T21:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -19.1,
+   "model_total": 158.41,
+   "market": "total",
+   "side": "over",
+   "line": 157.0,
+   "pick": "Over 157",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 158.4 \u00b7 Market 157 \u00b7 Difference 1.4",
+    "O/U this season: East Carolina 9-3, Memphis 8-5"
+   ]
   }
  ],
- "updated": "2026-12-30T21:29+00:00",
+ "updated": "2026-12-30T21:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

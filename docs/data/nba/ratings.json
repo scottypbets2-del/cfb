@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:16+00:00",
+"updated": "2026-12-30T21:31+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 114,
+"injured_listed": 117,
 "teams": [
 {
 "id": "2",
@@ -239,37 +239,40 @@
 "rating": 6.21,
 "off": 3.95,
 "def": 2.36,
-"p_off": 2.9,
-"p_def": 4.26,
-"lineup_adj": -1.75,
+"p_off": 4.31,
+"p_def": 3.85,
+"lineup_adj": -11.12,
 "gtd": {
 "players": [
+"Alperen Sengun",
 "Tari Eason"
 ],
 "in": {
-"p_off": 3.106,
-"p_def": 4.399,
-"lineup_adj": -2.389
+"p_off": 4.464,
+"p_def": 4.242,
+"lineup_adj": -9.481
 },
 "out": {
-"p_off": 2.681,
-"p_def": 4.118,
-"lineup_adj": -1.055
+"p_off": 4.093,
+"p_def": 3.315,
+"lineup_adj": -13.354
 }
 },
-"stars_out": [],
+"stars_out": [
+"Fred VanVleet"
+],
 "lineup": [
 {
 "id": "4871144",
 "name": "Alperen Sengun",
 "min": 34.0,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "3202",
 "name": "Kevin Durant",
 "min": 33.1,
-"status": null
+"status": "Out"
 },
 {
 "id": "4684740",
@@ -287,7 +290,7 @@
 "id": "2991230",
 "name": "Fred VanVleet",
 "min": 29.2,
-"status": null
+"status": "Out"
 },
 {
 "id": "4433192",
