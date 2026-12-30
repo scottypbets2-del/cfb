@@ -8393,7 +8393,106 @@
   "away": "Brooklyn Nets",
   "home": "Portland Trail Blazers",
   "kickoff": "2026-12-30T03:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T02:39:55+00:00",
+    "mins_to_ko": 30.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Brooklyn Nets": [
+        5.0,
+        -105
+       ],
+       "Portland Trail Blazers": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T02:39:26Z",
+      "total": {
+       "Over": [
+        114.5,
+        -115
+       ],
+       "Under": [
+        114.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Brooklyn Nets": [
+        5.0,
+        -105
+       ],
+       "Portland Trail Blazers": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T02:39:04Z",
+      "total": {
+       "Over": [
+        114.5,
+        -115
+       ],
+       "Under": [
+        114.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Brooklyn Nets": [
+        5.0,
+        -104
+       ],
+       "Portland Trail Blazers": [
+        -5.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T02:38:59Z",
+      "total": {
+       "Over": [
+        115.0,
+        -101
+       ],
+       "Under": [
+        115.0,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Brooklyn Nets": [
+        5.0,
+        -110
+       ],
+       "Portland Trail Blazers": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:38:09Z",
+      "total": {
+       "Over": [
+        114.5,
+        -110
+       ],
+       "Under": [
+        114.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c8bd3a929fd86a39fe412323fdc811af": {
   "sport": "basketball_nba",
@@ -8401,7 +8500,106 @@
   "away": "Philadelphia 76ers",
   "home": "Sacramento Kings",
   "kickoff": "2026-12-30T03:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T02:39:55+00:00",
+    "mins_to_ko": 30.1,
+    "books": {
+     "pinnacle": {
+      "spread": {
+       "Philadelphia 76ers": [
+        -5.5,
+        -108
+       ],
+       "Sacramento Kings": [
+        5.5,
+        -104
+       ]
+      },
+      "updated": "2026-12-30T02:39:29Z",
+      "total": {
+       "Over": [
+        118.0,
+        -104
+       ],
+       "Under": [
+        118.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Philadelphia 76ers": [
+        -6.0,
+        -110
+       ],
+       "Sacramento Kings": [
+        6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:39:04Z",
+      "total": {
+       "Over": [
+        117.0,
+        -115
+       ],
+       "Under": [
+        117.0,
+        -105
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Philadelphia 76ers": [
+        -6.0,
+        -110
+       ],
+       "Sacramento Kings": [
+        6.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:39:17Z",
+      "total": {
+       "Over": [
+        117.0,
+        -115
+       ],
+       "Under": [
+        117.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Philadelphia 76ers": [
+        -6.0,
+        -105
+       ],
+       "Sacramento Kings": [
+        6.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T02:38:43Z",
+      "total": {
+       "Over": [
+        118.0,
+        -105
+       ],
+       "Under": [
+        118.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "d71e6cdb6fb61191229763c7fbf314cb": {
   "sport": "basketball_nba",
