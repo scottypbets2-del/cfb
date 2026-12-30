@@ -8618,6 +8618,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T03:14:04+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "San Diego St Aztecs": [
+        5.0,
+        -105
+       ],
+       "UCLA Bruins": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T03:02:27Z",
+      "total": {
+       "Over": [
+        69.5,
+        -115
+       ],
+       "Under": [
+        69.5,
+        -105
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "San Diego St Aztecs": [
+        4.5,
+        -105
+       ],
+       "UCLA Bruins": [
+        -4.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T03:00:15Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Diego St Aztecs": [
+        4.5,
+        -105
+       ],
+       "UCLA Bruins": [
+        -4.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T03:13:12Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Diego St Aztecs": [
+        5.5,
+        -118
+       ],
+       "UCLA Bruins": [
+        -5.5,
+        -101
+       ]
+      },
+      "updated": "2026-12-30T03:14:00Z",
+      "total": {
+       "Over": [
+        69.5,
+        -114
+       ],
+       "Under": [
+        69.5,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
