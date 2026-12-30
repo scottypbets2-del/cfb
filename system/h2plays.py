@@ -78,7 +78,9 @@ def graded(g):
 def estimated_ids():
     """Games whose 2nd-half line was estimated by hand (no real closer anywhere): left out of the table and records."""
     f = os.path.join(ROOT, "data", "lines", f"manual_{SPORTNAME}.json")
-    return {k for k, v in (json.load(open(f)).items() if os.path.exists(f) else []) if "h2" in (v.get("estimated") or [])}
+    d = json.load(open(f)) if os.path.exists(f) else {}
+    if not isinstance(d, dict): return set()                # CFB's manual file is a list of lines, with no estimates
+    return {k for k, v in d.items() if isinstance(v, dict) and "h2" in (v.get("estimated") or [])}
 
 
 def build_table(G):
