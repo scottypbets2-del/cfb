@@ -1242,6 +1242,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T18:59:28+00:00",
+    "mins_to_ko": 0.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Army Knights": [
+        -0.5,
+        -120
+       ],
+       "Holy Cross Crusaders": [
+        0.5,
+        100
+       ]
+      },
+      "updated": "2026-12-30T18:59:18Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1367,6 +1396,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T18:59:28+00:00",
+    "mins_to_ko": 0.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Boston Univ. Terriers": [
+        -5.5,
+        -115
+       ],
+       "Loyola (MD) Greyhounds": [
+        5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:58:27Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1480,6 +1538,35 @@
        ]
       },
       "updated": "2026-12-30T18:57:08Z",
+      "total": {
+       "Over": [
+        67.5,
+        100
+       ],
+       "Under": [
+        67.5,
+        -120
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T18:59:28+00:00",
+    "mins_to_ko": 0.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Nebraska Cornhuskers": [
+        -21.5,
+        -120
+       ],
+       "New Haven Chargers": [
+        21.5,
+        100
+       ]
+      },
+      "updated": "2026-12-30T18:59:28Z",
       "total": {
        "Over": [
         67.5,
@@ -1893,6 +1980,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T18:59:28+00:00",
+    "mins_to_ko": 0.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -3.0,
+        -115
+       ],
+       "Stanford Cardinal": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:58:28Z",
+      "total": {
+       "Over": [
+        66.0,
+        -115
+       ],
+       "Under": [
+        66.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -3.0,
+        -115
+       ],
+       "Stanford Cardinal": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:59:20Z",
+      "total": {
+       "Over": [
+        66.0,
+        -115
+       ],
+       "Under": [
+        66.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -2.5,
+        -120
+       ],
+       "Stanford Cardinal": [
+        2.5,
+        101
+       ]
+      },
+      "updated": "2026-12-30T18:58:40Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -3.0,
+        -110
+       ],
+       "Stanford Cardinal": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T18:58:17Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2282,6 +2467,104 @@
        ]
       },
       "updated": "2026-12-30T18:56:49Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T18:59:28+00:00",
+    "mins_to_ko": 0.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -106
+       ],
+       "Temple Owls": [
+        -0.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-30T18:59:19Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -110
+       ],
+       "Temple Owls": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T18:59:20Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -113
+       ],
+       "Temple Owls": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:59:22Z",
+      "total": {
+       "Over": [
+        71.0,
+        -108
+       ],
+       "Under": [
+        71.0,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -115
+       ],
+       "Temple Owls": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:59:03Z",
       "total": {
        "Over": [
         71.0,
