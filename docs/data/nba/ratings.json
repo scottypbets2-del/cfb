@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:34+00:00",
+"updated": "2026-12-30T18:48+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 109,
+"injured_listed": 111,
 "teams": [
 {
 "id": "2",
@@ -2346,10 +2346,24 @@
 "rating": -1.63,
 "off": 3.34,
 "def": -4.45,
-"p_off": 1.09,
-"p_def": -2.74,
-"lineup_adj": 3.38,
-"gtd": null,
+"p_off": 1.63,
+"p_def": -3.63,
+"lineup_adj": 4.14,
+"gtd": {
+"players": [
+"Nic Claxton"
+],
+"in": {
+"p_off": 1.087,
+"p_def": -2.743,
+"lineup_adj": 3.376
+},
+"out": {
+"p_off": 2.209,
+"p_def": -4.599,
+"lineup_adj": 4.965
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2392,7 +2406,7 @@
 "id": "4278067",
 "name": "Nic Claxton",
 "min": 23.6,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4395626",
@@ -2470,10 +2484,24 @@
 "rating": -3.73,
 "off": 0.9,
 "def": -4.98,
-"p_off": 2.01,
-"p_def": -4.87,
-"lineup_adj": 0.46,
-"gtd": null,
+"p_off": 2.21,
+"p_def": -5.01,
+"lineup_adj": 0.91,
+"gtd": {
+"players": [
+"Jaxson Hayes"
+],
+"in": {
+"p_off": 2.011,
+"p_def": -4.865,
+"lineup_adj": 0.461
+},
+"out": {
+"p_off": 2.423,
+"p_def": -5.171,
+"lineup_adj": 1.397
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2498,7 +2526,7 @@
 "id": "4397077",
 "name": "Jaxson Hayes",
 "min": 23.0,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "3133602",
