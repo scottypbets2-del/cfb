@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T02:29+00:00",
+"updated": "2026-12-30T02:44+00:00",
 "date": "2026-12-29",
 "hca": 1.209,
 "b2b": 3.249,
@@ -29,7 +29,7 @@
 "t34": -0.632,
 "level_adj": -3.303
 },
-"injured_listed": 106,
+"injured_listed": 104,
 "teams": [
 {
 "id": "2",
@@ -753,24 +753,10 @@
 "rating": 2.79,
 "off": 2.18,
 "def": 0.28,
-"p_off": 2.68,
-"p_def": 1.43,
-"lineup_adj": -3.65,
-"gtd": {
-"players": [
-"Luka Doncic"
-],
-"in": {
-"p_off": 3.659,
-"p_def": 0.821,
-"lineup_adj": -0.407
-},
-"out": {
-"p_off": 1.563,
-"p_def": 2.129,
-"lineup_adj": -7.343
-}
-},
+"p_off": 3.66,
+"p_def": 0.82,
+"lineup_adj": -0.41,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -783,7 +769,7 @@
 "id": "3945274",
 "name": "Luka Doncic",
 "min": 35.1,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4433136",
@@ -1922,12 +1908,11 @@
 "rating": -0.89,
 "off": -0.94,
 "def": -0.42,
-"p_off": -1.14,
-"p_def": 0.14,
-"lineup_adj": -0.69,
+"p_off": -2.16,
+"p_def": 1.25,
+"lineup_adj": -0.95,
 "gtd": {
 "players": [
-"LeBron James",
 "Joel Embiid"
 ],
 "in": {
@@ -1936,9 +1921,9 @@
 "lineup_adj": -0.736
 },
 "out": {
-"p_off": -0.648,
-"p_def": -1.042,
-"lineup_adj": -0.627
+"p_off": -2.86,
+"p_def": 1.464,
+"lineup_adj": -1.199
 }
 },
 "stars_out": [],
@@ -1959,7 +1944,7 @@
 "id": "1966",
 "name": "LeBron James",
 "min": 33.0,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "3059318",
