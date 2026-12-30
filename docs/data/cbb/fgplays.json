@@ -764,7 +764,7 @@
    "away_id": "2547",
    "home_id": "356",
    "posted": "2026-12-29T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -24.9,
    "model_total": 162.77,
@@ -775,7 +775,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 162.8 \u00b7 Market 168 \u00b7 Difference 5.2"
-   ]
+   ],
+   "result": -1.1,
+   "final": "76-99"
   },
   {
    "id": "401906859",
@@ -876,7 +878,7 @@
    "away_id": "2460",
    "home_id": "2057",
    "posted": "2026-12-29T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -7.0,
    "model_total": 150.41,
@@ -887,7 +889,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 150.4 \u00b7 Market 145 \u00b7 Difference 5.4"
-   ]
+   ],
+   "result": -1.1,
+   "final": "69-58"
   },
   {
    "id": "401909758",
@@ -1629,7 +1633,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T02:05+00:00",
+ "updated": "2026-12-30T02:08+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

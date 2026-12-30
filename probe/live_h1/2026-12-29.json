@@ -904,6 +904,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T02:08:03+00:00",
+    "mins_to_ko": 1.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Houston Cougars": [
+        3.5,
+        -105
+       ],
+       "Oregon Ducks": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T02:04:28Z",
+      "total": {
+       "Over": [
+        30.0,
+        -110
+       ],
+       "Under": [
+        30.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Houston Cougars": [
+        3.0,
+        110
+       ],
+       "Oregon Ducks": [
+        -3.0,
+        -130
+       ]
+      },
+      "updated": "2026-12-30T02:04:30Z",
+      "total": {
+       "Over": [
+        30.5,
+        -110
+       ],
+       "Under": [
+        30.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Houston Cougars": [
+        3.5,
+        -111
+       ],
+       "Oregon Ducks": [
+        -3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T02:06:23Z",
+      "total": {
+       "Over": [
+        30.5,
+        -105
+       ],
+       "Under": [
+        30.5,
+        -116
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Houston Cougars": [
+        3.5,
+        -112
+       ],
+       "Oregon Ducks": [
+        -3.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T01:59:56Z",
+      "total": {
+       "Over": [
+        30.5,
+        -105
+       ],
+       "Under": [
+        30.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
