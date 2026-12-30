@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T03:43+00:00",
+"updated": "2026-12-30T03:58+00:00",
 "date": "2026-12-29",
 "hca": 1.209,
 "b2b": 3.249,
@@ -2975,10 +2975,25 @@
 "rating": -8.84,
 "off": -2.48,
 "def": -6.32,
-"p_off": -1.97,
-"p_def": -4.68,
-"lineup_adj": 0.85,
-"gtd": null,
+"p_off": -1.83,
+"p_def": -4.29,
+"lineup_adj": 0.47,
+"gtd": {
+"players": [
+"Kyle Kuzma",
+"Ryan Rollins"
+],
+"in": {
+"p_off": -1.721,
+"p_def": -3.972,
+"lineup_adj": 0.17
+},
+"out": {
+"p_off": -1.971,
+"p_def": -4.684,
+"lineup_adj": 0.85
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2991,13 +3006,13 @@
 "id": "3134907",
 "name": "Kyle Kuzma",
 "min": 28.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4591725",
 "name": "Ryan Rollins",
 "min": 27.6,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5082206",
