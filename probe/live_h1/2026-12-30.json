@@ -29,7 +29,106 @@
   "away": "Toledo Rockets",
   "home": "Michigan Wolverines",
   "kickoff": "2026-12-30T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T16:29:08+00:00",
+    "mins_to_ko": 30.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -115
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T16:29:08Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.5,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T16:28:36Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T16:29:00Z",
+      "total": {
+       "Over": [
+        79.5,
+        -105
+       ],
+       "Under": [
+        79.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T16:28:25Z",
+      "total": {
+       "Over": [
+        79.5,
+        -110
+       ],
+       "Under": [
+        79.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b5684e4149607193eb33e9e7e5197796": {
   "sport": "basketball_ncaab",
