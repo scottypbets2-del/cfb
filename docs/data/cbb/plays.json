@@ -1274,8 +1274,30 @@
     "1H: Over by 17 (93 pts vs 76)",
     "2H O/U: Oregon 8-4, Ohio State 8-3"
    ]
+  },
+  {
+   "id": "401918096",
+   "date": "2026-12-30T21:00Z",
+   "game": "California @ North Carolina",
+   "away_id": "25",
+   "home_id": "153",
+   "half": "California 28, North Carolina 45",
+   "posted": "2026-12-30T21:56+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 1 (73 pts vs 74)",
+    "2H O/U: California 5-7, North Carolina 5-8"
+   ]
   }
  ],
- "updated": "2026-12-30T21:54+00:00",
+ "updated": "2026-12-30T21:56+00:00",
  "season": 2026
 }
