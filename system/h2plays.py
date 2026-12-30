@@ -118,7 +118,7 @@ def build_table(G):
 # ---------- 1st-half closing lines saved before kickoff ----------
 def h1_closers():
     out = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "*.json")))[-3:]:
+    for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "20*.json")))[-3:]:
         for g in json.load(open(f)).values():
             if g.get("sport") != SPORT_KEY: continue
             pre = [s for s in g["snaps"] if s["mins_to_ko"] >= -1]

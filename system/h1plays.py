@@ -63,7 +63,7 @@ def h1_records():
 
 def current_h1_line(gid, away_name, home_name):
     """Latest saved pre-kickoff 1st-half line for this game (from the 2-minute loop's snapshots), if any."""
-    for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "*.json")))[-2:]:
+    for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "20*.json")))[-2:]:
         for g in json.load(open(f)).values():
             if g.get("sport") != "americanfootball_ncaaf" or not g["snaps"]: continue
             if not (away_name.split()[0] in g["away"] and home_name.split()[0] in g["home"]): continue
