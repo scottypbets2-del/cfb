@@ -1746,7 +1746,7 @@
    "away_id": "2441",
    "home_id": "158",
    "posted": "2026-12-30T14:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -33.9,
    "model_total": 142.27,
@@ -1759,7 +1759,9 @@
    "why": [
     "Model: Nebraska -33.9 \u00b7 Market: Nebraska -38.5 \u00b7 Difference 4.6",
     "ATS this season: New Haven 4-7, Nebraska 8-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "53-93"
   },
   {
    "id": "401927750",
@@ -1854,7 +1856,7 @@
    "away_id": "24",
    "home_id": "87",
    "posted": "2026-12-30T14:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -6.2,
    "model_total": 146.63,
@@ -1867,7 +1869,9 @@
    "why": [
     "Model: Notre Dame -6.2 \u00b7 Market: Notre Dame -5.5 \u00b7 Difference 0.7",
     "ATS this season: Stanford 5-7, Notre Dame 8-6"
-   ]
+   ],
+   "result": 1.0,
+   "final": "49-60"
   },
   {
    "id": "401918097",
@@ -1876,7 +1880,7 @@
    "away_id": "24",
    "home_id": "87",
    "posted": "2026-12-30T14:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -6.2,
    "model_total": 146.63,
@@ -1887,7 +1891,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 146.6 \u00b7 Market 140.5 \u00b7 Difference 6.1"
-   ]
+   ],
+   "result": -1.1,
+   "final": "49-60"
   },
   {
    "id": "401911837",
@@ -1896,7 +1902,7 @@
    "away_id": "236",
    "home_id": "2717",
    "posted": "2026-12-30T14:31+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -3.7,
    "model_total": 154.3,
@@ -1908,7 +1914,9 @@
    "why": [
     "Model total 154.3 \u00b7 Market 149.5 \u00b7 Difference 4.8",
     "O/U this season: Chattanooga 4-6, W Carolina 4-6"
-   ]
+   ],
+   "result": 1.0,
+   "final": "72-73"
   },
   {
    "id": "401921891",
@@ -2281,9 +2289,71 @@
    "why": [
     "Model total 148.3 \u00b7 Market 142 \u00b7 Difference 6.3"
    ]
+  },
+  {
+   "id": "401921892",
+   "date": "2026-12-30T23:00Z",
+   "game": "USC @ Purdue",
+   "away_id": "30",
+   "home_id": "2509",
+   "posted": "2026-12-30T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 2.0,
+   "model_total": 147.32,
+   "market": "spread",
+   "side": "away",
+   "team_id": "30",
+   "line": 3.0,
+   "pick": "USC +3",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: USC -2.0 \u00b7 Market: Purdue -3 \u00b7 Difference 5.0"
+   ]
+  },
+  {
+   "id": "401927748",
+   "date": "2026-12-31T00:30Z",
+   "game": "Tulane @ UAB",
+   "away_id": "2655",
+   "home_id": "5",
+   "posted": "2026-12-30T20:47+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.3,
+   "model_total": 158.61,
+   "market": "total",
+   "side": "over",
+   "line": 149.0,
+   "pick": "Over 149",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.6 \u00b7 Market 149 \u00b7 Difference 9.6"
+   ]
+  },
+  {
+   "id": "401922245",
+   "date": "2026-12-31T01:00Z",
+   "game": "Stetson @ Little Rock",
+   "away_id": "56",
+   "home_id": "2031",
+   "posted": "2026-12-30T20:47+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -4.8,
+   "model_total": 164.8,
+   "market": "total",
+   "side": "over",
+   "line": 157.0,
+   "pick": "Over 157",
+   "system": "Master Play",
+   "why": [
+    "Model total 164.8 \u00b7 Market 157 \u00b7 Difference 7.8",
+    "O/U this season: Stetson 8-4, Little Rock 9-3"
+   ]
   }
  ],
- "updated": "2026-12-30T19:16+00:00",
+ "updated": "2026-12-30T20:47+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

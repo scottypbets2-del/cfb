@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:57+00:00",
+"updated": "2026-12-30T20:46+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-30.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874428",
-"date": "2026-12-30T20:00Z",
-"neutral": true,
-"note": "Liberty Mutual Music City Bowl",
-"venue": "Nissan Stadium",
-"away": {
-"id": "213",
-"short": "Penn State",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png"
-},
-"home": {
-"id": "96",
-"short": "Kentucky",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": 2.08,
-"total": 49.9,
-"home_score": 23.91,
-"away_score": 25.99
-},
-"flags": [],
-"market": {
-"home_spread": -2.5,
-"total": 45.0
-},
-"edge_spread": -4.58,
-"edge_total": 4.9
-},
 {
 "id": "401874299",
 "date": "2026-12-31T00:30Z",
@@ -166,7 +133,7 @@
 "id": "401874430",
 "date": "2026-12-31T20:45Z",
 "neutral": true,
-"note": "Las Vegas Bowl",
+"note": "Las Vegas Bowl Presented by AWM",
 "venue": "Allegiant Stadium",
 "away": {
 "id": "30",
@@ -190,10 +157,10 @@
 "flags": [],
 "market": {
 "home_spread": -3.5,
-"total": 68.0
+"total": 67.5
 },
 "edge_spread": -2.58,
-"edge_total": -8.75
+"edge_total": -8.25
 },
 {
 "id": "401874431",
@@ -455,10 +422,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -6.5,
+"home_spread": -7.0,
 "total": 52.0
 },
-"edge_spread": 10.72,
+"edge_spread": 10.22,
 "edge_total": 2.62
 },
 {
