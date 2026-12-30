@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:04+00:00",
+"updated": "2026-12-30T18:19+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -2664,24 +2664,10 @@
 "rating": -5.56,
 "off": -1.61,
 "def": -3.53,
-"p_off": -0.97,
-"p_def": -3.61,
-"lineup_adj": -1.89,
-"gtd": {
-"players": [
-"Will Riley"
-],
-"in": {
-"p_off": -1.019,
-"p_def": -3.826,
-"lineup_adj": -1.302
-},
-"out": {
 "p_off": -0.91,
-"p_def": -3.378,
-"lineup_adj": -2.532
-}
-},
+"p_def": -3.38,
+"lineup_adj": -2.53,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2724,7 +2710,7 @@
 "id": "5144126",
 "name": "Will Riley",
 "min": 20.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5238230",
