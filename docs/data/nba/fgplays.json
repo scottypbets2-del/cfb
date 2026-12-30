@@ -368,7 +368,7 @@
    "away_id": "24",
    "home_id": "29",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 6.2,
    "model_total": 213.56,
@@ -381,7 +381,9 @@
    "why": [
     "Model: Spurs -6.2 \u00b7 Market: Spurs -5.5 \u00b7 Difference 0.7",
     "ATS this season: Spurs 15-20, Grizzlies 22-12"
-   ]
+   ],
+   "result": -1.1,
+   "final": "123-104"
   },
   {
    "stars_out": [],
@@ -391,7 +393,7 @@
    "away_id": "24",
    "home_id": "29",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": 6.2,
    "model_total": 213.56,
@@ -403,7 +405,9 @@
    "why": [
     "Model total 213.6 \u00b7 Market 219 \u00b7 Difference 5.4",
     "O/U this season: Spurs 13-21, Grizzlies 13-19"
-   ]
+   ],
+   "result": -2.2,
+   "final": "123-104"
   },
   {
    "stars_out": [],
@@ -503,7 +507,7 @@
    "check_note": "Model total 225.6 \u00b7 Market 226 \u00b7 Difference 0.4"
   }
  ],
- "updated": "2026-12-30T03:24+00:00",
+ "updated": "2026-12-30T03:26+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
