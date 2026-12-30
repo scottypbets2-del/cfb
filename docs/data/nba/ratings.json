@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:19+00:00",
+"updated": "2026-12-30T17:34+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 110,
+"injured_listed": 109,
 "teams": [
 {
 "id": "2",
@@ -989,24 +989,10 @@
 "rating": 2.32,
 "off": -4.0,
 "def": 5.81,
-"p_off": -3.26,
-"p_def": 7.55,
-"lineup_adj": -2.05,
-"gtd": {
-"players": [
-"Landry Shamet"
-],
-"in": {
-"p_off": -2.852,
-"p_def": 7.698,
-"lineup_adj": -1.263
-},
-"out": {
-"p_off": -3.709,
-"p_def": 7.378,
-"lineup_adj": -2.927
-}
-},
+"p_off": -2.85,
+"p_def": 7.7,
+"lineup_adj": -1.26,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -1043,7 +1029,7 @@
 "id": "3914044",
 "name": "Landry Shamet",
 "min": 29.0,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4277869",
