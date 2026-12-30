@@ -2782,6 +2782,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T20:59:38+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "California Golden Bears": [
+        2.0,
+        -105
+       ],
+       "North Carolina Tar Heels": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T20:57:14Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        2.0,
+        -105
+       ],
+       "North Carolina Tar Heels": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T20:58:39Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        2.5,
+        -118
+       ],
+       "North Carolina Tar Heels": [
+        -2.5,
+        -101
+       ]
+      },
+      "updated": "2026-12-30T20:58:49Z",
+      "total": {
+       "Over": [
+        73.5,
+        -104
+       ],
+       "Under": [
+        73.5,
+        -116
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        2.0,
+        -105
+       ],
+       "North Carolina Tar Heels": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T20:58:28Z",
+      "total": {
+       "Over": [
+        73.0,
+        -115
+       ],
+       "Under": [
+        73.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2987,6 +3085,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T20:59:38+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.5,
+        -110
+       ],
+       "Seton Hall Pirates": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T20:59:21Z",
+      "total": {
+       "Over": [
+        60.5,
+        -105
+       ],
+       "Under": [
+        60.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.5,
+        -110
+       ],
+       "Seton Hall Pirates": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T20:58:39Z",
+      "total": {
+       "Over": [
+        60.5,
+        -105
+       ],
+       "Under": [
+        60.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.0,
+        -112
+       ],
+       "Seton Hall Pirates": [
+        3.0,
+        -106
+       ]
+      },
+      "updated": "2026-12-30T20:59:00Z",
+      "total": {
+       "Over": [
+        59.5,
+        -109
+       ],
+       "Under": [
+        59.5,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.0,
+        -115
+       ],
+       "Seton Hall Pirates": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T20:59:01Z",
+      "total": {
+       "Over": [
+        60.0,
+        -115
+       ],
+       "Under": [
+        60.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -3054,6 +3250,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T20:59:38+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Lafayette Leopards": [
+        -0.5,
+        100
+       ],
+       "Navy Midshipmen": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-30T20:59:18Z",
+      "total": {
+       "Over": [
+        62.5,
+        -120
+       ],
+       "Under": [
+        62.5,
+        100
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -3071,7 +3296,37 @@
   "away": "American Eagles",
   "home": "Lehigh Mountain Hawks",
   "kickoff": "2026-12-30T21:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T20:59:38+00:00",
+    "mins_to_ko": 30.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "American Eagles": [
+        -0.5,
+        -115
+       ],
+       "Lehigh Mountain Hawks": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T20:59:08Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c12c5da2115b0e271701aaddfc8defad": {
   "sport": "basketball_ncaab",

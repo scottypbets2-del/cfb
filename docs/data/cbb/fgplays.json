@@ -1791,7 +1791,7 @@
    "away_id": "349",
    "home_id": "107",
    "posted": "2026-12-30T14:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 0.7,
    "model_total": 140.63,
@@ -1804,7 +1804,9 @@
    "why": [
     "Model: Army -0.7 \u00b7 Market: Army -2 \u00b7 Difference 1.3",
     "ATS this season: Army 5-7, Holy Cross 7-5"
-   ]
+   ],
+   "result": -1.1,
+   "final": "75-56"
   },
   {
    "id": "401921291",
@@ -1813,7 +1815,7 @@
    "away_id": "349",
    "home_id": "107",
    "posted": "2026-12-30T14:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 0.7,
    "model_total": 140.63,
@@ -1825,7 +1827,9 @@
    "why": [
     "Model total 140.6 \u00b7 Market 143 \u00b7 Difference 2.4",
     "O/U this season: Army 5-7, Holy Cross 4-8"
-   ]
+   ],
+   "result": 1.0,
+   "final": "75-56"
   },
   {
    "id": "401921271",
@@ -1834,7 +1838,7 @@
    "away_id": "104",
    "home_id": "2352",
    "posted": "2026-12-30T14:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 8.3,
    "model_total": 142.74,
@@ -1847,7 +1851,9 @@
    "why": [
     "Model: Boston U -8.3 \u00b7 Market: Boston U -10.5 \u00b7 Difference 2.2",
     "ATS this season: Boston U 7-5, Loyola MD 4-6"
-   ]
+   ],
+   "result": -1.1,
+   "final": "77-70"
   },
   {
    "id": "401918097",
@@ -2353,7 +2359,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T20:57+00:00",
+ "updated": "2026-12-30T20:59+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
