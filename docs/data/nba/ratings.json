@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T04:43+00:00",
+"updated": "2026-12-30T04:58+00:00",
 "date": "2026-12-29",
 "hca": 1.209,
 "b2b": 3.249,
@@ -35,8 +35,8 @@
 "id": "2",
 "name": "Boston Celtics",
 "own": 10.03,
-"bpi": 8.167,
-"rating": 9.47,
+"bpi": 8.709,
+"rating": 9.63,
 "off": 2.0,
 "def": 7.86,
 "p_off": 1.94,
@@ -147,8 +147,8 @@
 "id": "24",
 "name": "San Antonio Spurs",
 "own": 8.34,
-"bpi": 9.946,
-"rating": 8.82,
+"bpi": 9.521,
+"rating": 8.69,
 "off": 0.9,
 "def": 7.49,
 "p_off": -0.64,
@@ -235,8 +235,8 @@
 "id": "10",
 "name": "Houston Rockets",
 "own": 7.11,
-"bpi": 5.64,
-"rating": 6.67,
+"bpi": 6.182,
+"rating": 6.83,
 "off": 3.94,
 "def": 3.08,
 "p_off": 2.71,
@@ -329,8 +329,8 @@
 "id": "16",
 "name": "Minnesota Timberwolves",
 "own": 3.72,
-"bpi": 3.94,
-"rating": 3.79,
+"bpi": 4.482,
+"rating": 3.95,
 "off": 0.99,
 "def": 2.8,
 "p_off": 1.03,
@@ -435,8 +435,8 @@
 "id": "8",
 "name": "Detroit Pistons",
 "own": 3.25,
-"bpi": 4.557,
-"rating": 3.64,
+"bpi": 5.099,
+"rating": 3.8,
 "off": -0.75,
 "def": 4.03,
 "p_off": -0.09,
@@ -555,8 +555,8 @@
 "id": "25",
 "name": "Oklahoma City Thunder",
 "own": 3.2,
-"bpi": 4.529,
-"rating": 3.6,
+"bpi": 4.105,
+"rating": 3.47,
 "off": 1.36,
 "def": 1.92,
 "p_off": 1.21,
@@ -655,8 +655,8 @@
 "id": "29",
 "name": "Memphis Grizzlies",
 "own": 3.94,
-"bpi": 1.632,
-"rating": 3.25,
+"bpi": 1.207,
+"rating": 3.12,
 "off": 1.03,
 "def": 2.87,
 "p_off": 2.8,
@@ -749,8 +749,8 @@
 "id": "13",
 "name": "Los Angeles Lakers",
 "own": 2.37,
-"bpi": 3.486,
-"rating": 2.7,
+"bpi": 4.027,
+"rating": 2.87,
 "off": 2.18,
 "def": 0.28,
 "p_off": 3.66,
@@ -855,8 +855,8 @@
 "id": "18",
 "name": "New York Knicks",
 "own": 1.69,
-"bpi": 3.155,
-"rating": 2.13,
+"bpi": 3.697,
+"rating": 2.29,
 "off": -4.04,
 "def": 5.8,
 "p_off": -3.26,
@@ -975,8 +975,8 @@
 "id": "6",
 "name": "Dallas Mavericks",
 "own": 2.66,
-"bpi": 0.846,
-"rating": 2.12,
+"bpi": 1.013,
+"rating": 2.17,
 "off": 2.51,
 "def": 0.07,
 "p_off": 2.68,
@@ -1072,99 +1072,11 @@
 ]
 },
 {
-"id": "1",
-"name": "Atlanta Hawks",
-"own": 1.69,
-"bpi": 2.708,
-"rating": 1.99,
-"off": 1.58,
-"def": 0.15,
-"p_off": 1.14,
-"p_def": 0.76,
-"lineup_adj": -1.13,
-"gtd": null,
-"stars_out": [],
-"lineup": [
-{
-"id": "4869342",
-"name": "Dyson Daniels",
-"min": 32.5,
-"status": null
-},
-{
-"id": "4278039",
-"name": "Nickeil Alexander-Walker",
-"min": 31.7,
-"status": null
-},
-{
-"id": "4431680",
-"name": "Onyeka Okongwu",
-"min": 30.0,
-"status": null
-},
-{
-"id": "5149077",
-"name": "Kingston Flemings",
-"min": 29.5,
-"status": null
-},
-{
-"id": "4397020",
-"name": "Luguentz Dort",
-"min": 27.1,
-"status": null
-},
-{
-"id": "4397183",
-"name": "Aaron Wiggins",
-"min": 25.5,
-"status": "Out"
-},
-{
-"id": "4280151",
-"name": "Corey Kispert",
-"min": 20.0,
-"status": null
-},
-{
-"id": "5106262",
-"name": "Zuby Ejiofor",
-"min": 18.7,
-"status": null
-},
-{
-"id": "3146557",
-"name": "Jock Landale",
-"min": 16.6,
-"status": null
-},
-{
-"id": "4431941",
-"name": "RayJ Dennis",
-"min": 13.3,
-"status": null
-},
-{
-"id": "4431714",
-"name": "Jalen Wilson",
-"min": 11.0,
-"status": null
-},
-{
-"id": "2578185",
-"name": "Dorian Finney-Smith",
-"min": 5.9,
-"status": null
-}
-]
-},
-{
 "id": "7",
 "name": "Denver Nuggets",
 "own": 1.93,
-"bpi": 1.517,
-"rating": 1.8,
+"bpi": 2.058,
+"rating": 1.97,
 "off": 3.74,
 "def": -1.42,
 "p_off": 3.25,
@@ -1286,94 +1198,88 @@
 ]
 },
 {
-"id": "19",
-"name": "Orlando Magic",
-"own": 1.11,
-"bpi": 2.489,
-"rating": 1.52,
-"off": -3.33,
-"def": 4.4,
-"p_off": -2.4,
-"p_def": 5.99,
-"lineup_adj": -2.72,
+"id": "1",
+"name": "Atlanta Hawks",
+"own": 1.69,
+"bpi": 1.076,
+"rating": 1.51,
+"off": 1.58,
+"def": 0.15,
+"p_off": 1.14,
+"p_def": 0.76,
+"lineup_adj": -1.13,
 "gtd": null,
 "stars_out": [],
 "lineup": [
 {
-"id": "4066320",
-"name": "Desmond Bane",
-"min": 33.8,
+"id": "4869342",
+"name": "Dyson Daniels",
+"min": 32.5,
 "status": null
 },
 {
-"id": "4712849",
-"name": "Anthony Black",
-"min": 31.6,
+"id": "4278039",
+"name": "Nickeil Alexander-Walker",
+"min": 31.7,
 "status": null
 },
 {
-"id": "4702382",
-"name": "Tristan da Silva",
-"min": 31.2,
+"id": "4431680",
+"name": "Onyeka Okongwu",
+"min": 30.0,
 "status": null
 },
 {
-"id": "4277847",
-"name": "Wendell Carter Jr.",
-"min": 31.0,
-"status": null
-},
-{
-"id": "4432165",
-"name": "Jalen Suggs",
+"id": "5149077",
+"name": "Kingston Flemings",
 "min": 29.5,
 "status": null
 },
 {
-"id": "4348700",
-"name": "Goga Bitadze",
-"min": 23.1,
+"id": "4397020",
+"name": "Luguentz Dort",
+"min": 27.1,
+"status": null
+},
+{
+"id": "4397183",
+"name": "Aaron Wiggins",
+"min": 25.5,
 "status": "Out"
 },
 {
-"id": "6478",
-"name": "Nikola Vucevic",
-"min": 19.7,
+"id": "4280151",
+"name": "Corey Kispert",
+"min": 20.0,
 "status": null
 },
 {
-"id": "4397140",
-"name": "Kevin Porter Jr.",
-"min": 17.6,
+"id": "5106262",
+"name": "Zuby Ejiofor",
+"min": 18.7,
 "status": null
 },
 {
-"id": "3133635",
-"name": "Jevon Carter",
-"min": 12.7,
+"id": "3146557",
+"name": "Jock Landale",
+"min": 16.6,
 "status": null
 },
 {
-"id": "5239561",
-"name": "Jase Richardson",
-"min": 10.1,
+"id": "4431941",
+"name": "RayJ Dennis",
+"min": 13.3,
 "status": null
 },
 {
-"id": "4278572",
-"name": "Jamal Cain",
-"min": 8.9,
+"id": "4431714",
+"name": "Jalen Wilson",
+"min": 11.0,
 "status": null
 },
 {
-"id": "4397204",
-"name": "Colin Castleton",
-"min": 7.8,
-"status": null
-},
-{
-"id": "4593034",
-"name": "Alex Morales",
+"id": "2578185",
+"name": "Dorian Finney-Smith",
 "min": 5.9,
 "status": null
 }
@@ -1383,8 +1289,8 @@
 "id": "22",
 "name": "Portland Trail Blazers",
 "own": 0.72,
-"bpi": 1.717,
-"rating": 1.02,
+"bpi": 2.258,
+"rating": 1.18,
 "off": -0.57,
 "def": 1.59,
 "p_off": -2.09,
@@ -1480,11 +1386,105 @@
 ]
 },
 {
+"id": "19",
+"name": "Orlando Magic",
+"own": 1.11,
+"bpi": 0.857,
+"rating": 1.03,
+"off": -3.33,
+"def": 4.4,
+"p_off": -2.4,
+"p_def": 5.99,
+"lineup_adj": -2.72,
+"gtd": null,
+"stars_out": [],
+"lineup": [
+{
+"id": "4066320",
+"name": "Desmond Bane",
+"min": 33.8,
+"status": null
+},
+{
+"id": "4712849",
+"name": "Anthony Black",
+"min": 31.6,
+"status": null
+},
+{
+"id": "4702382",
+"name": "Tristan da Silva",
+"min": 31.2,
+"status": null
+},
+{
+"id": "4277847",
+"name": "Wendell Carter Jr.",
+"min": 31.0,
+"status": null
+},
+{
+"id": "4432165",
+"name": "Jalen Suggs",
+"min": 29.5,
+"status": null
+},
+{
+"id": "4348700",
+"name": "Goga Bitadze",
+"min": 23.1,
+"status": "Out"
+},
+{
+"id": "6478",
+"name": "Nikola Vucevic",
+"min": 19.7,
+"status": null
+},
+{
+"id": "4397140",
+"name": "Kevin Porter Jr.",
+"min": 17.6,
+"status": null
+},
+{
+"id": "3133635",
+"name": "Jevon Carter",
+"min": 12.7,
+"status": null
+},
+{
+"id": "5239561",
+"name": "Jase Richardson",
+"min": 10.1,
+"status": null
+},
+{
+"id": "4278572",
+"name": "Jamal Cain",
+"min": 8.9,
+"status": null
+},
+{
+"id": "4397204",
+"name": "Colin Castleton",
+"min": 7.8,
+"status": null
+},
+{
+"id": "4593034",
+"name": "Alex Morales",
+"min": 5.9,
+"status": null
+}
+]
+},
+{
 "id": "11",
 "name": "Indiana Pacers",
 "own": 0.78,
-"bpi": -0.029,
-"rating": 0.54,
+"bpi": -1.661,
+"rating": 0.05,
 "off": 0.76,
 "def": -0.15,
 "p_off": 0.51,
@@ -1595,8 +1595,8 @@
 "id": "5",
 "name": "Cleveland Cavaliers",
 "own": -0.9,
-"bpi": 0.87,
-"rating": -0.37,
+"bpi": 1.411,
+"rating": -0.21,
 "off": 3.25,
 "def": -4.2,
 "p_off": 4.13,
@@ -1689,8 +1689,8 @@
 "id": "14",
 "name": "Miami Heat",
 "own": -0.92,
-"bpi": 0.417,
-"rating": -0.52,
+"bpi": 0.959,
+"rating": -0.36,
 "off": 4.23,
 "def": -5.12,
 "p_off": 4.55,
@@ -1780,311 +1780,11 @@
 ]
 },
 {
-"id": "30",
-"name": "Charlotte Hornets",
-"own": -1.0,
-"bpi": -0.764,
-"rating": -0.93,
-"off": -4.3,
-"def": 3.27,
-"p_off": -4.62,
-"p_def": 5.11,
-"lineup_adj": -2.25,
-"gtd": null,
-"stars_out": [],
-"lineup": [
-{
-"id": "4396971",
-"name": "Naz Reid",
-"min": 34.8,
-"status": null
-},
-{
-"id": "4433287",
-"name": "Brandon Miller",
-"min": 32.6,
-"status": null
-},
-{
-"id": "3135045",
-"name": "Grayson Allen",
-"min": 29.3,
-"status": null
-},
-{
-"id": "4433249",
-"name": "Moussa Diabate",
-"min": 28.8,
-"status": null
-},
-{
-"id": "4395651",
-"name": "Coby White",
-"min": 26.8,
-"status": "Out"
-},
-{
-"id": "3032979",
-"name": "Dennis Schroder",
-"min": 23.2,
-"status": null
-},
-{
-"id": "4066218",
-"name": "Grant Williams",
-"min": 21.6,
-"status": null
-},
-{
-"id": "4576060",
-"name": "Ryan Kalkbrenner",
-"min": 20.8,
-"status": null
-},
-{
-"id": "5060701",
-"name": "Christian Anderson",
-"min": 18.7,
-"status": null
-},
-{
-"id": "4602025",
-"name": "Sion James",
-"min": 17.0,
-"status": null
-},
-{
-"id": "2583632",
-"name": "Royce O'Neale",
-"min": 15.9,
-"status": null
-},
-{
-"id": "5281370",
-"name": "Hannes Steinbach",
-"min": 14.5,
-"status": null
-},
-{
-"id": "5211176",
-"name": "Tidjane Salaun",
-"min": 13.4,
-"status": null
-},
-{
-"id": "5239590",
-"name": "Liam McNeeley",
-"min": 6.2,
-"status": null
-}
-]
-},
-{
-"id": "20",
-"name": "Philadelphia 76ers",
-"own": -1.37,
-"bpi": -0.056,
-"rating": -0.98,
-"off": -0.94,
-"def": -0.42,
-"p_off": -1.53,
-"p_def": 1.06,
-"lineup_adj": -0.74,
-"gtd": null,
-"stars_out": [],
-"lineup": [
-{
-"id": "4431678",
-"name": "Tyrese Maxey",
-"min": 34.8,
-"status": null
-},
-{
-"id": "5124612",
-"name": "VJ Edgecombe",
-"min": 34.3,
-"status": null
-},
-{
-"id": "1966",
-"name": "LeBron James",
-"min": 33.0,
-"status": null
-},
-{
-"id": "3059318",
-"name": "Joel Embiid",
-"min": 31.5,
-"status": null
-},
-{
-"id": "3917376",
-"name": "Jaylen Brown",
-"min": 30.1,
-"status": "Out"
-},
-{
-"id": "3912848",
-"name": "Dean Wade",
-"min": 23.9,
-"status": null
-},
-{
-"id": "2581018",
-"name": "Kentavious Caldwell-Pope",
-"min": 22.9,
-"status": null
-},
-{
-"id": "4351851",
-"name": "Anfernee Simons",
-"min": 20.7,
-"status": null
-},
-{
-"id": "4870562",
-"name": "Dominick Barlow",
-"min": 18.9,
-"status": null
-},
-{
-"id": "5105637",
-"name": "Adem Bona",
-"min": 15.1,
-"status": null
-},
-{
-"id": "4432446",
-"name": "Jabari Walker",
-"min": 13.4,
-"status": null
-},
-{
-"id": "5099752",
-"name": "Rayan Rupert",
-"min": 8.7,
-"status": null
-},
-{
-"id": "4711297",
-"name": "Justin Edwards",
-"min": 8.3,
-"status": null
-},
-{
-"id": "4873090",
-"name": "Labaron Philon Jr.",
-"min": 8.1,
-"status": null
-},
-{
-"id": "4433144",
-"name": "Caleb Love",
-"min": 7.4,
-"status": null
-},
-{
-"id": "3904625",
-"name": "Tacko Fall",
-"min": 6.4,
-"status": null
-}
-]
-},
-{
-"id": "21",
-"name": "Phoenix Suns",
-"own": -0.93,
-"bpi": -1.652,
-"rating": -1.15,
-"off": -0.93,
-"def": -0.06,
-"p_off": -0.3,
-"p_def": 1.7,
-"lineup_adj": 3.54,
-"gtd": null,
-"stars_out": [],
-"lineup": [
-{
-"id": "3136193",
-"name": "Devin Booker",
-"min": 35.7,
-"status": null
-},
-{
-"id": "4066383",
-"name": "Miles Bridges",
-"min": 31.2,
-"status": null
-},
-{
-"id": "3155526",
-"name": "Dillon Brooks",
-"min": 28.6,
-"status": "Out"
-},
-{
-"id": "4278585",
-"name": "Collin Gillespie",
-"min": 25.5,
-"status": null
-},
-{
-"id": "3907497",
-"name": "Dejounte Murray",
-"min": 25.4,
-"status": null
-},
-{
-"id": "4601023",
-"name": "Oso Ighodaro",
-"min": 22.9,
-"status": null
-},
-{
-"id": "4278402",
-"name": "Jordan Goodwin",
-"min": 22.4,
-"status": null
-},
-{
-"id": "5203685",
-"name": "Khaman Maluach",
-"min": 21.5,
-"status": null
-},
-{
-"id": "4888725",
-"name": "Ryan Dunn",
-"min": 18.8,
-"status": null
-},
-{
-"id": "3913174",
-"name": "Luke Kennard",
-"min": 16.2,
-"status": null
-},
-{
-"id": "4280245",
-"name": "Jamaree Bouyea",
-"min": 11.6,
-"status": null
-},
-{
-"id": "5105977",
-"name": "Rasheer Fleming",
-"min": 8.2,
-"status": null
-}
-]
-},
-{
 "id": "9",
 "name": "Golden State Warriors",
 "own": -1.23,
-"bpi": -1.373,
-"rating": -1.27,
+"bpi": 0.205,
+"rating": -0.8,
 "off": -0.42,
 "def": -0.86,
 "p_off": -2.15,
@@ -2201,11 +1901,425 @@
 ]
 },
 {
+"id": "20",
+"name": "Philadelphia 76ers",
+"own": -1.37,
+"bpi": 0.485,
+"rating": -0.82,
+"off": -0.94,
+"def": -0.42,
+"p_off": -1.53,
+"p_def": 1.06,
+"lineup_adj": -0.74,
+"gtd": null,
+"stars_out": [],
+"lineup": [
+{
+"id": "4431678",
+"name": "Tyrese Maxey",
+"min": 34.8,
+"status": null
+},
+{
+"id": "5124612",
+"name": "VJ Edgecombe",
+"min": 34.3,
+"status": null
+},
+{
+"id": "1966",
+"name": "LeBron James",
+"min": 33.0,
+"status": null
+},
+{
+"id": "3059318",
+"name": "Joel Embiid",
+"min": 31.5,
+"status": null
+},
+{
+"id": "3917376",
+"name": "Jaylen Brown",
+"min": 30.1,
+"status": "Out"
+},
+{
+"id": "3912848",
+"name": "Dean Wade",
+"min": 23.9,
+"status": null
+},
+{
+"id": "2581018",
+"name": "Kentavious Caldwell-Pope",
+"min": 22.9,
+"status": null
+},
+{
+"id": "4351851",
+"name": "Anfernee Simons",
+"min": 20.7,
+"status": null
+},
+{
+"id": "4870562",
+"name": "Dominick Barlow",
+"min": 18.9,
+"status": null
+},
+{
+"id": "5105637",
+"name": "Adem Bona",
+"min": 15.1,
+"status": null
+},
+{
+"id": "4432446",
+"name": "Jabari Walker",
+"min": 13.4,
+"status": null
+},
+{
+"id": "5099752",
+"name": "Rayan Rupert",
+"min": 8.7,
+"status": null
+},
+{
+"id": "4711297",
+"name": "Justin Edwards",
+"min": 8.3,
+"status": null
+},
+{
+"id": "4873090",
+"name": "Labaron Philon Jr.",
+"min": 8.1,
+"status": null
+},
+{
+"id": "4433144",
+"name": "Caleb Love",
+"min": 7.4,
+"status": null
+},
+{
+"id": "3904625",
+"name": "Tacko Fall",
+"min": 6.4,
+"status": null
+}
+]
+},
+{
+"id": "21",
+"name": "Phoenix Suns",
+"own": -0.93,
+"bpi": -1.111,
+"rating": -0.99,
+"off": -0.93,
+"def": -0.06,
+"p_off": -0.3,
+"p_def": 1.7,
+"lineup_adj": 3.54,
+"gtd": null,
+"stars_out": [],
+"lineup": [
+{
+"id": "3136193",
+"name": "Devin Booker",
+"min": 35.7,
+"status": null
+},
+{
+"id": "4066383",
+"name": "Miles Bridges",
+"min": 31.2,
+"status": null
+},
+{
+"id": "3155526",
+"name": "Dillon Brooks",
+"min": 28.6,
+"status": "Out"
+},
+{
+"id": "4278585",
+"name": "Collin Gillespie",
+"min": 25.5,
+"status": null
+},
+{
+"id": "3907497",
+"name": "Dejounte Murray",
+"min": 25.4,
+"status": null
+},
+{
+"id": "4601023",
+"name": "Oso Ighodaro",
+"min": 22.9,
+"status": null
+},
+{
+"id": "4278402",
+"name": "Jordan Goodwin",
+"min": 22.4,
+"status": null
+},
+{
+"id": "5203685",
+"name": "Khaman Maluach",
+"min": 21.5,
+"status": null
+},
+{
+"id": "4888725",
+"name": "Ryan Dunn",
+"min": 18.8,
+"status": null
+},
+{
+"id": "3913174",
+"name": "Luke Kennard",
+"min": 16.2,
+"status": null
+},
+{
+"id": "4280245",
+"name": "Jamaree Bouyea",
+"min": 11.6,
+"status": null
+},
+{
+"id": "5105977",
+"name": "Rasheer Fleming",
+"min": 8.2,
+"status": null
+}
+]
+},
+{
+"id": "30",
+"name": "Charlotte Hornets",
+"own": -1.0,
+"bpi": -2.396,
+"rating": -1.42,
+"off": -4.3,
+"def": 3.27,
+"p_off": -4.62,
+"p_def": 5.11,
+"lineup_adj": -2.25,
+"gtd": null,
+"stars_out": [],
+"lineup": [
+{
+"id": "4396971",
+"name": "Naz Reid",
+"min": 34.8,
+"status": null
+},
+{
+"id": "4433287",
+"name": "Brandon Miller",
+"min": 32.6,
+"status": null
+},
+{
+"id": "3135045",
+"name": "Grayson Allen",
+"min": 29.3,
+"status": null
+},
+{
+"id": "4433249",
+"name": "Moussa Diabate",
+"min": 28.8,
+"status": null
+},
+{
+"id": "4395651",
+"name": "Coby White",
+"min": 26.8,
+"status": "Out"
+},
+{
+"id": "3032979",
+"name": "Dennis Schroder",
+"min": 23.2,
+"status": null
+},
+{
+"id": "4066218",
+"name": "Grant Williams",
+"min": 21.6,
+"status": null
+},
+{
+"id": "4576060",
+"name": "Ryan Kalkbrenner",
+"min": 20.8,
+"status": null
+},
+{
+"id": "5060701",
+"name": "Christian Anderson",
+"min": 18.7,
+"status": null
+},
+{
+"id": "4602025",
+"name": "Sion James",
+"min": 17.0,
+"status": null
+},
+{
+"id": "2583632",
+"name": "Royce O'Neale",
+"min": 15.9,
+"status": null
+},
+{
+"id": "5281370",
+"name": "Hannes Steinbach",
+"min": 14.5,
+"status": null
+},
+{
+"id": "5211176",
+"name": "Tidjane Salaun",
+"min": 13.4,
+"status": null
+},
+{
+"id": "5239590",
+"name": "Liam McNeeley",
+"min": 6.2,
+"status": null
+}
+]
+},
+{
+"id": "28",
+"name": "Toronto Raptors",
+"own": -0.88,
+"bpi": -2.743,
+"rating": -1.44,
+"off": -1.81,
+"def": 0.82,
+"p_off": -2.82,
+"p_def": 2.43,
+"lineup_adj": -3.43,
+"gtd": {
+"players": [
+"Immanuel Quickley"
+],
+"in": {
+"p_off": -2.588,
+"p_def": 2.456,
+"lineup_adj": -2.395
+},
+"out": {
+"p_off": -3.085,
+"p_def": 2.394,
+"lineup_adj": -4.611
+}
+},
+"stars_out": [],
+"lineup": [
+{
+"id": "4433134",
+"name": "Scottie Barnes",
+"min": 35.3,
+"status": "Out"
+},
+{
+"id": "4395625",
+"name": "RJ Barrett",
+"min": 33.8,
+"status": null
+},
+{
+"id": "4395724",
+"name": "Immanuel Quickley",
+"min": 32.0,
+"status": "Day-To-Day"
+},
+{
+"id": "4684272",
+"name": "Ja'Kobe Walter",
+"min": 30.6,
+"status": null
+},
+{
+"id": "3134908",
+"name": "Jakob Poeltl",
+"min": 26.8,
+"status": null
+},
+{
+"id": "5093267",
+"name": "Collin Murray-Boyles",
+"min": 26.6,
+"status": null
+},
+{
+"id": "4432241",
+"name": "Jamal Shead",
+"min": 23.8,
+"status": null
+},
+{
+"id": "5149115",
+"name": "Allen Graves",
+"min": 23.2,
+"status": null
+},
+{
+"id": "4431893",
+"name": "Jamison Battle",
+"min": 21.9,
+"status": null
+},
+{
+"id": "4279143",
+"name": "Tyreke Key",
+"min": 18.0,
+"status": null
+},
+{
+"id": "4702656",
+"name": "Alijah Martin",
+"min": 15.3,
+"status": null
+},
+{
+"id": "4432586",
+"name": "Nate Bittle",
+"min": 9.7,
+"status": "Day-To-Day"
+},
+{
+"id": "4397784",
+"name": "Malachi Smith",
+"min": 8.9,
+"status": null
+},
+{
+"id": "2993874",
+"name": "Kyle Anderson",
+"min": 6.1,
+"status": null
+}
+]
+},
+{
 "id": "4",
 "name": "Chicago Bulls",
 "own": -1.17,
-"bpi": -1.594,
-"rating": -1.3,
+"bpi": -3.226,
+"rating": -1.78,
 "off": 3.45,
 "def": -4.71,
 "p_off": 1.11,
@@ -2325,125 +2439,11 @@
 ]
 },
 {
-"id": "28",
-"name": "Toronto Raptors",
-"own": -0.88,
-"bpi": -3.284,
-"rating": -1.6,
-"off": -1.81,
-"def": 0.82,
-"p_off": -2.82,
-"p_def": 2.43,
-"lineup_adj": -3.43,
-"gtd": {
-"players": [
-"Immanuel Quickley"
-],
-"in": {
-"p_off": -2.588,
-"p_def": 2.456,
-"lineup_adj": -2.395
-},
-"out": {
-"p_off": -3.085,
-"p_def": 2.394,
-"lineup_adj": -4.611
-}
-},
-"stars_out": [],
-"lineup": [
-{
-"id": "4433134",
-"name": "Scottie Barnes",
-"min": 35.3,
-"status": "Out"
-},
-{
-"id": "4395625",
-"name": "RJ Barrett",
-"min": 33.8,
-"status": null
-},
-{
-"id": "4395724",
-"name": "Immanuel Quickley",
-"min": 32.0,
-"status": "Day-To-Day"
-},
-{
-"id": "4684272",
-"name": "Ja'Kobe Walter",
-"min": 30.6,
-"status": null
-},
-{
-"id": "3134908",
-"name": "Jakob Poeltl",
-"min": 26.8,
-"status": null
-},
-{
-"id": "5093267",
-"name": "Collin Murray-Boyles",
-"min": 26.6,
-"status": null
-},
-{
-"id": "4432241",
-"name": "Jamal Shead",
-"min": 23.8,
-"status": null
-},
-{
-"id": "5149115",
-"name": "Allen Graves",
-"min": 23.2,
-"status": null
-},
-{
-"id": "4431893",
-"name": "Jamison Battle",
-"min": 21.9,
-"status": null
-},
-{
-"id": "4279143",
-"name": "Tyreke Key",
-"min": 18.0,
-"status": null
-},
-{
-"id": "4702656",
-"name": "Alijah Martin",
-"min": 15.3,
-"status": null
-},
-{
-"id": "4432586",
-"name": "Nate Bittle",
-"min": 9.7,
-"status": "Day-To-Day"
-},
-{
-"id": "4397784",
-"name": "Malachi Smith",
-"min": 8.9,
-"status": null
-},
-{
-"id": "2993874",
-"name": "Kyle Anderson",
-"min": 6.1,
-"status": null
-}
-]
-},
-{
 "id": "17",
 "name": "Brooklyn Nets",
 "own": -3.1,
-"bpi": -5.372,
-"rating": -3.78,
+"bpi": -4.831,
+"rating": -3.62,
 "off": -2.17,
 "def": -1.1,
 "p_off": -0.42,
@@ -2548,8 +2548,8 @@
 "id": "26",
 "name": "Utah Jazz",
 "own": -4.1,
-"bpi": -3.394,
-"rating": -3.89,
+"bpi": -2.853,
+"rating": -3.73,
 "off": 0.91,
 "def": -5.0,
 "p_off": 2.1,
@@ -2648,8 +2648,8 @@
 "id": "27",
 "name": "Washington Wizards",
 "own": -5.06,
-"bpi": -6.745,
-"rating": -5.56,
+"bpi": -6.203,
+"rating": -5.4,
 "off": -1.68,
 "def": -3.47,
 "p_off": -1.6,
@@ -2754,111 +2754,11 @@
 ]
 },
 {
-"id": "12",
-"name": "LA Clippers",
-"own": -6.37,
-"bpi": -4.815,
-"rating": -5.91,
-"off": -3.48,
-"def": -2.89,
-"p_off": -5.38,
-"p_def": -1.43,
-"lineup_adj": 2.19,
-"gtd": null,
-"stars_out": [],
-"lineup": [
-{
-"id": "4396907",
-"name": "Darius Garland",
-"min": 29.5,
-"status": "Out"
-},
-{
-"id": "3913176",
-"name": "Brandon Ingram",
-"min": 29.3,
-"status": null
-},
-{
-"id": "3064290",
-"name": "Aaron Gordon",
-"min": 27.1,
-"status": null
-},
-{
-"id": "4065778",
-"name": "Max Strus",
-"min": 26.1,
-"status": null
-},
-{
-"id": "3448",
-"name": "Brook Lopez",
-"min": 24.4,
-"status": null
-},
-{
-"id": "5254165",
-"name": "Keaton Wagler",
-"min": 21.7,
-"status": null
-},
-{
-"id": "4702352",
-"name": "Kobe Sanders",
-"min": 20.1,
-"status": null
-},
-{
-"id": "5075626",
-"name": "Baba Miller",
-"min": 17.9,
-"status": null
-},
-{
-"id": "4398390",
-"name": "Jalen Pickett",
-"min": 17.0,
-"status": null
-},
-{
-"id": "5106258",
-"name": "Gradey Dick",
-"min": 16.1,
-"status": null
-},
-{
-"id": "5108024",
-"name": "Yanic Konan Niederhauser",
-"min": 15.2,
-"status": null
-},
-{
-"id": "4432170",
-"name": "Isaiah Jackson",
-"min": 14.4,
-"status": null
-},
-{
-"id": "4845363",
-"name": "Cam Christie",
-"min": 11.3,
-"status": null
-},
-{
-"id": "5105832",
-"name": "Nick Martinelli",
-"min": 6.4,
-"status": null
-}
-]
-},
-{
 "id": "3",
 "name": "New Orleans Pelicans",
 "own": -6.37,
-"bpi": -6.785,
-"rating": -6.5,
+"bpi": -6.243,
+"rating": -6.33,
 "off": -1.42,
 "def": -5.08,
 "p_off": -1.87,
@@ -2968,11 +2868,111 @@
 ]
 },
 {
+"id": "12",
+"name": "LA Clippers",
+"own": -6.37,
+"bpi": -6.447,
+"rating": -6.4,
+"off": -3.48,
+"def": -2.89,
+"p_off": -5.38,
+"p_def": -1.43,
+"lineup_adj": 2.19,
+"gtd": null,
+"stars_out": [],
+"lineup": [
+{
+"id": "4396907",
+"name": "Darius Garland",
+"min": 29.5,
+"status": "Out"
+},
+{
+"id": "3913176",
+"name": "Brandon Ingram",
+"min": 29.3,
+"status": null
+},
+{
+"id": "3064290",
+"name": "Aaron Gordon",
+"min": 27.1,
+"status": null
+},
+{
+"id": "4065778",
+"name": "Max Strus",
+"min": 26.1,
+"status": null
+},
+{
+"id": "3448",
+"name": "Brook Lopez",
+"min": 24.4,
+"status": null
+},
+{
+"id": "5254165",
+"name": "Keaton Wagler",
+"min": 21.7,
+"status": null
+},
+{
+"id": "4702352",
+"name": "Kobe Sanders",
+"min": 20.1,
+"status": null
+},
+{
+"id": "5075626",
+"name": "Baba Miller",
+"min": 17.9,
+"status": null
+},
+{
+"id": "4398390",
+"name": "Jalen Pickett",
+"min": 17.0,
+"status": null
+},
+{
+"id": "5106258",
+"name": "Gradey Dick",
+"min": 16.1,
+"status": null
+},
+{
+"id": "5108024",
+"name": "Yanic Konan Niederhauser",
+"min": 15.2,
+"status": null
+},
+{
+"id": "4432170",
+"name": "Isaiah Jackson",
+"min": 14.4,
+"status": null
+},
+{
+"id": "4845363",
+"name": "Cam Christie",
+"min": 11.3,
+"status": null
+},
+{
+"id": "5105832",
+"name": "Nick Martinelli",
+"min": 6.4,
+"status": null
+}
+]
+},
+{
 "id": "15",
 "name": "Milwaukee Bucks",
 "own": -8.83,
-"bpi": -8.883,
-"rating": -8.84,
+"bpi": -9.308,
+"rating": -8.97,
 "off": -2.48,
 "def": -6.32,
 "p_off": -1.83,
@@ -3086,8 +3086,8 @@
 "id": "23",
 "name": "Sacramento Kings",
 "own": -10.29,
-"bpi": -10.869,
-"rating": -10.46,
+"bpi": -10.328,
+"rating": -10.3,
 "off": -4.53,
 "def": -5.62,
 "p_off": -4.12,
