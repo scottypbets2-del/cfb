@@ -147,7 +147,7 @@ def main():
         if a["id"] not in d1 and h["id"] not in d1:
             continue
         lv = live.get(e["id"], {})
-        state = lv.get("state") or e["state"]
+        state = lv.get("state") or ("post" if e.get("completed") else e["state"])
         done = lv.get("completed", e["completed"])
         sc = lv.get("scores") or {}
         side = lambda t, won: {"id": t["id"], "short": t["short"] or t["loc"], "rank": t["rank"], "d1": t["id"] in d1,
