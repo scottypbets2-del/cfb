@@ -1217,7 +1217,7 @@
    "away_id": "82",
    "home_id": "93",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -14.3,
    "model_total": 151.16,
@@ -1230,7 +1230,9 @@
    "why": [
     "Model: Murray St -14.3 \u00b7 Market: Murray St -11.5 \u00b7 Difference 2.8",
     "ATS this season: UIC 4-7, Murray St 9-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "64-102"
   },
   {
    "id": "401922522",
@@ -1671,7 +1673,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:16+00:00",
+ "updated": "2026-12-30T03:18+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
