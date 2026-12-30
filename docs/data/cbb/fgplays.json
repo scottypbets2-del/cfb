@@ -1770,7 +1770,7 @@
    "away_id": "218",
    "home_id": "242",
    "posted": "2026-12-30T14:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -1.1,
    "model_total": 158.76,
@@ -1782,7 +1782,9 @@
    "why": [
     "Model total 158.8 \u00b7 Market 152.5 \u00b7 Difference 6.3",
     "O/U this season: Temple 7-5, Rice 8-3"
-   ]
+   ],
+   "result": -2.2,
+   "final": "59-60"
   },
   {
    "id": "401921291",
@@ -2357,9 +2359,29 @@
     "Model total 164.8 \u00b7 Market 157 \u00b7 Difference 7.8",
     "O/U this season: Stetson 8-4, Little Rock 9-3"
    ]
+  },
+  {
+   "id": "401911577",
+   "date": "2026-12-31T02:00Z",
+   "game": "Morehead St @ UT Martin",
+   "away_id": "2413",
+   "home_id": "2630",
+   "posted": "2026-12-30T21:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.4,
+   "model_total": 149.61,
+   "market": "total",
+   "side": "over",
+   "line": 142.5,
+   "pick": "Over 142.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 149.6 \u00b7 Market 142.5 \u00b7 Difference 7.1"
+   ]
   }
  ],
- "updated": "2026-12-30T20:59+00:00",
+ "updated": "2026-12-30T21:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

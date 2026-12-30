@@ -660,9 +660,46 @@
     "1st-half ATS this season: VCU 3-9, St Bonaventure 8-5",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401911563",
+   "date": "2026-12-31T02:00Z",
+   "game": "Lindenwood @ SIUE",
+   "away_id": "2815",
+   "home_id": "2565",
+   "posted": "2026-12-30T21:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2815",
+   "pick": "Lindenwood 1H",
+   "why": [
+    "1st-half ATS this season: Lindenwood 7-3, SIUE 3-6",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401911563",
+   "date": "2026-12-31T02:00Z",
+   "game": "Lindenwood @ SIUE",
+   "away_id": "2815",
+   "home_id": "2565",
+   "posted": "2026-12-30T21:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Lindenwood 4-6, SIUE 3-6",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-30T20:59+00:00",
+ "updated": "2026-12-30T21:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
