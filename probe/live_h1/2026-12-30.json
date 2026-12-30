@@ -2684,6 +2684,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T20:57:30+00:00",
+    "mins_to_ko": 2.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "California Golden Bears": [
+        2.0,
+        -105
+       ],
+       "North Carolina Tar Heels": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T20:57:14Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        2.0,
+        -105
+       ],
+       "North Carolina Tar Heels": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T20:56:47Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        2.5,
+        -107
+       ],
+       "North Carolina Tar Heels": [
+        -2.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T20:56:47Z",
+      "total": {
+       "Over": [
+        73.5,
+        -116
+       ],
+       "Under": [
+        73.5,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        2.0,
+        -105
+       ],
+       "North Carolina Tar Heels": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T20:57:19Z",
+      "total": {
+       "Over": [
+        73.0,
+        -115
+       ],
+       "Under": [
+        73.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2791,6 +2889,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T20:57:30+00:00",
+    "mins_to_ko": 2.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.5,
+        -110
+       ],
+       "Seton Hall Pirates": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T20:57:00Z",
+      "total": {
+       "Over": [
+        60.5,
+        -105
+       ],
+       "Under": [
+        60.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.5,
+        -110
+       ],
+       "Seton Hall Pirates": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T20:56:47Z",
+      "total": {
+       "Over": [
+        60.5,
+        -105
+       ],
+       "Under": [
+        60.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.0,
+        -107
+       ],
+       "Seton Hall Pirates": [
+        3.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T20:56:52Z",
+      "total": {
+       "Over": [
+        60.0,
+        -111
+       ],
+       "Under": [
+        60.0,
+        -109
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -3.0,
+        -115
+       ],
+       "Seton Hall Pirates": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T20:56:45Z",
+      "total": {
+       "Over": [
+        60.0,
+        -115
+       ],
+       "Under": [
+        60.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2817,6 +3013,35 @@
        ]
       },
       "updated": "2026-12-30T20:54:35Z",
+      "total": {
+       "Over": [
+        62.5,
+        -120
+       ],
+       "Under": [
+        62.5,
+        100
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T20:57:30+00:00",
+    "mins_to_ko": 2.5,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Lafayette Leopards": [
+        -0.5,
+        100
+       ],
+       "Navy Midshipmen": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-30T20:56:55Z",
       "total": {
        "Over": [
         62.5,
