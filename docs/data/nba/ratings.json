@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T01:59+00:00",
+"updated": "2026-12-30T02:14+00:00",
 "date": "2026-12-29",
 "hca": 1.209,
 "b2b": 3.249,
@@ -239,24 +239,10 @@
 "rating": 6.76,
 "off": 3.94,
 "def": 3.08,
-"p_off": 2.9,
-"p_def": 4.95,
-"lineup_adj": -1.57,
-"gtd": {
-"players": [
-"Tari Eason"
-],
-"in": {
-"p_off": 3.083,
-"p_def": 4.85,
-"lineup_adj": -2.247
-},
-"out": {
-"p_off": 2.705,
-"p_def": 5.052,
-"lineup_adj": -0.826
-}
-},
+"p_off": 2.71,
+"p_def": 5.05,
+"lineup_adj": -0.83,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -293,7 +279,7 @@
 "id": "4433192",
 "name": "Tari Eason",
 "min": 24.7,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "2990992",
