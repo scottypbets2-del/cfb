@@ -21,7 +21,7 @@ for f in glob.glob(os.path.join(ROOT, "data", "history", f"{LG}_20*.json")):
 recent = [e for e in hist.values() if e["date"] and e["date"] >= (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=10)).isoformat()]
 
 n = 0
-for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "*.json")))[-7:]:
+for f in sorted(glob.glob(os.path.join(ROOT, "probe", "live_h1", "20*.json")))[-7:]:
     for g in json.load(open(f)).values():
         if g.get("sport") != {"nba": "basketball_nba", "cfb": "americanfootball_ncaaf"}.get(LG, "basketball_ncaab"):
             continue
