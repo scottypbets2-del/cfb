@@ -398,5 +398,21 @@
   "home": "Utah Jazz",
   "kickoff": "2026-12-31T02:10:00Z",
   "snaps": []
+ },
+ "9391e1cfef8d16e9f36568a37301f825": {
+  "sport": "basketball_nba",
+  "game": "Houston Rockets @ Golden State Warriors",
+  "away": "Houston Rockets",
+  "home": "Golden State Warriors",
+  "kickoff": "2026-12-31T03:10:00Z",
+  "snaps": []
+ },
+ "2067f17f6f4960ab53cebd83111bac60": {
+  "sport": "basketball_nba",
+  "game": "Philadelphia 76ers @ Phoenix Suns",
+  "away": "Philadelphia 76ers",
+  "home": "Phoenix Suns",
+  "kickoff": "2026-12-31T02:10:00Z",
+  "snaps": []
  }
 }
