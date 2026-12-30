@@ -1986,6 +1986,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T01:06:12+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -115
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:02:07Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:30Z",
+      "total": {
+       "Over": [
+        71.0,
+        -105
+       ],
+       "Under": [
+        71.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        71.0,
+        -105
+       ],
+       "Under": [
+        71.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -113
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:05:50Z",
+      "total": {
+       "Over": [
+        70.5,
+        -112
+       ],
+       "Under": [
+        70.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2829,7 +2927,106 @@
   "away": "Miami Heat",
   "home": "Dallas Mavericks",
   "kickoff": "2026-12-30T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T01:06:12+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Dallas Mavericks": [
+        1.0,
+        -105
+       ],
+       "Miami Heat": [
+        -1.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:05:56Z",
+      "total": {
+       "Over": [
+        118.5,
+        -115
+       ],
+       "Under": [
+        118.5,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Dallas Mavericks": [
+        1.0,
+        -110
+       ],
+       "Miami Heat": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:04:06Z",
+      "total": {
+       "Over": [
+        118.5,
+        -110
+       ],
+       "Under": [
+        118.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Dallas Mavericks": [
+        1.0,
+        -105
+       ],
+       "Miami Heat": [
+        -1.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:06:08Z",
+      "total": {
+       "Over": [
+        118.5,
+        -115
+       ],
+       "Under": [
+        118.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Dallas Mavericks": [
+        1.0,
+        -106
+       ],
+       "Miami Heat": [
+        -1.0,
+        -106
+       ]
+      },
+      "updated": "2026-12-30T01:05:51Z",
+      "total": {
+       "Over": [
+        118.5,
+        -109
+       ],
+       "Under": [
+        118.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0fbfb5212bfa372cab98c23f8177d015": {
   "sport": "basketball_nba",
@@ -2837,7 +3034,106 @@
   "away": "San Antonio Spurs",
   "home": "Memphis Grizzlies",
   "kickoff": "2026-12-30T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T01:06:12+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Memphis Grizzlies": [
+        3.0,
+        -115
+       ],
+       "San Antonio Spurs": [
+        -3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:05:16Z",
+      "total": {
+       "Over": [
+        112.5,
+        -110
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Memphis Grizzlies": [
+        3.0,
+        -115
+       ],
+       "San Antonio Spurs": [
+        -3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:06:08Z",
+      "total": {
+       "Over": [
+        112.5,
+        -110
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Memphis Grizzlies": [
+        2.5,
+        -108
+       ],
+       "San Antonio Spurs": [
+        -2.5,
+        -104
+       ]
+      },
+      "updated": "2026-12-30T01:05:45Z",
+      "total": {
+       "Over": [
+        112.5,
+        -106
+       ],
+       "Under": [
+        112.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Memphis Grizzlies": [
+        2.5,
+        -110
+       ],
+       "San Antonio Spurs": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:05:06Z",
+      "total": {
+       "Over": [
+        112.5,
+        -110
+       ],
+       "Under": [
+        112.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0e023bf1f7ff2a61820cef4bd15c82ba": {
   "sport": "basketball_nba",
@@ -2845,7 +3141,106 @@
   "away": "Milwaukee Bucks",
   "home": "Oklahoma City Thunder",
   "kickoff": "2026-12-30T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T01:06:12+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.0,
+        -105
+       ],
+       "Oklahoma City Thunder": [
+        -7.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T01:05:32Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.5,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:05:30Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.5,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        -7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T01:06:08Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.5,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        -7.5,
+        -102
+       ]
+      },
+      "updated": "2026-12-30T01:05:12Z",
+      "total": {
+       "Over": [
+        111.0,
+        -103
+       ],
+       "Under": [
+        111.0,
+        -111
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "aac71b496263ce2637259cbac589d7bd": {
   "sport": "basketball_nba",
