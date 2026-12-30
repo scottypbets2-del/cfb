@@ -51,20 +51,23 @@
    "away_id": "17",
    "home_id": "22",
    "posted": "2026-12-30T02:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "away",
    "team_id": "17",
-   "pick": "Nets 1H",
+   "pick": "Nets 1H +5",
    "why": [
     "1st-half ATS this season: Nets 17-12, Trail Blazers 12-19",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 5.0,
+   "result": -1.1,
+   "final": "Half 58-71"
   }
  ],
- "updated": "2026-12-30T15:32+00:00",
+ "updated": "2026-12-30T16:10+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,

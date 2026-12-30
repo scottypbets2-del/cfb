@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T16:03+00:00",
+"updated": "2026-12-30T16:10+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 106,
+"injured_listed": 107,
 "teams": [
 {
 "id": "2",
@@ -2678,23 +2678,23 @@
 "rating": -5.56,
 "off": -1.61,
 "def": -3.53,
-"p_off": -1.6,
-"p_def": -2.82,
-"lineup_adj": -0.98,
+"p_off": -1.61,
+"p_def": -2.83,
+"lineup_adj": -0.97,
 "gtd": {
 "players": [
 "Kyshawn George",
 "Will Riley"
 ],
 "in": {
-"p_off": -2.142,
-"p_def": -2.395,
-"lineup_adj": 0.236
+"p_off": -2.152,
+"p_def": -2.402,
+"lineup_adj": 0.246
 },
 "out": {
-"p_off": -0.905,
-"p_def": -3.363,
-"lineup_adj": -2.529
+"p_off": -0.91,
+"p_def": -3.378,
+"lineup_adj": -2.532
 }
 },
 "stars_out": [],

@@ -1562,7 +1562,7 @@
    "away_id": "43",
    "home_id": "2539",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -5.5,
    "model_total": 135.91,
@@ -1574,7 +1574,9 @@
    "why": [
     "Model total 135.9 \u00b7 Market 136 \u00b7 Difference 0.1",
     "O/U this season: Yale 4-7, San Francisco 5-9"
-   ]
+   ],
+   "result": -1.1,
+   "final": "61-77"
   },
   {
    "id": "401917594",
@@ -1583,7 +1585,7 @@
    "away_id": "2492",
    "home_id": "2351",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 0.2,
    "model_total": 151.67,
@@ -1595,7 +1597,9 @@
    "why": [
     "Model total 151.7 \u00b7 Market 148 \u00b7 Difference 3.7",
     "O/U this season: Pepperdine 5-7, LMU 6-8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "77-80"
   },
   {
    "id": "401911464",
@@ -1604,7 +1608,7 @@
    "away_id": "2571",
    "home_id": "2440",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -14.0,
    "model_total": 156.61,
@@ -1615,7 +1619,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 156.6 \u00b7 Market 149 \u00b7 Difference 7.6"
-   ]
+   ],
+   "result": 1.0,
+   "final": "64-86"
   },
   {
    "id": "401911344",
@@ -1624,7 +1630,7 @@
    "away_id": "2005",
    "home_id": "254",
    "posted": "2026-12-30T00:59+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -9.5,
    "model_total": 161.49,
@@ -1637,7 +1643,9 @@
    "why": [
     "Model: Utah -9.5 \u00b7 Market: Utah -12 \u00b7 Difference 2.5",
     "ATS this season: Air Force 7-4, Utah 3-10"
-   ]
+   ],
+   "result": 1.0,
+   "final": "98-95"
   },
   {
    "id": "401906768",
@@ -1897,9 +1905,71 @@
     "Model total 154.3 \u00b7 Market 149.5 \u00b7 Difference 4.8",
     "O/U this season: Chattanooga 4-6, W Carolina 4-6"
    ]
+  },
+  {
+   "id": "401921891",
+   "date": "2026-12-30T21:00Z",
+   "game": "Oregon @ Ohio State",
+   "away_id": "2483",
+   "home_id": "194",
+   "posted": "2026-12-30T16:10+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.8,
+   "model_total": 163.15,
+   "market": "total",
+   "side": "over",
+   "line": 160.5,
+   "pick": "Over 160.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 163.2 \u00b7 Market 160.5 \u00b7 Difference 2.7",
+    "O/U this season: Oregon 9-3, Ohio State 8-6"
+   ]
+  },
+  {
+   "id": "401921248",
+   "date": "2026-12-30T21:00Z",
+   "game": "Lafayette @ Navy",
+   "away_id": "322",
+   "home_id": "2426",
+   "posted": "2026-12-30T16:10+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.2,
+   "model_total": 141.47,
+   "market": "total",
+   "side": "over",
+   "line": 133.5,
+   "pick": "Over 133.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 141.5 \u00b7 Market 133.5 \u00b7 Difference 8.0"
+   ]
+  },
+  {
+   "id": "401920580",
+   "date": "2026-12-30T21:00Z",
+   "game": "Seton Hall @ DePaul",
+   "away_id": "2550",
+   "home_id": "305",
+   "posted": "2026-12-30T16:10+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.1,
+   "model_total": 132.75,
+   "market": "total",
+   "side": "under",
+   "line": 129.5,
+   "pick": "Under 129.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 132.8 \u00b7 Market 129.5 \u00b7 Difference 3.2",
+    "O/U this season: Seton Hall 6-8, DePaul 3-10"
+   ]
   }
  ],
- "updated": "2026-12-30T15:32+00:00",
+ "updated": "2026-12-30T16:10+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

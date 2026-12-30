@@ -110,20 +110,23 @@
    "away_id": "248",
    "home_id": "2483",
    "posted": "2026-12-29T21:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "away",
    "team_id": "248",
-   "pick": "Houston 1H",
+   "pick": "Houston 1H +3.5",
    "why": [
     "1st-half ATS this season: Houston 8-4, Oregon 5-7",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 3.5,
+   "result": -1.1,
+   "final": "Half 10-17"
   }
  ],
- "updated": "2026-12-30T15:32+00:00",
+ "updated": "2026-12-30T16:10+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
