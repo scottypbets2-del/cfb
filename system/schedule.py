@@ -69,7 +69,7 @@ def main():
         side = lambda c: {"id": c["id"], "short": c.get("short"), "rank": c.get("rank"),
                           "score": lv.get("scores", {}).get(c["id"], c.get("score")), "winner": c.get("winner")}
         g = {"id": e["id"], "date": e["date"], "wk": "Bowls" if e.get("stype") == 3 else f'Week {e.get("week")}', "neutral": e.get("neutral"), "note": e.get("note"), "tv": e.get("tv"),
-             "state": lv.get("state") or e.get("state"), "completed": lv.get("completed", e.get("completed")),
+             "state": lv.get("state") or ("post" if e.get("completed") else e.get("state")), "completed": lv.get("completed", e.get("completed")),
              "detail": lv.get("detail") or e.get("detail"), "away": side(a), "home": side(h)}
         d = lines.get(e["id"]) or {}
         hs = d.get(h["id"], -d[a["id"]] if a["id"] in d else None)
