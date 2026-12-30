@@ -103,6 +103,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T16:33:25+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Auburn Tigers": [
+        -8.0,
+        -115
+       ],
+       "Louisville Cardinals": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T16:27:20Z",
+      "total": {
+       "Over": [
+        26.5,
+        -125
+       ],
+       "Under": [
+        26.5,
+        105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Auburn Tigers": [
+        -8.0,
+        -115
+       ],
+       "Louisville Cardinals": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T16:32:58Z",
+      "total": {
+       "Over": [
+        26.5,
+        -120
+       ],
+       "Under": [
+        26.5,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Auburn Tigers": [
+        -7.5,
+        -112
+       ],
+       "Louisville Cardinals": [
+        7.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T16:33:21Z",
+      "total": {
+       "Over": [
+        24.5,
+        -135
+       ],
+       "Under": [
+        24.5,
+        111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Auburn Tigers": [
+        -7.5,
+        -117
+       ],
+       "Louisville Cardinals": [
+        7.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-30T16:32:04Z",
+      "total": {
+       "Over": [
+        24.5,
+        -135
+       ],
+       "Under": [
+        24.5,
+        115
+       ]
+      }
+     }
+    }
    }
   ]
  },
