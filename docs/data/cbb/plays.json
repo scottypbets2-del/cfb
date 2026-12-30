@@ -1106,7 +1106,7 @@
    "half": "Virginia 32, Clemson 36",
    "posted": "2026-12-29T17:53+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "228",
    "pick": "Clemson 2H",
@@ -1119,7 +1119,10 @@
     "1H: Clemson covered by 10 (Virginia 32, Clemson 36, Virginia -6)",
     "Table \"Cover by 10\": 503-444, +14.6u \u2192 ride",
     "2H ATS: Clemson 8-5, Virginia 5-7"
-   ]
+   ],
+   "h2_line": 7.5,
+   "final": "74-65",
+   "result": -2.2
   },
   {
    "id": "401919855",
@@ -1130,7 +1133,7 @@
    "half": "Stonehill 24, Dartmouth 21",
    "posted": "2026-12-29T20:47+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "284",
    "pick": "Stonehill 2H",
@@ -1142,7 +1145,10 @@
     "1H: Stonehill covered by 6.5 (Stonehill 24, Dartmouth 21, Stonehill +3.5)",
     "Table \"Cover by 6.5\": 797-709, +17.1u \u2192 ride",
     "2H ATS: Stonehill 5-4, Dartmouth 4-6"
-   ]
+   ],
+   "h2_line": 5.5,
+   "final": "55-47",
+   "result": 1
   },
   {
    "id": "401913534",
@@ -1153,7 +1159,7 @@
    "half": "Seattle U 28, Illinois 51",
    "posted": "2026-12-30T00:59+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "356",
    "pick": "Illinois 2H",
@@ -1165,7 +1171,10 @@
     "1H: Illinois covered by 7 (Seattle U 28, Illinois 51, Seattle U +16)",
     "Table \"Cover by 7\": 676-578, +40.2u \u2192 ride",
     "2H ATS: Illinois 7-4, Seattle U 10-3"
-   ]
+   ],
+   "h2_line": -12,
+   "final": "76-99",
+   "result": -1.1
   },
   {
    "id": "401906859",
@@ -1176,7 +1185,7 @@
    "half": "Norfolk St 44, Tennessee 38",
    "posted": "2026-12-30T00:59+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2450",
    "pick": "Norfolk St 2H",
@@ -1188,7 +1197,10 @@
     "1H: Norfolk St covered by 22.5 (Norfolk St 44, Tennessee 38, Norfolk St +16.5)",
     "Table \"Cover by 22.5\": 51-39, +8.1u \u2192 ride",
     "2H ATS: Norfolk St 4-9, Tennessee 7-4"
-   ]
+   ],
+   "h2_line": 15.5,
+   "final": "62-80",
+   "result": -1.1
   },
   {
    "id": "401916302",
@@ -1199,7 +1211,7 @@
    "half": "Radford 21, Maryland 35",
    "posted": "2026-12-30T00:59+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1210,7 +1222,10 @@
    "why": [
     "1H: Under by 12.5 (56 pts vs 68.5)",
     "2H O/U: Radford 5-3, Maryland 10-2"
-   ]
+   ],
+   "h2_line": 73,
+   "final": "53-70",
+   "result": -1.1
   },
   {
    "id": "401922521",
@@ -1221,7 +1236,7 @@
    "half": "Drake 26, Indiana St 29",
    "posted": "2026-12-30T00:59+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1233,9 +1248,12 @@
     "1H: Under by 11 (55 pts vs 66)",
     "Table \"Under by 11\": O 284 - U 231, +29.9u",
     "2H O/U: Drake 6-6, Indiana St 5-7"
-   ]
+   ],
+   "h2_line": 73,
+   "final": "66-74",
+   "result": 1
   }
  ],
- "updated": "2026-12-30T00:59+00:00",
+ "updated": "2026-12-30T16:20+00:00",
  "season": 2026
 }
