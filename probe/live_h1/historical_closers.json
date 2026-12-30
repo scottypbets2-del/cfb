@@ -124,5 +124,115 @@
   "total": 114.5,
   "flip": false,
   "book": "betonlineag"
+ },
+ "070de947c89536de31993d3914742500": {
+  "away": "Seattle Redhawks",
+  "home": "Illinois Fighting Illini",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": 16.0,
+  "total": 81.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "ea1d74f219cf53aeb9855223398917da": {
+  "away": "Norfolk St Spartans",
+  "home": "Tennessee Volunteers",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": 16.5,
+  "total": 66.5,
+  "flip": false,
+  "book": "bovada"
+ },
+ "601b196e9b664b194e2ec3718a77dbfb": {
+  "away": "South Carolina St Bulldogs",
+  "home": "South Carolina Gamecocks",
+  "kickoff": "2026-12-29T23:01:13Z",
+  "spread_away": 14.5,
+  "total": 66.5,
+  "flip": false,
+  "book": "bovada"
+ },
+ "32b9775f096e2a7e0f7c41d7e35d20de": {
+  "away": "Syracuse Orange",
+  "home": "Florida St Seminoles",
+  "kickoff": "2026-12-29T23:01:37Z",
+  "spread_away": -0.5,
+  "total": 72.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "869b6bd4addbc48bf1444c216ccffe09": null,
+ "ad3fc7deb612309e97a2a69a9e70594c": {
+  "away": "Radford Highlanders",
+  "home": "Maryland Terrapins",
+  "kickoff": "2026-12-29T23:31:27Z",
+  "spread_away": 11.5,
+  "total": 68.5,
+  "flip": false,
+  "book": "bovada"
+ },
+ "59ef96d3af11c50b6dfdba375bd716e2": {
+  "away": "Fairleigh Dickinson Knights",
+  "home": "Villanova Wildcats",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": 15.5,
+  "total": 69.5,
+  "flip": false,
+  "book": "bovada"
+ },
+ "3f552bb911233527cf368212bb4ad74a": {
+  "away": "Quinnipiac Bobcats",
+  "home": "Rider Broncs",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": -3.5,
+  "total": 65.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "a419c69099277bf2919715fd240568e1": {
+  "away": "Siena Saints",
+  "home": "Fairfield Stags",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": -2.0,
+  "total": 79.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "20771563994268bfbb649e8dd712c370": {
+  "away": "Northern Iowa Panthers",
+  "home": "Belmont Bruins",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": 3.5,
+  "total": 68.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "bcdb3f90ebb8b7b78c46142973483a86": {
+  "away": "Drake Bulldogs",
+  "home": "Indiana St Sycamores",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": -2.0,
+  "total": 66.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "d261f44b7731c19d82ff0e7c0e6d5bf7": {
+  "away": "Marist Red Foxes",
+  "home": "Mt. St. Mary's Mountaineers",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": -1.0,
+  "total": 60.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "6688e77371778ceffe39287aae615527": null,
+ "e4a173ceedb6f9421a2c066a9df5c45b": {
+  "away": "North Florida Ospreys",
+  "home": "Georgia Bulldogs",
+  "kickoff": "2026-12-30T00:00:00Z",
+  "spread_away": 13.5,
+  "total": 80.5,
+  "flip": false,
+  "book": "bovada"
  }
 }

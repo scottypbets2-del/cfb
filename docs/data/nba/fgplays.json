@@ -336,9 +336,99 @@
    ],
    "result": -1.1,
    "final": "119-117"
+  },
+  {
+   "stars_out": [],
+   "id": "401910214",
+   "date": "2026-12-30T01:00Z",
+   "game": "Heat @ Mavericks",
+   "away_id": "14",
+   "home_id": "6",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -3.4,
+   "model_total": 234.66,
+   "market": "spread",
+   "side": "home",
+   "team_id": "6",
+   "line": 2.0,
+   "pick": "Mavericks +2",
+   "system": "Master Play",
+   "why": [
+    "Model: Mavericks -3.4 \u00b7 Market: Heat -2 \u00b7 Difference 5.4",
+    "ATS this season: Heat 12-20, Mavericks 19-10"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910215",
+   "date": "2026-12-30T01:00Z",
+   "game": "Spurs @ Grizzlies",
+   "away_id": "24",
+   "home_id": "29",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 6.2,
+   "model_total": 213.56,
+   "market": "spread",
+   "side": "home",
+   "team_id": "29",
+   "line": 5.5,
+   "pick": "Grizzlies +5.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Spurs -6.2 \u00b7 Market: Spurs -5.5 \u00b7 Difference 0.7",
+    "ATS this season: Spurs 15-20, Grizzlies 22-12"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910215",
+   "date": "2026-12-30T01:00Z",
+   "game": "Spurs @ Grizzlies",
+   "away_id": "24",
+   "home_id": "29",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 6.2,
+   "model_total": 213.56,
+   "market": "total",
+   "side": "under",
+   "line": 219.0,
+   "pick": "Under 219",
+   "system": "Master Play",
+   "why": [
+    "Model total 213.6 \u00b7 Market 219 \u00b7 Difference 5.4",
+    "O/U this season: Spurs 13-21, Grizzlies 13-19"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910216",
+   "date": "2026-12-30T01:00Z",
+   "game": "Bucks @ Thunder",
+   "away_id": "15",
+   "home_id": "25",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -13.1,
+   "model_total": 225.84,
+   "market": "total",
+   "side": "over",
+   "line": 226.5,
+   "pick": "Over 226.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 225.8 \u00b7 Market 226.5 \u00b7 Difference 0.7",
+    "O/U this season: Bucks 17-15, Thunder 18-13"
+   ]
   }
  ],
- "updated": "2026-12-29T21:17+00:00",
+ "updated": "2026-12-30T00:59+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

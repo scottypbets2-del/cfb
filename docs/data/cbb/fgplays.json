@@ -600,7 +600,7 @@
    "away_id": "2065",
    "home_id": "2132",
    "posted": "2026-12-29T17:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -18.3,
    "model_total": 149.72,
@@ -612,7 +612,9 @@
    "why": [
     "Model total 149.7 \u00b7 Market 147.5 \u00b7 Difference 2.2",
     "O/U this season: Bethune 5-7, Cincinnati 4-9"
-   ]
+   ],
+   "result": -1.1,
+   "final": "59-94"
   },
   {
    "id": "401921092",
@@ -621,7 +623,7 @@
    "away_id": "2154",
    "home_id": "2378",
    "posted": "2026-12-29T18:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -5.0,
    "model_total": 134.11,
@@ -634,7 +636,9 @@
    "why": [
     "Model: UMBC -5.0 \u00b7 Market: UMBC -6 \u00b7 Difference 1.0",
     "ATS this season: Coppin St 9-4, UMBC 4-9"
-   ]
+   ],
+   "result": 1.0,
+   "final": "75-63"
   },
   {
    "id": "401921092",
@@ -643,7 +647,7 @@
    "away_id": "2154",
    "home_id": "2378",
    "posted": "2026-12-29T18:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -5.0,
    "model_total": 134.11,
@@ -655,7 +659,9 @@
    "why": [
     "Model total 134.1 \u00b7 Market 134.5 \u00b7 Difference 0.4",
     "O/U this season: Coppin St 5-9, UMBC 2-11"
-   ]
+   ],
+   "result": -1.1,
+   "final": "75-63"
   },
   {
    "id": "401911318",
@@ -664,7 +670,7 @@
    "away_id": "311",
    "home_id": "225",
    "posted": "2026-12-29T18:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -8.1,
    "model_total": 138.0,
@@ -677,7 +683,9 @@
    "why": [
     "Model: Brown -8.1 \u00b7 Market: Brown -9.5 \u00b7 Difference 1.4",
     "ATS this season: Maine 8-6, Brown 5-7"
-   ]
+   ],
+   "result": -1.1,
+   "final": "46-62"
   },
   {
    "id": "401923321",
@@ -1407,9 +1415,199 @@
    "why": [
     "Model: Boise St -12.8 \u00b7 Market: Boise St -19 \u00b7 Difference 6.2"
    ]
+  },
+  {
+   "id": "401906875",
+   "date": "2026-12-30T01:00Z",
+   "game": "East Texas A&M @ Texas",
+   "away_id": "2837",
+   "home_id": "251",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -31.7,
+   "model_total": 156.62,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2837",
+   "line": 37.5,
+   "pick": "East Texas A&M +37.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Texas -31.7 \u00b7 Market: Texas -37.5 \u00b7 Difference 5.8"
+   ]
+  },
+  {
+   "id": "401909806",
+   "date": "2026-12-30T01:00Z",
+   "game": "Omaha @ Kansas St",
+   "away_id": "2437",
+   "home_id": "2306",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.1,
+   "model_total": 148.6,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2437",
+   "line": 19.5,
+   "pick": "Omaha +19.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Kansas St -14.1 \u00b7 Market: Kansas St -19.5 \u00b7 Difference 5.4"
+   ]
+  },
+  {
+   "id": "401909770",
+   "date": "2026-12-30T01:00Z",
+   "game": "Denver @ Colorado",
+   "away_id": "2172",
+   "home_id": "38",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.5,
+   "model_total": 151.14,
+   "market": "total",
+   "side": "under",
+   "line": 148.0,
+   "pick": "Under 148",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 151.1 \u00b7 Market 148 \u00b7 Difference 3.1",
+    "O/U this season: Denver 5-8, Colorado 5-7"
+   ]
+  },
+  {
+   "id": "401921070",
+   "date": "2026-12-30T03:00Z",
+   "game": "Yale @ San Francisco",
+   "away_id": "43",
+   "home_id": "2539",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.5,
+   "model_total": 135.91,
+   "market": "total",
+   "side": "under",
+   "line": 136.0,
+   "pick": "Under 136",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 135.9 \u00b7 Market 136 \u00b7 Difference 0.1",
+    "O/U this season: Yale 4-7, San Francisco 5-9"
+   ]
+  },
+  {
+   "id": "401917594",
+   "date": "2026-12-30T03:00Z",
+   "game": "Pepperdine @ LMU",
+   "away_id": "2492",
+   "home_id": "2351",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 0.2,
+   "model_total": 151.67,
+   "market": "total",
+   "side": "under",
+   "line": 148.0,
+   "pick": "Under 148",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 151.7 \u00b7 Market 148 \u00b7 Difference 3.7",
+    "O/U this season: Pepperdine 5-7, LMU 6-8"
+   ]
+  },
+  {
+   "id": "401911464",
+   "date": "2026-12-30T03:00Z",
+   "game": "S Dakota St @ Nevada",
+   "away_id": "2571",
+   "home_id": "2440",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.0,
+   "model_total": 156.61,
+   "market": "total",
+   "side": "over",
+   "line": 149.0,
+   "pick": "Over 149",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 156.6 \u00b7 Market 149 \u00b7 Difference 7.6"
+   ]
+  },
+  {
+   "id": "401911344",
+   "date": "2026-12-30T03:00Z",
+   "game": "Air Force @ Utah",
+   "away_id": "2005",
+   "home_id": "254",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -9.5,
+   "model_total": 161.49,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2005",
+   "line": 12.0,
+   "pick": "Air Force +12",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Utah -9.5 \u00b7 Market: Utah -12 \u00b7 Difference 2.5",
+    "ATS this season: Air Force 7-4, Utah 3-10"
+   ]
+  },
+  {
+   "id": "401906768",
+   "date": "2026-12-30T03:00Z",
+   "game": "Samford @ Alabama",
+   "away_id": "2535",
+   "home_id": "333",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -21.9,
+   "model_total": 169.28,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2535",
+   "line": 25.5,
+   "pick": "Samford +25.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Alabama -21.9 \u00b7 Market: Alabama -25.5 \u00b7 Difference 3.6",
+    "ATS this season: Samford 6-4, Alabama 4-9"
+   ]
+  },
+  {
+   "id": "401906768",
+   "date": "2026-12-30T03:00Z",
+   "game": "Samford @ Alabama",
+   "away_id": "2535",
+   "home_id": "333",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -21.9,
+   "model_total": 169.28,
+   "market": "total",
+   "side": "over",
+   "line": 169.0,
+   "pick": "Over 169",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 169.3 \u00b7 Market 169 \u00b7 Difference 0.3",
+    "O/U this season: Samford 6-4, Alabama 8-5"
+   ]
   }
  ],
- "updated": "2026-12-29T21:17+00:00",
+ "updated": "2026-12-30T00:59+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

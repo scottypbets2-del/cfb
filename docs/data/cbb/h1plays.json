@@ -375,24 +375,6 @@
    ]
   },
   {
-   "id": "401909770",
-   "date": "2026-12-30T01:00Z",
-   "game": "Denver @ Colorado",
-   "away_id": "2172",
-   "home_id": "38",
-   "posted": "2026-12-29T20:48+00:00",
-   "status": "pending",
-   "units": 1,
-   "system": "1st Half System",
-   "market": "total",
-   "side": "under",
-   "pick": "1H Under",
-   "why": [
-    "1st-half O/U this season: Denver 3-9, Colorado 5-7",
-    "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
-  },
-  {
    "id": "401920805",
    "date": "2026-12-30T01:30Z",
    "game": "Morgan St @ Auburn",
@@ -486,7 +468,7 @@
    ]
   }
  ],
- "updated": "2026-12-29T21:17+00:00",
+ "updated": "2026-12-30T00:59+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

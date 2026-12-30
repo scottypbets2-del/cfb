@@ -980,7 +980,7 @@
    "half": "Washington St 29, LSU 44",
    "posted": "2026-12-29T01:49+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "99",
    "pick": "LSU 2H",
@@ -992,7 +992,10 @@
     "1H: LSU covered by 4 (Washington St 29, LSU 44, Washington St +11)",
     "Table \"Cover by 4\": 854-741, +38.9u \u2192 ride",
     "2H ATS: LSU 8-4, Washington St 6-7"
-   ]
+   ],
+   "h2_line": -8.5,
+   "final": "63-86",
+   "result": -1.1
   },
   {
    "id": "401921138",
@@ -1003,7 +1006,7 @@
    "half": "Miss Valley St 26, Texas Tech 45",
    "posted": "2026-12-29T01:49+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2400",
    "pick": "Miss Valley St 2H",
@@ -1014,7 +1017,10 @@
    "why": [
     "1H: Miss Valley St covered by 3.5 (Miss Valley St 26, Texas Tech 45, Miss Valley St +22.5)",
     "2H ATS: Miss Valley St 6-3, Texas Tech 3-9"
-   ]
+   ],
+   "h2_line": 16,
+   "final": "55-93",
+   "result": -1.1
   },
   {
    "id": "401921138",
@@ -1025,7 +1031,7 @@
    "half": "Miss Valley St 26, Texas Tech 45",
    "posted": "2026-12-29T01:49+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -1036,7 +1042,10 @@
    "why": [
     "1H: Over by 7.5 (71 pts vs 63.5)",
     "2H O/U: Miss Valley St 1-7, Texas Tech 2-9"
-   ]
+   ],
+   "h2_line": 69.5,
+   "final": "55-93",
+   "result": -1.1
   },
   {
    "id": "401911400",
@@ -1047,7 +1056,7 @@
    "half": "Gardner-Webb 29, Kentucky 39",
    "posted": "2026-12-29T01:49+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2241",
    "pick": "Gardner-Webb 2H",
@@ -1058,7 +1067,10 @@
    "why": [
     "1H: Gardner-Webb covered by 7.5 (Gardner-Webb 29, Kentucky 39, Gardner-Webb +17.5)",
     "2H ATS: Gardner-Webb 6-4, Kentucky 5-8"
-   ]
+   ],
+   "h2_line": 14.5,
+   "final": "60-73",
+   "result": 1
   },
   {
    "id": "401917946",
@@ -1069,7 +1081,7 @@
    "half": "Stetson 37, C Arkansas 39",
    "posted": "2026-12-29T01:49+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -1080,7 +1092,10 @@
    "why": [
     "1H: Over by 1.5 (76 pts vs 74.5)",
     "2H O/U: Stetson 3-5, C Arkansas 3-5"
-   ]
+   ],
+   "h2_line": 82,
+   "final": "77-79",
+   "result": 1
   },
   {
    "id": "401918095",
@@ -1128,8 +1143,99 @@
     "Table \"Cover by 6.5\": 797-709, +17.1u \u2192 ride",
     "2H ATS: Stonehill 5-4, Dartmouth 4-6"
    ]
+  },
+  {
+   "id": "401913534",
+   "date": "2026-12-30T00:00Z",
+   "game": "Seattle U @ Illinois",
+   "away_id": "2547",
+   "home_id": "356",
+   "half": "Seattle U 28, Illinois 51",
+   "posted": "2026-12-30T00:59+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "356",
+   "pick": "Illinois 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Illinois covered by 7 (Seattle U 28, Illinois 51, Seattle U +16)",
+    "Table \"Cover by 7\": 676-578, +40.2u \u2192 ride",
+    "2H ATS: Illinois 7-4, Seattle U 10-3"
+   ]
+  },
+  {
+   "id": "401906859",
+   "date": "2026-12-30T00:00Z",
+   "game": "Norfolk St @ Tennessee",
+   "away_id": "2450",
+   "home_id": "2633",
+   "half": "Norfolk St 44, Tennessee 38",
+   "posted": "2026-12-30T00:59+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2450",
+   "pick": "Norfolk St 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Norfolk St covered by 22.5 (Norfolk St 44, Tennessee 38, Norfolk St +16.5)",
+    "Table \"Cover by 22.5\": 51-39, +8.1u \u2192 ride",
+    "2H ATS: Norfolk St 4-9, Tennessee 7-4"
+   ]
+  },
+  {
+   "id": "401916302",
+   "date": "2026-12-29T23:30Z",
+   "game": "Radford @ Maryland",
+   "away_id": "2515",
+   "home_id": "120",
+   "half": "Radford 21, Maryland 35",
+   "posted": "2026-12-30T00:59+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 12.5 (56 pts vs 68.5)",
+    "2H O/U: Radford 5-3, Maryland 10-2"
+   ]
+  },
+  {
+   "id": "401922521",
+   "date": "2026-12-30T00:00Z",
+   "game": "Drake @ Indiana St",
+   "away_id": "2181",
+   "home_id": "282",
+   "half": "Drake 26, Indiana St 29",
+   "posted": "2026-12-30T00:59+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Under by 11 (55 pts vs 66)",
+    "Table \"Under by 11\": O 284 - U 231, +29.9u",
+    "2H O/U: Drake 6-6, Indiana St 5-7"
+   ]
   }
  ],
- "updated": "2026-12-29T21:17+00:00",
+ "updated": "2026-12-30T00:59+00:00",
  "season": 2026
 }

@@ -1,6 +1,51 @@
 {
- "plays": [],
- "updated": "2026-12-29T21:17+00:00",
+ "plays": [
+  {
+   "id": "401893024",
+   "date": "2026-12-30T01:00Z",
+   "game": "Golden Knights @ Blackhawks",
+   "away": "Golden Knights",
+   "home": "Blackhawks",
+   "away_id": "37",
+   "home_id": "4",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Rest Edge",
+   "market": "moneyline",
+   "side": "home",
+   "team_id": "4",
+   "price": 136,
+   "pick": "Blackhawks ML +136",
+   "check": "n/a",
+   "why": [
+    "Golden Knights on the 2nd night of a back-to-back; Blackhawks did not play yesterday"
+   ]
+  },
+  {
+   "id": "401893025",
+   "date": "2026-12-30T01:00Z",
+   "game": "Sharks @ Flames",
+   "away": "Sharks",
+   "home": "Flames",
+   "away_id": "18",
+   "home_id": "3",
+   "posted": "2026-12-30T00:59+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Rest Edge",
+   "market": "moneyline",
+   "side": "home",
+   "team_id": "3",
+   "price": -132,
+   "pick": "Flames ML -132",
+   "check": "n/a",
+   "why": [
+    "Sharks on the 2nd night of a back-to-back; Flames did not play yesterday"
+   ]
+  }
+ ],
+ "updated": "2026-12-30T00:59+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,

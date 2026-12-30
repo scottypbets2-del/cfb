@@ -89,16 +89,19 @@
    "away_id": "151",
    "home_id": "2579",
    "posted": "2026-12-29T16:52+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 24",
    "why": [
     "1st-half O/U this season: East Carolina 4-7, South Carolina 5-7",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 24.0,
+   "result": -1.1,
+   "final": "Half 24-21"
   },
   {
    "id": "401874426",
@@ -120,7 +123,7 @@
    ]
   }
  ],
- "updated": "2026-12-29T21:17+00:00",
+ "updated": "2026-12-30T00:59+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

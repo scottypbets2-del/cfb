@@ -1313,7 +1313,37 @@
   "away": "Alcorn St Braves",
   "home": "Vanderbilt Commodores",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Alcorn St Braves": [
+        26.5,
+        -110
+       ],
+       "Vanderbilt Commodores": [
+        -26.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:06Z",
+      "total": {
+       "Over": [
+        79.5,
+        -115
+       ],
+       "Under": [
+        79.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "e7c861bc2c867ccd818b687adefd750a": {
   "sport": "basketball_ncaab",
@@ -1321,7 +1351,37 @@
   "away": "UT Rio Grande Valley Vaqueros",
   "home": "Arkansas Razorbacks",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Arkansas Razorbacks": [
+        -13.5,
+        -105
+       ],
+       "UT Rio Grande Valley Vaqueros": [
+        13.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T00:58:37Z",
+      "total": {
+       "Over": [
+        68.5,
+        -115
+       ],
+       "Under": [
+        68.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ffb6d22da2bad13c50717a891e342c18": {
   "sport": "basketball_ncaab",
@@ -1329,7 +1389,37 @@
   "away": "Chicago St Cougars",
   "home": "Northwestern Wildcats",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Chicago St Cougars": [
+        8.5,
+        -105
+       ],
+       "Northwestern Wildcats": [
+        -8.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T00:59:29Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0f7d26fc3feaefcf4af8de21b00bdc72": {
   "sport": "basketball_ncaab",
@@ -1337,7 +1427,106 @@
   "away": "Denver Pioneers",
   "home": "Colorado Buffaloes",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -8.5,
+        -110
+       ],
+       "Denver Pioneers": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:16Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -8.0,
+        -110
+       ],
+       "Denver Pioneers": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:58:43Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -8.5,
+        -110
+       ],
+       "Denver Pioneers": [
+        8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Colorado Buffaloes": [
+        -8.0,
+        -108
+       ],
+       "Denver Pioneers": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:07Z",
+      "total": {
+       "Over": [
+        68.5,
+        -116
+       ],
+       "Under": [
+        68.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "a39adefe93f22a2750778176831ff38c": {
   "sport": "basketball_ncaab",
@@ -1345,7 +1534,13 @@
   "away": "East Texas A&M Lions",
   "home": "Texas Longhorns",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {}
+   }
+  ]
  },
  "598782d0301371e066f4f56997a48730": {
   "sport": "basketball_ncaab",
@@ -1353,7 +1548,106 @@
   "away": "Illinois St Redbirds",
   "home": "Evansville Purple Aces",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Evansville Purple Aces": [
+        3.5,
+        -115
+       ],
+       "Illinois St Redbirds": [
+        -3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T00:58:28Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Evansville Purple Aces": [
+        3.5,
+        -110
+       ],
+       "Illinois St Redbirds": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:58:27Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Evansville Purple Aces": [
+        3.5,
+        -115
+       ],
+       "Illinois St Redbirds": [
+        -3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Evansville Purple Aces": [
+        3.5,
+        -108
+       ],
+       "Illinois St Redbirds": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:58:42Z",
+      "total": {
+       "Over": [
+        69.0,
+        -101
+       ],
+       "Under": [
+        69.0,
+        -120
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "37782b5beb6c3ce4ecaa24dda5ef13e2": {
   "sport": "basketball_ncaab",
@@ -1361,7 +1655,13 @@
   "away": "New Hampshire Wildcats",
   "home": "Iowa State Cyclones",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {}
+   }
+  ]
  },
  "a6ce7034f83b9b72c2b06ff9f9d9ab76": {
   "sport": "basketball_ncaab",
@@ -1369,7 +1669,13 @@
   "away": "New Orleans Privateers",
   "home": "Kansas Jayhawks",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {}
+   }
+  ]
  },
  "4e5bd174a173b9eb136d3ee68fb68c7c": {
   "sport": "basketball_ncaab",
@@ -1377,7 +1683,106 @@
   "away": "Omaha Mavericks",
   "home": "Kansas St Wildcats",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -11.5,
+        -110
+       ],
+       "Omaha Mavericks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:17Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -12.0,
+        -105
+       ],
+       "Omaha Mavericks": [
+        12.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T00:59:34Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -11.5,
+        -110
+       ],
+       "Omaha Mavericks": [
+        11.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kansas St Wildcats": [
+        -12.0,
+        -104
+       ],
+       "Omaha Mavericks": [
+        12.0,
+        -114
+       ]
+      },
+      "updated": "2026-12-30T00:58:45Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "234bc707ac290092cf9301880e952769": {
   "sport": "basketball_ncaab",
@@ -1393,7 +1798,106 @@
   "away": "Pennsylvania Quakers",
   "home": "Michigan St Spartans",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Michigan St Spartans": [
+        -14.5,
+        -105
+       ],
+       "Pennsylvania Quakers": [
+        14.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T00:58:29Z",
+      "total": {
+       "Over": [
+        73.0,
+        -115
+       ],
+       "Under": [
+        73.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Michigan St Spartans": [
+        -14.0,
+        -115
+       ],
+       "Pennsylvania Quakers": [
+        14.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T00:58:59Z",
+      "total": {
+       "Over": [
+        73.0,
+        -110
+       ],
+       "Under": [
+        73.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan St Spartans": [
+        -14.5,
+        -105
+       ],
+       "Pennsylvania Quakers": [
+        14.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        73.0,
+        -115
+       ],
+       "Under": [
+        73.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan St Spartans": [
+        -14.0,
+        -113
+       ],
+       "Pennsylvania Quakers": [
+        14.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T00:58:46Z",
+      "total": {
+       "Over": [
+        73.0,
+        -118
+       ],
+       "Under": [
+        73.0,
+        -103
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "86ad8bae0bf3dfb728a52198c5255303": {
   "sport": "basketball_ncaab",
@@ -1401,7 +1905,106 @@
   "away": "UTSA Roadrunners",
   "home": "Minnesota Golden Gophers",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Minnesota Golden Gophers": [
+        -13.0,
+        -110
+       ],
+       "UTSA Roadrunners": [
+        13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:58:30Z",
+      "total": {
+       "Over": [
+        70.5,
+        -115
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Minnesota Golden Gophers": [
+        -13.5,
+        -105
+       ],
+       "UTSA Roadrunners": [
+        13.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T00:59:07Z",
+      "total": {
+       "Over": [
+        70.5,
+        -115
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Minnesota Golden Gophers": [
+        -13.0,
+        -110
+       ],
+       "UTSA Roadrunners": [
+        13.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        70.5,
+        -115
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Minnesota Golden Gophers": [
+        -13.0,
+        -118
+       ],
+       "UTSA Roadrunners": [
+        13.0,
+        -101
+       ]
+      },
+      "updated": "2026-12-30T00:59:07Z",
+      "total": {
+       "Over": [
+        70.5,
+        -113
+       ],
+       "Under": [
+        70.5,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "73fd0c55a4604756db6a0499e3b19042": {
   "sport": "basketball_ncaab",
@@ -1409,7 +2012,106 @@
   "away": "UIC Flames",
   "home": "Murray St Racers",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Murray St Racers": [
+        -6.5,
+        -115
+       ],
+       "UIC Flames": [
+        6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T00:59:12Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Murray St Racers": [
+        -6.5,
+        -110
+       ],
+       "UIC Flames": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:18Z",
+      "total": {
+       "Over": [
+        70.5,
+        -115
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Murray St Racers": [
+        -6.5,
+        -115
+       ],
+       "UIC Flames": [
+        6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Murray St Racers": [
+        -6.5,
+        -111
+       ],
+       "UIC Flames": [
+        6.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-30T00:58:35Z",
+      "total": {
+       "Over": [
+        71.0,
+        -104
+       ],
+       "Under": [
+        71.0,
+        -116
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "2e139f77b1f586b994f54539485eba79": {
   "sport": "basketball_ncaab",
@@ -1417,7 +2119,106 @@
   "away": "Oral Roberts Golden Eagles",
   "home": "TCU Horned Frogs",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Oral Roberts Golden Eagles": [
+        13.5,
+        -110
+       ],
+       "TCU Horned Frogs": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:58:54Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oral Roberts Golden Eagles": [
+        13.5,
+        -115
+       ],
+       "TCU Horned Frogs": [
+        -13.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T00:59:06Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Oral Roberts Golden Eagles": [
+        13.5,
+        -110
+       ],
+       "TCU Horned Frogs": [
+        -13.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oral Roberts Golden Eagles": [
+        13.5,
+        -114
+       ],
+       "TCU Horned Frogs": [
+        -13.5,
+        -104
+       ]
+      },
+      "updated": "2026-12-30T00:58:42Z",
+      "total": {
+       "Over": [
+        72.5,
+        -105
+       ],
+       "Under": [
+        72.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "023c8d59ffc66e982c5b9e1f58fa5c03": {
   "sport": "basketball_ncaab",
@@ -1425,7 +2226,13 @@
   "away": "Prairie View Panthers",
   "home": "Texas A&M Aggies",
   "kickoff": "2026-12-30T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {}
+   }
+  ]
  },
  "4e86110c5347ddc8124884803f79cfdd": {
   "sport": "basketball_ncaab",
@@ -1433,7 +2240,37 @@
   "away": "Morgan St Bears",
   "home": "Auburn Tigers",
   "kickoff": "2026-12-30T01:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 30.4,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Auburn Tigers": [
+        -23.5,
+        -110
+       ],
+       "Morgan St Bears": [
+        23.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:13Z",
+      "total": {
+       "Over": [
+        74.5,
+        -115
+       ],
+       "Under": [
+        74.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8fc1bdc813ed8b3167d367761f0f7037": {
   "sport": "basketball_ncaab",
@@ -1441,7 +2278,106 @@
   "away": "South Dakota Coyotes",
   "home": "Iowa Hawkeyes",
   "kickoff": "2026-12-30T01:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T00:59:33+00:00",
+    "mins_to_ko": 30.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -110
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:58:45Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -105
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T00:58:53Z",
+      "total": {
+       "Over": [
+        62.0,
+        -115
+       ],
+       "Under": [
+        62.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -110
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -12.5,
+        -106
+       ],
+       "South Dakota Coyotes": [
+        12.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-30T00:58:37Z",
+      "total": {
+       "Over": [
+        62.0,
+        -113
+       ],
+       "Under": [
+        62.0,
+        -107
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b6d7ce44215aa8fdd9415f3187699695": {
   "sport": "basketball_ncaab",
