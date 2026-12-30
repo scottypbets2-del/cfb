@@ -1888,6 +1888,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T01:04:04+00:00",
+    "mins_to_ko": 0.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -115
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:02:07Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:30Z",
+      "total": {
+       "Over": [
+        71.0,
+        -105
+       ],
+       "Under": [
+        71.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T00:59:25Z",
+      "total": {
+       "Over": [
+        71.0,
+        -105
+       ],
+       "Under": [
+        71.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Miami Hurricanes": [
+        -4.5,
+        -113
+       ],
+       "NC State Wolfpack": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T01:03:46Z",
+      "total": {
+       "Over": [
+        70.5,
+        -112
+       ],
+       "Under": [
+        70.5,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
