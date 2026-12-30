@@ -422,6 +422,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T16:56:36+00:00",
+    "mins_to_ko": 3.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T16:56:09Z",
+      "total": {
+       "Over": [
+        79.5,
+        -110
+       ],
+       "Under": [
+        79.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T16:55:58Z",
+      "total": {
+       "Over": [
+        79.5,
+        -110
+       ],
+       "Under": [
+        79.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -114
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -104
+       ]
+      },
+      "updated": "2026-12-30T16:56:17Z",
+      "total": {
+       "Over": [
+        79.5,
+        -110
+       ],
+       "Under": [
+        79.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.5,
+        -105
+       ],
+       "Toledo Rockets": [
+        14.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T16:55:46Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
