@@ -496,10 +496,12 @@
     "Model total 224.4 \u00b7 Market 225 \u00b7 Difference 0.6",
     "O/U this season: Rockets 19-11, Lakers 18-14",
     "Game-time decision: Luka Doncic (play holds with or without)"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 225.6 \u00b7 Market 226 \u00b7 Difference 0.4"
   }
  ],
- "updated": "2026-12-30T03:14+00:00",
+ "updated": "2026-12-30T03:16+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
