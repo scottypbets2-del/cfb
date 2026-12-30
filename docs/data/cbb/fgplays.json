@@ -718,7 +718,7 @@
    "away_id": "2515",
    "home_id": "120",
    "posted": "2026-12-29T18:31+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": -15.2,
    "model_total": 150.69,
@@ -731,7 +731,9 @@
    "why": [
     "Model: Maryland -15.2 \u00b7 Market: Maryland -21.5 \u00b7 Difference 6.3",
     "ATS this season: Radford 7-5, Maryland 4-9"
-   ]
+   ],
+   "result": 2.0,
+   "final": "53-70"
   },
   {
    "id": "401916302",
@@ -740,7 +742,7 @@
    "away_id": "2515",
    "home_id": "120",
    "posted": "2026-12-29T18:31+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -15.2,
    "model_total": 150.69,
@@ -751,7 +753,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 150.7 \u00b7 Market 144.5 \u00b7 Difference 6.2"
-   ]
+   ],
+   "result": -1.1,
+   "final": "53-70"
   },
   {
    "id": "401913534",
@@ -1609,7 +1613,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T01:31+00:00",
+ "updated": "2026-12-30T01:34+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
