@@ -5,7 +5,106 @@
   "away": "Louisville Cardinals",
   "home": "Auburn Tigers",
   "kickoff": "2026-12-30T16:30:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T16:31:16+00:00",
+    "mins_to_ko": 3.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Auburn Tigers": [
+        -8.0,
+        -115
+       ],
+       "Louisville Cardinals": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T16:27:20Z",
+      "total": {
+       "Over": [
+        26.5,
+        -125
+       ],
+       "Under": [
+        26.5,
+        105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Auburn Tigers": [
+        -8.0,
+        -115
+       ],
+       "Louisville Cardinals": [
+        8.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T16:31:14Z",
+      "total": {
+       "Over": [
+        26.5,
+        -125
+       ],
+       "Under": [
+        26.5,
+        105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Auburn Tigers": [
+        -7.5,
+        -112
+       ],
+       "Louisville Cardinals": [
+        7.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T16:30:12Z",
+      "total": {
+       "Over": [
+        24.5,
+        -135
+       ],
+       "Under": [
+        24.5,
+        111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Auburn Tigers": [
+        -7.5,
+        -117
+       ],
+       "Louisville Cardinals": [
+        7.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-30T16:29:54Z",
+      "total": {
+       "Over": [
+        24.5,
+        -135
+       ],
+       "Under": [
+        24.5,
+        115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "2e4a59a16f781cbe48729602229c826b": {
   "sport": "americanfootball_ncaaf",
@@ -115,6 +214,104 @@
        ]
       },
       "updated": "2026-12-30T16:28:25Z",
+      "total": {
+       "Over": [
+        79.5,
+        -110
+       ],
+       "Under": [
+        79.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T16:31:16+00:00",
+    "mins_to_ko": 28.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -115
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T16:31:16Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.5,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T16:30:36Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T16:31:06Z",
+      "total": {
+       "Over": [
+        79.5,
+        -105
+       ],
+       "Under": [
+        79.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Michigan Wolverines": [
+        -14.0,
+        -110
+       ],
+       "Toledo Rockets": [
+        14.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T16:30:44Z",
       "total": {
        "Over": [
         79.5,
