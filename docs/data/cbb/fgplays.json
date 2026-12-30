@@ -1376,7 +1376,7 @@
    "away_id": "2415",
    "home_id": "2",
    "posted": "2026-12-29T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -35.0,
    "model_total": 153.06,
@@ -1389,7 +1389,9 @@
    "why": [
     "Model: Auburn -35.0 \u00b7 Market: Auburn -39 \u00b7 Difference 4.0",
     "ATS this season: Morgan St 4-8, Auburn 8-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "56-109"
   },
   {
    "id": "401917592",
@@ -1673,7 +1675,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:18+00:00",
+ "updated": "2026-12-30T03:22+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
