@@ -1126,7 +1126,37 @@
   "away": "Army Knights",
   "home": "Holy Cross Crusaders",
   "kickoff": "2026-12-30T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T18:29:45+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Army Knights": [
+        -0.5,
+        -120
+       ],
+       "Holy Cross Crusaders": [
+        0.5,
+        100
+       ]
+      },
+      "updated": "2026-12-30T18:29:45Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "690daf178d311ddb8c22afa08abb374d": {
   "sport": "basketball_ncaab",
@@ -1134,7 +1164,37 @@
   "away": "Boston Univ. Terriers",
   "home": "Loyola (MD) Greyhounds",
   "kickoff": "2026-12-30T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T18:29:45+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Boston Univ. Terriers": [
+        -5.5,
+        -115
+       ],
+       "Loyola (MD) Greyhounds": [
+        5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:28:57Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "566d7d86ba42b5b95fb279546ff39e19": {
   "sport": "basketball_ncaab",
@@ -1142,7 +1202,37 @@
   "away": "New Haven Chargers",
   "home": "Nebraska Cornhuskers",
   "kickoff": "2026-12-30T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T18:29:45+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Nebraska Cornhuskers": [
+        -21.5,
+        -120
+       ],
+       "New Haven Chargers": [
+        21.5,
+        100
+       ]
+      },
+      "updated": "2026-12-30T18:28:42Z",
+      "total": {
+       "Over": [
+        67.5,
+        100
+       ],
+       "Under": [
+        67.5,
+        -120
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "3bf5567076eaaa5d77a8cb018669847b": {
   "sport": "basketball_ncaab",
@@ -1150,7 +1240,106 @@
   "away": "Stanford Cardinal",
   "home": "Notre Dame Fighting Irish",
   "kickoff": "2026-12-30T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T18:29:45+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -3.0,
+        -115
+       ],
+       "Stanford Cardinal": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:29:02Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -3.0,
+        -115
+       ],
+       "Stanford Cardinal": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T18:29:27Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -2.5,
+        -120
+       ],
+       "Stanford Cardinal": [
+        2.5,
+        101
+       ]
+      },
+      "updated": "2026-12-30T18:29:16Z",
+      "total": {
+       "Over": [
+        66.0,
+        -106
+       ],
+       "Under": [
+        66.0,
+        -114
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Notre Dame Fighting Irish": [
+        -3.0,
+        -110
+       ],
+       "Stanford Cardinal": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T18:28:54Z",
+      "total": {
+       "Over": [
+        66.0,
+        -105
+       ],
+       "Under": [
+        66.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "6e6b797aac4d4e0fee358396a090cf80": {
   "sport": "basketball_ncaab",
@@ -1158,7 +1347,106 @@
   "away": "Temple Owls",
   "home": "Rice Owls",
   "kickoff": "2026-12-30T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-30T18:29:45+00:00",
+    "mins_to_ko": 30.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -105
+       ],
+       "Temple Owls": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T18:29:02Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -110
+       ],
+       "Temple Owls": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T18:29:27Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -109
+       ],
+       "Temple Owls": [
+        -0.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-30T18:28:48Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Rice Owls": [
+        0.5,
+        -110
+       ],
+       "Temple Owls": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T18:29:31Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0cff87c57d74df82fc0789de3999da67": {
   "sport": "basketball_ncaab",
