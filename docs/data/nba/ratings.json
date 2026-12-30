@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T02:44+00:00",
+"updated": "2026-12-30T02:59+00:00",
 "date": "2026-12-29",
 "hca": 1.209,
 "b2b": 3.249,
@@ -559,10 +559,24 @@
 "rating": 3.4,
 "off": 1.36,
 "def": 1.92,
-"p_off": 1.21,
-"p_def": 3.23,
-"lineup_adj": -0.23,
-"gtd": null,
+"p_off": 1.16,
+"p_def": 2.84,
+"lineup_adj": -2.19,
+"gtd": {
+"players": [
+"Alex Caruso"
+],
+"in": {
+"p_off": 1.214,
+"p_def": 3.228,
+"lineup_adj": -0.23
+},
+"out": {
+"p_off": 1.097,
+"p_def": 2.421,
+"lineup_adj": -4.346
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -605,7 +619,7 @@
 "id": "2991350",
 "name": "Alex Caruso",
 "min": 23.4,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5241364",
@@ -1908,24 +1922,10 @@
 "rating": -0.89,
 "off": -0.94,
 "def": -0.42,
-"p_off": -2.16,
-"p_def": 1.25,
-"lineup_adj": -0.95,
-"gtd": {
-"players": [
-"Joel Embiid"
-],
-"in": {
-"p_off": -1.528,
-"p_def": 1.056,
-"lineup_adj": -0.736
-},
-"out": {
-"p_off": -2.86,
-"p_def": 1.464,
-"lineup_adj": -1.199
-}
-},
+"p_off": -1.53,
+"p_def": 1.06,
+"lineup_adj": -0.74,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -1950,7 +1950,7 @@
 "id": "3059318",
 "name": "Joel Embiid",
 "min": 31.5,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "3917376",
