@@ -548,9 +548,102 @@
     "1st-half O/U this season: ETSU 5-7, Mercer 5-8",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401927338",
+   "date": "2026-12-31T00:00Z",
+   "game": "Richmond @ George Mason",
+   "away_id": "257",
+   "home_id": "2244",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "257",
+   "pick": "Richmond 1H",
+   "why": [
+    "1st-half ATS this season: Richmond 7-4, George Mason 5-7",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401927337",
+   "date": "2026-12-31T00:00Z",
+   "game": "Rhode Island @ Saint Joseph's",
+   "away_id": "227",
+   "home_id": "2603",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Rhode Island 2-8, Saint Joseph's 3-6",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401927336",
+   "date": "2026-12-31T00:00Z",
+   "game": "La Salle @ Dayton",
+   "away_id": "2325",
+   "home_id": "2168",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: La Salle 4-6, Dayton 5-9",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401919218",
+   "date": "2026-12-31T00:00Z",
+   "game": "Wright St @ Cleveland St",
+   "away_id": "2750",
+   "home_id": "325",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2750",
+   "pick": "Wright St 1H",
+   "why": [
+    "1st-half ATS this season: Wright St 8-4, Cleveland St 3-7",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401919214",
+   "date": "2026-12-31T00:00Z",
+   "game": "Green Bay @ Oakland",
+   "away_id": "2739",
+   "home_id": "2473",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2739",
+   "pick": "Green Bay 1H",
+   "why": [
+    "1st-half ATS this season: Green Bay 6-4, Oakland 6-8",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-30T18:59+00:00",
+ "updated": "2026-12-30T19:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

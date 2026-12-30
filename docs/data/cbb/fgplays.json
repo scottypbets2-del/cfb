@@ -2095,9 +2095,195 @@
    "why": [
     "Model total 143.5 \u00b7 Market 155 \u00b7 Difference 11.5"
    ]
+  },
+  {
+   "id": "401927339",
+   "date": "2026-12-31T00:00Z",
+   "game": "Saint Louis @ Fordham",
+   "away_id": "139",
+   "home_id": "2230",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.7,
+   "model_total": 158.07,
+   "market": "total",
+   "side": "over",
+   "line": 153.0,
+   "pick": "Over 153",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.1 \u00b7 Market 153 \u00b7 Difference 5.1"
+   ]
+  },
+  {
+   "id": "401927338",
+   "date": "2026-12-31T00:00Z",
+   "game": "Richmond @ George Mason",
+   "away_id": "257",
+   "home_id": "2244",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.8,
+   "model_total": 148.75,
+   "market": "total",
+   "side": "over",
+   "line": 143.0,
+   "pick": "Over 143",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 148.8 \u00b7 Market 143 \u00b7 Difference 5.8"
+   ]
+  },
+  {
+   "id": "401927336",
+   "date": "2026-12-31T00:00Z",
+   "game": "La Salle @ Dayton",
+   "away_id": "2325",
+   "home_id": "2168",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.1,
+   "model_total": 152.35,
+   "market": "total",
+   "side": "over",
+   "line": 144.0,
+   "pick": "Over 144",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 152.3 \u00b7 Market 144 \u00b7 Difference 8.3"
+   ]
+  },
+  {
+   "id": "401927334",
+   "date": "2026-12-31T00:00Z",
+   "game": "Davidson @ Duquesne",
+   "away_id": "2166",
+   "home_id": "2184",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 5.0,
+   "model_total": 143.24,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2166",
+   "line": -3.5,
+   "pick": "Davidson -3.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Davidson -5.0 \u00b7 Market: Davidson -3.5 \u00b7 Difference 1.5",
+    "ATS this season: Davidson 10-4, Duquesne 4-8"
+   ]
+  },
+  {
+   "id": "401927334",
+   "date": "2026-12-31T00:00Z",
+   "game": "Davidson @ Duquesne",
+   "away_id": "2166",
+   "home_id": "2184",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 5.0,
+   "model_total": 143.24,
+   "market": "total",
+   "side": "over",
+   "line": 136.5,
+   "pick": "Over 136.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 143.2 \u00b7 Market 136.5 \u00b7 Difference 6.7"
+   ]
+  },
+  {
+   "id": "401919219",
+   "date": "2026-12-31T00:00Z",
+   "game": "Robert Morris @ Purdue FW",
+   "away_id": "2523",
+   "home_id": "2870",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.4,
+   "model_total": 141.68,
+   "market": "total",
+   "side": "under",
+   "line": 137.5,
+   "pick": "Under 137.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 141.7 \u00b7 Market 137.5 \u00b7 Difference 4.2",
+    "O/U this season: Robert Morris 3-10, Purdue FW 4-7"
+   ]
+  },
+  {
+   "id": "401919217",
+   "date": "2026-12-31T00:00Z",
+   "game": "IU Indy @ N Kentucky",
+   "away_id": "85",
+   "home_id": "94",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -2.0,
+   "model_total": 155.55,
+   "market": "spread",
+   "side": "away",
+   "team_id": "85",
+   "line": 2.5,
+   "pick": "IU Indy +2.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: N Kentucky -2.0 \u00b7 Market: N Kentucky -2.5 \u00b7 Difference 0.5",
+    "ATS this season: IU Indy 8-3, N Kentucky 5-7"
+   ]
+  },
+  {
+   "id": "401919214",
+   "date": "2026-12-31T00:00Z",
+   "game": "Green Bay @ Oakland",
+   "away_id": "2739",
+   "home_id": "2473",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -0.2,
+   "model_total": 158.7,
+   "market": "total",
+   "side": "over",
+   "line": 150.0,
+   "pick": "Over 150",
+   "system": "Master Play",
+   "why": [
+    "Model total 158.7 \u00b7 Market 150 \u00b7 Difference 8.7",
+    "O/U this season: Green Bay 7-5, Oakland 8-6"
+   ]
+  },
+  {
+   "id": "401911834",
+   "date": "2026-12-31T00:00Z",
+   "game": "The Citadel @ UNC Greensboro",
+   "away_id": "2643",
+   "home_id": "2430",
+   "posted": "2026-12-30T19:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.9,
+   "model_total": 148.33,
+   "market": "total",
+   "side": "over",
+   "line": 142.0,
+   "pick": "Over 142",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 148.3 \u00b7 Market 142 \u00b7 Difference 6.3"
+   ]
   }
  ],
- "updated": "2026-12-30T18:59+00:00",
+ "updated": "2026-12-30T19:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
