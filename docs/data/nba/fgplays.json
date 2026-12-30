@@ -470,9 +470,32 @@
     "O/U this season: 76ers 15-17, Kings 13-15",
     "Game-time decision: LeBron James, Joel Embiid (play holds with or without)"
    ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910219",
+   "date": "2026-12-30T03:30Z",
+   "game": "Rockets @ Lakers",
+   "away_id": "10",
+   "home_id": "13",
+   "posted": "2026-12-30T02:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 2.8,
+   "model_total": 224.43,
+   "market": "total",
+   "side": "over",
+   "line": 225.0,
+   "pick": "Over 225",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 224.4 \u00b7 Market 225 \u00b7 Difference 0.6",
+    "O/U this season: Rockets 19-11, Lakers 18-14",
+    "Game-time decision: Luka Doncic (play holds with or without)"
+   ]
   }
  ],
- "updated": "2026-12-30T02:29+00:00",
+ "updated": "2026-12-30T02:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -6025,6 +6025,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T02:31:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Air Force Falcons": [
+        6.5,
+        -115
+       ],
+       "Utah Utes": [
+        -6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T02:31:10Z",
+      "total": {
+       "Over": [
+        77.5,
+        -110
+       ],
+       "Under": [
+        77.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Air Force Falcons": [
+        6.5,
+        -110
+       ],
+       "Utah Utes": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:52Z",
+      "total": {
+       "Over": [
+        77.5,
+        -115
+       ],
+       "Under": [
+        77.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Air Force Falcons": [
+        6.5,
+        -115
+       ],
+       "Utah Utes": [
+        -6.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T02:30:41Z",
+      "total": {
+       "Over": [
+        77.5,
+        -110
+       ],
+       "Under": [
+        77.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Air Force Falcons": [
+        6.5,
+        -107
+       ],
+       "Utah Utes": [
+        -6.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T02:31:21Z",
+      "total": {
+       "Over": [
+        77.5,
+        -114
+       ],
+       "Under": [
+        77.5,
+        -106
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6120,6 +6218,104 @@
        ]
       },
       "updated": "2026-12-30T02:28:55Z",
+      "total": {
+       "Over": [
+        80.0,
+        -119
+       ],
+       "Under": [
+        80.0,
+        -102
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T02:31:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -14.0,
+        -118
+       ],
+       "Samford Bulldogs": [
+        14.0,
+        -102
+       ]
+      },
+      "updated": "2026-12-30T02:30:30Z",
+      "total": {
+       "Over": [
+        80.5,
+        -110
+       ],
+       "Under": [
+        80.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -14.5,
+        -110
+       ],
+       "Samford Bulldogs": [
+        14.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:30Z",
+      "total": {
+       "Over": [
+        80.5,
+        -110
+       ],
+       "Under": [
+        80.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -14.0,
+        -120
+       ],
+       "Samford Bulldogs": [
+        14.0,
+        100
+       ]
+      },
+      "updated": "2026-12-30T02:30:41Z",
+      "total": {
+       "Over": [
+        80.5,
+        -110
+       ],
+       "Under": [
+        80.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Alabama Crimson Tide": [
+        -14.5,
+        -110
+       ],
+       "Samford Bulldogs": [
+        14.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-30T02:30:58Z",
       "total": {
        "Over": [
         80.0,
@@ -6239,6 +6435,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T02:31:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        1.0,
+        -110
+       ],
+       "Pepperdine Waves": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:31:13Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        1.0,
+        -115
+       ],
+       "Pepperdine Waves": [
+        -1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T02:31:06Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        1.0,
+        -110
+       ],
+       "Pepperdine Waves": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:41Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Loyola Marymount Lions": [
+        1.0,
+        -114
+       ],
+       "Pepperdine Waves": [
+        -1.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T02:30:29Z",
+      "total": {
+       "Over": [
+        69.5,
+        -103
+       ],
+       "Under": [
+        69.5,
+        -117
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6334,6 +6628,104 @@
        ]
       },
       "updated": "2026-12-30T02:29:08Z",
+      "total": {
+       "Over": [
+        71.0,
+        -108
+       ],
+       "Under": [
+        71.0,
+        -112
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T02:31:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Nevada Wolf Pack": [
+        -10.5,
+        -110
+       ],
+       "South Dakota St Jackrabbits": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:31:08Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Nevada Wolf Pack": [
+        -11.0,
+        -110
+       ],
+       "South Dakota St Jackrabbits": [
+        11.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:44Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Nevada Wolf Pack": [
+        -10.5,
+        -110
+       ],
+       "South Dakota St Jackrabbits": [
+        10.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:41Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Nevada Wolf Pack": [
+        -11.0,
+        -107
+       ],
+       "South Dakota St Jackrabbits": [
+        11.0,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T02:31:14Z",
       "total": {
        "Over": [
         71.0,
@@ -6453,6 +6845,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T02:31:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Princeton Tigers": [
+        8.5,
+        -105
+       ],
+       "Saint Mary's Gaels": [
+        -8.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T02:31:21Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Princeton Tigers": [
+        8.5,
+        -110
+       ],
+       "Saint Mary's Gaels": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:52Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Princeton Tigers": [
+        8.5,
+        -105
+       ],
+       "Saint Mary's Gaels": [
+        -8.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T02:30:41Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Princeton Tigers": [
+        8.5,
+        -107
+       ],
+       "Saint Mary's Gaels": [
+        -8.5,
+        -111
+       ]
+      },
+      "updated": "2026-12-30T02:30:51Z",
+      "total": {
+       "Over": [
+        71.5,
+        -109
+       ],
+       "Under": [
+        71.5,
+        -111
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6560,6 +7050,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-30T02:31:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "bovada": {
+      "spread": {
+       "San Diego St Aztecs": [
+        5.0,
+        -105
+       ],
+       "UCLA Bruins": [
+        -5.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-30T02:31:01Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     },
+     "betonlineag": {
+      "spread": {
+       "San Diego St Aztecs": [
+        5.0,
+        -110
+       ],
+       "UCLA Bruins": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:51Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Diego St Aztecs": [
+        5.0,
+        -110
+       ],
+       "UCLA Bruins": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:30:41Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Diego St Aztecs": [
+        5.5,
+        -115
+       ],
+       "UCLA Bruins": [
+        -5.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-30T02:30:51Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -6655,6 +7243,104 @@
        ]
       },
       "updated": "2026-12-30T02:28:23Z",
+      "total": {
+       "Over": [
+        64.0,
+        -116
+       ],
+       "Under": [
+        64.0,
+        -104
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-30T02:31:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "San Francisco Dons": [
+        -3.0,
+        -115
+       ],
+       "Yale Bulldogs": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T02:29:55Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "San Francisco Dons": [
+        -3.5,
+        -110
+       ],
+       "Yale Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-30T02:31:13Z",
+      "total": {
+       "Over": [
+        64.5,
+        -105
+       ],
+       "Under": [
+        64.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Francisco Dons": [
+        -3.0,
+        -115
+       ],
+       "Yale Bulldogs": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-30T02:30:41Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Francisco Dons": [
+        -3.5,
+        -111
+       ],
+       "Yale Bulldogs": [
+        3.5,
+        -107
+       ]
+      },
+      "updated": "2026-12-30T02:30:28Z",
       "total": {
        "Over": [
         64.0,
