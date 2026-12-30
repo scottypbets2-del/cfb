@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T06:26+00:00",
+"updated": "2026-12-30T06:41+00:00",
 "date": "2026-12-30",
 "hca": 1.209,
 "b2b": 3.249,
@@ -239,10 +239,24 @@
 "rating": 6.67,
 "off": 3.94,
 "def": 3.08,
+"p_off": 2.9,
+"p_def": 4.94,
+"lineup_adj": -1.69,
+"gtd": {
+"players": [
+"Tari Eason"
+],
+"in": {
+"p_off": 3.074,
+"p_def": 4.845,
+"lineup_adj": -2.369
+},
+"out": {
 "p_off": 2.7,
-"p_def": 5.04,
-"lineup_adj": -0.95,
-"gtd": null,
+"p_def": 5.045,
+"lineup_adj": -0.948
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -279,7 +293,7 @@
 "id": "4433192",
 "name": "Tari Eason",
 "min": 24.7,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "2990992",
@@ -747,9 +761,9 @@
 "rating": 2.7,
 "off": 2.18,
 "def": 0.27,
-"p_off": 3.65,
-"p_def": 0.82,
-"lineup_adj": -0.41,
+"p_off": 3.55,
+"p_def": 0.8,
+"lineup_adj": -0.7,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -835,7 +849,7 @@
 "id": "5113969",
 "name": "Cameron Carr",
 "min": 7.7,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4683774",
