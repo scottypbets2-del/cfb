@@ -694,7 +694,7 @@
    "away_id": "171",
    "home_id": "399",
    "posted": "2026-12-29T18:31+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 9.5,
    "model_total": 151.01,
@@ -707,7 +707,9 @@
    "why": [
     "Model: Columbia -9.5 \u00b7 Market: Columbia -7.5 \u00b7 Difference 2.0",
     "ATS this season: Columbia 7-5, UAlbany 4-10"
-   ]
+   ],
+   "result": -1.1,
+   "final": "80-75"
   },
   {
    "id": "401916302",
@@ -1607,7 +1609,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T01:27+00:00",
+ "updated": "2026-12-30T01:29+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
