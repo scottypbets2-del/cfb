@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:05+00:00",
+"updated": "2026-12-30T17:19+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 108,
+"injured_listed": 110,
 "teams": [
 {
 "id": "2",
@@ -239,22 +239,22 @@
 "rating": 6.26,
 "off": 3.95,
 "def": 2.36,
-"p_off": 2.88,
-"p_def": 4.2,
-"lineup_adj": -1.77,
+"p_off": 2.9,
+"p_def": 4.26,
+"lineup_adj": -1.75,
 "gtd": {
 "players": [
 "Tari Eason"
 ],
 "in": {
-"p_off": 3.085,
-"p_def": 4.336,
-"lineup_adj": -2.401
+"p_off": 3.106,
+"p_def": 4.399,
+"lineup_adj": -2.389
 },
 "out": {
-"p_off": 2.661,
-"p_def": 4.051,
-"lineup_adj": -1.076
+"p_off": 2.681,
+"p_def": 4.118,
+"lineup_adj": -1.055
 }
 },
 "stars_out": [],
@@ -2887,22 +2887,22 @@
 "rating": -6.45,
 "off": -1.57,
 "def": -5.08,
-"p_off": -2.17,
-"p_def": -1.4,
-"lineup_adj": -0.96,
+"p_off": -2.22,
+"p_def": -1.49,
+"lineup_adj": -2.91,
 "gtd": {
 "players": [
-"Saddiq Bey"
+"Michael Porter Jr."
 ],
 "in": {
-"p_off": -2.136,
-"p_def": -1.62,
-"lineup_adj": -0.535
-},
-"out": {
 "p_off": -2.201,
 "p_def": -1.148,
 "lineup_adj": -1.432
+},
+"out": {
+"p_off": -2.234,
+"p_def": -1.887,
+"lineup_adj": -4.591
 }
 },
 "stars_out": [],
@@ -2917,7 +2917,7 @@
 "id": "4278104",
 "name": "Michael Porter Jr.",
 "min": 32.2,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5144091",
@@ -2935,7 +2935,7 @@
 "id": "4397136",
 "name": "Saddiq Bey",
 "min": 27.0,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4277813",
