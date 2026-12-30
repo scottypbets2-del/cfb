@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:48+00:00",
+"updated": "2026-12-30T19:03+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 111,
+"injured_listed": 112,
 "teams": [
 {
 "id": "2",
@@ -2347,21 +2347,21 @@
 "off": 3.34,
 "def": -4.45,
 "p_off": 1.63,
-"p_def": -3.63,
-"lineup_adj": 4.14,
+"p_def": -3.74,
+"lineup_adj": 3.87,
 "gtd": {
 "players": [
 "Nic Claxton"
 ],
 "in": {
-"p_off": 1.087,
-"p_def": -2.743,
-"lineup_adj": 3.376
+"p_off": 1.078,
+"p_def": -2.823,
+"lineup_adj": 3.102
 },
 "out": {
-"p_off": 2.209,
-"p_def": -4.599,
-"lineup_adj": 4.965
+"p_off": 2.225,
+"p_def": -4.728,
+"lineup_adj": 4.704
 }
 },
 "stars_out": [],
@@ -2454,7 +2454,7 @@
 "id": "4066650",
 "name": "Zach Collins",
 "min": 12.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4848625",
