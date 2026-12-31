@@ -2700,9 +2700,29 @@
     "Model total 155.1 \u00b7 Market 155 \u00b7 Difference 0.1",
     "O/U this season: Drexel 8-5, William & Mary 8-3"
    ]
+  },
+  {
+   "id": "401920885",
+   "date": "2026-12-31T20:00Z",
+   "game": "Jacksonville @ UT Arlington",
+   "away_id": "294",
+   "home_id": "250",
+   "posted": "2026-12-31T15:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.1,
+   "model_total": 156.43,
+   "market": "total",
+   "side": "over",
+   "line": 151.0,
+   "pick": "Over 151",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 156.4 \u00b7 Market 151 \u00b7 Difference 5.4"
+   ]
   }
  ],
- "updated": "2026-12-31T14:59+00:00",
+ "updated": "2026-12-31T15:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

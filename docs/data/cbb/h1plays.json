@@ -740,9 +740,46 @@
     "1st-half ATS this season: Southern Miss 3-9, Georgia St 9-4",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401917911",
+   "date": "2026-12-31T20:00Z",
+   "game": "West Georgia @ Lipscomb",
+   "away_id": "2698",
+   "home_id": "288",
+   "posted": "2026-12-31T15:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "288",
+   "pick": "Lipscomb 1H",
+   "why": [
+    "1st-half ATS this season: West Georgia 4-6, Lipscomb 5-3",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401917911",
+   "date": "2026-12-31T20:00Z",
+   "game": "West Georgia @ Lipscomb",
+   "away_id": "2698",
+   "home_id": "288",
+   "posted": "2026-12-31T15:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: West Georgia 6-4, Lipscomb 5-3",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T14:59+00:00",
+ "updated": "2026-12-31T15:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
