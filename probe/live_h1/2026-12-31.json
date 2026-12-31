@@ -7377,6 +7377,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T21:36:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Creighton Bluejays": [
+        -1.0,
+        -105
+       ],
+       "Marquette Golden Eagles": [
+        1.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T21:35:56Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Creighton Bluejays": [
+        -1.0,
+        -105
+       ],
+       "Marquette Golden Eagles": [
+        1.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T21:36:03Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Creighton Bluejays": [
+        -0.5,
+        -119
+       ],
+       "Marquette Golden Eagles": [
+        0.5,
+        100
+       ]
+      },
+      "updated": "2026-12-31T21:36:41Z",
+      "total": {
+       "Over": [
+        69.5,
+        -109
+       ],
+       "Under": [
+        69.5,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Creighton Bluejays": [
+        -1.0,
+        -110
+       ],
+       "Marquette Golden Eagles": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T21:36:06Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },

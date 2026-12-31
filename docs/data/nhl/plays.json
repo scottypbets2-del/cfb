@@ -86,7 +86,7 @@
    "away_id": "23",
    "home_id": "29",
    "posted": "2026-12-31T18:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "Rest Edge",
    "market": "moneyline",
@@ -97,10 +97,12 @@
    "check": "n/a",
    "why": [
     "Capitals on the 2nd night of a back-to-back; Blue Jackets did not play yesterday"
-   ]
+   ],
+   "result": -1,
+   "final": "8-3"
   }
  ],
- "updated": "2026-12-31T21:34+00:00",
+ "updated": "2026-12-31T21:36+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,
