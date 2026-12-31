@@ -657,7 +657,9 @@
    "why": [
     "Model: Timberwolves -5.0 \u00b7 Market: Nuggets -2 \u00b7 Difference 7.0",
     "ATS this season: Nuggets 14-17, Timberwolves 19-14"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model: Timberwolves -5.0 \u00b7 Market: Nuggets -2 \u00b7 Difference 7.0"
   },
   {
    "stars_out": [],
@@ -679,10 +681,12 @@
    "why": [
     "Model total 224.0 \u00b7 Market 229.5 \u00b7 Difference 5.5",
     "O/U this season: Nuggets 11-20, Timberwolves 14-20"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 224.0 \u00b7 Market 229.5 \u00b7 Difference 5.5"
   }
  ],
- "updated": "2026-12-31T20:42+00:00",
+ "updated": "2026-12-31T20:46+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

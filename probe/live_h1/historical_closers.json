@@ -424,5 +424,14 @@
   "total": 72.0,
   "flip": false,
   "book": "betonlineag"
+ },
+ "8318d0545489d6448ec2f4ebf97fb896": {
+  "away": "Jacksonville Dolphins",
+  "home": "UT-Arlington Mavericks",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "spread_away": 2.5,
+  "total": 71.5,
+  "flip": false,
+  "book": "bovada"
  }
 }

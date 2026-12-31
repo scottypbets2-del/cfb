@@ -415,6 +415,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T20:46:39+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.5,
+        100
+       ],
+       "USC Trojans": [
+        4.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-31T20:46:06Z",
+      "total": {
+       "Over": [
+        35.5,
+        -120
+       ],
+       "Under": [
+        35.5,
+        100
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.5,
+        100
+       ],
+       "USC Trojans": [
+        4.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-31T20:46:09Z",
+      "total": {
+       "Over": [
+        35.5,
+        -120
+       ],
+       "Under": [
+        35.5,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.0,
+        -118
+       ],
+       "USC Trojans": [
+        4.0,
+        101
+       ]
+      },
+      "updated": "2026-12-31T20:46:03Z",
+      "total": {
+       "Over": [
+        34.5,
+        -143
+       ],
+       "Under": [
+        34.5,
+        117
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.5,
+        -108
+       ],
+       "USC Trojans": [
+        4.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-31T20:44:25Z",
+      "total": {
+       "Over": [
+        34.5,
+        -137
+       ],
+       "Under": [
+        34.5,
+        117
+       ]
+      }
+     }
+    }
    }
   ]
  },
