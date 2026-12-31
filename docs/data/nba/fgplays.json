@@ -534,9 +534,32 @@
    "why": [
     "Model total 221.9 \u00b7 Market 227 \u00b7 Difference 5.1"
    ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910224",
+   "date": "2026-12-31T02:00Z",
+   "game": "Knicks @ Jazz",
+   "away_id": "18",
+   "home_id": "26",
+   "posted": "2026-12-31T01:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 5.0,
+   "model_total": 220.87,
+   "market": "total",
+   "side": "under",
+   "line": 224.5,
+   "pick": "Under 224.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 220.9 \u00b7 Market 224.5 \u00b7 Difference 3.6",
+    "O/U this season: Knicks 14-18, Jazz 14-18",
+    "Game-time decision: Jaxson Hayes (play holds with or without)"
+   ]
   }
  ],
- "updated": "2026-12-31T00:58+00:00",
+ "updated": "2026-12-31T01:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

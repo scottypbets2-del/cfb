@@ -65,9 +65,28 @@
    "line": 5.0,
    "result": -1.1,
    "final": "Half 58-71"
+  },
+  {
+   "id": "401910223",
+   "date": "2026-12-31T02:00Z",
+   "game": "76ers @ Suns",
+   "away_id": "20",
+   "home_id": "21",
+   "posted": "2026-12-31T01:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "21",
+   "pick": "Suns 1H",
+   "why": [
+    "1st-half ATS this season: 76ers 12-19, Suns 18-13",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T00:58+00:00",
+ "updated": "2026-12-31T01:00+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,
