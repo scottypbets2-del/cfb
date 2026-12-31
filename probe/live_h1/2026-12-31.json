@@ -6860,6 +6860,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T21:27:59+00:00",
+    "mins_to_ko": 2.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Eastern Illinois Panthers": [
+        2.0,
+        -105
+       ],
+       "SE Missouri St Redhawks": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T21:27:26Z",
+      "total": {
+       "Over": [
+        65.0,
+        -105
+       ],
+       "Under": [
+        65.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Eastern Illinois Panthers": [
+        2.0,
+        -105
+       ],
+       "SE Missouri St Redhawks": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T21:27:41Z",
+      "total": {
+       "Over": [
+        65.0,
+        -105
+       ],
+       "Under": [
+        65.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Eastern Illinois Panthers": [
+        1.5,
+        -104
+       ],
+       "SE Missouri St Redhawks": [
+        -1.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-31T21:27:17Z",
+      "total": {
+       "Over": [
+        64.5,
+        -112
+       ],
+       "Under": [
+        64.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Eastern Illinois Panthers": [
+        1.5,
+        -105
+       ],
+       "SE Missouri St Redhawks": [
+        -1.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T21:26:29Z",
+      "total": {
+       "Over": [
+        64.5,
+        -110
+       ],
+       "Under": [
+        64.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
