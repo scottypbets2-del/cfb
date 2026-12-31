@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:46+00:00",
+"updated": "2026-12-31T18:58+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-31.json",
 "sources_asof": {
@@ -91,10 +91,10 @@
 "flags": [],
 "market": {
 "home_spread": -7.5,
-"total": 69.5
+"total": 70.0
 },
 "edge_spread": -6.58,
-"edge_total": -10.28
+"edge_total": -10.78
 },
 {
 "id": "401874431",
@@ -125,10 +125,10 @@
 "Baylor pace estimated"
 ],
 "market": {
-"home_spread": -4.0,
+"home_spread": -3.5,
 "total": 45.0
 },
-"edge_spread": -2.47,
+"edge_spread": -1.97,
 "edge_total": 3.39
 },
 {
