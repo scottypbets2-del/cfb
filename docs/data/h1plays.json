@@ -124,9 +124,28 @@
    "line": 3.5,
    "result": -1.1,
    "final": "Half 10-17"
+  },
+  {
+   "id": "401874429",
+   "date": "2026-12-31T17:00Z",
+   "game": "Florida vs Nebraska",
+   "away_id": "57",
+   "home_id": "158",
+   "posted": "2026-12-31T12:56+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "158",
+   "pick": "Nebraska 1H",
+   "why": [
+    "1st-half ATS this season: Florida 5-7, Nebraska 7-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T10:07+00:00",
+ "updated": "2026-12-31T12:56+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

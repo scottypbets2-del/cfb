@@ -527,9 +527,30 @@
    ],
    "result": -1.1,
    "final": "18-35"
+  },
+  {
+   "id": "401874429",
+   "date": "2026-12-31T17:00Z",
+   "game": "Florida vs Nebraska",
+   "away_id": "57",
+   "home_id": "158",
+   "posted": "2026-12-31T12:56+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.6,
+   "model_total": 50.09,
+   "market": "total",
+   "side": "under",
+   "line": 47.5,
+   "pick": "Under 47.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 50.1 \u00b7 Market 47.5 \u00b7 Difference 2.6",
+    "O/U this season: Florida 5-7, Nebraska 4-8"
+   ]
   }
  ],
- "updated": "2026-12-31T10:07+00:00",
+ "updated": "2026-12-31T12:56+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
