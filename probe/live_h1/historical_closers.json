@@ -451,5 +451,14 @@
   "total": 78.5,
   "flip": false,
   "book": "bovada"
+ },
+ "c8d2563c60ca1f6e321faf043b0a7c10": {
+  "away": "Louisiana Ragin' Cajuns",
+  "home": "Georgia Southern Eagles",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "spread_away": 0.0,
+  "total": 64.5,
+  "flip": false,
+  "book": "betonlineag"
  }
 }
