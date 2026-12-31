@@ -2231,6 +2231,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T18:11:42+00:00",
+    "mins_to_ko": -0.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charlotte Hornets": [
+        5.0,
+        -115
+       ],
+       "San Antonio Spurs": [
+        -5.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:09:30Z",
+      "total": {
+       "Over": [
+        105.5,
+        -110
+       ],
+       "Under": [
+        105.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte Hornets": [
+        5.0,
+        -115
+       ],
+       "San Antonio Spurs": [
+        -5.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:09:45Z",
+      "total": {
+       "Over": [
+        105.5,
+        -110
+       ],
+       "Under": [
+        105.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charlotte Hornets": [
+        5.0,
+        -107
+       ],
+       "San Antonio Spurs": [
+        -5.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:10:55Z",
+      "total": {
+       "Over": [
+        105.5,
+        -101
+       ],
+       "Under": [
+        105.5,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charlotte Hornets": [
+        3.5,
+        -120
+       ],
+       "San Antonio Spurs": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:11:13Z",
+      "total": {
+       "Over": [
+        105.0,
+        -120
+       ],
+       "Under": [
+        105.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
