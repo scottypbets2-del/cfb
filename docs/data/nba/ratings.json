@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T05:42+00:00",
+"updated": "2026-12-31T05:57+00:00",
 "date": "2026-12-31",
 "hca": 1.263,
 "b2b": 3.233,
@@ -2199,17 +2199,19 @@
 "rating": -1.27,
 "off": -0.4,
 "def": -0.93,
-"p_off": -1.6,
-"p_def": 0.27,
-"lineup_adj": -2.25,
+"p_off": 0.33,
+"p_def": 0.35,
+"lineup_adj": 0.68,
 "gtd": {
 "players": [
-"Brandin Podziemski"
+"Brandin Podziemski",
+"Stephen Curry",
+"Gary Payton II"
 ],
 "in": {
-"p_off": -1.538,
-"p_def": 0.917,
-"lineup_adj": -0.488
+"p_off": 1.703,
+"p_def": 0.936,
+"lineup_adj": 4.132
 },
 "out": {
 "p_off": -1.683,
@@ -2235,7 +2237,7 @@
 "id": "3975",
 "name": "Stephen Curry",
 "min": 30.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "6589",
@@ -2283,7 +2285,7 @@
 "id": "3134903",
 "name": "Gary Payton II",
 "min": 15.6,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4433149",
@@ -2437,10 +2439,24 @@
 "rating": -3.46,
 "off": 0.93,
 "def": -5.01,
-"p_off": 2.43,
-"p_def": -5.21,
-"lineup_adj": 1.4,
-"gtd": null,
+"p_off": 2.21,
+"p_def": -5.05,
+"lineup_adj": 0.91,
+"gtd": {
+"players": [
+"Jaxson Hayes"
+],
+"in": {
+"p_off": 2.017,
+"p_def": -4.905,
+"lineup_adj": 0.461
+},
+"out": {
+"p_off": 2.428,
+"p_def": -5.206,
+"lineup_adj": 1.396
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2465,7 +2481,7 @@
 "id": "4397077",
 "name": "Jaxson Hayes",
 "min": 23.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3133602",
@@ -2631,17 +2647,18 @@
 "rating": -5.49,
 "off": -1.89,
 "def": -3.48,
-"p_off": -2.04,
-"p_def": -3.38,
-"lineup_adj": -2.36,
+"p_off": -1.63,
+"p_def": -2.49,
+"lineup_adj": -2.74,
 "gtd": {
 "players": [
+"Anthony Davis",
 "Will Riley"
 ],
 "in": {
-"p_off": -1.966,
-"p_def": -3.62,
-"lineup_adj": -1.774
+"p_off": -1.253,
+"p_def": -1.992,
+"lineup_adj": -2.539
 },
 "out": {
 "p_off": -2.116,
@@ -2655,7 +2672,7 @@
 "id": "6583",
 "name": "Anthony Davis",
 "min": 34.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5142718",
