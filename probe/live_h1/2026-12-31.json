@@ -1,0 +1,426 @@
+{
+ "74d55d760fa01449a948b2394e5f9b75": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Florida Gators @ Nebraska Cornhuskers",
+  "away": "Florida Gators",
+  "home": "Nebraska Cornhuskers",
+  "kickoff": "2026-12-31T17:00:00Z",
+  "snaps": []
+ },
+ "4ccfae94cd012a831b8e7b9fbcbe8b02": {
+  "sport": "americanfootball_ncaaf",
+  "game": "SMU Mustangs @ UCLA Bruins",
+  "away": "SMU Mustangs",
+  "home": "UCLA Bruins",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "6fb5560b2b032d7240a494cbc5000df2": {
+  "sport": "americanfootball_ncaaf",
+  "game": "USC Trojans @ Ole Miss Rebels",
+  "away": "USC Trojans",
+  "home": "Ole Miss Rebels",
+  "kickoff": "2026-12-31T20:45:00Z",
+  "snaps": []
+ },
+ "ed40f38985b21820efafde652ce12530": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Baylor Bears @ Missouri Tigers",
+  "away": "Baylor Bears",
+  "home": "Missouri Tigers",
+  "kickoff": "2027-01-01T00:30:00Z",
+  "snaps": []
+ },
+ "585deb2b0a8024a5720abcaec350c64c": {
+  "sport": "basketball_ncaab",
+  "game": "Troy Trojans @ Appalachian St Mountaineers",
+  "away": "Troy Trojans",
+  "home": "Appalachian St Mountaineers",
+  "kickoff": "2026-12-31T18:00:00Z",
+  "snaps": []
+ },
+ "179d3867fda46f575ed3f59f5714b6d6": {
+  "sport": "basketball_ncaab",
+  "game": "Southern Miss Golden Eagles @ Georgia St Panthers",
+  "away": "Southern Miss Golden Eagles",
+  "home": "Georgia St Panthers",
+  "kickoff": "2026-12-31T18:00:00Z",
+  "snaps": []
+ },
+ "03cb08c26d41dbec6d1661db77685caa": {
+  "sport": "basketball_ncaab",
+  "game": "Monmouth Hawks @ Stony Brook Seawolves",
+  "away": "Monmouth Hawks",
+  "home": "Stony Brook Seawolves",
+  "kickoff": "2026-12-31T18:00:00Z",
+  "snaps": []
+ },
+ "8cb3d1422e624eaf151545fb698c956d": {
+  "sport": "basketball_ncaab",
+  "game": "Arkansas St Red Wolves @ James Madison Dukes",
+  "away": "Arkansas St Red Wolves",
+  "home": "James Madison Dukes",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "0015c915bd4e0c5250aa71140c3ef148": {
+  "sport": "basketball_ncaab",
+  "game": "Austin Peay Governors @ Queens University Royals",
+  "away": "Austin Peay Governors",
+  "home": "Queens University Royals",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "2958af830f32a2a42e59cd8e7cc1e643": {
+  "sport": "basketball_ncaab",
+  "game": "North Alabama Lions @ Bellarmine Knights",
+  "away": "North Alabama Lions",
+  "home": "Bellarmine Knights",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "c9e00c69a90563d4531b5f964427bde6": {
+  "sport": "basketball_ncaab",
+  "game": "Campbell Fighting Camels @ UNC Wilmington Seahawks",
+  "away": "Campbell Fighting Camels",
+  "home": "UNC Wilmington Seahawks",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "f52db1f71b4d7adc75f1feab11cb95c0": {
+  "sport": "basketball_ncaab",
+  "game": "Florida Gulf Coast Eagles @ Central Arkansas Bears",
+  "away": "Florida Gulf Coast Eagles",
+  "home": "Central Arkansas Bears",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "89571dd94cac8926c43436c39203a73c": {
+  "sport": "basketball_ncaab",
+  "game": "Drexel Dragons @ William & Mary Tribe",
+  "away": "Drexel Dragons",
+  "home": "William & Mary Tribe",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "97730fb83023e1b378cbd0b44b0a85a4": {
+  "sport": "basketball_ncaab",
+  "game": "North Carolina A&T Aggies @ Elon Phoenix",
+  "away": "North Carolina A&T Aggies",
+  "home": "Elon Phoenix",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "263f3330353075c54ec4819e0e756f02": {
+  "sport": "basketball_ncaab",
+  "game": "UL Monroe Warhawks @ Old Dominion Monarchs",
+  "away": "UL Monroe Warhawks",
+  "home": "Old Dominion Monarchs",
+  "kickoff": "2026-12-31T19:00:00Z",
+  "snaps": []
+ },
+ "ab943bdba95965878267b133c795cdf4": {
+  "sport": "basketball_ncaab",
+  "game": "Louisiana Tech Bulldogs @ Coastal Carolina Chanticleers",
+  "away": "Louisiana Tech Bulldogs",
+  "home": "Coastal Carolina Chanticleers",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "snaps": []
+ },
+ "c8d2563c60ca1f6e321faf043b0a7c10": {
+  "sport": "basketball_ncaab",
+  "game": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
+  "away": "Louisiana Ragin' Cajuns",
+  "home": "Georgia Southern Eagles",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "snaps": []
+ },
+ "8318d0545489d6448ec2f4ebf97fb896": {
+  "sport": "basketball_ncaab",
+  "game": "Jacksonville Dolphins @ UT-Arlington Mavericks",
+  "away": "Jacksonville Dolphins",
+  "home": "UT-Arlington Mavericks",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "snaps": []
+ },
+ "90d5fb4fb6b33dbdc9fdd350ca7d98b5": {
+  "sport": "basketball_ncaab",
+  "game": "West Georgia Wolves @ Lipscomb Bisons",
+  "away": "West Georgia Wolves",
+  "home": "Lipscomb Bisons",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "snaps": []
+ },
+ "a5cf920d91c7a382568ee8079ef6f7ca": {
+  "sport": "basketball_ncaab",
+  "game": "Missouri St Bears @ Sam Houston St Bearkats",
+  "away": "Missouri St Bears",
+  "home": "Sam Houston St Bearkats",
+  "kickoff": "2026-12-31T20:30:00Z",
+  "snaps": []
+ },
+ "f145d23ede1f1f1443c0b59e897e8b30": {
+  "sport": "basketball_ncaab",
+  "game": "North Florida Ospreys @ Abilene Christian Wildcats",
+  "away": "North Florida Ospreys",
+  "home": "Abilene Christian Wildcats",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "aa65fbb172ada9e244854dfd761df9b2": {
+  "sport": "basketball_ncaab",
+  "game": "CSU Bakersfield Roadrunners @ Utah Valley Wolverines",
+  "away": "CSU Bakersfield Roadrunners",
+  "home": "Utah Valley Wolverines",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "88bac99e478a7b944e09bb8af5b9d141": {
+  "sport": "basketball_ncaab",
+  "game": "CSU Northridge Matadors @ Sacramento St Hornets",
+  "away": "CSU Northridge Matadors",
+  "home": "Sacramento St Hornets",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "dc83a8422cf53c31693c45e12069ad76": {
+  "sport": "basketball_ncaab",
+  "game": "Northeastern Huskies @ Charleston Cougars",
+  "away": "Northeastern Huskies",
+  "home": "Charleston Cougars",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "bd770d90129fb31afe57bceb1c04d3ae": {
+  "sport": "basketball_ncaab",
+  "game": "Florida Int'l Golden Panthers @ New Mexico St Aggies",
+  "away": "Florida Int'l Golden Panthers",
+  "home": "New Mexico St Aggies",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "14dfe4693bfe67f4f3cd6c93b185d065": {
+  "sport": "basketball_ncaab",
+  "game": "South Alabama Jaguars @ Marshall Thundering Herd",
+  "away": "South Alabama Jaguars",
+  "home": "Marshall Thundering Herd",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "ee9a6d3217908963b69bd3bb6c35f3f8": {
+  "sport": "basketball_ncaab",
+  "game": "Portland St Vikings @ Montana St Bobcats",
+  "away": "Portland St Vikings",
+  "home": "Montana St Bobcats",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "a55332ac3c7c814b83238fffb88c24d1": {
+  "sport": "basketball_ncaab",
+  "game": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+  "away": "Northern Arizona Lumberjacks",
+  "home": "Weber State Wildcats",
+  "kickoff": "2026-12-31T21:00:00Z",
+  "snaps": []
+ },
+ "97701826fb0b87b001f928fae465c632": {
+  "sport": "basketball_ncaab",
+  "game": "SE Missouri St Redhawks @ Eastern Illinois Panthers",
+  "away": "SE Missouri St Redhawks",
+  "home": "Eastern Illinois Panthers",
+  "kickoff": "2026-12-31T21:30:00Z",
+  "snaps": []
+ },
+ "084cf4554960d24d00907cf1016af5c8": {
+  "sport": "basketball_ncaab",
+  "game": "UC San Diego Tritons @ CSU Fullerton Titans",
+  "away": "UC San Diego Tritons",
+  "home": "CSU Fullerton Titans",
+  "kickoff": "2026-12-31T22:00:00Z",
+  "snaps": []
+ },
+ "22ab64e8edd73b42f95a1ef5acc4675c": {
+  "sport": "basketball_ncaab",
+  "game": "Cal Poly Mustangs @ UC Riverside Highlanders",
+  "away": "Cal Poly Mustangs",
+  "home": "UC Riverside Highlanders",
+  "kickoff": "2026-12-31T22:00:00Z",
+  "snaps": []
+ },
+ "61e03c85bd6c12fea4fb57774c1bdfcd": {
+  "sport": "basketball_ncaab",
+  "game": "Marquette Golden Eagles @ Creighton Bluejays",
+  "away": "Marquette Golden Eagles",
+  "home": "Creighton Bluejays",
+  "kickoff": "2026-12-31T22:00:00Z",
+  "snaps": []
+ },
+ "c104514a0d5a1f1723eb1c6e13410a96": {
+  "sport": "basketball_ncaab",
+  "game": "Eastern Kentucky Colonels @ West Florida Argonauts",
+  "away": "Eastern Kentucky Colonels",
+  "home": "West Florida Argonauts",
+  "kickoff": "2026-12-31T22:00:00Z",
+  "snaps": []
+ },
+ "6c594a435c0f1511508e48aa3e23bc1a": {
+  "sport": "basketball_ncaab",
+  "game": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
+  "away": "Southern Utah Thunderbirds",
+  "home": "Eastern Washington Eagles",
+  "kickoff": "2026-12-31T22:00:00Z",
+  "snaps": []
+ },
+ "590204d89fcaa813a7cbdd5f27df4465": {
+  "sport": "basketball_ncaab",
+  "game": "Middle Tennessee Blue Raiders @ Jacksonville St Gamecocks",
+  "away": "Middle Tennessee Blue Raiders",
+  "home": "Jacksonville St Gamecocks",
+  "kickoff": "2026-12-31T22:00:00Z",
+  "snaps": []
+ },
+ "3de253ddbb2553556bde3adc7a86c49f": {
+  "sport": "basketball_ncaab",
+  "game": "Charlotte 49ers @ Florida Atlantic Owls",
+  "away": "Charlotte 49ers",
+  "home": "Florida Atlantic Owls",
+  "kickoff": "2026-12-31T23:00:00Z",
+  "snaps": []
+ },
+ "715781907a3fb75fe8b408631c37fd4b": {
+  "sport": "basketball_ncaab",
+  "game": "Western Kentucky Hilltoppers @ Kennesaw St Owls",
+  "away": "Western Kentucky Hilltoppers",
+  "home": "Kennesaw St Owls",
+  "kickoff": "2026-12-31T23:00:00Z",
+  "snaps": []
+ },
+ "175001708f68b45d10385cec622aacab": {
+  "sport": "basketball_ncaab",
+  "game": "UC Irvine Anteaters @ Long Beach St 49ers",
+  "away": "UC Irvine Anteaters",
+  "home": "Long Beach St 49ers",
+  "kickoff": "2026-12-31T23:00:00Z",
+  "snaps": []
+ },
+ "93094f24b56ca93a1279aa6c9f2fd5fb": {
+  "sport": "basketball_ncaab",
+  "game": "N Colorado Bears @ Montana Grizzlies",
+  "away": "N Colorado Bears",
+  "home": "Montana Grizzlies",
+  "kickoff": "2026-12-31T23:00:00Z",
+  "snaps": []
+ },
+ "1897c2517ad2317c6755043cffe0476f": {
+  "sport": "basketball_ncaab",
+  "game": "UConn Huskies @ Butler Bulldogs",
+  "away": "UConn Huskies",
+  "home": "Butler Bulldogs",
+  "kickoff": "2027-01-01T00:00:00Z",
+  "snaps": []
+ },
+ "448bbe87d3363f80886f5af7939d1f73": {
+  "sport": "basketball_ncaab",
+  "game": "Cornell Big Red @ Gonzaga Bulldogs",
+  "away": "Cornell Big Red",
+  "home": "Gonzaga Bulldogs",
+  "kickoff": "2027-01-01T01:00:00Z",
+  "snaps": []
+ },
+ "ccec9831ddb47a460a1ec449ee2a0703": {
+  "sport": "basketball_ncaab",
+  "game": "North Texas Mean Green @ Wichita St Shockers",
+  "away": "North Texas Mean Green",
+  "home": "Wichita St Shockers",
+  "kickoff": "2027-01-01T01:00:00Z",
+  "snaps": []
+ },
+ "65842e86ae38e18c9b410e662081fa5b": {
+  "sport": "basketball_ncaab",
+  "game": "Tennessee St Tigers @ Southern Indiana Screaming Eagles",
+  "away": "Tennessee St Tigers",
+  "home": "Southern Indiana Screaming Eagles",
+  "kickoff": "2027-01-01T01:30:00Z",
+  "snaps": []
+ },
+ "68ef9e294ed7c94b4fcaddc125f9327c": {
+  "sport": "basketball_ncaab",
+  "game": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
+  "away": "UC Santa Barbara Gauchos",
+  "home": "Cal Baptist Lancers",
+  "kickoff": "2027-01-01T02:00:00Z",
+  "snaps": []
+ },
+ "7113db38254fa87ca75fab4587d0f8f7": {
+  "sport": "basketball_ncaab",
+  "game": "Utah Tech Trailblazers @ Idaho Vandals",
+  "away": "Utah Tech Trailblazers",
+  "home": "Idaho Vandals",
+  "kickoff": "2027-01-01T02:00:00Z",
+  "snaps": []
+ },
+ "387a0bb14c3c956ac5d8064d804c8442": {
+  "sport": "basketball_nba",
+  "game": "San Antonio Spurs @ Charlotte Hornets",
+  "away": "San Antonio Spurs",
+  "home": "Charlotte Hornets",
+  "kickoff": "2026-12-31T18:10:00Z",
+  "snaps": []
+ },
+ "1cb16ad5e5d0dd34d9655220b5be52a7": {
+  "sport": "basketball_nba",
+  "game": "Milwaukee Bucks @ Atlanta Hawks",
+  "away": "Milwaukee Bucks",
+  "home": "Atlanta Hawks",
+  "kickoff": "2026-12-31T20:10:00Z",
+  "snaps": []
+ },
+ "66abf40b523ff6a4121e1f6b3576635e": {
+  "sport": "basketball_nba",
+  "game": "Los Angeles Clippers @ Cleveland Cavaliers",
+  "away": "Los Angeles Clippers",
+  "home": "Cleveland Cavaliers",
+  "kickoff": "2026-12-31T20:10:00Z",
+  "snaps": []
+ },
+ "d1a909f847c9085dbe2bc5f154f47fe5": {
+  "sport": "basketball_nba",
+  "game": "Orlando Magic @ Indiana Pacers",
+  "away": "Orlando Magic",
+  "home": "Indiana Pacers",
+  "kickoff": "2026-12-31T20:10:00Z",
+  "snaps": []
+ },
+ "ca33b55d99e905c3ed048ef900ce25c4": {
+  "sport": "basketball_nba",
+  "game": "Denver Nuggets @ Minnesota Timberwolves",
+  "away": "Denver Nuggets",
+  "home": "Minnesota Timberwolves",
+  "kickoff": "2026-12-31T21:10:00Z",
+  "snaps": []
+ },
+ "b7ccf8b2dade04b0ca055b43a1591b9b": {
+  "sport": "basketball_nba",
+  "game": "Brooklyn Nets @ Sacramento Kings",
+  "away": "Brooklyn Nets",
+  "home": "Sacramento Kings",
+  "kickoff": "2026-12-31T23:10:00Z",
+  "snaps": []
+ },
+ "676fea61db81a60da331758e3f6c434b": {
+  "sport": "basketball_nba",
+  "game": "Los Angeles Lakers @ New Orleans Pelicans",
+  "away": "Los Angeles Lakers",
+  "home": "New Orleans Pelicans",
+  "kickoff": "2027-01-01T01:10:00Z",
+  "snaps": []
+ },
+ "8d621fd7ab8d2863f8d1423ea8953741": {
+  "sport": "basketball_nba",
+  "game": "Miami Heat @ Oklahoma City Thunder",
+  "away": "Miami Heat",
+  "home": "Oklahoma City Thunder",
+  "kickoff": "2027-01-01T01:10:00Z",
+  "snaps": []
+ }
+}
