@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T05:57+00:00",
+"updated": "2026-12-31T06:12+00:00",
 "date": "2026-12-31",
 "hca": 1.263,
 "b2b": 3.233,
@@ -239,13 +239,27 @@
 "rating": 6.01,
 "off": 3.99,
 "def": 2.32,
-"p_off": 4.11,
-"p_def": 3.83,
-"lineup_adj": -8.61,
-"gtd": null,
-"stars_out": [
-"Fred VanVleet"
+"p_off": 3.54,
+"p_def": 4.15,
+"lineup_adj": -4.93,
+"gtd": {
+"players": [
+"Kevin Durant",
+"Fred VanVleet",
+"Tari Eason"
 ],
+"in": {
+"p_off": 3.142,
+"p_def": 4.366,
+"lineup_adj": -2.387
+},
+"out": {
+"p_off": 4.111,
+"p_def": 3.831,
+"lineup_adj": -8.61
+}
+},
+"stars_out": [],
 "lineup": [
 {
 "id": "4871144",
@@ -257,7 +271,7 @@
 "id": "3202",
 "name": "Kevin Durant",
 "min": 33.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4684740",
@@ -275,13 +289,13 @@
 "id": "2991230",
 "name": "Fred VanVleet",
 "min": 29.2,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4433192",
 "name": "Tari Eason",
 "min": 24.7,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "2990992",
