@@ -777,9 +777,65 @@
     "1st-half O/U this season: West Georgia 6-4, Lipscomb 5-3",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401922259",
+   "date": "2026-12-31T21:00Z",
+   "game": "E Kentucky @ West Florida",
+   "away_id": "2198",
+   "home_id": "2697",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: E Kentucky 7-2, West Florida 6-3",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401917975",
+   "date": "2026-12-31T21:00Z",
+   "game": "North Florida @ Abilene Chrstn",
+   "away_id": "2454",
+   "home_id": "2000",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2454",
+   "pick": "North Florida 1H",
+   "why": [
+    "1st-half ATS this season: North Florida 7-4, Abilene Chrstn 3-6",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401905603",
+   "date": "2026-12-31T21:00Z",
+   "game": "FIU @ New Mexico St",
+   "away_id": "2229",
+   "home_id": "166",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "166",
+   "pick": "New Mexico St 1H",
+   "why": [
+    "1st-half ATS this season: FIU 4-6, New Mexico St 6-3",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T15:53+00:00",
+ "updated": "2026-12-31T16:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

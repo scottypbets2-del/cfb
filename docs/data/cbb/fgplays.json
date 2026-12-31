@@ -2763,9 +2763,115 @@
     "Model total 145.0 \u00b7 Market 144 \u00b7 Difference 1.0",
     "O/U this season: Missouri St 1-8, Sam Houston 3-8"
    ]
+  },
+  {
+   "id": "401917391",
+   "date": "2026-12-31T21:00Z",
+   "game": "CSU Northridge @ Sacramento St",
+   "away_id": "2463",
+   "home_id": "16",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.0,
+   "model_total": 158.34,
+   "market": "total",
+   "side": "under",
+   "line": 167.0,
+   "pick": "Under 167",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.3 \u00b7 Market 167 \u00b7 Difference 8.7"
+   ]
+  },
+  {
+   "id": "401917390",
+   "date": "2026-12-31T21:00Z",
+   "game": "Bakersfield @ Utah Valley",
+   "away_id": "2934",
+   "home_id": "3084",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.3,
+   "model_total": 149.83,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2934",
+   "line": 6.0,
+   "pick": "Bakersfield +6",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Utah Valley -4.3 \u00b7 Market: Utah Valley -6 \u00b7 Difference 1.7",
+    "ATS this season: Bakersfield 6-4, Utah Valley 4-6"
+   ]
+  },
+  {
+   "id": "401913430",
+   "date": "2026-12-31T21:00Z",
+   "game": "N Arizona @ Weber St",
+   "away_id": "2464",
+   "home_id": "2692",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.5,
+   "model_total": 161.78,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2464",
+   "line": -4.5,
+   "pick": "N Arizona -4.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: N Arizona -3.5 \u00b7 Market: N Arizona -4.5 \u00b7 Difference 1.0",
+    "ATS this season: N Arizona 8-2, Weber St 3-7"
+   ]
+  },
+  {
+   "id": "401913430",
+   "date": "2026-12-31T21:00Z",
+   "game": "N Arizona @ Weber St",
+   "away_id": "2464",
+   "home_id": "2692",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.5,
+   "model_total": 161.78,
+   "market": "total",
+   "side": "over",
+   "line": 152.5,
+   "pick": "Over 152.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 161.8 \u00b7 Market 152.5 \u00b7 Difference 9.3"
+   ]
+  },
+  {
+   "id": "401905211",
+   "date": "2026-12-31T21:00Z",
+   "game": "Northeastern @ Charleston",
+   "away_id": "111",
+   "home_id": "232",
+   "posted": "2026-12-31T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.7,
+   "model_total": 165.64,
+   "market": "spread",
+   "side": "away",
+   "team_id": "111",
+   "line": 7.0,
+   "pick": "Northeastern +7",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Charleston -6.7 \u00b7 Market: Charleston -7 \u00b7 Difference 0.3",
+    "ATS this season: Northeastern 9-5, Charleston 4-7"
+   ]
   }
  ],
- "updated": "2026-12-31T15:53+00:00",
+ "updated": "2026-12-31T16:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
