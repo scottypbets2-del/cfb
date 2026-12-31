@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:26+00:00",
+"updated": "2026-12-31T18:46+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-31.json",
 "sources_asof": {
@@ -125,10 +125,10 @@
 "Baylor pace estimated"
 ],
 "market": {
-"home_spread": -2.5,
+"home_spread": -4.0,
 "total": 45.0
 },
-"edge_spread": -0.97,
+"edge_spread": -2.47,
 "edge_total": 3.39
 },
 {
