@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:48+00:00",
+"updated": "2026-12-31T16:51+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-31.json",
 "sources_asof": {
@@ -57,11 +57,11 @@
 },
 "flags": [],
 "market": {
-"home_spread": 1.5,
-"total": 47.0
+"home_spread": 1.0,
+"total": 49.0
 },
-"edge_spread": 3.03,
-"edge_total": 3.09
+"edge_spread": 2.53,
+"edge_total": 1.09
 },
 {
 "id": "401874396",
@@ -123,11 +123,11 @@
 },
 "flags": [],
 "market": {
-"home_spread": -6.0,
-"total": 69.5
+"home_spread": -6.5,
+"total": 70.0
 },
-"edge_spread": -5.08,
-"edge_total": -10.28
+"edge_spread": -5.58,
+"edge_total": -10.78
 },
 {
 "id": "401874431",
@@ -159,10 +159,10 @@
 ],
 "market": {
 "home_spread": -2.5,
-"total": 44.0
+"total": 45.0
 },
 "edge_spread": -0.97,
-"edge_total": 4.39
+"edge_total": 3.39
 },
 {
 "id": "401874320",

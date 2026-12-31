@@ -2869,9 +2869,30 @@
     "Model: Charleston -6.7 \u00b7 Market: Charleston -7 \u00b7 Difference 0.3",
     "ATS this season: Northeastern 9-5, Charleston 4-7"
    ]
+  },
+  {
+   "id": "401911547",
+   "date": "2026-12-31T21:30Z",
+   "game": "SE Missouri @ E Illinois",
+   "away_id": "2546",
+   "home_id": "2197",
+   "posted": "2026-12-31T16:51+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 0.6,
+   "model_total": 149.24,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 149.2 \u00b7 Market 139.5 \u00b7 Difference 9.7",
+    "O/U this season: SE Missouri 9-2, E Illinois 8-4"
+   ]
   }
  ],
- "updated": "2026-12-31T16:01+00:00",
+ "updated": "2026-12-31T16:51+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:01+00:00",
+"updated": "2026-12-31T16:51+00:00",
 "date": "2026-12-31",
 "hca": 1.28,
 "b2b": 3.305,
@@ -29,7 +29,7 @@
 "t34": -0.569,
 "level_adj": -3.435
 },
-"injured_listed": 116,
+"injured_listed": 119,
 "teams": [
 {
 "id": "2",
@@ -2349,9 +2349,9 @@
 "rating": -1.67,
 "off": 3.06,
 "def": -4.33,
-"p_off": 0.85,
+"p_off": 0.87,
 "p_def": -2.62,
-"lineup_adj": 2.68,
+"lineup_adj": 2.63,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -2455,7 +2455,7 @@
 "id": "5105555",
 "name": "Tobe Awaka",
 "min": 7.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4397689",
