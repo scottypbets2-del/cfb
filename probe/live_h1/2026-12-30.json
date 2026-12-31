@@ -5152,7 +5152,106 @@
   "away": "Boston Celtics",
   "home": "Chicago Bulls",
   "kickoff": "2026-12-31T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T01:06:45+00:00",
+    "mins_to_ko": 3.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Boston Celtics": [
+        -7.5,
+        -110
+       ],
+       "Chicago Bulls": [
+        7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T01:06:30Z",
+      "total": {
+       "Over": [
+        116.0,
+        -115
+       ],
+       "Under": [
+        116.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Boston Celtics": [
+        -7.5,
+        -110
+       ],
+       "Chicago Bulls": [
+        7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T01:06:39Z",
+      "total": {
+       "Over": [
+        116.5,
+        -105
+       ],
+       "Under": [
+        116.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Boston Celtics": [
+        -7.5,
+        -110
+       ],
+       "Chicago Bulls": [
+        7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T01:06:43Z",
+      "total": {
+       "Over": [
+        116.0,
+        -115
+       ],
+       "Under": [
+        116.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Boston Celtics": [
+        -7.5,
+        -107
+       ],
+       "Chicago Bulls": [
+        7.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T01:06:24Z",
+      "total": {
+       "Over": [
+        116.5,
+        -108
+       ],
+       "Under": [
+        116.5,
+        -106
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "3a1916abebfd93832e2e4509c09135a8": {
   "sport": "basketball_nba",
