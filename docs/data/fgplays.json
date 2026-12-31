@@ -570,9 +570,50 @@
     "Model: UCLA -6.6 \u00b7 Market: UCLA -10.5 \u00b7 Difference 3.9",
     "ATS this season: SMU 3-7, UCLA 10-3"
    ]
+  },
+  {
+   "id": "401874430",
+   "date": "2026-12-31T20:45Z",
+   "game": "USC vs Ole Miss",
+   "away_id": "30",
+   "home_id": "145",
+   "posted": "2026-12-31T15:46+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.9,
+   "model_total": 59.22,
+   "market": "spread",
+   "side": "away",
+   "team_id": "30",
+   "line": 6.0,
+   "pick": "USC +6",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Ole Miss -0.9 \u00b7 Market: Ole Miss -6 \u00b7 Difference 5.1"
+   ]
+  },
+  {
+   "id": "401874430",
+   "date": "2026-12-31T20:45Z",
+   "game": "USC vs Ole Miss",
+   "away_id": "30",
+   "home_id": "145",
+   "posted": "2026-12-31T15:46+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -0.9,
+   "model_total": 59.22,
+   "market": "total",
+   "side": "under",
+   "line": 69.5,
+   "pick": "Under 69.5",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 59.2 \u00b7 Market 69.5 \u00b7 Difference 10.3"
+   ]
   }
  ],
- "updated": "2026-12-31T15:42+00:00",
+ "updated": "2026-12-31T15:46+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
