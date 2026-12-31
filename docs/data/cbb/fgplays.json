@@ -2609,7 +2609,7 @@
    "away_id": "2046",
    "home_id": "2511",
    "posted": "2026-12-31T14:08+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -6.8,
    "model_total": 160.18,
@@ -2622,7 +2622,9 @@
    "why": [
     "Model: Queens -6.8 \u00b7 Market: Queens -6.5 \u00b7 Difference 0.3",
     "ATS this season: Austin Peay 4-6, Queens 9-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "70-86"
   },
   {
    "id": "401911963",
@@ -3127,7 +3129,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T20:55+00:00",
+ "updated": "2026-12-31T20:57+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
