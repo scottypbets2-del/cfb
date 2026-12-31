@@ -1624,8 +1624,31 @@
     "1H: Under by 9 (54 pts vs 63)",
     "2H O/U: Monmouth 6-8, Stony Brook 4-7"
    ]
+  },
+  {
+   "id": "401911957",
+   "date": "2026-12-31T18:00Z",
+   "game": "Troy @ App State",
+   "away_id": "2653",
+   "home_id": "2026",
+   "half": "Troy 46, App State 38",
+   "posted": "2026-12-31T18:56+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 20.5 (84 pts vs 63.5)",
+    "Table \"Over by 20.5\": O 64 - U 50, +9.0u",
+    "2H O/U: Troy 9-2, App State 4-8"
+   ]
   }
  ],
- "updated": "2026-12-31T18:47+00:00",
+ "updated": "2026-12-31T18:56+00:00",
  "season": 2026
 }

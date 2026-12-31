@@ -1634,6 +1634,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -110
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:55:38Z",
+      "total": {
+       "Over": [
+        77.0,
+        -105
+       ],
+       "Under": [
+        77.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -110
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:56:09Z",
+      "total": {
+       "Over": [
+        77.0,
+        -105
+       ],
+       "Under": [
+        77.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -112
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-31T18:55:24Z",
+      "total": {
+       "Over": [
+        77.0,
+        -114
+       ],
+       "Under": [
+        77.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -115
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:55:50Z",
+      "total": {
+       "Over": [
+        77.5,
+        -105
+       ],
+       "Under": [
+        77.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1672,6 +1770,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Austin Peay Governors": [
+        4.5,
+        -105
+       ],
+       "Queens University Royals": [
+        -4.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:55:50Z",
+      "total": {
+       "Over": [
+        78.5,
+        -105
+       ],
+       "Under": [
+        78.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1698,6 +1825,35 @@
        ]
       },
       "updated": "2026-12-31T18:30:03Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bellarmine Knights": [
+        -2.5,
+        -115
+       ],
+       "North Alabama Lions": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:56:11Z",
       "total": {
        "Over": [
         67.5,
@@ -1817,6 +1973,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.0,
+        -115
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:56:00Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.0,
+        -115
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:56:09Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.0,
+        -108
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:55:11Z",
+      "total": {
+       "Over": [
+        72.0,
+        -113
+       ],
+       "Under": [
+        72.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.0,
+        -110
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:55:33Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -1843,6 +2097,35 @@
        ]
       },
       "updated": "2026-12-31T18:30:45Z",
+      "total": {
+       "Over": [
+        74.5,
+        -105
+       ],
+       "Under": [
+        74.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Central Arkansas Bears": [
+        -3.5,
+        -115
+       ],
+       "Florida Gulf Coast Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:55:30Z",
       "total": {
        "Over": [
         74.5,
@@ -1962,6 +2245,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Drexel Dragons": [
+        5.5,
+        -105
+       ],
+       "William & Mary Tribe": [
+        -5.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:55:42Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Drexel Dragons": [
+        5.5,
+        -105
+       ],
+       "William & Mary Tribe": [
+        -5.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:56:09Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Drexel Dragons": [
+        5.5,
+        -104
+       ],
+       "William & Mary Tribe": [
+        -5.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-31T18:56:11Z",
+      "total": {
+       "Over": [
+        73.5,
+        -117
+       ],
+       "Under": [
+        73.5,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Drexel Dragons": [
+        5.5,
+        -105
+       ],
+       "William & Mary Tribe": [
+        -5.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:55:17Z",
+      "total": {
+       "Over": [
+        74.0,
+        -105
+       ],
+       "Under": [
+        74.0,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2057,6 +2438,104 @@
        ]
       },
       "updated": "2026-12-31T18:30:14Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.0,
+        -115
+       ],
+       "North Carolina A&T Aggies": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:55:53Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.0,
+        -115
+       ],
+       "North Carolina A&T Aggies": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:56:09Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.5,
+        -105
+       ],
+       "North Carolina A&T Aggies": [
+        3.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-31T18:55:27Z",
+      "total": {
+       "Over": [
+        67.5,
+        -117
+       ],
+       "Under": [
+        67.5,
+        -103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.5,
+        -105
+       ],
+       "North Carolina A&T Aggies": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:55:24Z",
       "total": {
        "Over": [
         68.0,
@@ -2172,6 +2651,104 @@
        "Under": [
         65.5,
         -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-31T18:56:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -7.5,
+        -108
+       ],
+       "UL Monroe Warhawks": [
+        7.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-31T18:56:02Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -7.5,
+        -110
+       ],
+       "UL Monroe Warhawks": [
+        7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:56:09Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -7.5,
+        -116
+       ],
+       "UL Monroe Warhawks": [
+        7.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-31T18:56:08Z",
+      "total": {
+       "Over": [
+        65.5,
+        -108
+       ],
+       "Under": [
+        65.5,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -8.0,
+        -105
+       ],
+       "UL Monroe Warhawks": [
+        8.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:55:13Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
        ]
       }
      }

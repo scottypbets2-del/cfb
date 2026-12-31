@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:35+00:00",
+"updated": "2026-12-31T18:49+00:00",
 "date": "2026-12-31",
 "hca": 1.28,
 "b2b": 3.305,
@@ -2790,18 +2790,17 @@
 "rating": -6.11,
 "off": -3.01,
 "def": -3.09,
-"p_off": -3.83,
-"p_def": -1.1,
-"lineup_adj": 2.24,
+"p_off": -3.8,
+"p_def": -0.81,
+"lineup_adj": 3.15,
 "gtd": {
 "players": [
-"Keaton Wagler",
-"Baba Miller"
+"Keaton Wagler"
 ],
 "in": {
-"p_off": -4.224,
-"p_def": -1.639,
-"lineup_adj": 1.726
+"p_off": -4.182,
+"p_def": -1.126,
+"lineup_adj": 3.418
 },
 "out": {
 "p_off": -3.369,
@@ -2857,7 +2856,7 @@
 "id": "5075626",
 "name": "Baba Miller",
 "min": 18.0,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4398390",
