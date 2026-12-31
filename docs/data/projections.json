@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T20:42+00:00",
+"updated": "2026-12-31T21:15+00:00",
 "season": 2026,
 "sources_file": "sources_2026-12-31.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874430",
-"date": "2026-12-31T20:45Z",
-"neutral": true,
-"note": "Las Vegas Bowl Presented by AWM",
-"venue": "Allegiant Stadium",
-"away": {
-"id": "30",
-"short": "USC",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
-},
-"home": {
-"id": "145",
-"short": "Ole Miss",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -0.92,
-"total": 59.22,
-"home_score": 30.07,
-"away_score": 29.15
-},
-"flags": [],
-"market": {
-"home_spread": -7.5,
-"total": 72.0
-},
-"edge_spread": -6.58,
-"edge_total": -12.78
-},
 {
 "id": "401874431",
 "date": "2027-01-01T00:30Z",
@@ -291,10 +258,10 @@
 "flags": [],
 "market": {
 "home_spread": -10.0,
-"total": 44.5
+"total": 44.0
 },
 "edge_spread": 1.21,
-"edge_total": 3.62
+"edge_total": 4.12
 },
 {
 "id": "401874395",

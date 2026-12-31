@@ -1782,8 +1782,31 @@
     "Table \"Over by 3\": O 392 - U 440, +8.8u",
     "2H O/U: Louisiana Tech 6-7, Coastal 6-6"
    ]
+  },
+  {
+   "id": "401905606",
+   "date": "2026-12-31T20:30Z",
+   "game": "Missouri St @ Sam Houston",
+   "away_id": "2623",
+   "home_id": "2534",
+   "half": "Missouri St 34, Sam Houston 35",
+   "posted": "2026-12-31T21:14+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2623",
+   "pick": "Missouri St 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Missouri St covered by 7 (Missouri St 34, Sam Houston 35, Missouri St +8)",
+    "Table \"Cover by 7\": 676-580, +38.0u \u2192 ride",
+    "2H ATS: Missouri St 4-5, Sam Houston 8-3"
+   ]
   }
  ],
- "updated": "2026-12-31T21:12+00:00",
+ "updated": "2026-12-31T21:14+00:00",
  "season": 2026
 }

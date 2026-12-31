@@ -478,5 +478,14 @@
   "total": 111.0,
   "flip": false,
   "book": "betonlineag"
+ },
+ "a5cf920d91c7a382568ee8079ef6f7ca": {
+  "away": "Missouri St Bears",
+  "home": "Sam Houston St Bearkats",
+  "kickoff": "2026-12-31T20:32:27Z",
+  "spread_away": 8.0,
+  "total": 68.5,
+  "flip": false,
+  "book": "betonlineag"
  }
 }
