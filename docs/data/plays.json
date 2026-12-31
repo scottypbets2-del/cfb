@@ -241,8 +241,30 @@
    "h2_line": 0.5,
    "final": "27-20",
    "result": -2.2
+  },
+  {
+   "id": "401874396",
+   "date": "2026-12-31T19:00Z",
+   "game": "SMU @ UCLA",
+   "away_id": "2567",
+   "home_id": "26",
+   "half": "SMU 0, UCLA 17",
+   "posted": "2026-12-31T20:42+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "26",
+   "pick": "UCLA 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: UCLA covered by 10.5 (SMU 0, UCLA 17, SMU +6.5)",
+    "2H ATS: UCLA 8-3, SMU 4-7"
+   ]
   }
  ],
- "updated": "2026-12-31T19:00+00:00",
+ "updated": "2026-12-31T20:42+00:00",
  "season": 2026
 }

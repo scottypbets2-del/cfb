@@ -2500,7 +2500,7 @@
    "away_id": "2572",
    "home_id": "2247",
    "posted": "2026-12-31T13:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -8.8,
    "model_total": 156.67,
@@ -2511,7 +2511,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 156.7 \u00b7 Market 150 \u00b7 Difference 6.7"
-   ]
+   ],
+   "result": -1.1,
+   "final": "64-82"
   },
   {
    "id": "401911957",
@@ -2520,7 +2522,7 @@
    "away_id": "2653",
    "home_id": "2026",
    "posted": "2026-12-31T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -9.5,
    "model_total": 141.93,
@@ -2531,7 +2533,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 141.9 \u00b7 Market 135.5 \u00b7 Difference 6.4"
-   ]
+   ],
+   "result": 1.0,
+   "final": "85-75"
   },
   {
    "id": "401905212",
@@ -2540,7 +2544,7 @@
    "away_id": "2405",
    "home_id": "2619",
    "posted": "2026-12-31T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -8.7,
    "model_total": 139.4,
@@ -2552,7 +2556,9 @@
    "why": [
     "Model total 139.4 \u00b7 Market 137 \u00b7 Difference 2.4",
     "O/U this season: Monmouth 5-9, Stony Brook 4-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "54-56"
   },
   {
    "id": "401921113",
@@ -3055,9 +3061,73 @@
    "why": [
     "Model total 152.6 \u00b7 Market 144 \u00b7 Difference 8.6"
    ]
+  },
+  {
+   "id": "401927753",
+   "date": "2027-01-01T01:00Z",
+   "game": "North Texas @ Wichita St",
+   "away_id": "249",
+   "home_id": "2724",
+   "posted": "2026-12-31T20:42+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -12.1,
+   "model_total": 146.76,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2724",
+   "line": -9.5,
+   "pick": "Wichita St -9.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Wichita St -12.1 \u00b7 Market: Wichita St -9.5 \u00b7 Difference 2.6",
+    "ATS this season: North Texas 3-9, Wichita St 7-3"
+   ]
+  },
+  {
+   "id": "401924727",
+   "date": "2027-01-01T01:00Z",
+   "game": "Cornell @ Gonzaga",
+   "away_id": "172",
+   "home_id": "2250",
+   "posted": "2026-12-31T20:42+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -23.2,
+   "model_total": 160.21,
+   "market": "spread",
+   "side": "away",
+   "team_id": "172",
+   "line": 32.5,
+   "pick": "Cornell +32.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Gonzaga -23.2 \u00b7 Market: Gonzaga -32.5 \u00b7 Difference 9.3"
+   ]
+  },
+  {
+   "id": "401924727",
+   "date": "2027-01-01T01:00Z",
+   "game": "Cornell @ Gonzaga",
+   "away_id": "172",
+   "home_id": "2250",
+   "posted": "2026-12-31T20:42+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -23.2,
+   "model_total": 160.21,
+   "market": "total",
+   "side": "under",
+   "line": 167.5,
+   "pick": "Under 167.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 160.2 \u00b7 Market 167.5 \u00b7 Difference 7.3",
+    "O/U this season: Cornell 4-7, Gonzaga 4-6"
+   ]
   }
  ],
- "updated": "2026-12-31T19:00+00:00",
+ "updated": "2026-12-31T20:42+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

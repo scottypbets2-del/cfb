@@ -570,7 +570,7 @@
    "away_id": "24",
    "home_id": "30",
    "posted": "2026-12-31T17:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 9.9,
    "model_total": 203.44,
@@ -585,7 +585,9 @@
     "ATS this season: Spurs 16-20, Hornets 17-15"
    ],
    "check": "confirmed",
-   "check_note": "Model: Spurs -9.9 \u00b7 Market: Spurs -9 \u00b7 Difference 0.9"
+   "check_note": "Model: Spurs -9.9 \u00b7 Market: Spurs -9 \u00b7 Difference 0.9",
+   "result": -1.1,
+   "final": "115-93"
   },
   {
    "stars_out": [],
@@ -633,9 +635,54 @@
     "O/U this season: Magic 15-17, Pacers 14-19",
     "Game-time decision: T.J. McConnell (play holds with or without)"
    ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910230",
+   "date": "2026-12-31T21:00Z",
+   "game": "Nuggets @ Timberwolves",
+   "away_id": "7",
+   "home_id": "16",
+   "posted": "2026-12-31T20:42+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -5.0,
+   "model_total": 224.02,
+   "market": "spread",
+   "side": "home",
+   "team_id": "16",
+   "line": 2.0,
+   "pick": "Timberwolves +2",
+   "system": "Master Play",
+   "why": [
+    "Model: Timberwolves -5.0 \u00b7 Market: Nuggets -2 \u00b7 Difference 7.0",
+    "ATS this season: Nuggets 14-17, Timberwolves 19-14"
+   ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910230",
+   "date": "2026-12-31T21:00Z",
+   "game": "Nuggets @ Timberwolves",
+   "away_id": "7",
+   "home_id": "16",
+   "posted": "2026-12-31T20:42+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -5.0,
+   "model_total": 224.02,
+   "market": "total",
+   "side": "under",
+   "line": 229.5,
+   "pick": "Under 229.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 224.0 \u00b7 Market 229.5 \u00b7 Difference 5.5",
+    "O/U this season: Nuggets 11-20, Timberwolves 14-20"
+   ]
   }
  ],
- "updated": "2026-12-31T19:00+00:00",
+ "updated": "2026-12-31T20:42+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

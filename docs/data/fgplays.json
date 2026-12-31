@@ -535,7 +535,7 @@
    "away_id": "57",
    "home_id": "158",
    "posted": "2026-12-31T12:56+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -1.6,
    "model_total": 50.09,
@@ -547,7 +547,9 @@
    "why": [
     "Model total 50.1 \u00b7 Market 47.5 \u00b7 Difference 2.6",
     "O/U this season: Florida 5-7, Nebraska 4-8"
-   ]
+   ],
+   "result": 1.0,
+   "final": "18-22"
   },
   {
    "id": "401874396",
@@ -611,9 +613,31 @@
    "why": [
     "Model total 59.2 \u00b7 Market 69.5 \u00b7 Difference 10.3"
    ]
+  },
+  {
+   "id": "401874431",
+   "date": "2027-01-01T00:30Z",
+   "game": "Baylor vs Missouri",
+   "away_id": "239",
+   "home_id": "142",
+   "posted": "2026-12-31T20:42+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.5,
+   "model_total": 48.39,
+   "market": "spread",
+   "side": "away",
+   "team_id": "239",
+   "line": 3.5,
+   "pick": "Baylor +3.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Missouri -1.5 \u00b7 Market: Missouri -3.5 \u00b7 Difference 2.0",
+    "ATS this season: Baylor 7-4, Missouri 5-7"
+   ]
   }
  ],
- "updated": "2026-12-31T19:00+00:00",
+ "updated": "2026-12-31T20:42+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

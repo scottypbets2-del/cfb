@@ -317,7 +317,106 @@
   "away": "USC Trojans",
   "home": "Ole Miss Rebels",
   "kickoff": "2026-12-31T20:45:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:42:16+00:00",
+    "mins_to_ko": 2.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.0,
+        -117
+       ],
+       "USC Trojans": [
+        4.0,
+        -103
+       ]
+      },
+      "updated": "2026-12-31T20:41:21Z",
+      "total": {
+       "Over": [
+        35.5,
+        -120
+       ],
+       "Under": [
+        35.5,
+        100
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.0,
+        -115
+       ],
+       "USC Trojans": [
+        4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T20:41:35Z",
+      "total": {
+       "Over": [
+        35.5,
+        -120
+       ],
+       "Under": [
+        35.5,
+        100
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.0,
+        -111
+       ],
+       "USC Trojans": [
+        4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T20:41:54Z",
+      "total": {
+       "Over": [
+        34.5,
+        -140
+       ],
+       "Under": [
+        34.5,
+        115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Ole Miss Rebels": [
+        -4.5,
+        -108
+       ],
+       "USC Trojans": [
+        4.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-31T20:42:16Z",
+      "total": {
+       "Over": [
+        34.5,
+        -137
+       ],
+       "Under": [
+        34.5,
+        117
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ed40f38985b21820efafde652ce12530": {
   "sport": "americanfootball_ncaaf",

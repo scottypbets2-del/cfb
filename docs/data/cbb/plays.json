@@ -1647,8 +1647,98 @@
     "Table \"Over by 20.5\": O 64 - U 50, +9.0u",
     "2H O/U: Troy 9-2, App State 4-8"
    ]
+  },
+  {
+   "id": "401921113",
+   "date": "2026-12-31T19:00Z",
+   "game": "North Alabama @ Bellarmine",
+   "away_id": "2453",
+   "home_id": "91",
+   "half": "North Alabama 36, Bellarmine 35",
+   "posted": "2026-12-31T20:42+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 3.5 (71 pts vs 67.5)",
+    "2H O/U: North Alabama 7-3, Bellarmine 4-1"
+   ]
+  },
+  {
+   "id": "401917960",
+   "date": "2026-12-31T19:00Z",
+   "game": "Austin Peay @ Queens",
+   "away_id": "2046",
+   "home_id": "2511",
+   "half": "Austin Peay 44, Queens 48",
+   "posted": "2026-12-31T20:42+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 13.5 (92 pts vs 78.5)",
+    "Table \"Over by 13.5\": O 215 - U 188, +8.2u",
+    "2H O/U: Austin Peay 5-4, Queens 7-7"
+   ]
+  },
+  {
+   "id": "401905215",
+   "date": "2026-12-31T19:00Z",
+   "game": "Campbell @ UNC Wilmington",
+   "away_id": "2097",
+   "home_id": "350",
+   "half": "Campbell 43, UNC Wilmington 40",
+   "posted": "2026-12-31T20:42+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2097",
+   "pick": "Campbell 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Campbell covered by 7 (Campbell 43, UNC Wilmington 40, Campbell +4)",
+    "Table \"Cover by 7\": 676-580, +38.0u \u2192 ride",
+    "2H ATS: Campbell 5-9, UNC Wilmington 5-6"
+   ]
+  },
+  {
+   "id": "401905215",
+   "date": "2026-12-31T19:00Z",
+   "game": "Campbell @ UNC Wilmington",
+   "away_id": "2097",
+   "home_id": "350",
+   "half": "Campbell 43, UNC Wilmington 40",
+   "posted": "2026-12-31T20:42+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 11.5 (83 pts vs 71.5)",
+    "2H O/U: Campbell 8-5, UNC Wilmington 8-2"
+   ]
   }
  ],
- "updated": "2026-12-31T19:00+00:00",
+ "updated": "2026-12-31T20:42+00:00",
  "season": 2026
 }
