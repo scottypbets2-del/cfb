@@ -721,9 +721,28 @@
     "1st-half O/U this season: Lindenwood 4-6, SIUE 3-6",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401911960",
+   "date": "2026-12-31T18:00Z",
+   "game": "Southern Miss @ Georgia St",
+   "away_id": "2572",
+   "home_id": "2247",
+   "posted": "2026-12-31T13:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "2247",
+   "pick": "Georgia St 1H",
+   "why": [
+    "1st-half ATS this season: Southern Miss 3-9, Georgia St 9-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T12:56+00:00",
+ "updated": "2026-12-31T13:00+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

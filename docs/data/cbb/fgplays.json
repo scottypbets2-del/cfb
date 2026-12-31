@@ -2492,9 +2492,70 @@
    ],
    "result": -1.1,
    "final": "64-78"
+  },
+  {
+   "id": "401911960",
+   "date": "2026-12-31T18:00Z",
+   "game": "Southern Miss @ Georgia St",
+   "away_id": "2572",
+   "home_id": "2247",
+   "posted": "2026-12-31T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.8,
+   "model_total": 156.67,
+   "market": "total",
+   "side": "over",
+   "line": 150.0,
+   "pick": "Over 150",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 156.7 \u00b7 Market 150 \u00b7 Difference 6.7"
+   ]
+  },
+  {
+   "id": "401911957",
+   "date": "2026-12-31T18:00Z",
+   "game": "Troy @ App State",
+   "away_id": "2653",
+   "home_id": "2026",
+   "posted": "2026-12-31T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -9.5,
+   "model_total": 141.93,
+   "market": "total",
+   "side": "over",
+   "line": 135.5,
+   "pick": "Over 135.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 141.9 \u00b7 Market 135.5 \u00b7 Difference 6.4"
+   ]
+  },
+  {
+   "id": "401905212",
+   "date": "2026-12-31T18:00Z",
+   "game": "Monmouth @ Stony Brook",
+   "away_id": "2405",
+   "home_id": "2619",
+   "posted": "2026-12-31T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.7,
+   "model_total": 139.4,
+   "market": "total",
+   "side": "under",
+   "line": 137.0,
+   "pick": "Under 137",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 139.4 \u00b7 Market 137 \u00b7 Difference 2.4",
+    "O/U this season: Monmouth 5-9, Stony Brook 4-7"
+   ]
   }
  ],
- "updated": "2026-12-31T12:56+00:00",
+ "updated": "2026-12-31T13:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
