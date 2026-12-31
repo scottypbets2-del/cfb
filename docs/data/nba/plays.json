@@ -433,8 +433,31 @@
    "h2_line": 107.5,
    "final": "97-104",
    "result": -1.1
+  },
+  {
+   "id": "401910220",
+   "date": "2026-12-31T00:00Z",
+   "game": "Pelicans @ Pistons",
+   "away_id": "3",
+   "home_id": "8",
+   "half": "Pelicans 57, Pistons 54",
+   "posted": "2026-12-31T01:17+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Under by 0.5 (111 pts vs 111.5)",
+    "Table \"Under by 0.5\": O 103 - U 124, +10.7u",
+    "2H O/U: Pelicans 15-16, Pistons 17-13"
+   ]
   }
  ],
- "updated": "2026-12-31T01:13+00:00",
+ "updated": "2026-12-31T01:17+00:00",
  "season": 2026
 }

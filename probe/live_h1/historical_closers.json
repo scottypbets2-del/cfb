@@ -388,5 +388,23 @@
   "total": 66.5,
   "flip": false,
   "book": "betonlineag"
+ },
+ "ee61d6b96d1d5e521c6beed90d57b651": {
+  "away": "Tulane Green Wave",
+  "home": "UAB Blazers",
+  "kickoff": "2026-12-31T00:32:41Z",
+  "spread_away": 3.0,
+  "total": 70.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "9a72878e17a23550f37b45ef493181a6": {
+  "away": "New Orleans Pelicans",
+  "home": "Detroit Pistons",
+  "kickoff": "2026-12-31T00:10:00Z",
+  "spread_away": 6.0,
+  "total": 111.5,
+  "flip": false,
+  "book": "betonlineag"
  }
 }

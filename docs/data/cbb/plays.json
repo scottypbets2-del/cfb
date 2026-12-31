@@ -1475,8 +1475,54 @@
     "1H: Green Bay covered by 13.5 (Green Bay 35, Oakland 23, Green Bay +1.5)",
     "2H ATS: Green Bay 7-5, Oakland 5-9"
    ]
+  },
+  {
+   "id": "401927748",
+   "date": "2026-12-31T00:30Z",
+   "game": "Tulane @ UAB",
+   "away_id": "2655",
+   "home_id": "5",
+   "half": "Tulane 43, UAB 42",
+   "posted": "2026-12-31T01:17+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2655",
+   "pick": "Tulane 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Tulane covered by 4 (Tulane 43, UAB 42, Tulane +3)",
+    "Table \"Cover by 4\": 854-743, +36.7u \u2192 ride",
+    "2H ATS: Tulane 4-7, UAB 3-7"
+   ]
+  },
+  {
+   "id": "401927748",
+   "date": "2026-12-31T00:30Z",
+   "game": "Tulane @ UAB",
+   "away_id": "2655",
+   "home_id": "5",
+   "half": "Tulane 43, UAB 42",
+   "posted": "2026-12-31T01:17+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 14.5 (85 pts vs 70.5)",
+    "Table \"Over by 14.5\": O 162 - U 188, +9.8u",
+    "2H O/U: Tulane 9-4, UAB 5-7"
+   ]
   }
  ],
- "updated": "2026-12-31T01:13+00:00",
+ "updated": "2026-12-31T01:17+00:00",
  "season": 2026
 }
