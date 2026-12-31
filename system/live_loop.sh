@@ -15,6 +15,7 @@ import os
 p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}, json.load(open('docs/data/fgplays.json'))['plays'] if os.path.exists('docs/data/fgplays.json') else [], json.load(open('docs/data/h1plays.json'))['plays'] if os.path.exists('docs/data/h1plays.json') else [], json.load(open('docs/data/cbb/plays.json'))['plays'] if os.path.exists('docs/data/cbb/plays.json') else []] + [json.load(open(f))['plays'] for f in ('docs/data/nhl/plays.json','docs/data/cbb/fgplays.json','docs/data/cbb/h1plays.json','docs/data/nba/plays.json','docs/data/nba/fgplays.json','docs/data/nba/h1plays.json') if os.path.exists(f)]
 n=sum(len(g.get('snaps') or []) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values() if isinstance(g,dict))
 print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
+  git pull --rebase --autostash -X theirs -q 2>/dev/null || git rebase --abort 2>/dev/null || true   # fresh lines, scores and team pages from the other jobs
   before=$(sig)
   python tools/live_h1.py || true
   python system/h2plays.py || true
