@@ -76,9 +76,31 @@
    ],
    "result": 1,
    "final": "5-2"
+  },
+  {
+   "id": "401893038",
+   "date": "2026-12-31T19:00Z",
+   "game": "Capitals @ Blue Jackets",
+   "away": "Capitals",
+   "home": "Blue Jackets",
+   "away_id": "23",
+   "home_id": "29",
+   "posted": "2026-12-31T18:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Rest Edge",
+   "market": "moneyline",
+   "side": "home",
+   "team_id": "29",
+   "price": 105,
+   "pick": "Blue Jackets ML +105",
+   "check": "n/a",
+   "why": [
+    "Capitals on the 2nd night of a back-to-back; Blue Jackets did not play yesterday"
+   ]
   }
  ],
- "updated": "2026-12-31T17:58+00:00",
+ "updated": "2026-12-31T18:01+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,

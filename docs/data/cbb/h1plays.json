@@ -852,9 +852,27 @@
     "1st-half ATS this season: MTSU 4-6, Jax State 8-4",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401913428",
+   "date": "2026-12-31T23:00Z",
+   "game": "N Colorado @ Montana",
+   "away_id": "2458",
+   "home_id": "149",
+   "posted": "2026-12-31T18:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: N Colorado 4-6, Montana 1-9",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T17:58+00:00",
+ "updated": "2026-12-31T18:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

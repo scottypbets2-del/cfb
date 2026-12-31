@@ -2974,9 +2974,70 @@
    "why": [
     "Model total 150.7 \u00b7 Market 139.5 \u00b7 Difference 11.2"
    ]
+  },
+  {
+   "id": "401927752",
+   "date": "2026-12-31T23:00Z",
+   "game": "Charlotte @ FAU",
+   "away_id": "2429",
+   "home_id": "2226",
+   "posted": "2026-12-31T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 2.9,
+   "model_total": 159.33,
+   "market": "total",
+   "side": "over",
+   "line": 150.5,
+   "pick": "Over 150.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 159.3 \u00b7 Market 150.5 \u00b7 Difference 8.8"
+   ]
+  },
+  {
+   "id": "401917388",
+   "date": "2026-12-31T23:00Z",
+   "game": "UC Irvine @ Long Beach St",
+   "away_id": "300",
+   "home_id": "299",
+   "posted": "2026-12-31T18:01+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 9.8,
+   "model_total": 150.72,
+   "market": "total",
+   "side": "over",
+   "line": 144.0,
+   "pick": "Over 144",
+   "system": "Master Play",
+   "why": [
+    "Model total 150.7 \u00b7 Market 144 \u00b7 Difference 6.7",
+    "O/U this season: UC Irvine 7-4, Long Beach St 7-5"
+   ]
+  },
+  {
+   "id": "401905605",
+   "date": "2026-12-31T23:00Z",
+   "game": "Western KY @ Kennesaw St",
+   "away_id": "98",
+   "home_id": "338",
+   "posted": "2026-12-31T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 0.2,
+   "model_total": 152.41,
+   "market": "total",
+   "side": "under",
+   "line": 159.0,
+   "pick": "Under 159",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 152.4 \u00b7 Market 159 \u00b7 Difference 6.6"
+   ]
   }
  ],
- "updated": "2026-12-31T17:58+00:00",
+ "updated": "2026-12-31T18:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
