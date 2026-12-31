@@ -2553,9 +2553,156 @@
     "Model total 139.4 \u00b7 Market 137 \u00b7 Difference 2.4",
     "O/U this season: Monmouth 5-9, Stony Brook 4-7"
    ]
+  },
+  {
+   "id": "401921113",
+   "date": "2026-12-31T19:00Z",
+   "game": "North Alabama @ Bellarmine",
+   "away_id": "2453",
+   "home_id": "91",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.9,
+   "model_total": 154.56,
+   "market": "spread",
+   "side": "home",
+   "team_id": "91",
+   "line": -5.5,
+   "pick": "Bellarmine -5.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Bellarmine -7.9 \u00b7 Market: Bellarmine -5.5 \u00b7 Difference 2.4",
+    "ATS this season: North Alabama 4-6, Bellarmine 7-5"
+   ]
+  },
+  {
+   "id": "401921113",
+   "date": "2026-12-31T19:00Z",
+   "game": "North Alabama @ Bellarmine",
+   "away_id": "2453",
+   "home_id": "91",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.9,
+   "model_total": 154.56,
+   "market": "total",
+   "side": "over",
+   "line": 145.0,
+   "pick": "Over 145",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 154.6 \u00b7 Market 145 \u00b7 Difference 9.6"
+   ]
+  },
+  {
+   "id": "401917960",
+   "date": "2026-12-31T19:00Z",
+   "game": "Austin Peay @ Queens",
+   "away_id": "2046",
+   "home_id": "2511",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.8,
+   "model_total": 160.18,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2511",
+   "line": -6.5,
+   "pick": "Queens -6.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Queens -6.8 \u00b7 Market: Queens -6.5 \u00b7 Difference 0.3",
+    "ATS this season: Austin Peay 4-6, Queens 9-7"
+   ]
+  },
+  {
+   "id": "401911963",
+   "date": "2026-12-31T19:00Z",
+   "game": "UL Monroe @ Old Dominion",
+   "away_id": "2433",
+   "home_id": "295",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.8,
+   "model_total": 146.09,
+   "market": "total",
+   "side": "over",
+   "line": 137.0,
+   "pick": "Over 137",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 146.1 \u00b7 Market 137 \u00b7 Difference 9.1"
+   ]
+  },
+  {
+   "id": "401905215",
+   "date": "2026-12-31T19:00Z",
+   "game": "Campbell @ UNC Wilmington",
+   "away_id": "2097",
+   "home_id": "350",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -9.6,
+   "model_total": 162.93,
+   "market": "total",
+   "side": "over",
+   "line": 152.5,
+   "pick": "Over 152.5",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 162.9 \u00b7 Market 152.5 \u00b7 Difference 10.4"
+   ]
+  },
+  {
+   "id": "401905213",
+   "date": "2026-12-31T19:00Z",
+   "game": "Drexel @ William & Mary",
+   "away_id": "2182",
+   "home_id": "2729",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.3,
+   "model_total": 155.06,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2729",
+   "line": -9.0,
+   "pick": "William & Mary -9",
+   "system": "System Plays 1",
+   "why": [
+    "Model: William & Mary -7.3 \u00b7 Market: William & Mary -9 \u00b7 Difference 1.7",
+    "ATS this season: Drexel 5-8, William & Mary 5-3"
+   ]
+  },
+  {
+   "id": "401905213",
+   "date": "2026-12-31T19:00Z",
+   "game": "Drexel @ William & Mary",
+   "away_id": "2182",
+   "home_id": "2729",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.3,
+   "model_total": 155.06,
+   "market": "total",
+   "side": "over",
+   "line": 155.0,
+   "pick": "Over 155",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 155.1 \u00b7 Market 155 \u00b7 Difference 0.1",
+    "O/U this season: Drexel 8-5, William & Mary 8-3"
+   ]
   }
  ],
- "updated": "2026-12-31T13:25+00:00",
+ "updated": "2026-12-31T14:08+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

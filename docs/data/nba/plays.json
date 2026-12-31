@@ -443,7 +443,7 @@
    "half": "Pelicans 57, Pistons 54",
    "posted": "2026-12-31T01:17+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -455,9 +455,12 @@
     "1H: Under by 0.5 (111 pts vs 111.5)",
     "Table \"Under by 0.5\": O 103 - U 124, +10.7u",
     "2H O/U: Pelicans 15-16, Pistons 17-13"
-   ]
+   ],
+   "h2_line": 106.5,
+   "final": "97-115",
+   "result": 1
   }
  ],
- "updated": "2026-12-31T13:25+00:00",
+ "updated": "2026-12-31T14:08+00:00",
  "season": 2026
 }

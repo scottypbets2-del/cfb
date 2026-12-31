@@ -548,9 +548,31 @@
     "Model total 50.1 \u00b7 Market 47.5 \u00b7 Difference 2.6",
     "O/U this season: Florida 5-7, Nebraska 4-8"
    ]
+  },
+  {
+   "id": "401874396",
+   "date": "2026-12-31T19:00Z",
+   "game": "SMU vs UCLA",
+   "away_id": "2567",
+   "home_id": "26",
+   "posted": "2026-12-31T14:08+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.6,
+   "model_total": 51.06,
+   "market": "spread",
+   "side": "home",
+   "team_id": "26",
+   "line": -10.5,
+   "pick": "UCLA -10.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: UCLA -6.6 \u00b7 Market: UCLA -10.5 \u00b7 Difference 3.9",
+    "ATS this season: SMU 3-7, UCLA 10-3"
+   ]
   }
  ],
- "updated": "2026-12-31T13:25+00:00",
+ "updated": "2026-12-31T14:08+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

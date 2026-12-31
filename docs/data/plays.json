@@ -198,7 +198,7 @@
    "half": "Louisville 17, Auburn 24",
    "posted": "2026-12-30T18:12+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2",
    "pick": "Auburn 2H",
@@ -210,7 +210,10 @@
     "1H: Louisville covered by 1 (Louisville 17, Auburn 24, Louisville +8)",
     "Table \"Cover by 1\": 166-199, +16.4u \u2192 fade",
     "2H ATS: Louisville 7-4, Auburn 6-6"
-   ]
+   ],
+   "h2_line": -3,
+   "final": "17-61",
+   "result": 1
   },
   {
    "id": "401874428",
@@ -221,7 +224,7 @@
    "half": "Penn State 14, Kentucky 20",
    "posted": "2026-12-30T21:37+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "96",
    "pick": "Kentucky 2H",
@@ -234,9 +237,12 @@
     "1H: Kentucky covered by 5 (Penn State 14, Kentucky 20, Penn State +1)",
     "Table \"Cover by 5\": 124-98, +16.2u \u2192 ride",
     "2H ATS: Kentucky 7-4, Penn State 3-8"
-   ]
+   ],
+   "h2_line": 0.5,
+   "final": "27-20",
+   "result": -2.2
   }
  ],
- "updated": "2026-12-31T13:25+00:00",
+ "updated": "2026-12-31T14:08+00:00",
  "season": 2026
 }

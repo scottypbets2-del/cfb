@@ -1262,7 +1262,7 @@
    "half": "Oregon 44, Ohio State 49",
    "posted": "2026-12-30T21:54+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1273,7 +1273,10 @@
    "why": [
     "1H: Over by 17 (93 pts vs 76)",
     "2H O/U: Oregon 8-4, Ohio State 8-3"
-   ]
+   ],
+   "h2_line": 85,
+   "final": "76-94",
+   "result": -1.1
   },
   {
    "id": "401918096",
@@ -1284,7 +1287,7 @@
    "half": "California 28, North Carolina 45",
    "posted": "2026-12-30T21:56+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -1295,7 +1298,10 @@
    "why": [
     "1H: Under by 1 (73 pts vs 74)",
     "2H O/U: California 5-7, North Carolina 5-8"
-   ]
+   ],
+   "h2_line": 83.5,
+   "final": "62-79",
+   "result": 1
   },
   {
    "id": "401921892",
@@ -1306,7 +1312,7 @@
    "half": "USC 35, Purdue 44",
    "posted": "2026-12-31T00:57+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1318,7 +1324,10 @@
     "1H: Over by 11 (79 pts vs 68)",
     "Table \"Over by 11\": O 258 - U 207, +30.3u",
     "2H O/U: USC 6-7, Purdue 6-6"
-   ]
+   ],
+   "h2_line": 78.5,
+   "final": "76-81",
+   "result": -1.1
   },
   {
    "id": "401919216",
@@ -1329,7 +1338,7 @@
    "half": "N Illinois 35, Youngstown St 29",
    "posted": "2026-12-31T00:57+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1340,7 +1349,10 @@
    "why": [
     "1H: Under by 4 (64 pts vs 68)",
     "2H O/U: N Illinois 8-3, Youngstown St 7-4"
-   ]
+   ],
+   "h2_line": 76,
+   "final": "77-74",
+   "result": 1
   },
   {
    "id": "401911838",
@@ -1351,7 +1363,7 @@
    "half": "Tennessee Tech 35, Wofford 40",
    "posted": "2026-12-31T00:57+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1362,7 +1374,10 @@
    "why": [
     "1H: Under by 7 (75 pts vs 82)",
     "2H O/U: Tennessee Tech 7-5, Wofford 7-5"
-   ]
+   ],
+   "h2_line": 88,
+   "final": "81-79",
+   "result": -1.1
   },
   {
    "id": "401911835",
@@ -1373,7 +1388,7 @@
    "half": "ETSU 34, Mercer 46",
    "posted": "2026-12-31T00:57+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2382",
    "pick": "Mercer 2H",
@@ -1384,7 +1399,10 @@
    "why": [
     "1H: Mercer covered by 12 (ETSU 34, Mercer 46, ETSU +0)",
     "2H ATS: Mercer 8-5, ETSU 5-8"
-   ]
+   ],
+   "h2_line": 3,
+   "final": "82-80",
+   "result": -1.1
   },
   {
    "id": "401911067",
@@ -1395,7 +1413,7 @@
    "half": "Akron 30, UMass 35",
    "posted": "2026-12-31T00:57+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "113",
    "pick": "UMass 2H",
@@ -1407,7 +1425,10 @@
     "1H: UMass covered by 7 (Akron 30, UMass 35, Akron -2)",
     "Table \"Cover by 7\": 676-579, +39.1u \u2192 ride",
     "2H ATS: UMass 4-5, Akron 5-3"
-   ]
+   ],
+   "h2_line": 2,
+   "final": "81-70",
+   "result": -1.1
   },
   {
    "id": "401919219",
@@ -1418,7 +1439,7 @@
    "half": "Robert Morris 34, Purdue FW 22",
    "posted": "2026-12-31T00:57+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -1429,7 +1450,10 @@
    "why": [
     "1H: Under by 8.5 (56 pts vs 64.5)",
     "2H O/U: Robert Morris 4-9, Purdue FW 4-6"
-   ]
+   ],
+   "h2_line": 74,
+   "final": "65-59",
+   "result": 1
   },
   {
    "id": "401919218",
@@ -1440,7 +1464,7 @@
    "half": "Wright St 55, Cleveland St 39",
    "posted": "2026-12-31T00:57+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2750",
    "pick": "Wright St 2H",
@@ -1452,7 +1476,10 @@
     "1H: Wright St covered by 9 (Wright St 55, Cleveland St 39, Wright St -7)",
     "Table \"Cover by 9\": 565-484, +32.6u \u2192 ride",
     "2H ATS: Wright St 5-6, Cleveland St 4-6"
-   ]
+   ],
+   "h2_line": -3.5,
+   "final": "100-66",
+   "result": 1
   },
   {
    "id": "401919214",
@@ -1463,7 +1490,7 @@
    "half": "Green Bay 35, Oakland 23",
    "posted": "2026-12-31T00:57+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2739",
    "pick": "Green Bay 2H",
@@ -1474,7 +1501,10 @@
    "why": [
     "1H: Green Bay covered by 13.5 (Green Bay 35, Oakland 23, Green Bay +1.5)",
     "2H ATS: Green Bay 7-5, Oakland 5-9"
-   ]
+   ],
+   "h2_line": 4.5,
+   "final": "57-72",
+   "result": -1.1
   },
   {
    "id": "401927748",
@@ -1485,7 +1515,7 @@
    "half": "Tulane 43, UAB 42",
    "posted": "2026-12-31T01:17+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2655",
    "pick": "Tulane 2H",
@@ -1497,7 +1527,10 @@
     "1H: Tulane covered by 4 (Tulane 43, UAB 42, Tulane +3)",
     "Table \"Cover by 4\": 854-743, +36.7u \u2192 ride",
     "2H ATS: Tulane 4-7, UAB 3-7"
-   ]
+   ],
+   "h2_line": 3.5,
+   "final": "81-80",
+   "result": 1
   },
   {
    "id": "401927748",
@@ -1508,7 +1541,7 @@
    "half": "Tulane 43, UAB 42",
    "posted": "2026-12-31T01:17+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -1520,9 +1553,12 @@
     "1H: Over by 14.5 (85 pts vs 70.5)",
     "Table \"Over by 14.5\": O 162 - U 188, +9.8u",
     "2H O/U: Tulane 9-4, UAB 5-7"
-   ]
+   ],
+   "h2_line": 81,
+   "final": "81-80",
+   "result": 1
   }
  ],
- "updated": "2026-12-31T13:25+00:00",
+ "updated": "2026-12-31T14:08+00:00",
  "season": 2026
 }
