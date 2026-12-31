@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:20+00:00",
+"updated": "2026-12-31T18:35+00:00",
 "date": "2026-12-31",
 "hca": 1.28,
 "b2b": 3.305,
@@ -2041,9 +2041,9 @@
 "rating": -0.73,
 "off": 3.69,
 "def": -5.01,
-"p_off": 3.97,
-"p_def": -2.92,
-"lineup_adj": -2.52,
+"p_off": 3.96,
+"p_def": -2.66,
+"lineup_adj": -2.36,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -2105,7 +2105,7 @@
 "id": "2528210",
 "name": "Tim Hardaway Jr.",
 "min": 13.6,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4431772",
@@ -3120,24 +3120,10 @@
 "rating": -11.55,
 "off": -5.46,
 "def": -6.17,
-"p_off": -5.53,
-"p_def": -4.99,
-"lineup_adj": 0.48,
-"gtd": {
-"players": [
-"De'Andre Hunter"
-],
-"in": {
-"p_off": -5.585,
-"p_def": -4.578,
-"lineup_adj": -0.672
-},
-"out": {
-"p_off": -5.475,
-"p_def": -5.476,
-"lineup_adj": 1.834
-}
-},
+"p_off": -6.09,
+"p_def": -3.96,
+"lineup_adj": 3.4,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -3150,13 +3136,13 @@
 "id": "4065732",
 "name": "De'Andre Hunter",
 "min": 33.7,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4594327",
 "name": "Keegan Murray",
 "min": 30.3,
-"status": "Out"
+"status": null
 },
 {
 "id": "3064440",
