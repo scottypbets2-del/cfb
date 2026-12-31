@@ -522,7 +522,7 @@
    "away_id": "2",
    "home_id": "4",
    "posted": "2026-12-31T00:58+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 11.4,
    "model_total": 221.87,
@@ -533,7 +533,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 221.9 \u00b7 Market 227 \u00b7 Difference 5.1"
-   ]
+   ],
+   "result": 1.0,
+   "final": "115-100"
   },
   {
    "stars_out": [],
@@ -543,7 +545,7 @@
    "away_id": "18",
    "home_id": "26",
    "posted": "2026-12-31T01:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 5.0,
    "model_total": 220.87,
@@ -556,10 +558,12 @@
     "Model total 220.9 \u00b7 Market 224.5 \u00b7 Difference 3.6",
     "O/U this season: Knicks 14-18, Jazz 14-18",
     "Game-time decision: Jaxson Hayes (play holds with or without)"
-   ]
+   ],
+   "result": -1.1,
+   "final": "115-111"
   }
  ],
- "updated": "2026-12-31T01:22+00:00",
+ "updated": "2026-12-31T04:58+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

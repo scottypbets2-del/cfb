@@ -2137,7 +2137,7 @@
    "away_id": "139",
    "home_id": "2230",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 3.7,
    "model_total": 158.07,
@@ -2148,7 +2148,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 158.1 \u00b7 Market 153 \u00b7 Difference 5.1"
-   ]
+   ],
+   "result": 1.0,
+   "final": "82-91"
   },
   {
    "id": "401927338",
@@ -2157,7 +2159,7 @@
    "away_id": "257",
    "home_id": "2244",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -6.8,
    "model_total": 148.75,
@@ -2168,7 +2170,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 148.8 \u00b7 Market 143 \u00b7 Difference 5.8"
-   ]
+   ],
+   "result": 1.0,
+   "final": "74-87"
   },
   {
    "id": "401927336",
@@ -2177,7 +2181,7 @@
    "away_id": "2325",
    "home_id": "2168",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -11.1,
    "model_total": 152.35,
@@ -2188,7 +2192,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 152.3 \u00b7 Market 144 \u00b7 Difference 8.3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "66-81"
   },
   {
    "id": "401927334",
@@ -2197,7 +2203,7 @@
    "away_id": "2166",
    "home_id": "2184",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 5.0,
    "model_total": 143.24,
@@ -2210,7 +2216,9 @@
    "why": [
     "Model: Davidson -5.0 \u00b7 Market: Davidson -3.5 \u00b7 Difference 1.5",
     "ATS this season: Davidson 10-4, Duquesne 4-8"
-   ]
+   ],
+   "result": 1.0,
+   "final": "85-57"
   },
   {
    "id": "401927334",
@@ -2219,7 +2227,7 @@
    "away_id": "2166",
    "home_id": "2184",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 5.0,
    "model_total": 143.24,
@@ -2230,7 +2238,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 143.2 \u00b7 Market 136.5 \u00b7 Difference 6.7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "85-57"
   },
   {
    "id": "401919219",
@@ -2239,7 +2249,7 @@
    "away_id": "2523",
    "home_id": "2870",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -3.4,
    "model_total": 141.68,
@@ -2251,7 +2261,9 @@
    "why": [
     "Model total 141.7 \u00b7 Market 137.5 \u00b7 Difference 4.2",
     "O/U this season: Robert Morris 3-10, Purdue FW 4-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "65-59"
   },
   {
    "id": "401919217",
@@ -2260,7 +2272,7 @@
    "away_id": "85",
    "home_id": "94",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -2.0,
    "model_total": 155.55,
@@ -2273,7 +2285,9 @@
    "why": [
     "Model: N Kentucky -2.0 \u00b7 Market: N Kentucky -2.5 \u00b7 Difference 0.5",
     "ATS this season: IU Indy 8-3, N Kentucky 5-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "79-78"
   },
   {
    "id": "401919214",
@@ -2282,7 +2296,7 @@
    "away_id": "2739",
    "home_id": "2473",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -0.2,
    "model_total": 158.7,
@@ -2294,7 +2308,9 @@
    "why": [
     "Model total 158.7 \u00b7 Market 150 \u00b7 Difference 8.7",
     "O/U this season: Green Bay 7-5, Oakland 8-6"
-   ]
+   ],
+   "result": -2.2,
+   "final": "57-72"
   },
   {
    "id": "401911834",
@@ -2303,7 +2319,7 @@
    "away_id": "2643",
    "home_id": "2430",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -5.9,
    "model_total": 148.33,
@@ -2314,7 +2330,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 148.3 \u00b7 Market 142 \u00b7 Difference 6.3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "69-77"
   },
   {
    "id": "401921892",
@@ -2346,7 +2364,7 @@
    "away_id": "2655",
    "home_id": "5",
    "posted": "2026-12-30T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -3.3,
    "model_total": 158.61,
@@ -2357,7 +2375,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 158.6 \u00b7 Market 149 \u00b7 Difference 9.6"
-   ]
+   ],
+   "result": 1.0,
+   "final": "81-80"
   },
   {
    "id": "401922245",
@@ -2366,7 +2386,7 @@
    "away_id": "56",
    "home_id": "2031",
    "posted": "2026-12-30T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": -4.8,
    "model_total": 164.8,
@@ -2378,7 +2398,9 @@
    "why": [
     "Model total 164.8 \u00b7 Market 157 \u00b7 Difference 7.8",
     "O/U this season: Stetson 8-4, Little Rock 9-3"
-   ]
+   ],
+   "result": 2.0,
+   "final": "88-90"
   },
   {
    "id": "401911577",
@@ -2387,7 +2409,7 @@
    "away_id": "2413",
    "home_id": "2630",
    "posted": "2026-12-30T21:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -8.4,
    "model_total": 149.61,
@@ -2398,7 +2420,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 149.6 \u00b7 Market 142.5 \u00b7 Difference 7.1"
-   ]
+   ],
+   "result": 1.0,
+   "final": "67-84"
   },
   {
    "id": "401927749",
@@ -2407,7 +2431,7 @@
    "away_id": "151",
    "home_id": "235",
    "posted": "2026-12-30T21:31+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -19.1,
    "model_total": 158.41,
@@ -2420,7 +2444,9 @@
    "why": [
     "Model: Memphis -19.1 \u00b7 Market: Memphis -16.5 \u00b7 Difference 2.6",
     "ATS this season: East Carolina 3-9, Memphis 7-5"
-   ]
+   ],
+   "result": -1.1,
+   "final": "73-89"
   },
   {
    "id": "401927749",
@@ -2429,7 +2455,7 @@
    "away_id": "151",
    "home_id": "235",
    "posted": "2026-12-30T21:31+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -19.1,
    "model_total": 158.41,
@@ -2441,7 +2467,9 @@
    "why": [
     "Model total 158.4 \u00b7 Market 157 \u00b7 Difference 1.4",
     "O/U this season: East Carolina 9-3, Memphis 8-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "73-89"
   },
   {
    "id": "401927340",
@@ -2450,7 +2478,7 @@
    "away_id": "2670",
    "home_id": "179",
    "posted": "2026-12-30T21:50+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 5.2,
    "model_total": 150.52,
@@ -2461,10 +2489,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 150.5 \u00b7 Market 145.5 \u00b7 Difference 5.0"
-   ]
+   ],
+   "result": -1.1,
+   "final": "64-78"
   }
  ],
- "updated": "2026-12-31T01:22+00:00",
+ "updated": "2026-12-31T04:58+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -512,7 +512,7 @@
    "away_id": "2390",
    "home_id": "254",
    "posted": "2026-12-30T20:47+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 1.0,
    "model_total": 62.02,
@@ -524,10 +524,12 @@
    "why": [
     "Model total 62.0 \u00b7 Market 61.5 \u00b7 Difference 0.5",
     "O/U this season: Miami 12-2, Utah 9-4"
-   ]
+   ],
+   "result": -1.1,
+   "final": "18-35"
   }
  ],
- "updated": "2026-12-31T01:22+00:00",
+ "updated": "2026-12-31T04:58+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

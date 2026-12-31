@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T04:11+00:00",
+"updated": "2026-12-31T04:58+00:00",
 "date": "2026-12-30",
 "hca": 1.264,
 "b2b": 3.232,
@@ -29,7 +29,7 @@
 "t34": -0.542,
 "level_adj": -3.561
 },
-"injured_listed": 112,
+"injured_listed": 113,
 "teams": [
 {
 "id": "2",
@@ -1375,17 +1375,33 @@
 "rating": 0.38,
 "off": -0.44,
 "def": 0.41,
-"p_off": -0.52,
-"p_def": 0.13,
-"lineup_adj": -2.67,
-"gtd": null,
+"p_off": -1.8,
+"p_def": 1.78,
+"lineup_adj": -4.1,
+"gtd": {
+"players": [
+"VJ Edgecombe",
+"LeBron James",
+"Joel Embiid"
+],
+"in": {
+"p_off": -1.116,
+"p_def": 2.13,
+"lineup_adj": -1.868
+},
+"out": {
+"p_off": -2.795,
+"p_def": 1.26,
+"lineup_adj": -7.349
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "5124612",
 "name": "VJ Edgecombe",
 "min": 34.0,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4431678",
@@ -1397,13 +1413,13 @@
 "id": "1966",
 "name": "LeBron James",
 "min": 31.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3059318",
 "name": "Joel Embiid",
 "min": 31.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3917376",
@@ -2063,10 +2079,24 @@
 "rating": -1.15,
 "off": -1.81,
 "def": 1.07,
-"p_off": -3.34,
-"p_def": 2.81,
-"lineup_adj": -3.66,
-"gtd": null,
+"p_off": -3.02,
+"p_def": 2.68,
+"lineup_adj": -2.51,
+"gtd": {
+"players": [
+"Immanuel Quickley"
+],
+"in": {
+"p_off": -2.736,
+"p_def": 2.565,
+"lineup_adj": -1.49
+},
+"out": {
+"p_off": -3.341,
+"p_def": 2.805,
+"lineup_adj": -3.657
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2085,7 +2115,7 @@
 "id": "4395724",
 "name": "Immanuel Quickley",
 "min": 32.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4684272",
@@ -2587,10 +2617,24 @@
 "rating": -5.49,
 "off": -1.9,
 "def": -3.48,
-"p_off": -2.12,
-"p_def": -3.11,
-"lineup_adj": -3.0,
-"gtd": null,
+"p_off": -2.04,
+"p_def": -3.38,
+"lineup_adj": -2.36,
+"gtd": {
+"players": [
+"Will Riley"
+],
+"in": {
+"p_off": -1.964,
+"p_def": -3.623,
+"lineup_adj": -1.776
+},
+"out": {
+"p_off": -2.115,
+"p_def": -3.113,
+"lineup_adj": -3.003
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2633,7 +2677,7 @@
 "id": "5144126",
 "name": "Will Riley",
 "min": 20.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5238230",

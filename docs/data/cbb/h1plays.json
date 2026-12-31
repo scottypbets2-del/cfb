@@ -541,16 +541,19 @@
    "away_id": "2193",
    "home_id": "2382",
    "posted": "2026-12-30T18:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 73",
    "why": [
     "1st-half O/U this season: ETSU 5-7, Mercer 5-8",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 73.0,
+   "result": -1.1,
+   "final": "Half 34-46"
   },
   {
    "id": "401927338",
@@ -559,17 +562,20 @@
    "away_id": "257",
    "home_id": "2244",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "P",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "away",
    "team_id": "257",
-   "pick": "Richmond 1H",
+   "pick": "Richmond 1H +5",
    "why": [
     "1st-half ATS this season: Richmond 7-4, George Mason 5-7",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 5.0,
+   "result": 0,
+   "final": "Half 36-41"
   },
   {
    "id": "401927337",
@@ -578,16 +584,19 @@
    "away_id": "227",
    "home_id": "2603",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 66.5",
    "why": [
     "1st-half O/U this season: Rhode Island 2-8, Saint Joseph's 3-6",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 66.5,
+   "result": -1.1,
+   "final": "Half 32-36"
   },
   {
    "id": "401927336",
@@ -596,16 +605,19 @@
    "away_id": "2325",
    "home_id": "2168",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 67.5",
    "why": [
     "1st-half O/U this season: La Salle 4-6, Dayton 5-9",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 67.5,
+   "result": -1.1,
+   "final": "Half 30-40"
   },
   {
    "id": "401919218",
@@ -614,17 +626,20 @@
    "away_id": "2750",
    "home_id": "325",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "away",
    "team_id": "2750",
-   "pick": "Wright St 1H",
+   "pick": "Wright St 1H -7",
    "why": [
     "1st-half ATS this season: Wright St 8-4, Cleveland St 3-7",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -7.0,
+   "result": 1,
+   "final": "Half 55-39"
   },
   {
    "id": "401919214",
@@ -633,17 +648,20 @@
    "away_id": "2739",
    "home_id": "2473",
    "posted": "2026-12-30T19:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "away",
    "team_id": "2739",
-   "pick": "Green Bay 1H",
+   "pick": "Green Bay 1H +1.5",
    "why": [
     "1st-half ATS this season: Green Bay 6-4, Oakland 6-8",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 1.5,
+   "result": 1,
+   "final": "Half 35-23"
   },
   {
    "id": "401927340",
@@ -652,17 +670,20 @@
    "away_id": "2670",
    "home_id": "179",
    "posted": "2026-12-30T20:47+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "179",
-   "pick": "St Bonaventure 1H",
+   "pick": "St Bonaventure 1H +3.5",
    "why": [
     "1st-half ATS this season: VCU 3-9, St Bonaventure 8-5",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 3.5,
+   "result": 1,
+   "final": "Half 31-42"
   },
   {
    "id": "401911563",
@@ -702,7 +723,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T01:22+00:00",
+ "updated": "2026-12-31T04:58+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
