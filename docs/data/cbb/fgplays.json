@@ -2675,7 +2675,7 @@
    "away_id": "2182",
    "home_id": "2729",
    "posted": "2026-12-31T14:08+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -7.3,
    "model_total": 155.06,
@@ -2688,7 +2688,9 @@
    "why": [
     "Model: William & Mary -7.3 \u00b7 Market: William & Mary -9 \u00b7 Difference 1.7",
     "ATS this season: Drexel 5-8, William & Mary 5-3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "76-90"
   },
   {
    "id": "401905213",
@@ -2697,7 +2699,7 @@
    "away_id": "2182",
    "home_id": "2729",
    "posted": "2026-12-31T14:08+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -7.3,
    "model_total": 155.06,
@@ -2709,7 +2711,9 @@
    "why": [
     "Model total 155.1 \u00b7 Market 155 \u00b7 Difference 0.1",
     "O/U this season: Drexel 8-5, William & Mary 8-3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "76-90"
   },
   {
    "id": "401920885",
@@ -3173,7 +3177,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T21:06+00:00",
+ "updated": "2026-12-31T21:08+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
