@@ -442,5 +442,14 @@
   "total": 63.0,
   "flip": false,
   "book": "betonlineag"
+ },
+ "90d5fb4fb6b33dbdc9fdd350ca7d98b5": {
+  "away": "West Georgia Wolves",
+  "home": "Lipscomb Bisons",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "spread_away": 3.5,
+  "total": 78.5,
+  "flip": false,
+  "book": "bovada"
  }
 }

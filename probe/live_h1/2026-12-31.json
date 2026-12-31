@@ -4349,7 +4349,37 @@
   "away": "North Florida Ospreys",
   "home": "Abilene Christian Wildcats",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Abilene Christian Wildcats": [
+        -4.5,
+        100
+       ],
+       "North Florida Ospreys": [
+        4.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-31T20:54:20Z",
+      "total": {
+       "Over": [
+        77.5,
+        -110
+       ],
+       "Under": [
+        77.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "aa65fbb172ada9e244854dfd761df9b2": {
   "sport": "basketball_ncaab",
@@ -4357,7 +4387,106 @@
   "away": "CSU Bakersfield Roadrunners",
   "home": "Utah Valley Wolverines",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "CSU Bakersfield Roadrunners": [
+        3.0,
+        -105
+       ],
+       "Utah Valley Wolverines": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T20:54:54Z",
+      "total": {
+       "Over": [
+        71.5,
+        -105
+       ],
+       "Under": [
+        71.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "CSU Bakersfield Roadrunners": [
+        3.0,
+        -105
+       ],
+       "Utah Valley Wolverines": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T20:54:41Z",
+      "total": {
+       "Over": [
+        71.5,
+        -105
+       ],
+       "Under": [
+        71.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "CSU Bakersfield Roadrunners": [
+        3.5,
+        -115
+       ],
+       "Utah Valley Wolverines": [
+        -3.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-31T20:54:39Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "CSU Bakersfield Roadrunners": [
+        3.0,
+        -105
+       ],
+       "Utah Valley Wolverines": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T20:55:17Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "88bac99e478a7b944e09bb8af5b9d141": {
   "sport": "basketball_ncaab",
@@ -4365,7 +4494,106 @@
   "away": "CSU Northridge Matadors",
   "home": "Sacramento St Hornets",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -1.0,
+        -110
+       ],
+       "Sacramento St Hornets": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:19Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -1.5,
+        -110
+       ],
+       "Sacramento St Hornets": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:41Z",
+      "total": {
+       "Over": [
+        80.0,
+        -110
+       ],
+       "Under": [
+        80.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -0.5,
+        -115
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T20:54:18Z",
+      "total": {
+       "Over": [
+        79.5,
+        -110
+       ],
+       "Under": [
+        79.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "CSU Northridge Matadors": [
+        -0.5,
+        -107
+       ],
+       "Sacramento St Hornets": [
+        0.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-31T20:54:16Z",
+      "total": {
+       "Over": [
+        80.0,
+        -103
+       ],
+       "Under": [
+        80.0,
+        -117
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "dc83a8422cf53c31693c45e12069ad76": {
   "sport": "basketball_ncaab",
@@ -4373,7 +4601,106 @@
   "away": "Northeastern Huskies",
   "home": "Charleston Cougars",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charleston Cougars": [
+        -4.0,
+        -105
+       ],
+       "Northeastern Huskies": [
+        4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T20:54:25Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charleston Cougars": [
+        -4.0,
+        -105
+       ],
+       "Northeastern Huskies": [
+        4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T20:54:41Z",
+      "total": {
+       "Over": [
+        77.0,
+        -115
+       ],
+       "Under": [
+        77.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charleston Cougars": [
+        -3.5,
+        -109
+       ],
+       "Northeastern Huskies": [
+        3.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-31T20:54:38Z",
+      "total": {
+       "Over": [
+        77.0,
+        -113
+       ],
+       "Under": [
+        77.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charleston Cougars": [
+        -3.5,
+        -110
+       ],
+       "Northeastern Huskies": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:55:15Z",
+      "total": {
+       "Over": [
+        77.0,
+        -115
+       ],
+       "Under": [
+        77.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "bd770d90129fb31afe57bceb1c04d3ae": {
   "sport": "basketball_ncaab",
@@ -4381,7 +4708,106 @@
   "away": "Florida Int'l Golden Panthers",
   "home": "New Mexico St Aggies",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.0,
+        -105
+       ],
+       "New Mexico St Aggies": [
+        -1.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T20:55:00Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.0,
+        -105
+       ],
+       "New Mexico St Aggies": [
+        -1.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T20:54:41Z",
+      "total": {
+       "Over": [
+        71.0,
+        -115
+       ],
+       "Under": [
+        71.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.5,
+        -108
+       ],
+       "New Mexico St Aggies": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:55:02Z",
+      "total": {
+       "Over": [
+        71.5,
+        -114
+       ],
+       "Under": [
+        71.5,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.5,
+        -110
+       ],
+       "New Mexico St Aggies": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:55:03Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "14dfe4693bfe67f4f3cd6c93b185d065": {
   "sport": "basketball_ncaab",
@@ -4389,7 +4815,106 @@
   "away": "South Alabama Jaguars",
   "home": "Marshall Thundering Herd",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Marshall Thundering Herd": [
+        -4.5,
+        -112
+       ],
+       "South Alabama Jaguars": [
+        4.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-31T20:54:40Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Marshall Thundering Herd": [
+        -4.5,
+        -110
+       ],
+       "South Alabama Jaguars": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:41Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Marshall Thundering Herd": [
+        -4.5,
+        -110
+       ],
+       "South Alabama Jaguars": [
+        4.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-31T20:54:21Z",
+      "total": {
+       "Over": [
+        69.0,
+        -116
+       ],
+       "Under": [
+        69.0,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Marshall Thundering Herd": [
+        -4.5,
+        -110
+       ],
+       "South Alabama Jaguars": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:45Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ee9a6d3217908963b69bd3bb6c35f3f8": {
   "sport": "basketball_ncaab",
@@ -4397,7 +4922,106 @@
   "away": "Portland St Vikings",
   "home": "Montana St Bobcats",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Montana St Bobcats": [
+        -4.0,
+        -110
+       ],
+       "Portland St Vikings": [
+        4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:28Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Montana St Bobcats": [
+        -4.0,
+        -110
+       ],
+       "Portland St Vikings": [
+        4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:41Z",
+      "total": {
+       "Over": [
+        71.5,
+        -115
+       ],
+       "Under": [
+        71.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Montana St Bobcats": [
+        -4.5,
+        100
+       ],
+       "Portland St Vikings": [
+        4.5,
+        -119
+       ]
+      },
+      "updated": "2026-12-31T20:55:18Z",
+      "total": {
+       "Over": [
+        72.0,
+        -109
+       ],
+       "Under": [
+        72.0,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Montana St Bobcats": [
+        -4.0,
+        -110
+       ],
+       "Portland St Vikings": [
+        4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:43Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "a55332ac3c7c814b83238fffb88c24d1": {
   "sport": "basketball_ncaab",
@@ -4405,7 +5029,106 @@
   "away": "Northern Arizona Lumberjacks",
   "home": "Weber State Wildcats",
   "kickoff": "2026-12-31T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T20:55:17+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Northern Arizona Lumberjacks": [
+        -2.5,
+        -110
+       ],
+       "Weber State Wildcats": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:45Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Northern Arizona Lumberjacks": [
+        -2.5,
+        -110
+       ],
+       "Weber State Wildcats": [
+        2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T20:54:41Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Northern Arizona Lumberjacks": [
+        -2.5,
+        -102
+       ],
+       "Weber State Wildcats": [
+        2.5,
+        -116
+       ]
+      },
+      "updated": "2026-12-31T20:55:18Z",
+      "total": {
+       "Over": [
+        73.0,
+        -113
+       ],
+       "Under": [
+        73.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Northern Arizona Lumberjacks": [
+        -2.0,
+        -115
+       ],
+       "Weber State Wildcats": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T20:55:12Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "97701826fb0b87b001f928fae465c632": {
   "sport": "basketball_ncaab",
