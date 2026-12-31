@@ -1580,8 +1580,52 @@
     "Table \"Over by 10\": O 285 - U 228, +34.2u",
     "2H O/U: Southern Miss 6-5, Georgia St 5-8"
    ]
+  },
+  {
+   "id": "401905212",
+   "date": "2026-12-31T18:00Z",
+   "game": "Monmouth @ Stony Brook",
+   "away_id": "2405",
+   "home_id": "2619",
+   "half": "Monmouth 24, Stony Brook 30",
+   "posted": "2026-12-31T18:47+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2619",
+   "pick": "Stony Brook 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Stony Brook covered by 2 (Monmouth 24, Stony Brook 30, Monmouth +4)",
+    "2H ATS: Stony Brook 8-3, Monmouth 6-8"
+   ]
+  },
+  {
+   "id": "401905212",
+   "date": "2026-12-31T18:00Z",
+   "game": "Monmouth @ Stony Brook",
+   "away_id": "2405",
+   "home_id": "2619",
+   "half": "Monmouth 24, Stony Brook 30",
+   "posted": "2026-12-31T18:47+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 9 (54 pts vs 63)",
+    "2H O/U: Monmouth 6-8, Stony Brook 4-7"
+   ]
   }
  ],
- "updated": "2026-12-31T18:45+00:00",
+ "updated": "2026-12-31T18:47+00:00",
  "season": 2026
 }
