@@ -422,5 +422,13 @@
   "home": "Oklahoma City Thunder",
   "kickoff": "2027-01-01T01:10:00Z",
   "snaps": []
+ },
+ "3d321437ea99e86cb237f71333fad8fc": {
+  "sport": "basketball_nba",
+  "game": "New York Knicks @ Phoenix Suns",
+  "away": "New York Knicks",
+  "home": "Phoenix Suns",
+  "kickoff": "2027-01-01T02:10:00Z",
+  "snaps": []
  }
 }
