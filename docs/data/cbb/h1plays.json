@@ -519,17 +519,20 @@
    "away_id": "25",
    "home_id": "153",
    "posted": "2026-12-30T16:10+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "153",
-   "pick": "North Carolina 1H",
+   "pick": "North Carolina 1H -2",
    "why": [
     "1st-half ATS this season: California 4-8, North Carolina 8-5",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -2.0,
+   "result": 1,
+   "final": "Half 28-45"
   },
   {
    "id": "401911835",
@@ -699,7 +702,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T21:59+00:00",
+ "updated": "2026-12-31T00:58+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

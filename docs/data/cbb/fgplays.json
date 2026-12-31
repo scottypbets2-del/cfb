@@ -1933,7 +1933,7 @@
    "away_id": "2483",
    "home_id": "194",
    "posted": "2026-12-30T16:10+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -6.8,
    "model_total": 163.15,
@@ -1945,7 +1945,9 @@
    "why": [
     "Model total 163.2 \u00b7 Market 160.5 \u00b7 Difference 2.7",
     "O/U this season: Oregon 9-3, Ohio State 8-6"
-   ]
+   ],
+   "result": 1.0,
+   "final": "76-94"
   },
   {
    "id": "401921248",
@@ -1954,7 +1956,7 @@
    "away_id": "322",
    "home_id": "2426",
    "posted": "2026-12-30T16:10+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -0.2,
    "model_total": 141.47,
@@ -1965,7 +1967,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 141.5 \u00b7 Market 133.5 \u00b7 Difference 8.0"
-   ]
+   ],
+   "result": 1.0,
+   "final": "67-69"
   },
   {
    "id": "401920580",
@@ -1974,7 +1978,7 @@
    "away_id": "2550",
    "home_id": "305",
    "posted": "2026-12-30T16:10+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -3.1,
    "model_total": 132.75,
@@ -1986,7 +1990,9 @@
    "why": [
     "Model total 132.8 \u00b7 Market 129.5 \u00b7 Difference 3.2",
     "O/U this season: Seton Hall 6-8, DePaul 3-10"
-   ]
+   ],
+   "result": -1.1,
+   "final": "64-73"
   },
   {
    "id": "401924926",
@@ -1995,7 +2001,7 @@
    "away_id": "44",
    "home_id": "2329",
    "posted": "2026-12-30T16:31+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 2.1,
    "model_total": 148.32,
@@ -2006,7 +2012,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 148.3 \u00b7 Market 143 \u00b7 Difference 5.3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "78-68"
   },
   {
    "id": "401920581",
@@ -2444,7 +2452,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T21:59+00:00",
+ "updated": "2026-12-31T00:58+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

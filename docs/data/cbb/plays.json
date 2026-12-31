@@ -1296,8 +1296,187 @@
     "1H: Under by 1 (73 pts vs 74)",
     "2H O/U: California 5-7, North Carolina 5-8"
    ]
+  },
+  {
+   "id": "401921892",
+   "date": "2026-12-30T23:00Z",
+   "game": "USC @ Purdue",
+   "away_id": "30",
+   "home_id": "2509",
+   "half": "USC 35, Purdue 44",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 11 (79 pts vs 68)",
+    "Table \"Over by 11\": O 258 - U 207, +30.3u",
+    "2H O/U: USC 6-7, Purdue 6-6"
+   ]
+  },
+  {
+   "id": "401919216",
+   "date": "2026-12-30T23:00Z",
+   "game": "N Illinois @ Youngstown St",
+   "away_id": "2459",
+   "home_id": "2754",
+   "half": "N Illinois 35, Youngstown St 29",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 4 (64 pts vs 68)",
+    "2H O/U: N Illinois 8-3, Youngstown St 7-4"
+   ]
+  },
+  {
+   "id": "401911838",
+   "date": "2026-12-30T23:00Z",
+   "game": "Tennessee Tech @ Wofford",
+   "away_id": "2635",
+   "home_id": "2747",
+   "half": "Tennessee Tech 35, Wofford 40",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 7 (75 pts vs 82)",
+    "2H O/U: Tennessee Tech 7-5, Wofford 7-5"
+   ]
+  },
+  {
+   "id": "401911835",
+   "date": "2026-12-30T23:00Z",
+   "game": "ETSU @ Mercer",
+   "away_id": "2193",
+   "home_id": "2382",
+   "half": "ETSU 34, Mercer 46",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2382",
+   "pick": "Mercer 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Mercer covered by 12 (ETSU 34, Mercer 46, ETSU +0)",
+    "2H ATS: Mercer 8-5, ETSU 5-8"
+   ]
+  },
+  {
+   "id": "401911067",
+   "date": "2026-12-30T23:00Z",
+   "game": "Akron @ UMass",
+   "away_id": "2006",
+   "home_id": "113",
+   "half": "Akron 30, UMass 35",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "113",
+   "pick": "UMass 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: UMass covered by 7 (Akron 30, UMass 35, Akron -2)",
+    "Table \"Cover by 7\": 676-579, +39.1u \u2192 ride",
+    "2H ATS: UMass 4-5, Akron 5-3"
+   ]
+  },
+  {
+   "id": "401919219",
+   "date": "2026-12-31T00:00Z",
+   "game": "Robert Morris @ Purdue FW",
+   "away_id": "2523",
+   "home_id": "2870",
+   "half": "Robert Morris 34, Purdue FW 22",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 8.5 (56 pts vs 64.5)",
+    "2H O/U: Robert Morris 4-9, Purdue FW 4-6"
+   ]
+  },
+  {
+   "id": "401919218",
+   "date": "2026-12-31T00:00Z",
+   "game": "Wright St @ Cleveland St",
+   "away_id": "2750",
+   "home_id": "325",
+   "half": "Wright St 55, Cleveland St 39",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2750",
+   "pick": "Wright St 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Wright St covered by 9 (Wright St 55, Cleveland St 39, Wright St -7)",
+    "Table \"Cover by 9\": 565-484, +32.6u \u2192 ride",
+    "2H ATS: Wright St 5-6, Cleveland St 4-6"
+   ]
+  },
+  {
+   "id": "401919214",
+   "date": "2026-12-31T00:00Z",
+   "game": "Green Bay @ Oakland",
+   "away_id": "2739",
+   "home_id": "2473",
+   "half": "Green Bay 35, Oakland 23",
+   "posted": "2026-12-31T00:57+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2739",
+   "pick": "Green Bay 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Green Bay covered by 13.5 (Green Bay 35, Oakland 23, Green Bay +1.5)",
+    "2H ATS: Green Bay 7-5, Oakland 5-9"
+   ]
   }
  ],
- "updated": "2026-12-30T21:59+00:00",
+ "updated": "2026-12-31T00:57+00:00",
  "season": 2026
 }

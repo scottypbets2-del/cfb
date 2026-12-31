@@ -3815,7 +3815,37 @@
   "away": "Stetson Hatters",
   "home": "Arkansas-Little Rock Trojans",
   "kickoff": "2026-12-31T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T00:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Arkansas-Little Rock Trojans": [
+        -4.5,
+        -115
+       ],
+       "Stetson Hatters": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T00:57:27Z",
+      "total": {
+       "Over": [
+        75.5,
+        -105
+       ],
+       "Under": [
+        75.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b6f65630e4960c711e5b181abe56a337": {
   "sport": "basketball_ncaab",
@@ -3823,7 +3853,106 @@
   "away": "Colorado St Rams",
   "home": "Wisconsin Badgers",
   "kickoff": "2026-12-31T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T00:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Colorado St Rams": [
+        6.5,
+        -108
+       ],
+       "Wisconsin Badgers": [
+        -6.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-31T00:57:13Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Colorado St Rams": [
+        6.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:06Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Colorado St Rams": [
+        6.5,
+        -109
+       ],
+       "Wisconsin Badgers": [
+        -6.5,
+        -109
+       ]
+      },
+      "updated": "2026-12-31T00:57:01Z",
+      "total": {
+       "Over": [
+        69.5,
+        -108
+       ],
+       "Under": [
+        69.5,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Colorado St Rams": [
+        6.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -6.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:41Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "05df6f0820408b5569146323c81e0bbf": {
   "sport": "basketball_ncaab",
@@ -3831,7 +3960,106 @@
   "away": "GW Revolutionaries",
   "home": "Loyola (Chi) Ramblers",
   "kickoff": "2026-12-31T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T00:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "GW Revolutionaries": [
+        -2.5,
+        -115
+       ],
+       "Loyola (Chi) Ramblers": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T00:57:01Z",
+      "total": {
+       "Over": [
+        67.0,
+        -110
+       ],
+       "Under": [
+        67.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "GW Revolutionaries": [
+        -2.5,
+        -115
+       ],
+       "Loyola (Chi) Ramblers": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T00:57:06Z",
+      "total": {
+       "Over": [
+        67.0,
+        -110
+       ],
+       "Under": [
+        67.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "GW Revolutionaries": [
+        -2.5,
+        -104
+       ],
+       "Loyola (Chi) Ramblers": [
+        2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T00:57:15Z",
+      "total": {
+       "Over": [
+        68.0,
+        -107
+       ],
+       "Under": [
+        68.0,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "GW Revolutionaries": [
+        -2.5,
+        -105
+       ],
+       "Loyola (Chi) Ramblers": [
+        2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T00:57:02Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7597e7ce31ae87b2bdb91812e87cfaf6": {
   "sport": "basketball_ncaab",
@@ -3839,7 +4067,106 @@
   "away": "Xavier Musketeers",
   "home": "Georgetown Hoyas",
   "kickoff": "2026-12-31T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T00:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgetown Hoyas": [
+        0.5,
+        -105
+       ],
+       "Xavier Musketeers": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T00:56:20Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgetown Hoyas": [
+        0.5,
+        -105
+       ],
+       "Xavier Musketeers": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T00:57:06Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgetown Hoyas": [
+        0.5,
+        -110
+       ],
+       "Xavier Musketeers": [
+        -0.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-31T00:57:26Z",
+      "total": {
+       "Over": [
+        73.5,
+        -119
+       ],
+       "Under": [
+        73.5,
+        -102
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgetown Hoyas": [
+        0.5,
+        -110
+       ],
+       "Xavier Musketeers": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:22Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "d97bd6e3adb2652a3e83ae69b18e92bb": {
   "sport": "basketball_ncaab",
@@ -3847,7 +4174,106 @@
   "away": "Louisville Cardinals",
   "home": "Virginia Tech Hokies",
   "kickoff": "2026-12-31T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T00:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Louisville Cardinals": [
+        -0.5,
+        -110
+       ],
+       "Virginia Tech Hokies": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:04Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Louisville Cardinals": [
+        -0.5,
+        -110
+       ],
+       "Virginia Tech Hokies": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:06Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Louisville Cardinals": [
+        -0.5,
+        -105
+       ],
+       "Virginia Tech Hokies": [
+        0.5,
+        -114
+       ]
+      },
+      "updated": "2026-12-31T00:56:53Z",
+      "total": {
+       "Over": [
+        68.5,
+        100
+       ],
+       "Under": [
+        68.5,
+        -121
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Louisville Cardinals": [
+        -0.5,
+        -105
+       ],
+       "Virginia Tech Hokies": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T00:57:01Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "a84c7be9c69125bf8407245768bb0ea5": {
   "sport": "basketball_ncaab",
@@ -3855,7 +4281,106 @@
   "away": "South Florida Bulls",
   "home": "Tulsa Golden Hurricane",
   "kickoff": "2026-12-31T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T00:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "South Florida Bulls": [
+        2.5,
+        -105
+       ],
+       "Tulsa Golden Hurricane": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T00:56:59Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "South Florida Bulls": [
+        2.5,
+        -105
+       ],
+       "Tulsa Golden Hurricane": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T00:57:06Z",
+      "total": {
+       "Over": [
+        74.0,
+        -110
+       ],
+       "Under": [
+        74.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "South Florida Bulls": [
+        2.5,
+        -108
+       ],
+       "Tulsa Golden Hurricane": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:23Z",
+      "total": {
+       "Over": [
+        74.5,
+        -107
+       ],
+       "Under": [
+        74.5,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "South Florida Bulls": [
+        2.5,
+        -110
+       ],
+       "Tulsa Golden Hurricane": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:13Z",
+      "total": {
+       "Over": [
+        74.5,
+        -105
+       ],
+       "Under": [
+        74.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "21e3ee7b8471f99224a410b92d4d22c8": {
   "sport": "basketball_ncaab",
@@ -3863,7 +4388,106 @@
   "away": "VCU Rams",
   "home": "St. Bonaventure Bonnies",
   "kickoff": "2026-12-31T01:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T00:57:55+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "St. Bonaventure Bonnies": [
+        3.5,
+        -110
+       ],
+       "VCU Rams": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:41Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "St. Bonaventure Bonnies": [
+        3.5,
+        -110
+       ],
+       "VCU Rams": [
+        -3.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:06Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "St. Bonaventure Bonnies": [
+        3.0,
+        -111
+       ],
+       "VCU Rams": [
+        -3.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-31T00:57:23Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "St. Bonaventure Bonnies": [
+        3.0,
+        -110
+       ],
+       "VCU Rams": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T00:57:31Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "05fba81f657a7476a1c21368034063a0": {
   "sport": "basketball_ncaab",

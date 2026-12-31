@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:57+00:00",
+"updated": "2026-12-31T00:58+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 117,
+"injured_listed": 113,
 "teams": [
 {
 "id": "2",
@@ -356,9 +356,9 @@
 "rating": 3.89,
 "off": 0.94,
 "def": 2.81,
-"p_off": 1.03,
-"p_def": 4.65,
-"lineup_adj": 3.62,
+"p_off": 0.79,
+"p_def": 4.92,
+"lineup_adj": 4.1,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -420,7 +420,7 @@
 "id": "4432247",
 "name": "Jaylen Clark",
 "min": 14.8,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4592979",
@@ -456,24 +456,10 @@
 "rating": 3.83,
 "off": -0.66,
 "def": 4.01,
-"p_off": -0.04,
-"p_def": 6.25,
-"lineup_adj": 2.02,
-"gtd": {
-"players": [
-"Tolu Smith"
-],
-"in": {
-"p_off": -0.237,
-"p_def": 6.155,
-"lineup_adj": 1.58
-},
-"out": {
-"p_off": 0.176,
-"p_def": 6.349,
-"lineup_adj": 2.496
-}
-},
+"p_off": -0.42,
+"p_def": 6.31,
+"lineup_adj": 2.27,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -522,7 +508,7 @@
 "id": "4433621",
 "name": "Jalen Duren",
 "min": 17.4,
-"status": "Out"
+"status": null
 },
 {
 "id": "4683771",
@@ -534,7 +520,7 @@
 "id": "4397882",
 "name": "Tolu Smith",
 "min": 15.0,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "5258459",
@@ -576,9 +562,9 @@
 "rating": 3.6,
 "off": 1.11,
 "def": 2.05,
-"p_off": 0.92,
-"p_def": 3.4,
-"lineup_adj": -0.2,
+"p_off": 0.85,
+"p_def": 3.24,
+"lineup_adj": -1.44,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -634,7 +620,7 @@
 "id": "4432823",
 "name": "Jaylin Williams",
 "min": 17.2,
-"status": "Out"
+"status": null
 },
 {
 "id": "4432185",
@@ -2092,18 +2078,17 @@
 "rating": -1.15,
 "off": -0.44,
 "def": -0.89,
-"p_off": -1.56,
-"p_def": 1.15,
-"lineup_adj": 0.57,
+"p_off": -1.4,
+"p_def": 1.42,
+"lineup_adj": 0.48,
 "gtd": {
 "players": [
-"Will Richard",
-"Gary Payton II"
+"Will Richard"
 ],
 "in": {
-"p_off": -1.875,
-"p_def": 0.471,
-"lineup_adj": -0.198
+"p_off": -1.58,
+"p_def": 0.948,
+"lineup_adj": -0.431
 },
 "out": {
 "p_off": -1.201,
@@ -2177,7 +2162,7 @@
 "id": "3134903",
 "name": "Gary Payton II",
 "min": 15.6,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4433149",
@@ -2207,24 +2192,10 @@
 "rating": -1.48,
 "off": -1.76,
 "def": 0.76,
-"p_off": -2.82,
-"p_def": 2.32,
-"lineup_adj": -3.43,
-"gtd": {
-"players": [
-"Immanuel Quickley"
-],
-"in": {
-"p_off": -2.587,
-"p_def": 2.347,
-"lineup_adj": -2.393
-},
-"out": {
-"p_off": -3.076,
-"p_def": 2.297,
-"lineup_adj": -4.607
-}
-},
+"p_off": -3.11,
+"p_def": 2.14,
+"lineup_adj": -4.28,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2243,7 +2214,7 @@
 "id": "4395724",
 "name": "Immanuel Quickley",
 "min": 32.0,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4684272",
@@ -2297,7 +2268,7 @@
 "id": "4432586",
 "name": "Nate Bittle",
 "min": 9.7,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4397784",
@@ -2321,24 +2292,10 @@
 "rating": -1.64,
 "off": 3.34,
 "def": -4.45,
-"p_off": 1.63,
-"p_def": -3.74,
-"lineup_adj": 3.87,
-"gtd": {
-"players": [
-"Nic Claxton"
-],
-"in": {
-"p_off": 1.078,
-"p_def": -2.823,
-"lineup_adj": 3.102
-},
-"out": {
-"p_off": 2.225,
-"p_def": -4.728,
-"lineup_adj": 4.704
-}
-},
+"p_off": 1.09,
+"p_def": -2.74,
+"lineup_adj": 3.38,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2381,7 +2338,7 @@
 "id": "4278067",
 "name": "Nic Claxton",
 "min": 23.6,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4395626",
@@ -2429,7 +2386,7 @@
 "id": "4066650",
 "name": "Zach Collins",
 "min": 12.9,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4848625",
@@ -2761,10 +2718,25 @@
 "rating": -6.1,
 "off": -3.05,
 "def": -3.05,
-"p_off": -4.23,
-"p_def": -1.66,
-"lineup_adj": 1.69,
-"gtd": null,
+"p_off": -3.84,
+"p_def": -1.12,
+"lineup_adj": 2.21,
+"gtd": {
+"players": [
+"Keaton Wagler",
+"Baba Miller"
+],
+"in": {
+"p_off": -4.232,
+"p_def": -1.655,
+"lineup_adj": 1.688
+},
+"out": {
+"p_off": -3.381,
+"p_def": -0.485,
+"lineup_adj": 2.823
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2801,7 +2773,7 @@
 "id": "5254165",
 "name": "Keaton Wagler",
 "min": 22.4,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4702352",
@@ -2813,7 +2785,7 @@
 "id": "5075626",
 "name": "Baba Miller",
 "min": 18.0,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4398390",
@@ -2861,24 +2833,10 @@
 "rating": -6.43,
 "off": -1.57,
 "def": -5.08,
-"p_off": -2.22,
-"p_def": -1.49,
-"lineup_adj": -2.91,
-"gtd": {
-"players": [
-"Michael Porter Jr."
-],
-"in": {
-"p_off": -2.201,
-"p_def": -1.148,
-"lineup_adj": -1.432
-},
-"out": {
-"p_off": -2.234,
-"p_def": -1.887,
-"lineup_adj": -4.591
-}
-},
+"p_off": -2.23,
+"p_def": -1.89,
+"lineup_adj": -4.59,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2891,7 +2849,7 @@
 "id": "4278104",
 "name": "Michael Porter Jr.",
 "min": 32.2,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5144091",
@@ -2975,25 +2933,10 @@
 "rating": -9.0,
 "off": -2.6,
 "def": -6.15,
-"p_off": -2.13,
-"p_def": -3.98,
-"lineup_adj": 0.28,
-"gtd": {
-"players": [
-"Kyle Kuzma",
-"Ryan Rollins"
-],
-"in": {
-"p_off": -1.911,
-"p_def": -3.773,
-"lineup_adj": 0.007
-},
-"out": {
 "p_off": -2.4,
-"p_def": -4.238,
-"lineup_adj": 0.628
-}
-},
+"p_def": -4.24,
+"lineup_adj": 0.63,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -3006,7 +2949,7 @@
 "id": "3134907",
 "name": "Kyle Kuzma",
 "min": 28.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5082206",
@@ -3024,7 +2967,7 @@
 "id": "4591725",
 "name": "Ryan Rollins",
 "min": 27.6,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4397475",
