@@ -1805,8 +1805,30 @@
     "Table \"Cover by 7\": 676-580, +38.0u \u2192 ride",
     "2H ATS: Missouri St 4-5, Sam Houston 8-3"
    ]
+  },
+  {
+   "id": "401917975",
+   "date": "2026-12-31T21:00Z",
+   "game": "North Florida @ Abilene Chrstn",
+   "away_id": "2454",
+   "home_id": "2000",
+   "half": "North Florida 36, Abilene Chrstn 30",
+   "posted": "2026-12-31T21:47+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 11.5 (66 pts vs 77.5)",
+    "2H O/U: North Florida 6-4, Abilene Chrstn 6-2"
+   ]
   }
  ],
- "updated": "2026-12-31T21:45+00:00",
+ "updated": "2026-12-31T21:47+00:00",
  "season": 2026
 }
