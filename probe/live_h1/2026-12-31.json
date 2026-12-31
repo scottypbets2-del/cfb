@@ -234,7 +234,106 @@
   "away": "Troy Trojans",
   "home": "Appalachian St Mountaineers",
   "kickoff": "2026-12-31T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T17:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -110
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:29:01Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -110
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:28:27Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -108
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:28:44Z",
+      "total": {
+       "Over": [
+        63.5,
+        -107
+       ],
+       "Under": [
+        63.5,
+        -114
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -110
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:28:55Z",
+      "total": {
+       "Over": [
+        63.5,
+        -105
+       ],
+       "Under": [
+        63.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "179d3867fda46f575ed3f59f5714b6d6": {
   "sport": "basketball_ncaab",
@@ -242,7 +341,106 @@
   "away": "Southern Miss Golden Eagles",
   "home": "Georgia St Panthers",
   "kickoff": "2026-12-31T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T17:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -115
+       ],
+       "Southern Miss Golden Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T17:28:50Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -115
+       ],
+       "Southern Miss Golden Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T17:28:27Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -116
+       ],
+       "Southern Miss Golden Eagles": [
+        3.5,
+        -102
+       ]
+      },
+      "updated": "2026-12-31T17:28:23Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia St Panthers": [
+        -4.0,
+        -105
+       ],
+       "Southern Miss Golden Eagles": [
+        4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T17:29:04Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "03cb08c26d41dbec6d1661db77685caa": {
   "sport": "basketball_ncaab",
@@ -250,7 +448,106 @@
   "away": "Monmouth Hawks",
   "home": "Stony Brook Seawolves",
   "kickoff": "2026-12-31T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T17:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.0,
+        -110
+       ],
+       "Stony Brook Seawolves": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:28:40Z",
+      "total": {
+       "Over": [
+        63.0,
+        -113
+       ],
+       "Under": [
+        63.0,
+        -107
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.0,
+        -110
+       ],
+       "Stony Brook Seawolves": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:28:27Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.5,
+        -118
+       ],
+       "Stony Brook Seawolves": [
+        -4.5,
+        100
+       ]
+      },
+      "updated": "2026-12-31T17:29:10Z",
+      "total": {
+       "Over": [
+        63.0,
+        100
+       ],
+       "Under": [
+        63.0,
+        -121
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.0,
+        -110
+       ],
+       "Stony Brook Seawolves": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:28:16Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8cb3d1422e624eaf151545fb698c956d": {
   "sport": "basketball_ncaab",
