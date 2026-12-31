@@ -3129,9 +3129,51 @@
     "Model total 160.2 \u00b7 Market 167.5 \u00b7 Difference 7.3",
     "O/U this season: Cornell 4-7, Gonzaga 4-6"
    ]
+  },
+  {
+   "id": "401917389",
+   "date": "2027-01-01T02:00Z",
+   "game": "Santa Barbara @ CA Baptist",
+   "away_id": "2540",
+   "home_id": "2856",
+   "posted": "2026-12-31T21:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 11.3,
+   "model_total": 144.95,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2540",
+   "line": -9.0,
+   "pick": "Santa Barbara -9",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Santa Barbara -11.3 \u00b7 Market: Santa Barbara -9 \u00b7 Difference 2.3",
+    "ATS this season: Santa Barbara 8-2, CA Baptist 5-7"
+   ]
+  },
+  {
+   "id": "401917389",
+   "date": "2027-01-01T02:00Z",
+   "game": "Santa Barbara @ CA Baptist",
+   "away_id": "2540",
+   "home_id": "2856",
+   "posted": "2026-12-31T21:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 11.3,
+   "model_total": 144.95,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 144.9 \u00b7 Market 139.5 \u00b7 Difference 5.4"
+   ]
   }
  ],
- "updated": "2026-12-31T20:59+00:00",
+ "updated": "2026-12-31T21:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

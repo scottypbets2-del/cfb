@@ -873,9 +873,28 @@
     "1st-half O/U this season: N Colorado 4-6, Montana 1-9",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401913427",
+   "date": "2027-01-01T02:00Z",
+   "game": "Utah Tech @ Idaho",
+   "away_id": "3101",
+   "home_id": "70",
+   "posted": "2026-12-31T21:02+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "70",
+   "pick": "Idaho 1H",
+   "why": [
+    "1st-half ATS this season: Utah Tech 4-7, Idaho 8-2",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T20:59+00:00",
+ "updated": "2026-12-31T21:02+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
