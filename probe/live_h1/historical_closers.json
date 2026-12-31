@@ -433,5 +433,14 @@
   "total": 71.5,
   "flip": false,
   "book": "bovada"
+ },
+ "ab943bdba95965878267b133c795cdf4": {
+  "away": "Louisiana Tech Bulldogs",
+  "home": "Coastal Carolina Chanticleers",
+  "kickoff": "2026-12-31T20:00:00Z",
+  "spread_away": -0.5,
+  "total": 63.0,
+  "flip": false,
+  "book": "betonlineag"
  }
 }
