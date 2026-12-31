@@ -5,7 +5,106 @@
   "away": "Florida Gators",
   "home": "Nebraska Cornhuskers",
   "kickoff": "2026-12-31T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T17:01:41+00:00",
+    "mins_to_ko": 3.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Florida Gators": [
+        -0.5,
+        110
+       ],
+       "Nebraska Cornhuskers": [
+        0.5,
+        -130
+       ]
+      },
+      "updated": "2026-12-31T17:00:45Z",
+      "total": {
+       "Over": [
+        24.0,
+        100
+       ],
+       "Under": [
+        24.0,
+        -120
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Florida Gators": [
+        0.0,
+        -110
+       ],
+       "Nebraska Cornhuskers": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:01:24Z",
+      "total": {
+       "Over": [
+        24.0,
+        100
+       ],
+       "Under": [
+        24.0,
+        -120
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Florida Gators": [
+        -0.5,
+        107
+       ],
+       "Nebraska Cornhuskers": [
+        0.5,
+        -125
+       ]
+      },
+      "updated": "2026-12-31T17:01:04Z",
+      "total": {
+       "Over": [
+        23.5,
+        -125
+       ],
+       "Under": [
+        23.5,
+        103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Florida Gators": [
+        -0.5,
+        107
+       ],
+       "Nebraska Cornhuskers": [
+        0.5,
+        -127
+       ]
+      },
+      "updated": "2026-12-31T16:57:23Z",
+      "total": {
+       "Over": [
+        23.5,
+        -125
+       ],
+       "Under": [
+        23.5,
+        105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "4ccfae94cd012a831b8e7b9fbcbe8b02": {
   "sport": "americanfootball_ncaaf",

@@ -561,9 +561,32 @@
    ],
    "result": -1.1,
    "final": "115-111"
+  },
+  {
+   "stars_out": [],
+   "id": "401910226",
+   "date": "2026-12-31T18:00Z",
+   "game": "Spurs @ Hornets",
+   "away_id": "24",
+   "home_id": "30",
+   "posted": "2026-12-31T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 9.9,
+   "model_total": 203.44,
+   "market": "spread",
+   "side": "home",
+   "team_id": "30",
+   "line": 9.0,
+   "pick": "Hornets +9",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Spurs -9.9 \u00b7 Market: Spurs -9 \u00b7 Difference 0.9",
+    "ATS this season: Spurs 16-20, Hornets 17-15"
+   ]
   }
  ],
- "updated": "2026-12-31T16:59+00:00",
+ "updated": "2026-12-31T17:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -833,9 +833,28 @@
     "1st-half ATS this season: FIU 4-6, New Mexico St 6-3",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401905604",
+   "date": "2026-12-31T22:00Z",
+   "game": "MTSU @ Jax State",
+   "away_id": "2393",
+   "home_id": "55",
+   "posted": "2026-12-31T17:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "55",
+   "pick": "Jax State 1H",
+   "why": [
+    "1st-half ATS this season: MTSU 4-6, Jax State 8-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2026-12-31T16:59+00:00",
+ "updated": "2026-12-31T17:01+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

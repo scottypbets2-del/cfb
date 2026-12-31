@@ -2890,9 +2890,93 @@
     "Model total 149.2 \u00b7 Market 139.5 \u00b7 Difference 9.7",
     "O/U this season: SE Missouri 9-2, E Illinois 8-4"
    ]
+  },
+  {
+   "id": "401920582",
+   "date": "2026-12-31T22:00Z",
+   "game": "Marquette @ Creighton",
+   "away_id": "269",
+   "home_id": "156",
+   "posted": "2026-12-31T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.2,
+   "model_total": 146.04,
+   "market": "total",
+   "side": "under",
+   "line": 147.0,
+   "pick": "Under 147",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 146.0 \u00b7 Market 147 \u00b7 Difference 1.0",
+    "O/U this season: Marquette 3-11, Creighton 6-8"
+   ]
+  },
+  {
+   "id": "401917387",
+   "date": "2026-12-31T22:00Z",
+   "game": "UC San Diego @ Fullerton",
+   "away_id": "28",
+   "home_id": "2239",
+   "posted": "2026-12-31T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.3,
+   "model_total": 165.11,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2239",
+   "line": -6.5,
+   "pick": "Fullerton -6.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Fullerton -8.3 \u00b7 Market: Fullerton -6.5 \u00b7 Difference 1.8",
+    "ATS this season: UC San Diego 2-8, Fullerton 6-3"
+   ]
+  },
+  {
+   "id": "401917387",
+   "date": "2026-12-31T22:00Z",
+   "game": "UC San Diego @ Fullerton",
+   "away_id": "28",
+   "home_id": "2239",
+   "posted": "2026-12-31T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.3,
+   "model_total": 165.11,
+   "market": "total",
+   "side": "over",
+   "line": 165.0,
+   "pick": "Over 165",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 165.1 \u00b7 Market 165 \u00b7 Difference 0.1",
+    "O/U this season: UC San Diego 6-4, Fullerton 6-4"
+   ]
+  },
+  {
+   "id": "401905604",
+   "date": "2026-12-31T22:00Z",
+   "game": "MTSU @ Jax State",
+   "away_id": "2393",
+   "home_id": "55",
+   "posted": "2026-12-31T17:01+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -1.0,
+   "model_total": 150.66,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 150.7 \u00b7 Market 139.5 \u00b7 Difference 11.2"
+   ]
   }
  ],
- "updated": "2026-12-31T16:59+00:00",
+ "updated": "2026-12-31T17:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
