@@ -460,5 +460,23 @@
   "total": 64.5,
   "flip": false,
   "book": "betonlineag"
+ },
+ "1cb16ad5e5d0dd34d9655220b5be52a7": {
+  "away": "Milwaukee Bucks",
+  "home": "Atlanta Hawks",
+  "kickoff": "2026-12-31T20:11:00Z",
+  "spread_away": 7.0,
+  "total": 111.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "d1a909f847c9085dbe2bc5f154f47fe5": {
+  "away": "Orlando Magic",
+  "home": "Indiana Pacers",
+  "kickoff": "2026-12-31T20:10:00Z",
+  "spread_away": 1.0,
+  "total": 111.0,
+  "flip": false,
+  "book": "betonlineag"
  }
 }

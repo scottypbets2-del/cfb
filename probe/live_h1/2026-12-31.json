@@ -7520,7 +7520,106 @@
   "away": "Denver Nuggets",
   "home": "Minnesota Timberwolves",
   "kickoff": "2026-12-31T21:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T21:06:11+00:00",
+    "mins_to_ko": 3.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Denver Nuggets": [
+        -1.0,
+        -112
+       ],
+       "Minnesota Timberwolves": [
+        1.0,
+        -108
+       ]
+      },
+      "updated": "2026-12-31T21:05:09Z",
+      "total": {
+       "Over": [
+        112.0,
+        -110
+       ],
+       "Under": [
+        112.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Denver Nuggets": [
+        -1.0,
+        -110
+       ],
+       "Minnesota Timberwolves": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T21:05:45Z",
+      "total": {
+       "Over": [
+        112.0,
+        -110
+       ],
+       "Under": [
+        112.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Denver Nuggets": [
+        -1.0,
+        -105
+       ],
+       "Minnesota Timberwolves": [
+        1.0,
+        -107
+       ]
+      },
+      "updated": "2026-12-31T21:06:06Z",
+      "total": {
+       "Over": [
+        112.5,
+        -102
+       ],
+       "Under": [
+        112.5,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Denver Nuggets": [
+        -1.0,
+        -110
+       ],
+       "Minnesota Timberwolves": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T21:04:46Z",
+      "total": {
+       "Over": [
+        112.5,
+        -105
+       ],
+       "Under": [
+        112.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b7ccf8b2dade04b0ca055b43a1591b9b": {
   "sport": "basketball_nba",
