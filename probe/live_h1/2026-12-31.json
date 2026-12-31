@@ -528,6 +528,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2026-12-31T17:58:54+00:00",
+    "mins_to_ko": 1.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -110
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:58:06Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -110
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:58:26Z",
+      "total": {
+       "Over": [
+        63.5,
+        -110
+       ],
+       "Under": [
+        63.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -108
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:58:07Z",
+      "total": {
+       "Over": [
+        63.5,
+        -113
+       ],
+       "Under": [
+        63.5,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -4.5,
+        -110
+       ],
+       "Troy Trojans": [
+        4.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:58:52Z",
+      "total": {
+       "Over": [
+        63.5,
+        -115
+       ],
+       "Under": [
+        63.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -819,6 +917,104 @@
        ]
       },
       "updated": "2026-12-31T17:56:13Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-31T17:58:54+00:00",
+    "mins_to_ko": 1.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -115
+       ],
+       "Southern Miss Golden Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T17:58:39Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -115
+       ],
+       "Southern Miss Golden Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T17:58:26Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -114
+       ],
+       "Southern Miss Golden Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T17:58:01Z",
+      "total": {
+       "Over": [
+        69.0,
+        -112
+       ],
+       "Under": [
+        69.0,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -115
+       ],
+       "Southern Miss Golden Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T17:58:31Z",
       "total": {
        "Over": [
         69.0,
@@ -1129,6 +1325,104 @@
        ],
        "Under": [
         63.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2026-12-31T17:58:54+00:00",
+    "mins_to_ko": 1.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.0,
+        -110
+       ],
+       "Stony Brook Seawolves": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:58:01Z",
+      "total": {
+       "Over": [
+        63.0,
+        -113
+       ],
+       "Under": [
+        63.0,
+        -107
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.0,
+        -110
+       ],
+       "Stony Brook Seawolves": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:58:26Z",
+      "total": {
+       "Over": [
+        63.0,
+        -115
+       ],
+       "Under": [
+        63.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.5,
+        -119
+       ],
+       "Stony Brook Seawolves": [
+        -4.5,
+        100
+       ]
+      },
+      "updated": "2026-12-31T17:58:37Z",
+      "total": {
+       "Over": [
+        63.0,
+        -120
+       ],
+       "Under": [
+        63.0,
+        -101
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Monmouth Hawks": [
+        4.0,
+        -110
+       ],
+       "Stony Brook Seawolves": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T17:58:17Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
         -110
        ]
       }
