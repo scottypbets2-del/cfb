@@ -1827,8 +1827,52 @@
     "1H: Under by 11.5 (66 pts vs 77.5)",
     "2H O/U: North Florida 6-4, Abilene Chrstn 6-2"
    ]
+  },
+  {
+   "id": "401913430",
+   "date": "2026-12-31T21:00Z",
+   "game": "N Arizona @ Weber St",
+   "away_id": "2464",
+   "home_id": "2692",
+   "half": "N Arizona 37, Weber St 33",
+   "posted": "2026-12-31T21:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2464",
+   "pick": "N Arizona 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: N Arizona covered by 1.5 (N Arizona 37, Weber St 33, N Arizona -2.5)",
+    "2H ATS: N Arizona 7-3, Weber St 3-9"
+   ]
+  },
+  {
+   "id": "401911962",
+   "date": "2026-12-31T21:00Z",
+   "game": "South Alabama @ Marshall",
+   "away_id": "6",
+   "home_id": "276",
+   "half": "South Alabama 27, Marshall 35",
+   "posted": "2026-12-31T21:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 7.5 (62 pts vs 69.5)",
+    "2H O/U: South Alabama 10-3, Marshall 8-4"
+   ]
   }
  ],
- "updated": "2026-12-31T21:47+00:00",
+ "updated": "2026-12-31T21:49+00:00",
  "season": 2026
 }
