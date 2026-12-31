@@ -2089,7 +2089,7 @@
    "away_id": "2635",
    "home_id": "2747",
    "posted": "2026-12-30T18:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 8.9,
    "model_total": 175.96,
@@ -2102,7 +2102,9 @@
    "why": [
     "Model: Tennessee Tech -8.9 \u00b7 Market: Tennessee Tech -11 \u00b7 Difference 2.1",
     "ATS this season: Tennessee Tech 8-3, Wofford 5-7"
-   ]
+   ],
+   "result": -1.1,
+   "final": "81-79"
   },
   {
    "id": "401911067",
@@ -2458,7 +2460,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T01:11+00:00",
+ "updated": "2026-12-31T01:13+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

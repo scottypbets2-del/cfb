@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T00:58+00:00",
+"updated": "2026-12-31T01:13+00:00",
 "date": "2026-12-30",
 "hca": 1.229,
 "b2b": 3.22,
@@ -29,7 +29,7 @@
 "t34": -0.578,
 "level_adj": -3.217
 },
-"injured_listed": 113,
+"injured_listed": 114,
 "teams": [
 {
 "id": "2",
@@ -2416,24 +2416,10 @@
 "rating": -3.71,
 "off": 0.9,
 "def": -4.98,
-"p_off": 2.21,
-"p_def": -5.01,
-"lineup_adj": 0.91,
-"gtd": {
-"players": [
-"Jaxson Hayes"
-],
-"in": {
-"p_off": 2.011,
-"p_def": -4.865,
-"lineup_adj": 0.461
-},
-"out": {
-"p_off": 2.423,
-"p_def": -5.171,
-"lineup_adj": 1.397
-}
-},
+"p_off": 2.42,
+"p_def": -5.17,
+"lineup_adj": 1.4,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2458,7 +2444,7 @@
 "id": "4397077",
 "name": "Jaxson Hayes",
 "min": 23.0,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "3133602",
@@ -3033,10 +3019,24 @@
 "rating": -11.51,
 "off": -5.46,
 "def": -6.15,
-"p_off": -5.54,
-"p_def": -4.48,
-"lineup_adj": -0.85,
-"gtd": null,
+"p_off": -5.57,
+"p_def": -4.94,
+"lineup_adj": 0.49,
+"gtd": {
+"players": [
+"De'Andre Hunter"
+],
+"in": {
+"p_off": -5.616,
+"p_def": -4.525,
+"lineup_adj": -0.671
+},
+"out": {
+"p_off": -5.513,
+"p_def": -5.42,
+"lineup_adj": 1.838
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -3049,7 +3049,7 @@
 "id": "4065732",
 "name": "De'Andre Hunter",
 "min": 33.7,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4594327",
@@ -3103,7 +3103,7 @@
 "id": "3137259",
 "name": "Gabe Vincent",
 "min": 11.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4433174",
