@@ -210,7 +210,106 @@
   "away": "SMU Mustangs",
   "home": "UCLA Bruins",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "SMU Mustangs": [
+        6.5,
+        -103
+       ],
+       "UCLA Bruins": [
+        -6.5,
+        -117
+       ]
+      },
+      "updated": "2026-12-31T18:30:00Z",
+      "total": {
+       "Over": [
+        24.5,
+        -110
+       ],
+       "Under": [
+        24.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "SMU Mustangs": [
+        6.5,
+        -105
+       ],
+       "UCLA Bruins": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:30:16Z",
+      "total": {
+       "Over": [
+        24.5,
+        -110
+       ],
+       "Under": [
+        24.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "SMU Mustangs": [
+        7.0,
+        -119
+       ],
+       "UCLA Bruins": [
+        -7.0,
+        102
+       ]
+      },
+      "updated": "2026-12-31T18:27:59Z",
+      "total": {
+       "Over": [
+        24.5,
+        -106
+       ],
+       "Under": [
+        24.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "SMU Mustangs": [
+        6.5,
+        100
+       ],
+       "UCLA Bruins": [
+        -6.5,
+        -120
+       ]
+      },
+      "updated": "2026-12-31T18:29:36Z",
+      "total": {
+       "Over": [
+        24.5,
+        -105
+       ],
+       "Under": [
+        24.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "6fb5560b2b032d7240a494cbc5000df2": {
   "sport": "americanfootball_ncaaf",
@@ -1437,7 +1536,106 @@
   "away": "Arkansas St Red Wolves",
   "home": "James Madison Dukes",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -110
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:30:20Z",
+      "total": {
+       "Over": [
+        77.0,
+        -110
+       ],
+       "Under": [
+        77.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -110
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:30:05Z",
+      "total": {
+       "Over": [
+        77.0,
+        -110
+       ],
+       "Under": [
+        77.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -112
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -106
+       ]
+      },
+      "updated": "2026-12-31T18:30:23Z",
+      "total": {
+       "Over": [
+        77.0,
+        -114
+       ],
+       "Under": [
+        77.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arkansas St Red Wolves": [
+        1.5,
+        -115
+       ],
+       "James Madison Dukes": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:30:41Z",
+      "total": {
+       "Over": [
+        77.0,
+        -115
+       ],
+       "Under": [
+        77.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "0015c915bd4e0c5250aa71140c3ef148": {
   "sport": "basketball_ncaab",
@@ -1445,7 +1643,37 @@
   "away": "Austin Peay Governors",
   "home": "Queens University Royals",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Austin Peay Governors": [
+        4.5,
+        -105
+       ],
+       "Queens University Royals": [
+        -4.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:30:44Z",
+      "total": {
+       "Over": [
+        78.5,
+        -105
+       ],
+       "Under": [
+        78.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "2958af830f32a2a42e59cd8e7cc1e643": {
   "sport": "basketball_ncaab",
@@ -1453,7 +1681,37 @@
   "away": "North Alabama Lions",
   "home": "Bellarmine Knights",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bellarmine Knights": [
+        -2.5,
+        -115
+       ],
+       "North Alabama Lions": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:30:03Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "c9e00c69a90563d4531b5f964427bde6": {
   "sport": "basketball_ncaab",
@@ -1461,7 +1719,106 @@
   "away": "Campbell Fighting Camels",
   "home": "UNC Wilmington Seahawks",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.0,
+        -115
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:30:47Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.0,
+        -105
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:30:05Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.5,
+        -116
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.5,
+        -103
+       ]
+      },
+      "updated": "2026-12-31T18:30:27Z",
+      "total": {
+       "Over": [
+        72.0,
+        -113
+       ],
+       "Under": [
+        72.0,
+        -107
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        4.0,
+        -105
+       ],
+       "UNC Wilmington Seahawks": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:30:31Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "f52db1f71b4d7adc75f1feab11cb95c0": {
   "sport": "basketball_ncaab",
@@ -1469,7 +1826,37 @@
   "away": "Florida Gulf Coast Eagles",
   "home": "Central Arkansas Bears",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Central Arkansas Bears": [
+        -3.5,
+        -115
+       ],
+       "Florida Gulf Coast Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:30:45Z",
+      "total": {
+       "Over": [
+        74.5,
+        -105
+       ],
+       "Under": [
+        74.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "89571dd94cac8926c43436c39203a73c": {
   "sport": "basketball_ncaab",
@@ -1477,7 +1864,106 @@
   "away": "Drexel Dragons",
   "home": "William & Mary Tribe",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Drexel Dragons": [
+        5.5,
+        -112
+       ],
+       "William & Mary Tribe": [
+        -5.5,
+        -108
+       ]
+      },
+      "updated": "2026-12-31T18:29:54Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Drexel Dragons": [
+        5.5,
+        -110
+       ],
+       "William & Mary Tribe": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:30:05Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Drexel Dragons": [
+        5.0,
+        -102
+       ],
+       "William & Mary Tribe": [
+        -5.0,
+        -116
+       ]
+      },
+      "updated": "2026-12-31T18:29:05Z",
+      "total": {
+       "Over": [
+        73.5,
+        -106
+       ],
+       "Under": [
+        73.5,
+        -114
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Drexel Dragons": [
+        5.5,
+        -115
+       ],
+       "William & Mary Tribe": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:30:03Z",
+      "total": {
+       "Over": [
+        73.5,
+        -105
+       ],
+       "Under": [
+        73.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "97730fb83023e1b378cbd0b44b0a85a4": {
   "sport": "basketball_ncaab",
@@ -1485,7 +1971,106 @@
   "away": "North Carolina A&T Aggies",
   "home": "Elon Phoenix",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.0,
+        -115
+       ],
+       "North Carolina A&T Aggies": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:28:50Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.0,
+        -115
+       ],
+       "North Carolina A&T Aggies": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2026-12-31T18:30:05Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.5,
+        -105
+       ],
+       "North Carolina A&T Aggies": [
+        3.5,
+        -113
+       ]
+      },
+      "updated": "2026-12-31T18:30:28Z",
+      "total": {
+       "Over": [
+        67.5,
+        -117
+       ],
+       "Under": [
+        67.5,
+        -103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Elon Phoenix": [
+        -3.5,
+        -105
+       ],
+       "North Carolina A&T Aggies": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2026-12-31T18:30:14Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "263f3330353075c54ec4819e0e756f02": {
   "sport": "basketball_ncaab",
@@ -1493,7 +2078,106 @@
   "away": "UL Monroe Warhawks",
   "home": "Old Dominion Monarchs",
   "kickoff": "2026-12-31T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2026-12-31T18:30:47+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -7.5,
+        -108
+       ],
+       "UL Monroe Warhawks": [
+        7.5,
+        -112
+       ]
+      },
+      "updated": "2026-12-31T18:30:45Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -7.5,
+        -110
+       ],
+       "UL Monroe Warhawks": [
+        7.5,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:30:05Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -7.5,
+        -118
+       ],
+       "UL Monroe Warhawks": [
+        7.5,
+        100
+       ]
+      },
+      "updated": "2026-12-31T18:30:04Z",
+      "total": {
+       "Over": [
+        65.5,
+        -107
+       ],
+       "Under": [
+        65.5,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Old Dominion Monarchs": [
+        -8.0,
+        -110
+       ],
+       "UL Monroe Warhawks": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2026-12-31T18:30:05Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ab943bdba95965878267b133c795cdf4": {
   "sport": "basketball_ncaab",
