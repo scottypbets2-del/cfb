@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T05:12+00:00",
+"updated": "2026-12-31T05:27+00:00",
 "date": "2026-12-31",
 "hca": 1.263,
 "b2b": 3.233,
@@ -29,7 +29,7 @@
 "t34": -0.539,
 "level_adj": -3.561
 },
-"injured_listed": 113,
+"injured_listed": 114,
 "teams": [
 {
 "id": "2",
@@ -2199,17 +2199,31 @@
 "rating": -1.27,
 "off": -0.4,
 "def": -0.93,
-"p_off": -1.54,
-"p_def": 0.92,
-"lineup_adj": -0.49,
-"gtd": null,
+"p_off": -1.6,
+"p_def": 0.27,
+"lineup_adj": -2.25,
+"gtd": {
+"players": [
+"Brandin Podziemski"
+],
+"in": {
+"p_off": -1.538,
+"p_def": 0.917,
+"lineup_adj": -0.488
+},
+"out": {
+"p_off": -1.683,
+"p_def": -0.509,
+"lineup_adj": -4.361
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "4709138",
 "name": "Brandin Podziemski",
 "min": 33.7,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5175737",
