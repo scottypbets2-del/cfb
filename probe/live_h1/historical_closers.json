@@ -406,5 +406,23 @@
   "total": 111.5,
   "flip": false,
   "book": "betonlineag"
+ },
+ "b03bb31a8f8c5b7a9caa90957425dc63": {
+  "away": "Duke Blue Devils",
+  "home": "Georgia Tech Yellow Jackets",
+  "kickoff": "2026-12-31T00:30:00Z",
+  "spread_away": -12.5,
+  "total": 72.0,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "b3c8f58056fd5598d4112165c6e6546b": {
+  "away": "Saint Louis Billikens",
+  "home": "Fordham Rams",
+  "kickoff": "2026-12-31T00:03:26Z",
+  "spread_away": -2.5,
+  "total": 72.0,
+  "flip": false,
+  "book": "betonlineag"
  }
 }

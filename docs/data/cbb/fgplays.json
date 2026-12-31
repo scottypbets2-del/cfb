@@ -2046,7 +2046,7 @@
    "away_id": "30",
    "home_id": "2509",
    "posted": "2026-12-30T18:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 2.0,
    "model_total": 147.32,
@@ -2058,7 +2058,9 @@
    "why": [
     "Model total 147.3 \u00b7 Market 144.5 \u00b7 Difference 2.8",
     "O/U this season: USC 3-11, Purdue 5-9"
-   ]
+   ],
+   "result": -1.1,
+   "final": "76-81"
   },
   {
    "id": "401919216",
@@ -2321,7 +2323,7 @@
    "away_id": "30",
    "home_id": "2509",
    "posted": "2026-12-30T20:47+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 2.0,
    "model_total": 147.32,
@@ -2333,7 +2335,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: USC -2.0 \u00b7 Market: Purdue -3 \u00b7 Difference 5.0"
-   ]
+   ],
+   "result": -1.1,
+   "final": "76-81"
   },
   {
    "id": "401927748",
@@ -2460,7 +2464,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T01:17+00:00",
+ "updated": "2026-12-31T01:22+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
