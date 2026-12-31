@@ -2023,7 +2023,7 @@
    "away_id": "2599",
    "home_id": "2507",
    "posted": "2026-12-30T18:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": 6.3,
    "model_total": 147.8,
@@ -2035,7 +2035,9 @@
    "why": [
     "Model total 147.8 \u00b7 Market 153 \u00b7 Difference 5.2",
     "O/U this season: St John's 6-8, Providence 4-9"
-   ]
+   ],
+   "result": 2.0,
+   "final": "58-79"
   },
   {
    "id": "401921892",
@@ -2456,7 +2458,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T01:06+00:00",
+ "updated": "2026-12-31T01:09+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
