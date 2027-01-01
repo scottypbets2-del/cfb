@@ -324,7 +324,106 @@
   "away": "Canisius Golden Griffins",
   "home": "Marist Red Foxes",
   "kickoff": "2027-01-01T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T18:29:27+00:00",
+    "mins_to_ko": 30.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        7.0,
+        -105
+       ],
+       "Marist Red Foxes": [
+        -7.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T18:28:54Z",
+      "total": {
+       "Over": [
+        62.0,
+        -115
+       ],
+       "Under": [
+        62.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        7.0,
+        -106
+       ],
+       "Marist Red Foxes": [
+        -7.0,
+        -112
+       ]
+      },
+      "updated": "2027-01-01T18:28:31Z",
+      "total": {
+       "Over": [
+        62.0,
+        -108
+       ],
+       "Under": [
+        62.0,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        7.0,
+        -105
+       ],
+       "Marist Red Foxes": [
+        -7.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T18:29:14Z",
+      "total": {
+       "Over": [
+        62.0,
+        -115
+       ],
+       "Under": [
+        62.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Canisius Golden Griffins": [
+        7.0,
+        -105
+       ],
+       "Marist Red Foxes": [
+        -7.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T18:28:55Z",
+      "total": {
+       "Over": [
+        62.0,
+        -110
+       ],
+       "Under": [
+        62.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7368957faaec1b4bf8524ebfb168a02f": {
   "sport": "basketball_ncaab",
@@ -332,7 +431,60 @@
   "away": "Gardner-Webb Bulldogs",
   "home": "Winthrop Eagles",
   "kickoff": "2027-01-01T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T18:29:27+00:00",
+    "mins_to_ko": 30.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Gardner-Webb Bulldogs": [
+        2.5,
+        -110
+       ],
+       "Winthrop Eagles": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:04Z",
+      "total": {
+       "Over": [
+        73.0,
+        -110
+       ],
+       "Under": [
+        73.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Gardner-Webb Bulldogs": [
+        2.5,
+        -105
+       ],
+       "Winthrop Eagles": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T18:28:27Z",
+      "total": {
+       "Over": [
+        73.5,
+        -105
+       ],
+       "Under": [
+        73.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "7d65fa032a7a74195bb104295a1f07c5": {
   "sport": "basketball_ncaab",
@@ -340,7 +492,106 @@
   "away": "Merrimack Warriors",
   "home": "Manhattan Jaspers",
   "kickoff": "2027-01-01T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T18:29:27+00:00",
+    "mins_to_ko": 30.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Manhattan Jaspers": [
+        2.0,
+        -110
+       ],
+       "Merrimack Warriors": [
+        -2.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:28:44Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Manhattan Jaspers": [
+        2.0,
+        -102
+       ],
+       "Merrimack Warriors": [
+        -2.0,
+        -117
+       ]
+      },
+      "updated": "2027-01-01T18:29:20Z",
+      "total": {
+       "Over": [
+        62.0,
+        -113
+       ],
+       "Under": [
+        62.0,
+        -107
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Manhattan Jaspers": [
+        2.0,
+        -110
+       ],
+       "Merrimack Warriors": [
+        -2.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:14Z",
+      "total": {
+       "Over": [
+        62.5,
+        -110
+       ],
+       "Under": [
+        62.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Manhattan Jaspers": [
+        2.5,
+        -115
+       ],
+       "Merrimack Warriors": [
+        -2.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T18:29:24Z",
+      "total": {
+       "Over": [
+        62.0,
+        -115
+       ],
+       "Under": [
+        62.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8ac5a8398bd1a495f71ebd50357ecf93": {
   "sport": "basketball_ncaab",
@@ -348,7 +599,106 @@
   "away": "Niagara Purple Eagles",
   "home": "Sacred Heart Pioneers",
   "kickoff": "2027-01-01T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T18:29:27+00:00",
+    "mins_to_ko": 30.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Niagara Purple Eagles": [
+        3.0,
+        -110
+       ],
+       "Sacred Heart Pioneers": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:28:47Z",
+      "total": {
+       "Over": [
+        73.0,
+        -110
+       ],
+       "Under": [
+        73.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Niagara Purple Eagles": [
+        3.0,
+        -111
+       ],
+       "Sacred Heart Pioneers": [
+        -3.0,
+        -107
+       ]
+      },
+      "updated": "2027-01-01T18:29:16Z",
+      "total": {
+       "Over": [
+        73.0,
+        -111
+       ],
+       "Under": [
+        73.0,
+        -109
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Niagara Purple Eagles": [
+        3.0,
+        -110
+       ],
+       "Sacred Heart Pioneers": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:14Z",
+      "total": {
+       "Over": [
+        73.0,
+        -110
+       ],
+       "Under": [
+        73.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Niagara Purple Eagles": [
+        3.0,
+        -110
+       ],
+       "Sacred Heart Pioneers": [
+        -3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:27Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "f46cf046471187472bcfddb6cfd70b0b": {
   "sport": "basketball_ncaab",
@@ -356,7 +706,106 @@
   "away": "Saint Peter's Peacocks",
   "home": "Quinnipiac Bobcats",
   "kickoff": "2027-01-01T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T18:29:27+00:00",
+    "mins_to_ko": 30.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Quinnipiac Bobcats": [
+        -2.0,
+        -110
+       ],
+       "Saint Peter's Peacocks": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:15Z",
+      "total": {
+       "Over": [
+        62.0,
+        -110
+       ],
+       "Under": [
+        62.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Quinnipiac Bobcats": [
+        -2.0,
+        -109
+       ],
+       "Saint Peter's Peacocks": [
+        2.0,
+        -109
+       ]
+      },
+      "updated": "2027-01-01T18:28:39Z",
+      "total": {
+       "Over": [
+        61.5,
+        -117
+       ],
+       "Under": [
+        61.5,
+        -103
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Quinnipiac Bobcats": [
+        -2.0,
+        -110
+       ],
+       "Saint Peter's Peacocks": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:14Z",
+      "total": {
+       "Over": [
+        62.0,
+        -110
+       ],
+       "Under": [
+        62.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Quinnipiac Bobcats": [
+        -2.0,
+        -110
+       ],
+       "Saint Peter's Peacocks": [
+        2.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:00Z",
+      "total": {
+       "Over": [
+        62.0,
+        -105
+       ],
+       "Under": [
+        62.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "306adbec2cbf01e7840bccf442acfb2d": {
   "sport": "basketball_ncaab",
@@ -364,7 +813,60 @@
   "away": "UNC Asheville Bulldogs",
   "home": "South Carolina Upstate Spartans",
   "kickoff": "2027-01-01T19:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T18:29:27+00:00",
+    "mins_to_ko": 30.5,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "South Carolina Upstate Spartans": [
+        0.0,
+        -110
+       ],
+       "UNC Asheville Bulldogs": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T18:29:11Z",
+      "total": {
+       "Over": [
+        67.0,
+        -110
+       ],
+       "Under": [
+        67.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "South Carolina Upstate Spartans": [
+        -0.5,
+        100
+       ],
+       "UNC Asheville Bulldogs": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-01T18:29:04Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "706ddd597f8bd6c7e362ef0d510b126f": {
   "sport": "basketball_ncaab",
