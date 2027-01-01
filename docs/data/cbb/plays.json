@@ -1983,8 +1983,31 @@
     "1H: Under by 1 (61 pts vs 62)",
     "2H O/U: Canisius 8-5, Marist 7-5"
    ]
+  },
+  {
+   "id": "401921197",
+   "date": "2027-01-01T20:00Z",
+   "game": "Iona @ Siena",
+   "away_id": "314",
+   "home_id": "2561",
+   "half": "Iona 34, Siena 48",
+   "posted": "2027-01-01T20:45+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2561",
+   "pick": "Siena 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Siena covered by 10 (Iona 34, Siena 48, Iona +4)",
+    "Table \"Cover by 10\": 503-445, +13.5u \u2192 ride",
+    "2H ATS: Siena 9-4, Iona 8-5"
+   ]
   }
  ],
- "updated": "2027-01-01T20:41+00:00",
+ "updated": "2027-01-01T20:45+00:00",
  "season": 2026
 }

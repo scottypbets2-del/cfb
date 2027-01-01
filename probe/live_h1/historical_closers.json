@@ -505,5 +505,14 @@
   "total": 71.0,
   "flip": false,
   "book": "betonlineag"
+ },
+ "706ddd597f8bd6c7e362ef0d510b126f": {
+  "away": "Iona Gaels",
+  "home": "Siena Saints",
+  "kickoff": "2027-01-01T20:03:18Z",
+  "spread_away": 4.0,
+  "total": 77.5,
+  "flip": false,
+  "book": "betonlineag"
  }
 }
