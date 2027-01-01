@@ -406,6 +406,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-01T21:05:05+00:00",
+    "mins_to_ko": 4.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "BYU Cougars": [
+        10.5,
+        100
+       ],
+       "Georgia Bulldogs": [
+        -10.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-01T21:04:30Z",
+      "total": {
+       "Over": [
+        25.5,
+        -123
+       ],
+       "Under": [
+        25.5,
+        103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "BYU Cougars": [
+        10.5,
+        -103
+       ],
+       "Georgia Bulldogs": [
+        -10.5,
+        -117
+       ]
+      },
+      "updated": "2027-01-01T20:58:08Z",
+      "total": {
+       "Over": [
+        25.5,
+        -115
+       ],
+       "Under": [
+        25.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "BYU Cougars": [
+        10.5,
+        -104
+       ],
+       "Georgia Bulldogs": [
+        -10.5,
+        -116
+       ]
+      },
+      "updated": "2027-01-01T21:05:04Z",
+      "total": {
+       "Over": [
+        26.0,
+        -110
+       ],
+       "Under": [
+        26.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "BYU Cougars": [
+        10.5,
+        -104
+       ],
+       "Georgia Bulldogs": [
+        -10.5,
+        -112
+       ]
+      },
+      "updated": "2027-01-01T21:04:21Z",
+      "total": {
+       "Over": [
+        25.5,
+        -117
+       ],
+       "Under": [
+        25.5,
+        -104
+       ]
+      }
+     }
+    }
    }
   ]
  },
