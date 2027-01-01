@@ -3505,6 +3505,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-01T21:41:24+00:00",
+    "mins_to_ko": 28.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -115
+       ],
+       "Washington Wizards": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:41:08Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -115
+       ],
+       "Washington Wizards": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:40:26Z",
+      "total": {
+       "Over": [
+        110.5,
+        -115
+       ],
+       "Under": [
+        110.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -115
+       ],
+       "Washington Wizards": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:41:00Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -110
+       ],
+       "Washington Wizards": [
+        7.0,
+        -102
+       ]
+      },
+      "updated": "2027-01-01T21:41:09Z",
+      "total": {
+       "Over": [
+        111.0,
+        -104
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },

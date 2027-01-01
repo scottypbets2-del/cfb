@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:26+00:00",
+"updated": "2027-01-01T21:41+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -29,7 +29,7 @@
 "t34": -0.614,
 "level_adj": -2.356
 },
-"injured_listed": 129,
+"injured_listed": 130,
 "teams": [
 {
 "id": "2",
@@ -2372,10 +2372,24 @@
 "rating": -1.64,
 "off": 2.99,
 "def": -4.23,
-"p_off": 0.87,
-"p_def": -2.59,
-"lineup_adj": 2.63,
-"gtd": null,
+"p_off": -0.12,
+"p_def": -1.95,
+"lineup_adj": 2.75,
+"gtd": {
+"players": [
+"Josh Giddey"
+],
+"in": {
+"p_off": 0.865,
+"p_def": -2.594,
+"lineup_adj": 2.63
+},
+"out": {
+"p_off": -1.212,
+"p_def": -1.25,
+"lineup_adj": 2.88
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2388,7 +2402,7 @@
 "id": "4871145",
 "name": "Josh Giddey",
 "min": 28.3,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4711294",
