@@ -774,25 +774,6 @@
 ],
 "missing": []
 },
-"239": {
-"name": "Baylor Bears",
-"short": "Baylor",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-"power": 10.507,
-"off": 28.167,
-"def": 18.974,
-"pace": 66.148,
-"pace_est": true,
-"sources": [
-"fei",
-"fpi",
-"massey",
-"sagarin",
-"sp"
-],
-"missing": []
-},
 "66": {
 "name": "Iowa State Cyclones",
 "short": "Iowa State",
@@ -822,6 +803,25 @@
 "def": 25.616,
 "pace": 70.615,
 "pace_est": false,
+"sources": [
+"fei",
+"fpi",
+"massey",
+"sagarin",
+"sp"
+],
+"missing": []
+},
+"239": {
+"name": "Baylor Bears",
+"short": "Baylor",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+"power": 10.507,
+"off": 28.167,
+"def": 18.974,
+"pace": 66.148,
+"pace_est": true,
 "sources": [
 "fei",
 "fpi",
@@ -2275,15 +2275,15 @@
 ],
 "missing": []
 },
-"99": {
-"name": "LSU Tigers",
-"short": "LSU",
+"142": {
+"name": "Missouri Tigers",
+"short": "Missouri",
 "level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-"power": 20.489,
-"off": 34.375,
-"def": 13.606,
-"pace": 78.25,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+"power": 12.114,
+"off": 30.795,
+"def": 19.784,
+"pace": 64.167,
 "pace_est": false,
 "sources": [
 "fei",
@@ -2294,15 +2294,15 @@
 ],
 "missing": []
 },
-"142": {
-"name": "Missouri Tigers",
-"short": "Missouri",
+"99": {
+"name": "LSU Tigers",
+"short": "LSU",
 "level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-"power": 12.114,
-"off": 30.795,
-"def": 19.784,
-"pace": 64.167,
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+"power": 20.489,
+"off": 34.375,
+"def": 13.606,
+"pace": 78.25,
 "pace_est": false,
 "sources": [
 "fei",
