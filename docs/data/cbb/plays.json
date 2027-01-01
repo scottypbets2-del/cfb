@@ -2029,8 +2029,30 @@
     "Table \"Cover by 6.5\": 798-710, +17.0u \u2192 ride",
     "2H ATS: Radford 5-5, Presbyterian 7-4"
    ]
+  },
+  {
+   "id": "401924031",
+   "date": "2027-01-01T22:00Z",
+   "game": "Charleston So @ Longwood",
+   "away_id": "2127",
+   "home_id": "2344",
+   "half": "Charleston So 35, Longwood 37",
+   "posted": "2027-01-01T22:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2127",
+   "pick": "Charleston So 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Charleston So covered by 0.5 (Charleston So 35, Longwood 37, Charleston So +2.5)",
+    "2H ATS: Charleston So 8-5, Longwood 5-7"
+   ]
   }
  ],
- "updated": "2027-01-01T22:47+00:00",
+ "updated": "2027-01-01T22:49+00:00",
  "season": 2026
 }

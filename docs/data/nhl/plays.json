@@ -100,9 +100,31 @@
    ],
    "result": -1,
    "final": "8-3"
+  },
+  {
+   "id": "401893046",
+   "date": "2027-01-01T23:00Z",
+   "game": "Wild @ Penguins",
+   "away": "Wild",
+   "home": "Penguins",
+   "away_id": "30",
+   "home_id": "16",
+   "posted": "2027-01-01T22:49+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Rest Edge",
+   "market": "moneyline",
+   "side": "away",
+   "team_id": "30",
+   "price": -238,
+   "pick": "Wild ML -238",
+   "check": "n/a",
+   "why": [
+    "Penguins on the 2nd night of a back-to-back; Wild did not play yesterday"
+   ]
   }
  ],
- "updated": "2027-01-01T18:27+00:00",
+ "updated": "2027-01-01T22:49+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,

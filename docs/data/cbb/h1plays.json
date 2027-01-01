@@ -915,16 +915,19 @@
    "away_id": "314",
    "home_id": "2561",
    "posted": "2027-01-01T16:48+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "over",
-   "pick": "1H Over",
+   "pick": "1H Over 77.5",
    "why": [
     "1st-half O/U this season: Iona 7-5, Siena 11-4",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 77.5,
+   "result": 1,
+   "final": "Half 34-48"
   },
   {
    "id": "401924033",
@@ -933,17 +936,20 @@
    "away_id": "2506",
    "home_id": "2515",
    "posted": "2027-01-01T16:48+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "2515",
-   "pick": "Radford 1H",
+   "pick": "Radford 1H -0.5",
    "why": [
     "1st-half ATS this season: Presbyterian 3-8, Radford 6-4",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -0.5,
+   "result": 1,
+   "final": "Half 29-36"
   },
   {
    "id": "401924031",
@@ -983,7 +989,7 @@
    ]
   }
  ],
- "updated": "2027-01-01T17:26+00:00",
+ "updated": "2027-01-01T22:49+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
