@@ -8,14 +8,24 @@ i=0
 git config user.name "cfb-updater"; git config user.email "actions@users.noreply.github.com"
 while [ $SECONDS -lt $END ]; do
   # signature = the plays plus how many 1st-half line snapshots are saved (so a new line or play is pushed at once)
-  sig() { python -c "
+  LOOPFILES="probe/live_h1 data/lines/h1_live_cfb.json data/lines/h1_live_cbb.json docs/data/cbb/plays.json docs/data/cbb/schedule.json docs/data/cbb/fgplays.json docs/data/cbb/h1plays.json docs/data/nhl/schedule.json docs/data/nhl/plays.json data/lines/nhl_market.json data/lines/nhl_open.json data/ratings/nhl/model_lines_*.json docs/data/nba/schedule.json docs/data/nba/ratings.json data/ratings/nba/model_lines_*.json docs/data/nba/plays.json docs/data/nba/fgplays.json docs/data/nba/h1plays.json data/lines/h1_live_nba.json data/lines/nba_market.json data/lines/cbb_market.json data/ratings/cbb/model_lines_*.json docs/data/plays.json docs/data/fgplays.json docs/data/h1plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json"
+# Save the loop's own files, drop any other local edits, then take the other jobs' updates. Never leaves a half-merged tree.
+sync() {
+  git rebase --abort 2>/dev/null; git merge --abort 2>/dev/null
+  if git ls-files -u | grep -q .; then git reset -q --hard HEAD; fi      # recover from an earlier failed merge
+  for f in $LOOPFILES; do [ -e "$f" ] && git add "$f" 2>/dev/null; done
+  git diff --cached --quiet || git commit -qm "Live update"
+  git checkout -q -- . 2>/dev/null
+  if ! git pull --rebase -X theirs -q 2>/dev/null; then git rebase --abort 2>/dev/null; git fetch -q && git rebase -X theirs -q origin/main 2>/dev/null || { git rebase --abort 2>/dev/null; echo "SYNC FAILED"; }; fi
+}
+sig() { python -c "
 import json,glob
 p=json.load(open('docs/data/plays.json'))['plays']
 import os
 p=[p, json.load(open('data/lines/h1_live_cfb.json')) if os.path.exists('data/lines/h1_live_cfb.json') else {}, json.load(open('docs/data/fgplays.json'))['plays'] if os.path.exists('docs/data/fgplays.json') else [], json.load(open('docs/data/h1plays.json'))['plays'] if os.path.exists('docs/data/h1plays.json') else [], json.load(open('docs/data/cbb/plays.json'))['plays'] if os.path.exists('docs/data/cbb/plays.json') else []] + [json.load(open(f))['plays'] for f in ('docs/data/nhl/plays.json','docs/data/cbb/fgplays.json','docs/data/cbb/h1plays.json','docs/data/nba/plays.json','docs/data/nba/fgplays.json','docs/data/nba/h1plays.json') if os.path.exists(f)]
 n=sum(len(g.get('snaps') or []) for f in glob.glob('probe/live_h1/*.json') for g in json.load(open(f)).values() if isinstance(g,dict))
 print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
-  git pull --rebase --autostash -X theirs -q 2>/dev/null || git rebase --abort 2>/dev/null || true   # fresh lines, scores and team pages from the other jobs
+  sync                                                # fresh lines, scores and team pages from the other jobs
   before=$(sig)
   python tools/live_h1.py || true
   python system/h2plays.py || true
@@ -38,10 +48,7 @@ print(json.dumps(p,sort_keys=True),n)" 2>/dev/null | md5sum | cut -c1-32; }
   after=$(sig)
   i=$((i + 1))
   if [ "$before" != "$after" ] || [ $((i % 5)) -eq 0 ]; then
-    for f in probe/live_h1 data/lines/h1_live_cfb.json data/lines/h1_live_cbb.json docs/data/cbb/plays.json docs/data/cbb/schedule.json docs/data/cbb/fgplays.json docs/data/cbb/h1plays.json docs/data/nhl/schedule.json docs/data/nhl/plays.json data/lines/nhl_market.json data/lines/nhl_open.json data/ratings/nhl/model_lines_*.json docs/data/nba/schedule.json docs/data/nba/ratings.json data/ratings/nba/model_lines_*.json docs/data/nba/plays.json docs/data/nba/fgplays.json docs/data/nba/h1plays.json data/lines/h1_live_nba.json data/lines/nba_market.json data/lines/cbb_market.json data/ratings/cbb/model_lines_*.json docs/data/plays.json docs/data/fgplays.json docs/data/h1plays.json docs/data/projections.json data/ratings/model_*.json docs/data/schedule.json docs/data/schedule_season.json data/ratings/model_lines_*.json; do [ -e "$f" ] && git add "$f" 2>/dev/null; done   # one by one: a missing file must not block the rest
-    if ! git diff --cached --quiet; then
-      git commit -qm "Live update" && (git pull --rebase --autostash -X theirs -q && git push -q || (sleep 5; git pull --rebase --autostash -X theirs -q && git push -q)) || { echo "PUSH FAILED"; git status --short | head -20; }
-    fi
+    sync && git push -q 2>/dev/null || { sleep 5; sync; git push -q || echo "PUSH FAILED"; }
   fi
   sleep 120
 done
