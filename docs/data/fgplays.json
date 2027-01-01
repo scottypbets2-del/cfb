@@ -627,7 +627,7 @@
    "away_id": "239",
    "home_id": "142",
    "posted": "2026-12-31T20:42+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -1.5,
    "model_total": 48.39,
@@ -640,10 +640,12 @@
    "why": [
     "Model: Missouri -1.5 \u00b7 Market: Missouri -3.5 \u00b7 Difference 2.0",
     "ATS this season: Baylor 7-4, Missouri 5-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "28-31"
   }
  ],
- "updated": "2027-01-01T01:28+00:00",
+ "updated": "2027-01-01T05:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

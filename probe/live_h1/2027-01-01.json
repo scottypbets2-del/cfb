@@ -1,0 +1,170 @@
+{
+ "366e07cb355b054b5747aa173e789f93": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+  "away": "Iowa Hawkeyes",
+  "home": "Notre Dame Fighting Irish",
+  "kickoff": "2027-01-01T17:00:00Z",
+  "snaps": []
+ },
+ "876cebe00ff18f156e21963b04d2db57": {
+  "sport": "americanfootball_ncaaf",
+  "game": "BYU Cougars @ Georgia Bulldogs",
+  "away": "BYU Cougars",
+  "home": "Georgia Bulldogs",
+  "kickoff": "2027-01-01T21:00:00Z",
+  "snaps": []
+ },
+ "5baeead62b33b3045724e68cfa228992": {
+  "sport": "americanfootball_ncaaf",
+  "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+  "away": "Texas Longhorns",
+  "home": "Wake Forest Demon Deacons",
+  "kickoff": "2027-01-02T01:00:00Z",
+  "snaps": []
+ },
+ "8c4029dc5c2b1627434fddf5d274ec73": {
+  "sport": "basketball_ncaab",
+  "game": "Canisius Golden Griffins @ Marist Red Foxes",
+  "away": "Canisius Golden Griffins",
+  "home": "Marist Red Foxes",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "snaps": []
+ },
+ "7368957faaec1b4bf8524ebfb168a02f": {
+  "sport": "basketball_ncaab",
+  "game": "Gardner-Webb Bulldogs @ Winthrop Eagles",
+  "away": "Gardner-Webb Bulldogs",
+  "home": "Winthrop Eagles",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "snaps": []
+ },
+ "7d65fa032a7a74195bb104295a1f07c5": {
+  "sport": "basketball_ncaab",
+  "game": "Merrimack Warriors @ Manhattan Jaspers",
+  "away": "Merrimack Warriors",
+  "home": "Manhattan Jaspers",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "snaps": []
+ },
+ "8ac5a8398bd1a495f71ebd50357ecf93": {
+  "sport": "basketball_ncaab",
+  "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+  "away": "Niagara Purple Eagles",
+  "home": "Sacred Heart Pioneers",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "snaps": []
+ },
+ "f46cf046471187472bcfddb6cfd70b0b": {
+  "sport": "basketball_ncaab",
+  "game": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+  "away": "Saint Peter's Peacocks",
+  "home": "Quinnipiac Bobcats",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "snaps": []
+ },
+ "306adbec2cbf01e7840bccf442acfb2d": {
+  "sport": "basketball_ncaab",
+  "game": "UNC Asheville Bulldogs @ South Carolina Upstate Spartans",
+  "away": "UNC Asheville Bulldogs",
+  "home": "South Carolina Upstate Spartans",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "snaps": []
+ },
+ "706ddd597f8bd6c7e362ef0d510b126f": {
+  "sport": "basketball_ncaab",
+  "game": "Iona Gaels @ Siena Saints",
+  "away": "Iona Gaels",
+  "home": "Siena Saints",
+  "kickoff": "2027-01-01T20:00:00Z",
+  "snaps": []
+ },
+ "9eb85c17dc63339be5ac93ef340d328c": {
+  "sport": "basketball_ncaab",
+  "game": "Drake Bulldogs @ Murray St Racers",
+  "away": "Drake Bulldogs",
+  "home": "Murray St Racers",
+  "kickoff": "2027-01-01T21:00:00Z",
+  "snaps": []
+ },
+ "68af42c668fabc145b027991b4bf6b3b": {
+  "sport": "basketball_ncaab",
+  "game": "Presbyterian Blue Hose @ Radford Highlanders",
+  "away": "Presbyterian Blue Hose",
+  "home": "Radford Highlanders",
+  "kickoff": "2027-01-01T21:00:00Z",
+  "snaps": []
+ },
+ "be0c477711bf07b464662259c000e141": {
+  "sport": "basketball_ncaab",
+  "game": "UIC Flames @ Belmont Bruins",
+  "away": "UIC Flames",
+  "home": "Belmont Bruins",
+  "kickoff": "2027-01-01T22:00:00Z",
+  "snaps": []
+ },
+ "02b88c739a71904e3d56b4d8a114e37d": {
+  "sport": "basketball_ncaab",
+  "game": "Charleston Southern Buccaneers @ Longwood Lancers",
+  "away": "Charleston Southern Buccaneers",
+  "home": "Longwood Lancers",
+  "kickoff": "2027-01-01T22:00:00Z",
+  "snaps": []
+ },
+ "ccf526641364c7061383bd004a3f12f7": {
+  "sport": "basketball_ncaab",
+  "game": "Fairfield Stags @ Rider Broncs",
+  "away": "Fairfield Stags",
+  "home": "Rider Broncs",
+  "kickoff": "2027-01-02T00:00:00Z",
+  "snaps": []
+ },
+ "6aaf2faa33b42f9639075b084d480ddb": {
+  "sport": "basketball_nba",
+  "game": "San Antonio Spurs @ Washington Wizards",
+  "away": "San Antonio Spurs",
+  "home": "Washington Wizards",
+  "kickoff": "2027-01-01T22:10:00Z",
+  "snaps": []
+ },
+ "fd7f1e2627194d4c3aac56e52b2313f2": {
+  "sport": "basketball_nba",
+  "game": "Orlando Magic @ Detroit Pistons",
+  "away": "Orlando Magic",
+  "home": "Detroit Pistons",
+  "kickoff": "2027-01-02T00:40:00Z",
+  "snaps": []
+ },
+ "4bf3ad85e25b0ca7e0a5a6931312fc6c": {
+  "sport": "basketball_nba",
+  "game": "Los Angeles Clippers @ Toronto Raptors",
+  "away": "Los Angeles Clippers",
+  "home": "Toronto Raptors",
+  "kickoff": "2027-01-02T00:40:00Z",
+  "snaps": []
+ },
+ "8e77ce35933c6111ecd32e5cfd7bf93f": {
+  "sport": "basketball_nba",
+  "game": "Philadelphia 76ers @ Milwaukee Bucks",
+  "away": "Philadelphia 76ers",
+  "home": "Milwaukee Bucks",
+  "kickoff": "2027-01-02T01:10:00Z",
+  "snaps": []
+ },
+ "73848306120bddb1683f27c1ce84357a": {
+  "sport": "basketball_nba",
+  "game": "Dallas Mavericks @ Houston Rockets",
+  "away": "Dallas Mavericks",
+  "home": "Houston Rockets",
+  "kickoff": "2027-01-02T01:40:00Z",
+  "snaps": []
+ },
+ "1ab2241c43e97bc22420e000a1521e9e": {
+  "sport": "basketball_nba",
+  "game": "Boston Celtics @ Utah Jazz",
+  "away": "Boston Celtics",
+  "home": "Utah Jazz",
+  "kickoff": "2027-01-02T02:40:00Z",
+  "snaps": []
+ }
+}

@@ -3095,7 +3095,7 @@
    "away_id": "41",
    "home_id": "2086",
    "posted": "2026-12-31T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 6.7,
    "model_total": 152.63,
@@ -3106,7 +3106,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 152.6 \u00b7 Market 144 \u00b7 Difference 8.6"
-   ]
+   ],
+   "result": -1.1,
+   "final": "72-60"
   },
   {
    "id": "401927753",
@@ -3115,7 +3117,7 @@
    "away_id": "249",
    "home_id": "2724",
    "posted": "2026-12-31T20:42+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -12.1,
    "model_total": 146.76,
@@ -3128,7 +3130,9 @@
    "why": [
     "Model: Wichita St -12.1 \u00b7 Market: Wichita St -9.5 \u00b7 Difference 2.6",
     "ATS this season: North Texas 3-9, Wichita St 7-3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "78-80"
   },
   {
    "id": "401924727",
@@ -3137,7 +3141,7 @@
    "away_id": "172",
    "home_id": "2250",
    "posted": "2026-12-31T20:42+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -23.2,
    "model_total": 160.21,
@@ -3149,7 +3153,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Gonzaga -23.2 \u00b7 Market: Gonzaga -32.5 \u00b7 Difference 9.3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "66-112"
   },
   {
    "id": "401924727",
@@ -3158,7 +3164,7 @@
    "away_id": "172",
    "home_id": "2250",
    "posted": "2026-12-31T20:42+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -23.2,
    "model_total": 160.21,
@@ -3170,7 +3176,9 @@
    "why": [
     "Model total 160.2 \u00b7 Market 167.5 \u00b7 Difference 7.3",
     "O/U this season: Cornell 4-7, Gonzaga 4-6"
-   ]
+   ],
+   "result": -2.2,
+   "final": "66-112"
   },
   {
    "id": "401917389",
@@ -3179,7 +3187,7 @@
    "away_id": "2540",
    "home_id": "2856",
    "posted": "2026-12-31T21:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 11.3,
    "model_total": 144.95,
@@ -3192,7 +3200,9 @@
    "why": [
     "Model: Santa Barbara -11.3 \u00b7 Market: Santa Barbara -9 \u00b7 Difference 2.3",
     "ATS this season: Santa Barbara 8-2, CA Baptist 5-7"
-   ]
+   ],
+   "result": -1.1,
+   "final": "64-57"
   },
   {
    "id": "401917389",
@@ -3201,7 +3211,7 @@
    "away_id": "2540",
    "home_id": "2856",
    "posted": "2026-12-31T21:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 11.3,
    "model_total": 144.95,
@@ -3212,7 +3222,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 144.9 \u00b7 Market 139.5 \u00b7 Difference 5.4"
-   ]
+   ],
+   "result": -1.1,
+   "final": "64-57"
   },
   {
    "id": "401911711",
@@ -3221,7 +3233,7 @@
    "away_id": "2634",
    "home_id": "88",
    "posted": "2027-01-01T01:05+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 7.3,
    "model_total": 144.74,
@@ -3232,10 +3244,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 144.7 \u00b7 Market 151 \u00b7 Difference 6.3"
-   ]
+   ],
+   "result": 1.0,
+   "final": "80-67"
   }
  ],
- "updated": "2027-01-01T01:28+00:00",
+ "updated": "2027-01-01T05:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
