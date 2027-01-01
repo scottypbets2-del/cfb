@@ -3595,6 +3595,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-01T23:57:54+00:00",
+    "mins_to_ko": 2.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.0,
+        -110
+       ],
+       "Rider Broncs": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T23:56:52Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.0,
+        -110
+       ],
+       "Rider Broncs": [
+        5.0,
+        -108
+       ]
+      },
+      "updated": "2027-01-01T23:57:18Z",
+      "total": {
+       "Over": [
+        65.0,
+        -109
+       ],
+       "Under": [
+        65.0,
+        -111
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.0,
+        -110
+       ],
+       "Rider Broncs": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T23:57:26Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.0,
+        -110
+       ],
+       "Rider Broncs": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T23:57:36Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
