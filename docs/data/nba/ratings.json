@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T22:47+00:00",
+"updated": "2027-01-01T23:02+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -29,7 +29,7 @@
 "t34": -0.614,
 "level_adj": -2.356
 },
-"injured_listed": 131,
+"injured_listed": 130,
 "teams": [
 {
 "id": "2",
@@ -968,24 +968,10 @@
 "rating": 2.35,
 "off": 4.05,
 "def": -1.32,
-"p_off": 3.47,
-"p_def": 1.57,
-"lineup_adj": -2.98,
-"gtd": {
-"players": [
-"Derrick Jones Jr."
-],
-"in": {
-"p_off": 3.283,
-"p_def": 2.092,
-"lineup_adj": -3.328
-},
-"out": {
-"p_off": 3.677,
-"p_def": 0.995,
-"lineup_adj": -2.6
-}
-},
+"p_off": 3.68,
+"p_def": 1.0,
+"lineup_adj": -2.6,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -1022,7 +1008,7 @@
 "id": "3936099",
 "name": "Derrick Jones Jr.",
 "min": 24.8,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "2991139",
@@ -2257,25 +2243,10 @@
 "rating": -1.06,
 "off": -1.85,
 "def": 1.16,
-"p_off": -2.9,
-"p_def": 2.03,
-"lineup_adj": -1.86,
-"gtd": {
-"players": [
-"Immanuel Quickley",
-"Jakob Poeltl"
-],
-"in": {
-"p_off": -2.707,
-"p_def": 2.667,
-"lineup_adj": -1.431
-},
-"out": {
-"p_off": -3.152,
-"p_def": 1.226,
-"lineup_adj": -2.405
-}
-},
+"p_off": -2.51,
+"p_def": 1.19,
+"lineup_adj": -0.16,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2288,7 +2259,7 @@
 "id": "4395724",
 "name": "Immanuel Quickley",
 "min": 32.0,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4684272",
@@ -2300,7 +2271,7 @@
 "id": "3134908",
 "name": "Jakob Poeltl",
 "min": 27.2,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5093267",
