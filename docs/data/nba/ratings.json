@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T05:15+00:00",
+"updated": "2027-01-01T05:30+00:00",
 "date": "2027-01-01",
 "hca": 1.155,
 "b2b": 3.241,
@@ -3093,10 +3093,24 @@
 "rating": -12.13,
 "off": -5.64,
 "def": -6.6,
-"p_off": -6.11,
-"p_def": -5.0,
-"lineup_adj": 2.82,
-"gtd": null,
+"p_off": -6.08,
+"p_def": -4.44,
+"lineup_adj": 1.67,
+"gtd": {
+"players": [
+"De'Andre Hunter"
+],
+"in": {
+"p_off": -6.058,
+"p_def": -3.959,
+"lineup_adj": 0.661
+},
+"out": {
+"p_off": -6.106,
+"p_def": -4.997,
+"lineup_adj": 2.815
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -3109,7 +3123,7 @@
 "id": "4065732",
 "name": "De'Andre Hunter",
 "min": 33.7,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3064440",
