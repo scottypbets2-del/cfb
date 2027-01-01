@@ -201,6 +201,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-01T17:09:38+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        6.0,
+        -110
+       ],
+       "Notre Dame Fighting Irish": [
+        -6.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T17:08:33Z",
+      "total": {
+       "Over": [
+        23.0,
+        -105
+       ],
+       "Under": [
+        23.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        5.5,
+        -108
+       ],
+       "Notre Dame Fighting Irish": [
+        -5.5,
+        -112
+       ]
+      },
+      "updated": "2027-01-01T16:59:55Z",
+      "total": {
+       "Over": [
+        21.5,
+        -108
+       ],
+       "Under": [
+        21.5,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        6.5,
+        -115
+       ],
+       "Notre Dame Fighting Irish": [
+        -6.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T17:04:14Z",
+      "total": {
+       "Over": [
+        23.0,
+        -105
+       ],
+       "Under": [
+        23.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        6.5,
+        -118
+       ],
+       "Notre Dame Fighting Irish": [
+        -6.5,
+        103
+       ]
+      },
+      "updated": "2027-01-01T17:08:36Z",
+      "total": {
+       "Over": [
+        21.5,
+        -106
+       ],
+       "Under": [
+        21.5,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
