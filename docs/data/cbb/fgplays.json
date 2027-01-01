@@ -2728,7 +2728,7 @@
    "away_id": "294",
    "home_id": "250",
    "posted": "2026-12-31T15:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -3.1,
    "model_total": 156.43,
@@ -2739,7 +2739,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 156.4 \u00b7 Market 151 \u00b7 Difference 5.4"
-   ]
+   ],
+   "result": -1.1,
+   "final": "76-65"
   },
   {
    "id": "401905606",
@@ -2748,7 +2750,7 @@
    "away_id": "2623",
    "home_id": "2534",
    "posted": "2026-12-31T15:31+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -15.3,
    "model_total": 145.0,
@@ -2761,7 +2763,9 @@
    "why": [
     "Model: Sam Houston -15.3 \u00b7 Market: Sam Houston -14.5 \u00b7 Difference 0.8",
     "ATS this season: Missouri St 3-6, Sam Houston 8-3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "76-70"
   },
   {
    "id": "401905606",
@@ -2770,7 +2774,7 @@
    "away_id": "2623",
    "home_id": "2534",
    "posted": "2026-12-31T15:31+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -15.3,
    "model_total": 145.0,
@@ -2782,7 +2786,9 @@
    "why": [
     "Model total 145.0 \u00b7 Market 144 \u00b7 Difference 1.0",
     "O/U this season: Missouri St 1-8, Sam Houston 3-8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "76-70"
   },
   {
    "id": "401917391",
@@ -2791,7 +2797,7 @@
    "away_id": "2463",
    "home_id": "16",
    "posted": "2026-12-31T16:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -0.0,
    "model_total": 158.34,
@@ -2802,7 +2808,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 158.3 \u00b7 Market 167 \u00b7 Difference 8.7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "81-66"
   },
   {
    "id": "401917390",
@@ -2811,7 +2819,7 @@
    "away_id": "2934",
    "home_id": "3084",
    "posted": "2026-12-31T16:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -4.3,
    "model_total": 149.83,
@@ -2824,7 +2832,9 @@
    "why": [
     "Model: Utah Valley -4.3 \u00b7 Market: Utah Valley -6 \u00b7 Difference 1.7",
     "ATS this season: Bakersfield 6-4, Utah Valley 4-6"
-   ]
+   ],
+   "result": -1.1,
+   "final": "64-77"
   },
   {
    "id": "401913430",
@@ -2833,7 +2843,7 @@
    "away_id": "2464",
    "home_id": "2692",
    "posted": "2026-12-31T16:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 3.5,
    "model_total": 161.78,
@@ -2846,7 +2856,9 @@
    "why": [
     "Model: N Arizona -3.5 \u00b7 Market: N Arizona -4.5 \u00b7 Difference 1.0",
     "ATS this season: N Arizona 8-2, Weber St 3-7"
-   ]
+   ],
+   "result": 1.0,
+   "final": "81-67"
   },
   {
    "id": "401913430",
@@ -2855,7 +2867,7 @@
    "away_id": "2464",
    "home_id": "2692",
    "posted": "2026-12-31T16:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": 3.5,
    "model_total": 161.78,
@@ -2866,7 +2878,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 161.8 \u00b7 Market 152.5 \u00b7 Difference 9.3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "81-67"
   },
   {
    "id": "401905211",
@@ -2875,7 +2889,7 @@
    "away_id": "111",
    "home_id": "232",
    "posted": "2026-12-31T16:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -6.7,
    "model_total": 165.64,
@@ -2888,7 +2902,9 @@
    "why": [
     "Model: Charleston -6.7 \u00b7 Market: Charleston -7 \u00b7 Difference 0.3",
     "ATS this season: Northeastern 9-5, Charleston 4-7"
-   ]
+   ],
+   "result": -1.1,
+   "final": "79-102"
   },
   {
    "id": "401911547",
@@ -2897,7 +2913,7 @@
    "away_id": "2546",
    "home_id": "2197",
    "posted": "2026-12-31T16:51+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 2.0,
    "model_spread_home": 0.6,
    "model_total": 149.24,
@@ -2909,7 +2925,9 @@
    "why": [
     "Model total 149.2 \u00b7 Market 139.5 \u00b7 Difference 9.7",
     "O/U this season: SE Missouri 9-2, E Illinois 8-4"
-   ]
+   ],
+   "result": 2.0,
+   "final": "88-64"
   },
   {
    "id": "401920582",
@@ -2918,7 +2936,7 @@
    "away_id": "269",
    "home_id": "156",
    "posted": "2026-12-31T17:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -0.2,
    "model_total": 146.04,
@@ -2930,7 +2948,9 @@
    "why": [
     "Model total 146.0 \u00b7 Market 147 \u00b7 Difference 1.0",
     "O/U this season: Marquette 3-11, Creighton 6-8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "81-91"
   },
   {
    "id": "401917387",
@@ -2939,7 +2959,7 @@
    "away_id": "28",
    "home_id": "2239",
    "posted": "2026-12-31T17:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -8.3,
    "model_total": 165.11,
@@ -2952,7 +2972,9 @@
    "why": [
     "Model: Fullerton -8.3 \u00b7 Market: Fullerton -6.5 \u00b7 Difference 1.8",
     "ATS this season: UC San Diego 2-8, Fullerton 6-3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "101-92"
   },
   {
    "id": "401917387",
@@ -2961,7 +2983,7 @@
    "away_id": "28",
    "home_id": "2239",
    "posted": "2026-12-31T17:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -8.3,
    "model_total": 165.11,
@@ -2973,7 +2995,9 @@
    "why": [
     "Model total 165.1 \u00b7 Market 165 \u00b7 Difference 0.1",
     "O/U this season: UC San Diego 6-4, Fullerton 6-4"
-   ]
+   ],
+   "result": 1.0,
+   "final": "101-92"
   },
   {
    "id": "401905604",
@@ -2982,7 +3006,7 @@
    "away_id": "2393",
    "home_id": "55",
    "posted": "2026-12-31T17:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.5,
    "model_spread_home": -1.0,
    "model_total": 150.66,
@@ -2993,7 +3017,9 @@
    "system": "Prediction Model System 2",
    "why": [
     "Model total 150.7 \u00b7 Market 139.5 \u00b7 Difference 11.2"
-   ]
+   ],
+   "result": -1.6500000000000001,
+   "final": "61-62"
   },
   {
    "id": "401927752",
@@ -3022,7 +3048,7 @@
    "away_id": "300",
    "home_id": "299",
    "posted": "2026-12-31T18:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": 9.8,
    "model_total": 150.72,
@@ -3034,7 +3060,9 @@
    "why": [
     "Model total 150.7 \u00b7 Market 144 \u00b7 Difference 6.7",
     "O/U this season: UC Irvine 7-4, Long Beach St 7-5"
-   ]
+   ],
+   "result": -2.2,
+   "final": "59-51"
   },
   {
    "id": "401905605",
@@ -3043,7 +3071,7 @@
    "away_id": "98",
    "home_id": "338",
    "posted": "2026-12-31T18:01+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 0.2,
    "model_total": 152.41,
@@ -3054,7 +3082,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 152.4 \u00b7 Market 159 \u00b7 Difference 6.6"
-   ]
+   ],
+   "result": 1.0,
+   "final": "65-61"
   },
   {
    "id": "401920583",
@@ -3181,9 +3211,29 @@
    "why": [
     "Model total 144.9 \u00b7 Market 139.5 \u00b7 Difference 5.4"
    ]
+  },
+  {
+   "id": "401911711",
+   "date": "2027-01-01T01:30Z",
+   "game": "Tennessee St @ S Indiana",
+   "away_id": "2634",
+   "home_id": "88",
+   "posted": "2027-01-01T01:05+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 7.3,
+   "model_total": 144.74,
+   "market": "total",
+   "side": "under",
+   "line": 151.0,
+   "pick": "Under 151",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 144.7 \u00b7 Market 151 \u00b7 Difference 6.3"
+   ]
   }
  ],
- "updated": "2026-12-31T21:49+00:00",
+ "updated": "2027-01-01T01:05+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

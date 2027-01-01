@@ -1871,8 +1871,52 @@
     "1H: Under by 7.5 (62 pts vs 69.5)",
     "2H O/U: South Alabama 10-3, Marshall 8-4"
    ]
+  },
+  {
+   "id": "401927752",
+   "date": "2026-12-31T23:00Z",
+   "game": "Charlotte @ FAU",
+   "away_id": "2429",
+   "home_id": "2226",
+   "half": "Charlotte 38, FAU 29",
+   "posted": "2027-01-01T01:05+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2429",
+   "pick": "Charlotte 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Charlotte covered by 8 (Charlotte 38, FAU 29, Charlotte -1)",
+    "2H ATS: Charlotte 8-5, FAU 4-6"
+   ]
+  },
+  {
+   "id": "401927752",
+   "date": "2026-12-31T23:00Z",
+   "game": "Charlotte @ FAU",
+   "away_id": "2429",
+   "home_id": "2226",
+   "half": "Charlotte 38, FAU 29",
+   "posted": "2027-01-01T01:05+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 4 (67 pts vs 71)",
+    "2H O/U: Charlotte 8-5, FAU 6-4"
+   ]
   }
  ],
- "updated": "2026-12-31T21:49+00:00",
+ "updated": "2027-01-01T01:05+00:00",
  "season": 2026
 }

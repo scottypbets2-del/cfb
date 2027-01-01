@@ -487,5 +487,23 @@
   "total": 68.5,
   "flip": false,
   "book": "betonlineag"
+ },
+ "1897c2517ad2317c6755043cffe0476f": {
+  "away": "UConn Huskies",
+  "home": "Butler Bulldogs",
+  "kickoff": "2027-01-01T00:10:45Z",
+  "spread_away": -5.0,
+  "total": 67.5,
+  "flip": false,
+  "book": "betonlineag"
+ },
+ "3de253ddbb2553556bde3adc7a86c49f": {
+  "away": "Charlotte 49ers",
+  "home": "Florida Atlantic Owls",
+  "kickoff": "2026-12-31T23:00:00Z",
+  "spread_away": -1.0,
+  "total": 71.0,
+  "flip": false,
+  "book": "betonlineag"
  }
 }

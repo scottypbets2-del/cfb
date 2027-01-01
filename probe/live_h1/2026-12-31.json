@@ -8626,7 +8626,106 @@
   "away": "Los Angeles Lakers",
   "home": "New Orleans Pelicans",
   "kickoff": "2027-01-01T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T01:05:18+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -6.5,
+        -110
+       ],
+       "New Orleans Pelicans": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T01:04:28Z",
+      "total": {
+       "Over": [
+        116.0,
+        -115
+       ],
+       "Under": [
+        116.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -6.5,
+        -106
+       ],
+       "New Orleans Pelicans": [
+        6.5,
+        -106
+       ]
+      },
+      "updated": "2027-01-01T01:04:45Z",
+      "total": {
+       "Over": [
+        116.5,
+        -103
+       ],
+       "Under": [
+        116.5,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -6.5,
+        -110
+       ],
+       "New Orleans Pelicans": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T01:03:10Z",
+      "total": {
+       "Over": [
+        116.0,
+        -115
+       ],
+       "Under": [
+        116.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Los Angeles Lakers": [
+        -6.5,
+        -110
+       ],
+       "New Orleans Pelicans": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T01:04:35Z",
+      "total": {
+       "Over": [
+        116.0,
+        -115
+       ],
+       "Under": [
+        116.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8d621fd7ab8d2863f8d1423ea8953741": {
   "sport": "basketball_nba",
@@ -8634,7 +8733,106 @@
   "away": "Miami Heat",
   "home": "Oklahoma City Thunder",
   "kickoff": "2027-01-01T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T01:05:18+00:00",
+    "mins_to_ko": 4.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Miami Heat": [
+        1.0,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        -1.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T01:04:32Z",
+      "total": {
+       "Over": [
+        116.0,
+        -110
+       ],
+       "Under": [
+        116.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Miami Heat": [
+        0.5,
+        -105
+       ],
+       "Oklahoma City Thunder": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T01:04:35Z",
+      "total": {
+       "Over": [
+        116.0,
+        -110
+       ],
+       "Under": [
+        116.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Miami Heat": [
+        0.5,
+        -108
+       ],
+       "Oklahoma City Thunder": [
+        -0.5,
+        -104
+       ]
+      },
+      "updated": "2027-01-01T01:05:03Z",
+      "total": {
+       "Over": [
+        115.5,
+        -110
+       ],
+       "Under": [
+        115.5,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Miami Heat": [
+        0.5,
+        -110
+       ],
+       "Oklahoma City Thunder": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T01:05:18Z",
+      "total": {
+       "Over": [
+        115.5,
+        -115
+       ],
+       "Under": [
+        115.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "3d321437ea99e86cb237f71333fad8fc": {
   "sport": "basketball_nba",

@@ -597,7 +597,7 @@
    "away_id": "12",
    "home_id": "5",
    "posted": "2026-12-31T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -7.1,
    "model_total": 228.15,
@@ -611,7 +611,9 @@
     "Model: Cavaliers -7.1 \u00b7 Market: Cavaliers -11.5 \u00b7 Difference 4.4",
     "ATS this season: Clippers 17-15, Cavaliers 11-21",
     "Game-time decision: Keaton Wagler (play holds with or without)"
-   ]
+   ],
+   "result": -1.1,
+   "final": "123-135"
   },
   {
    "stars_out": [],
@@ -621,7 +623,7 @@
    "away_id": "19",
    "home_id": "11",
    "posted": "2026-12-31T19:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -0.8,
    "model_total": 214.36,
@@ -634,7 +636,9 @@
     "Model total 214.4 \u00b7 Market 216.5 \u00b7 Difference 2.1",
     "O/U this season: Magic 15-17, Pacers 14-19",
     "Game-time decision: T.J. McConnell (play holds with or without)"
-   ]
+   ],
+   "result": -1.1,
+   "final": "135-110"
   },
   {
    "stars_out": [],
@@ -644,7 +648,7 @@
    "away_id": "7",
    "home_id": "16",
    "posted": "2026-12-31T20:42+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -5.0,
    "model_total": 224.02,
@@ -659,7 +663,9 @@
     "ATS this season: Nuggets 14-17, Timberwolves 19-14"
    ],
    "check": "confirmed",
-   "check_note": "Model: Timberwolves -5.0 \u00b7 Market: Nuggets -2 \u00b7 Difference 7.0"
+   "check_note": "Model: Timberwolves -5.0 \u00b7 Market: Nuggets -2 \u00b7 Difference 7.0",
+   "result": -2.2,
+   "final": "123-114"
   },
   {
    "stars_out": [],
@@ -669,7 +675,7 @@
    "away_id": "7",
    "home_id": "16",
    "posted": "2026-12-31T20:42+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 2.0,
    "model_spread_home": -5.0,
    "model_total": 224.02,
@@ -683,10 +689,12 @@
     "O/U this season: Nuggets 11-20, Timberwolves 14-20"
    ],
    "check": "confirmed",
-   "check_note": "Model total 224.0 \u00b7 Market 229.5 \u00b7 Difference 5.5"
+   "check_note": "Model total 224.0 \u00b7 Market 229.5 \u00b7 Difference 5.5",
+   "result": -2.2,
+   "final": "123-114"
   }
  ],
- "updated": "2026-12-31T21:49+00:00",
+ "updated": "2027-01-01T01:05+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
