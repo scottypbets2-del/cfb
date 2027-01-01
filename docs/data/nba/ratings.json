@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:02+00:00",
+"updated": "2027-01-01T18:16+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -29,7 +29,7 @@
 "t34": -0.614,
 "level_adj": -2.356
 },
-"injured_listed": 129,
+"injured_listed": 130,
 "teams": [
 {
 "id": "2",
@@ -2814,31 +2814,17 @@
 "rating": -6.33,
 "off": -2.72,
 "def": -3.66,
-"p_off": -2.25,
-"p_def": -3.19,
-"lineup_adj": 0.17,
-"gtd": {
-"players": [
-"Baba Miller"
-],
-"in": {
-"p_off": -2.395,
-"p_def": -3.295,
-"lineup_adj": -0.484
-},
-"out": {
-"p_off": -2.1,
-"p_def": -3.08,
-"lineup_adj": 0.861
-}
-},
+"p_off": -3.5,
+"p_def": -2.05,
+"lineup_adj": 3.69,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
 "id": "4396907",
 "name": "Darius Garland",
 "min": 29.4,
-"status": null
+"status": "Out"
 },
 {
 "id": "3913176",
@@ -2880,7 +2866,7 @@
 "id": "5075626",
 "name": "Baba Miller",
 "min": 18.0,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5106258",
