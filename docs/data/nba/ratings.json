@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T23:32+00:00",
+"updated": "2027-01-01T23:47+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -1501,25 +1501,10 @@
 "rating": 0.27,
 "off": -0.36,
 "def": 0.13,
-"p_off": -1.93,
-"p_def": 2.77,
-"lineup_adj": -2.61,
-"gtd": {
-"players": [
-"VJ Edgecombe",
-"Kentavious Caldwell-Pope"
-],
-"in": {
-"p_off": -1.095,
-"p_def": 2.014,
-"lineup_adj": -1.797
-},
-"out": {
-"p_off": -2.937,
-"p_def": 3.685,
-"lineup_adj": -3.6
-}
-},
+"p_off": -2.94,
+"p_def": 3.68,
+"lineup_adj": -3.6,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -1532,7 +1517,7 @@
 "id": "5124612",
 "name": "VJ Edgecombe",
 "min": 33.5,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "1966",
@@ -1562,7 +1547,7 @@
 "id": "2581018",
 "name": "Kentavious Caldwell-Pope",
 "min": 21.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4351851",
