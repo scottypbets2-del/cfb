@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:51+00:00",
+"updated": "2027-01-01T22:46+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -29,7 +29,7 @@
 "t34": -0.614,
 "level_adj": -2.356
 },
-"injured_listed": 130,
+"injured_listed": 131,
 "teams": [
 {
 "id": "2",
@@ -1094,24 +1094,10 @@
 "rating": 1.72,
 "off": 1.62,
 "def": 0.23,
-"p_off": 1.61,
-"p_def": 0.04,
-"lineup_adj": 1.44,
-"gtd": {
-"players": [
-"Jock Landale"
-],
-"in": {
-"p_off": 1.808,
-"p_def": -0.082,
-"lineup_adj": 0.536
-},
-"out": {
-"p_off": 1.391,
-"p_def": 0.168,
-"lineup_adj": 2.404
-}
-},
+"p_off": 1.39,
+"p_def": 0.17,
+"lineup_adj": 2.4,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -1172,7 +1158,7 @@
 "id": "3146557",
 "name": "Jock Landale",
 "min": 16.7,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4431941",
@@ -1638,10 +1624,24 @@
 "rating": -0.12,
 "off": 3.85,
 "def": -4.67,
-"p_off": 4.59,
-"p_def": -1.6,
-"lineup_adj": -1.71,
-"gtd": null,
+"p_off": 4.37,
+"p_def": -1.4,
+"lineup_adj": -2.41,
+"gtd": {
+"players": [
+"Jarrett Allen"
+],
+"in": {
+"p_off": 4.595,
+"p_def": -1.602,
+"lineup_adj": -1.711
+},
+"out": {
+"p_off": 4.118,
+"p_def": -1.177,
+"lineup_adj": -3.189
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1666,7 +1666,7 @@
 "id": "4066328",
 "name": "Jarrett Allen",
 "min": 28.7,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4066757",
