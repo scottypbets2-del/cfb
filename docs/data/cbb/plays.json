@@ -2006,8 +2006,31 @@
     "Table \"Cover by 10\": 503-445, +13.5u \u2192 ride",
     "2H ATS: Siena 9-4, Iona 8-5"
    ]
+  },
+  {
+   "id": "401924033",
+   "date": "2027-01-01T21:00Z",
+   "game": "Presbyterian @ Radford",
+   "away_id": "2506",
+   "home_id": "2515",
+   "half": "Presbyterian 29, Radford 36",
+   "posted": "2027-01-01T21:45+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2515",
+   "pick": "Radford 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Radford covered by 6.5 (Presbyterian 29, Radford 36, Presbyterian +0.5)",
+    "Table \"Cover by 6.5\": 798-710, +17.0u \u2192 ride",
+    "2H ATS: Radford 5-5, Presbyterian 7-4"
+   ]
   }
  ],
- "updated": "2027-01-01T21:43+00:00",
+ "updated": "2027-01-01T21:45+00:00",
  "season": 2026
 }
