@@ -263,8 +263,53 @@
     "1H: UCLA covered by 10.5 (SMU 0, UCLA 17, SMU +6.5)",
     "2H ATS: UCLA 8-3, SMU 4-7"
    ]
+  },
+  {
+   "id": "401874320",
+   "date": "2027-01-01T17:00Z",
+   "game": "Iowa @ Notre Dame",
+   "away_id": "2294",
+   "home_id": "87",
+   "half": "Iowa 14, Notre Dame 21",
+   "posted": "2027-01-01T18:48+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2294",
+   "pick": "Iowa 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Notre Dame covered by 1 (Iowa 14, Notre Dame 21, Iowa +6)",
+    "Table \"Cover by 1\": 166-200, +17.4u \u2192 fade",
+    "2H ATS: Notre Dame 2-9, Iowa 5-7"
+   ]
+  },
+  {
+   "id": "401874320",
+   "date": "2027-01-01T17:00Z",
+   "game": "Iowa @ Notre Dame",
+   "away_id": "2294",
+   "home_id": "87",
+   "half": "Iowa 14, Notre Dame 21",
+   "posted": "2027-01-01T18:48+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 12 (35 pts vs 23)",
+    "2H O/U: Iowa 5-7, Notre Dame 4-7"
+   ]
   }
  ],
- "updated": "2027-01-01T18:42+00:00",
+ "updated": "2027-01-01T18:48+00:00",
  "season": 2026
 }
