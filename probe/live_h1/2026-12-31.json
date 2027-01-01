@@ -7866,6 +7866,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-01T01:28:49+00:00",
+    "mins_to_ko": 1.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Southern Indiana Screaming Eagles": [
+        4.5,
+        -110
+       ],
+       "Tennessee St Tigers": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T01:28:15Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Southern Indiana Screaming Eagles": [
+        4.5,
+        -110
+       ],
+       "Tennessee St Tigers": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T01:27:58Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Southern Indiana Screaming Eagles": [
+        4.5,
+        -112
+       ],
+       "Tennessee St Tigers": [
+        -4.5,
+        -106
+       ]
+      },
+      "updated": "2027-01-01T01:28:04Z",
+      "total": {
+       "Over": [
+        69.5,
+        -115
+       ],
+       "Under": [
+        69.5,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Southern Indiana Screaming Eagles": [
+        4.5,
+        -115
+       ],
+       "Tennessee St Tigers": [
+        -4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T01:28:00Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
