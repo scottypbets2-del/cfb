@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:11+00:00",
+"updated": "2027-01-01T21:26+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -29,7 +29,7 @@
 "t34": -0.614,
 "level_adj": -2.356
 },
-"injured_listed": 130,
+"injured_listed": 129,
 "teams": [
 {
 "id": "2",
@@ -2691,24 +2691,9 @@
 "off": -2.03,
 "def": -3.36,
 "p_off": -1.41,
-"p_def": -1.2,
-"lineup_adj": -3.81,
-"gtd": {
-"players": [
-"Alex Sarr",
-"Will Riley"
-],
-"in": {
-"p_off": -1.345,
-"p_def": -1.918,
-"lineup_adj": -2.572
-},
-"out": {
-"p_off": -1.493,
-"p_def": -0.323,
-"lineup_adj": -5.327
-}
-},
+"p_def": -1.35,
+"lineup_adj": -3.68,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2739,7 +2724,7 @@
 "id": "5160992",
 "name": "Alex Sarr",
 "min": 27.8,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "5104155",
@@ -2751,7 +2736,7 @@
 "id": "5144126",
 "name": "Will Riley",
 "min": 20.1,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5238230",

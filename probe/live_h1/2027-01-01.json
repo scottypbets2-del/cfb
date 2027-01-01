@@ -3231,7 +3231,106 @@
   "away": "UIC Flames",
   "home": "Belmont Bruins",
   "kickoff": "2027-01-01T22:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T21:30:46+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Belmont Bruins": [
+        0.5,
+        -105
+       ],
+       "UIC Flames": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T21:29:59Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Belmont Bruins": [
+        1.0,
+        -112
+       ],
+       "UIC Flames": [
+        -1.0,
+        -106
+       ]
+      },
+      "updated": "2027-01-01T21:29:58Z",
+      "total": {
+       "Over": [
+        62.5,
+        -113
+       ],
+       "Under": [
+        62.5,
+        -107
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Belmont Bruins": [
+        0.5,
+        -105
+       ],
+       "UIC Flames": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T21:30:19Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Belmont Bruins": [
+        1.0,
+        -115
+       ],
+       "UIC Flames": [
+        -1.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:29:38Z",
+      "total": {
+       "Over": [
+        62.5,
+        -115
+       ],
+       "Under": [
+        62.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "02b88c739a71904e3d56b4d8a114e37d": {
   "sport": "basketball_ncaab",
@@ -3239,7 +3338,60 @@
   "away": "Charleston Southern Buccaneers",
   "home": "Longwood Lancers",
   "kickoff": "2027-01-01T22:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T21:30:46+00:00",
+    "mins_to_ko": 29.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        2.5,
+        -115
+       ],
+       "Longwood Lancers": [
+        -2.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:30:39Z",
+      "total": {
+       "Over": [
+        75.5,
+        -110
+       ],
+       "Under": [
+        75.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charleston Southern Buccaneers": [
+        2.5,
+        -115
+       ],
+       "Longwood Lancers": [
+        -2.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:29:42Z",
+      "total": {
+       "Over": [
+        75.5,
+        -115
+       ],
+       "Under": [
+        75.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ccf526641364c7061383bd004a3f12f7": {
   "sport": "basketball_ncaab",
