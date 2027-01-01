@@ -3390,7 +3390,7 @@
    "away_id": "2181",
    "home_id": "93",
    "posted": "2027-01-01T16:48+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -18.6,
    "model_total": 154.81,
@@ -3403,7 +3403,9 @@
    "why": [
     "Model: Murray St -18.6 \u00b7 Market: Murray St -16.5 \u00b7 Difference 2.1",
     "ATS this season: Drake 6-8, Murray St 10-5"
-   ]
+   ],
+   "result": 1.0,
+   "final": "67-88"
   },
   {
    "id": "401924031",
@@ -3467,7 +3469,7 @@
    ]
   }
  ],
- "updated": "2027-01-01T22:58+00:00",
+ "updated": "2027-01-01T23:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
