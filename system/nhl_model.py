@@ -1,14 +1,16 @@
-"""NHL model: Poisson goals from team attack/defence (goals and shots on goal, 90-day half-life), home ice,
-back-to-backs, and the starting goalie's save ability (saves above average per shot, shrunk).
+"""NHL model (v2, Jan 2027): team attack/defence on EXPECTED GOALS from NHL play-by-play (shot location, angle, type,
+rebounds, strength; 90-day half-life), home ice, back-to-backs, and the starting goalie's goals saved above expected
+(share of expected goals prevented, shrunk). xG coefficients are fit on 2022-23 and 2023-24 shots.
 Probable starters come from ESPN's pre-game summary; if none is posted, the team's most frequent recent starter.
 Writes data/ratings/nhl/model_lines_<y>.json: {game_id: {ml_home, ml_away, p_home, total, p_over, pl_home, g_home, g_away}}.
-Backtest 2023-24 to 2025-26 (4,092 games): moneyline log loss 0.671 vs closing market 0.664, so the model does not
-beat closing lines yet. It is shown for reference only."""
+Backtest 2024-25 to Dec 2026 (3,400 games): log loss 0.6718 vs closing market 0.6665; betting 3%+ edges at the
+close went -0.5% per bet (v1: -5.3%). Shown for reference only."""
 import os, json, glob, math, collections, datetime as dt, urllib.request
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SET = {"half_life": 90, "ridge": 50.0, "w_shots": 0.5, "g_half_life": 180, "g_prior_shots": 3000, "cal_a": 0.010, "cal_b": 1.331, "total_scale": 1.035}
+SET = {"half_life": 90, "ridge": 50.0, "g_half_life": 240, "g_prior_xg": 40.0, "cal_a": -0.0117, "cal_b": 1.0971, "total_scale": 1.056,
+       "xg_train": [2023, 2024]}
 NOW = dt.datetime.now(dt.timezone.utc)
 
 
@@ -67,44 +69,107 @@ def poisson_fit(rows, n, w, lam, iters=12):
     return beta
 
 
+# ---------------- expected goals from play-by-play ----------------
+XG_TYPES = ['wrist', 'snap', 'slap', 'backhand', 'tip-in', 'deflected', 'wrap-around', 'poke']
+
+
+def norm_name(n):
+    import unicodedata
+    n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode()
+    return "".join(c for c in n.lower() if c.isalpha())
+
+
+def load_pbp():
+    P = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "history", "nhl_pbp_20*.json"))):
+        y = int(f[-9:-5])
+        for k, v in json.load(open(f)).items():
+            v["year"] = y; P[k] = v
+    return P
+
+
+def shot_rows(g):
+    """unblocked attempts: (features, goal, home_shot, opp_goalie_in_net, goalie_id)"""
+    prev, out = {}, []
+    for per, sec, hs, ev, x, y, zone, typ, sit, gid, shooter in g["s"]:
+        t = per * 1200 + sec
+        if ev == "B":
+            prev[hs] = None; continue
+        if x is None or y is None: continue
+        nx = 89 if ((x >= 0) == (zone != "D")) else -89
+        dx, dy = abs(nx - x), y
+        dist = math.hypot(dx, dy); ang = math.degrees(math.atan2(abs(dy), max(dx, 0.1)))
+        p = prev.get(hs); reb = 1 if (p is not None and t - p <= 3) else 0
+        prev[hs] = t
+        if sit and len(sit) == 4:
+            ag, ask, hsk, hg = (int(c) for c in sit)
+            own, opp, og = (hsk, ask, ag) if hs else (ask, hsk, hg)
+        else:
+            own, opp, og = 5, 5, 1
+        f = [1, math.log(dist + 1), dist / 100, ang / 90, (ang / 90) ** 2, reb, reb * ang / 90, 1 if own > opp else 0,
+             1 if own < opp else 0, 1 if og == 0 else 0, 1 if zone == "O" else 0] + [1 if typ == T else 0 for T in XG_TYPES]
+        out.append((f, 1 if ev == "G" else 0, hs, og, gid))
+    return out
+
+
+def xg_coef(P):
+    cp = os.path.join(ROOT, "data", "ratings", "nhl", "xg_coef.json")
+    if os.path.exists(cp): return np.array(json.load(open(cp))["coef"])
+    X, Y = [], []
+    for g in P.values():
+        if g["year"] in SET["xg_train"]:
+            for f, goal, *_ in shot_rows(g): X.append(f); Y.append(goal)
+    X = np.array(X, float); Y = np.array(Y, float)
+    b = np.zeros(X.shape[1]); b[0] = -2.5; R = np.eye(len(b)) * 2.0; R[0, 0] = 0
+    for _ in range(40):
+        q = 1 / (1 + np.exp(-np.clip(X @ b, -30, 30))); W = q * (1 - q)
+        b += np.clip(np.linalg.solve(X.T @ (X * W[:, None]) + R, X.T @ (Y - q) - R @ b), -1, 1)
+    os.makedirs(os.path.dirname(cp), exist_ok=True)
+    json.dump({"coef": list(b), "trained_on": SET["xg_train"], "attempts": len(Y)}, open(cp, "w"))
+    return b
+
+
+def game_xg(P, b):
+    """ESPN game id -> {"h": xG for, "a": xG for, "goalies": {nhl goalie id: [xg faced, goals allowed, attempts, is_home]}} (no empty net)"""
+    S = {}
+    for k, g in P.items():
+        xh = xa = 0.0; gl = {}
+        for f, goal, hs, og, gid in shot_rows(g):
+            if og == 0: continue
+            v = 1 / (1 + math.exp(-max(-30, min(30, float(np.dot(b, f))))))
+            if hs: xh += v
+            else: xa += v
+            if gid:
+                G = gl.setdefault(str(gid), [0.0, 0, 0, 1 - hs]); G[0] += v; G[1] += goal; G[2] += 1
+        S[k] = {"h": xh, "a": xa, "goalies": gl}
+    return S
+
+
 class Model:
-    def fit(self, G, day):
-        S = SET
-        tr = [r for r in G if r["day"] < day]
+    def fit(self, G, day, S):
+        """G: ESPN games; S: game_xg(); day: fit on games before it."""
+        tr = [r for r in G if r["day"] < day and r["id"] in S]
         teams = sorted({r["home"] for r in tr} | {r["away"] for r in tr})
         self.idx = {t: i for i, t in enumerate(teams)}; n = self.n = len(teams); idx = self.idx
-        rows, w, srows, sw = [], [], [], []
+        rows, w = [], []
         for r in tr:
-            wt = 0.5 ** ((day - r["day"]).days / S["half_life"])
-            if wt < 0.02:
-                continue
-            nh = 0 if r["neutral"] else 1
+            wt = 0.5 ** ((day - r["day"]).days / SET["half_life"])
+            if wt < 0.02: continue
+            s = S[r["id"]]; nh = 0 if r["neutral"] else 1
             h, a = idx[r["home"]], idx[r["away"]]
-            b2h, b2a = r.get("b2b_home", 0), r.get("b2b_away", 0)
-            rows += [(h, a, r["hg"], [nh, b2h]), (a, h, r["ag"], [0, b2a])]; w += [wt, wt]
-            b = r["box"]
-            if b and r["home"] in b and r["away"] in b:
-                srows += [(h, a, b[r["home"]]["sog"], [nh, b2h]), (a, h, b[r["away"]]["sog"], [0, b2a])]; sw += [wt, wt]
-        self.bg = poisson_fit(rows, n, np.array(w), S["ridge"])
-        self.bs = poisson_fit(srows, n, np.array(sw), S["ridge"]) if srows else None
-        sa = sv = 0.0
+            rows += [(h, a, s["h"], [nh, r.get("b2b_home", 0)]), (a, h, s["a"], [0, r.get("b2b_away", 0)])]; w += [wt, wt]
+        self.bx = poisson_fit(rows, n, np.array(w), SET["ridge"])
         acc = collections.defaultdict(lambda: [0.0, 0.0])
-        self.starts = collections.defaultdict(list)      # team -> [(day, goalie)]
+        self.starts = collections.defaultdict(list)       # ESPN team -> [(day, NHL goalie id)]
         for r in tr:
-            b = r["box"]
-            if not b:
-                continue
-            wt = 0.5 ** ((day - r["day"]).days / S["g_half_life"])
-            for tid, t in b.items():
-                gs = t.get("g") or []
-                for gid, s_a, s_v, m in gs:
-                    sa += wt * s_a; sv += wt * s_v
-                    acc[gid][0] += wt * s_v; acc[gid][1] += wt * s_a
-                if gs:
-                    self.starts[tid].append((r["day"], max(gs, key=lambda x: x[3])[0]))
-        self.lsv = sv / sa if sa else 0.90
-        self.gsax = {g: (a - b * self.lsv) / (b + S["g_prior_shots"]) for g, (a, b) in acc.items()}
-        self.gshots = {g: b for g, (a, b) in acc.items()}
+            wt = 0.5 ** ((day - r["day"]).days / SET["g_half_life"])
+            gl = S[r["id"]]["goalies"]
+            for gid, v in gl.items():
+                acc[gid][0] += wt * v[0]; acc[gid][1] += wt * v[1]
+            for side, flag in ((r["home"], 1), (r["away"], 0)):
+                c = [(v[2], gid) for gid, v in gl.items() if v[3] == flag]
+                if c: self.starts[side].append((r["day"], max(c)[1]))
+        self.gq = {g: (x - ga) / (x + SET["g_prior_xg"]) for g, (x, ga) in acc.items()}
         return self
 
     def usual_starter(self, tid, k=10):
@@ -112,21 +177,14 @@ class Model:
         return collections.Counter(g for _, g in s).most_common(1)[0][0] if s else None
 
     def lam(self, att, de, home, b2b):
-        n, i = self.n, self.idx
-        one = lambda b: math.exp(b[2 * n] + b[i[att]] - b[n + i[de]] + b[2 * n + 1] * home + b[2 * n + 2] * b2b)
-        lg = one(self.bg)
-        if self.bs is None:
-            return lg, 30.0
-        shots = one(self.bs)
-        return (1 - SET["w_shots"]) * lg + SET["w_shots"] * shots * (1 - self.lsv), shots
+        n, i, b = self.n, self.idx, self.bx
+        return math.exp(b[2 * n] + b[i[att]] - b[n + i[de]] + b[2 * n + 1] * home + b[2 * n + 2] * b2b)
 
     def predict(self, home, away, neutral, b2b_h, b2b_a, g_home, g_away):
         nh = 0 if neutral else 1
-        lh, sh = self.lam(home, away, nh, b2b_h)
-        la, sa = self.lam(away, home, 0, b2b_a)
-        if g_away: lh = max(0.5, lh - self.gsax.get(g_away, 0) * sh)
-        if g_home: la = max(0.5, la - self.gsax.get(g_home, 0) * sa)
-        k = SET["total_scale"]          # backtest: totals ran 0.2 goals under the closing line
+        lh = self.lam(home, away, nh, b2b_h) * (1 - self.gq.get(g_away, 0) if g_away else 1)
+        la = self.lam(away, home, 0, b2b_a) * (1 - self.gq.get(g_home, 0) if g_home else 1)
+        k = SET["total_scale"]          # backtest: totals ran under the closing line without it
         return lh * k, la * k
 
 
@@ -192,8 +250,13 @@ def main():
         for s in ("home", "away"):
             r["b2b_" + s] = 1 if (r["day"] - dt.timedelta(days=1)) in played[r[s]] else 0
     today = (NOW - dt.timedelta(hours=5)).date()
-    M = Model().fit(G, today + dt.timedelta(days=1))
+    P = load_pbp()
+    S = game_xg(P, xg_coef(P))
+    M = Model().fit(G, today + dt.timedelta(days=1), S)
     N = names()
+    NG = json.load(open(os.path.join(ROOT, "data", "history", "nhl_pbp_goalies.json")))
+    by_name = {norm_name(v): k for k, v in NG.items()}
+    to_nhl = lambda espn_id: by_name.get(norm_name(N.get(espn_id)))
     mkt = {}
     mp_ = os.path.join(ROOT, "data", "lines", "nhl_market.json")
     if os.path.exists(mp_):
@@ -215,22 +278,22 @@ def main():
             continue
         day = et_day(e["date"])
         prob = espn_goalies(e["id"]) if day == today else {}
-        gh = prob.get(h["id"]) or M.usual_starter(h["id"])
-        ga = prob.get(a["id"]) or M.usual_starter(a["id"])
+        gh = to_nhl(prob.get(h["id"])) or M.usual_starter(h["id"])
+        ga = to_nhl(prob.get(a["id"])) or M.usual_starter(a["id"])
         b2h = 1 if (day - dt.timedelta(days=1)) in played[h["id"]] else 0
         b2a = 1 if (day - dt.timedelta(days=1)) in played[a["id"]] else 0
         lh, la = M.predict(h["id"], a["id"], bool(e.get("neutral")), b2h, b2a, gh, ga)
         tl = (mkt.get(e["id"]) or {}).get("total")
         s = summarize(lh, la, tl)
-        s.update({"g_home": N.get(gh), "g_away": N.get(ga), "g_src": {"home": "espn" if h["id"] in prob else "usual",
-                                                                "away": "espn" if a["id"] in prob else "usual"},
+        s.update({"g_home": NG.get(gh), "g_away": NG.get(ga), "version": 2, "g_src": {"home": "espn" if to_nhl(prob.get(h["id"])) else "usual",
+                                                                "away": "espn" if to_nhl(prob.get(a["id"])) else "usual"},
                   "xg_home": round(lh, 2), "xg_away": round(la, 2), "at": NOW.isoformat(timespec="minutes")})
         lines[e["id"]] = s; n += 1
     json.dump(lines, open(mp, "w"), separators=(",", ":"))
-    top = sorted(M.gsax.items(), key=lambda kv: -kv[1])
-    print(f"nhl model: {n} games priced, league sv% {M.lsv:.3f}, goalies rated {len(M.gsax)}")
+    top = sorted(M.gq.items(), key=lambda kv: -kv[1])
+    print(f"nhl model v2: {n} games priced, {len(S)} games with xG, goalies rated {len(M.gq)}")
     for g, v in top[:5]:
-        print("  top goalie", N.get(g), f"{v * 100:+.2f} saves/100 shots")
+        print("  top goalie", NG.get(g), f"{v * 100:+.1f}% of expected goals prevented")
 
 
 if __name__ == "__main__":

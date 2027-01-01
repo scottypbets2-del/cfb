@@ -27,6 +27,8 @@ jobs:
         run: python scraper/nhl.py
       - name: New box scores (shots, goalies)
         run: MAXMIN=15 python tools/nhl_box.py
+      - name: New play-by-play shots (expected goals)
+        run: MAXMIN=15 python tools/nhl_pbp.py 2027
       - name: Model (team ratings, starting goalies)
         run: python system/nhl_model.py
       - name: Homepage feed
@@ -37,7 +39,7 @@ jobs:
         run: |
           git config user.name "nhl-updater"
           git config user.email "actions@users.noreply.github.com"
-          for f in docs/data/nhl data/history/nhl_*.json data/ratings/nhl data/lines/nhl_market.json data/lines/oddsapi_nhl_*.json data/lines/match_report_nhl_*.json; do [ -e "$f" ] && git add "$f"; done
+          for f in docs/data/nhl data/history/nhl_*.json data/ratings/nhl data/lines/nhl_market.json data/lines/nhl_open.json data/lines/oddsapi_nhl_*.json data/lines/match_report_nhl_*.json; do [ -e "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "No changes."; else
             git commit -qm "Update NHL $(date -u +'%Y-%m-%d %H:%M UTC')"
             for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push -q && break; sleep 5; done

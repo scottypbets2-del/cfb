@@ -44,7 +44,11 @@ def live_overlay(days):
     return out
 
 
+OPEN = os.path.join(ROOT, "data", "lines", "nhl_open.json")   # first price seen for each game (for testing the model vs openers)
+
+
 def refresh_market(games, mkt):
+    opens = json.load(open(OPEN)) if os.path.exists(OPEN) else {}
     key = os.environ.get("THEODDSAPI_KEY", "").strip()
     if not key:
         return
@@ -93,8 +97,11 @@ def refresh_market(games, mkt):
                 break
         if line:
             mkt[best["id"]] = {**line, "at": NOW.isoformat(timespec="minutes")}
+            if best["id"] not in opens and "ml_home" in line:      # opening line = the first price we see
+                opens[best["id"]] = {**line, "at": NOW.isoformat(timespec="minutes"), "kickoff": x.get("commence_time")}
             n += 1
-    print(f"market lines: {n} games, credits left {left}")
+    json.dump(opens, open(OPEN, "w"), separators=(",", ":"))
+    print(f"market lines: {n} games, credits left {left}, opening lines saved {len(opens)}")
 
 
 def main():
