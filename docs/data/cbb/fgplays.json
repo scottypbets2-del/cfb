@@ -3247,9 +3247,154 @@
    ],
    "result": 1.0,
    "final": "80-67"
+  },
+  {
+   "id": "401924865",
+   "date": "2027-01-01T19:00Z",
+   "game": "Saint Peter's @ Quinnipiac",
+   "away_id": "2612",
+   "home_id": "2514",
+   "posted": "2027-01-01T16:48+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.7,
+   "model_total": 135.62,
+   "market": "total",
+   "side": "over",
+   "line": 130.5,
+   "pick": "Over 130.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 135.6 \u00b7 Market 130.5 \u00b7 Difference 5.1"
+   ]
+  },
+  {
+   "id": "401924849",
+   "date": "2027-01-01T19:00Z",
+   "game": "Niagara @ Sacred Heart",
+   "away_id": "315",
+   "home_id": "2529",
+   "posted": "2027-01-01T16:48+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -4.3,
+   "model_total": 162.25,
+   "market": "total",
+   "side": "over",
+   "line": 154.0,
+   "pick": "Over 154",
+   "system": "Master Play",
+   "why": [
+    "Model total 162.2 \u00b7 Market 154 \u00b7 Difference 8.2",
+    "O/U this season: Niagara 7-5, Sacred Heart 8-4"
+   ]
+  },
+  {
+   "id": "401924032",
+   "date": "2027-01-01T19:00Z",
+   "game": "Gardner-Webb @ Winthrop",
+   "away_id": "2241",
+   "home_id": "2737",
+   "posted": "2027-01-01T16:48+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.7,
+   "model_total": 161.57,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2241",
+   "line": 5.5,
+   "pick": "Gardner-Webb +5.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Winthrop -6.7 \u00b7 Market: Winthrop -5.5 \u00b7 Difference 1.2",
+    "ATS this season: Gardner-Webb 7-5, Winthrop 5-7"
+   ]
+  },
+  {
+   "id": "401924032",
+   "date": "2027-01-01T19:00Z",
+   "game": "Gardner-Webb @ Winthrop",
+   "away_id": "2241",
+   "home_id": "2737",
+   "posted": "2027-01-01T16:48+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.7,
+   "model_total": 161.57,
+   "market": "total",
+   "side": "over",
+   "line": 155.5,
+   "pick": "Over 155.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 161.6 \u00b7 Market 155.5 \u00b7 Difference 6.1"
+   ]
+  },
+  {
+   "id": "401921197",
+   "date": "2027-01-01T20:00Z",
+   "game": "Iona @ Siena",
+   "away_id": "314",
+   "home_id": "2561",
+   "posted": "2027-01-01T16:48+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.3,
+   "model_total": 157.76,
+   "market": "total",
+   "side": "under",
+   "line": 165.5,
+   "pick": "Under 165.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 157.8 \u00b7 Market 165.5 \u00b7 Difference 7.7"
+   ]
+  },
+  {
+   "id": "401924033",
+   "date": "2027-01-01T21:00Z",
+   "game": "Presbyterian @ Radford",
+   "away_id": "2506",
+   "home_id": "2515",
+   "posted": "2027-01-01T16:48+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -2.5,
+   "model_total": 148.34,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 148.3 \u00b7 Market 139.5 \u00b7 Difference 8.8"
+   ]
+  },
+  {
+   "id": "401922526",
+   "date": "2027-01-01T21:00Z",
+   "game": "Drake @ Murray St",
+   "away_id": "2181",
+   "home_id": "93",
+   "posted": "2027-01-01T16:48+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -18.6,
+   "model_total": 154.81,
+   "market": "spread",
+   "side": "home",
+   "team_id": "93",
+   "line": -16.5,
+   "pick": "Murray St -16.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Murray St -18.6 \u00b7 Market: Murray St -16.5 \u00b7 Difference 2.1",
+    "ATS this season: Drake 6-8, Murray St 10-5"
+   ]
   }
  ],
- "updated": "2027-01-01T13:14+00:00",
+ "updated": "2027-01-01T16:48+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
