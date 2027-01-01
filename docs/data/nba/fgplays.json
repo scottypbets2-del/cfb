@@ -740,9 +740,31 @@
    ],
    "check": "confirmed",
    "check_note": "Model total 214.8 \u00b7 Market 216.5 \u00b7 Difference 1.7"
+  },
+  {
+   "stars_out": [],
+   "id": "401910237",
+   "date": "2027-01-02T00:30Z",
+   "game": "Clippers @ Raptors",
+   "away_id": "12",
+   "home_id": "28",
+   "posted": "2027-01-01T23:30+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.3,
+   "model_total": 219.7,
+   "market": "total",
+   "side": "under",
+   "line": 218.5,
+   "pick": "Under 218.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 219.7 \u00b7 Market 218.5 \u00b7 Difference 1.2",
+    "O/U this season: Clippers 15-17, Raptors 15-17"
+   ]
   }
  ],
- "updated": "2027-01-01T23:28+00:00",
+ "updated": "2027-01-01T23:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

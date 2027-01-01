@@ -103,9 +103,46 @@
     "1st-half ATS this season: Knicks 11-18, Suns 18-13",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401910236",
+   "date": "2027-01-02T00:30Z",
+   "game": "Magic @ Pistons",
+   "away_id": "19",
+   "home_id": "8",
+   "posted": "2027-01-01T23:30+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "8",
+   "pick": "Pistons 1H",
+   "why": [
+    "1st-half ATS this season: Magic 13-17, Pistons 18-15",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401910236",
+   "date": "2027-01-02T00:30Z",
+   "game": "Magic @ Pistons",
+   "away_id": "19",
+   "home_id": "8",
+   "posted": "2027-01-01T23:30+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Magic 13-16, Pistons 13-20",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-01T23:28+00:00",
+ "updated": "2027-01-01T23:30+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,

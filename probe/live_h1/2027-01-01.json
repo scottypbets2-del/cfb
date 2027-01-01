@@ -3399,7 +3399,106 @@
   "away": "Fairfield Stags",
   "home": "Rider Broncs",
   "kickoff": "2027-01-02T00:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T23:30:08+00:00",
+    "mins_to_ko": 29.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.0,
+        -110
+       ],
+       "Rider Broncs": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T23:29:24Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.0,
+        -116
+       ],
+       "Rider Broncs": [
+        5.0,
+        -103
+       ]
+      },
+      "updated": "2027-01-01T23:29:47Z",
+      "total": {
+       "Over": [
+        65.5,
+        -104
+       ],
+       "Under": [
+        65.5,
+        -117
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.0,
+        -110
+       ],
+       "Rider Broncs": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T23:29:49Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Fairfield Stags": [
+        -5.5,
+        -105
+       ],
+       "Rider Broncs": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T23:29:04Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "6aaf2faa33b42f9639075b084d480ddb": {
   "sport": "basketball_nba",
