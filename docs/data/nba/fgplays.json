@@ -692,9 +692,30 @@
    "check_note": "Model total 224.0 \u00b7 Market 229.5 \u00b7 Difference 5.5",
    "result": -2.2,
    "final": "123-114"
+  },
+  {
+   "stars_out": [],
+   "id": "401910234",
+   "date": "2027-01-01T02:00Z",
+   "game": "Knicks @ Suns",
+   "away_id": "18",
+   "home_id": "21",
+   "posted": "2027-01-01T01:20+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.6,
+   "model_total": 209.64,
+   "market": "total",
+   "side": "under",
+   "line": 215.0,
+   "pick": "Under 215",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 209.6 \u00b7 Market 215 \u00b7 Difference 5.4"
+   ]
   }
  ],
- "updated": "2027-01-01T01:14+00:00",
+ "updated": "2027-01-01T01:20+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

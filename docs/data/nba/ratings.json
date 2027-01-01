@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:05+00:00",
+"updated": "2027-01-01T01:20+00:00",
 "date": "2026-12-31",
 "hca": 1.248,
 "b2b": 3.306,
@@ -2158,24 +2158,10 @@
 "rating": -0.97,
 "off": -0.45,
 "def": -0.45,
-"p_off": 0.53,
-"p_def": 1.69,
-"lineup_adj": 3.37,
-"gtd": {
-"players": [
-"Dejounte Murray"
-],
-"in": {
-"p_off": 0.478,
-"p_def": 1.091,
-"lineup_adj": 3.382
-},
-"out": {
-"p_off": 0.582,
-"p_def": 2.357,
-"lineup_adj": 3.362
-}
-},
+"p_off": 0.58,
+"p_def": 2.36,
+"lineup_adj": 3.36,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2206,7 +2192,7 @@
 "id": "3907497",
 "name": "Dejounte Murray",
 "min": 24.9,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4278402",
