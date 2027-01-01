@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:54+00:00",
+"updated": "2027-01-01T20:41+00:00",
 "season": 2026,
 "sources_file": "sources_2027-01-01.json",
 "sources_asof": {
@@ -57,38 +57,11 @@
 },
 "flags": [],
 "market": {
-"home_spread": -17.5,
-"total": 49.5
+"home_spread": -18.5,
+"total": 48.5
 },
-"edge_spread": -2.18,
-"edge_total": 0.01
-},
-{
-"id": "401874321",
-"date": "2027-01-02T01:00Z",
-"neutral": true,
-"note": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
-"venue": "Rose Bowl",
-"away": {
-"id": "251",
-"short": "Texas",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
-},
-"home": {
-"id": "154",
-"short": "Wake Forest",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": -0.09,
-"total": 50.61,
-"home_score": 25.35,
-"away_score": 25.26
-},
-"flags": []
+"edge_spread": -3.18,
+"edge_total": 1.01
 },
 {
 "id": "401874432",
@@ -155,6 +128,39 @@
 },
 "edge_spread": 9.04,
 "edge_total": 6.4
+},
+{
+"id": "401874321",
+"date": "2027-01-02T21:00Z",
+"neutral": true,
+"note": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
+"venue": "Rose Bowl",
+"away": {
+"id": "251",
+"short": "Texas",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+},
+"home": {
+"id": "154",
+"short": "Wake Forest",
+"level": "FBS",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png"
+},
+"matchup": "FBS vs FBS",
+"model": {
+"home_spread": -0.09,
+"total": 50.61,
+"home_score": 25.35,
+"away_score": 25.26
+},
+"flags": [],
+"market": {
+"home_spread": 3.0,
+"total": 49.5
+},
+"edge_spread": 3.09,
+"edge_total": 1.11
 },
 {
 "id": "401923399",

@@ -1915,8 +1915,76 @@
     "1H: Under by 4 (67 pts vs 71)",
     "2H O/U: Charlotte 8-5, FAU 6-4"
    ]
+  },
+  {
+   "id": "401924783",
+   "date": "2027-01-01T19:00Z",
+   "game": "Merrimack @ Manhattan",
+   "away_id": "2771",
+   "home_id": "2363",
+   "half": "Merrimack 37, Manhattan 28",
+   "posted": "2027-01-01T20:41+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2771",
+   "pick": "Merrimack 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Merrimack covered by 7 (Merrimack 37, Manhattan 28, Merrimack -2)",
+    "Table \"Cover by 7\": 676-580, +38.0u \u2192 ride",
+    "2H ATS: Merrimack 7-5, Manhattan 7-6"
+   ]
+  },
+  {
+   "id": "401924032",
+   "date": "2027-01-01T19:00Z",
+   "game": "Gardner-Webb @ Winthrop",
+   "away_id": "2241",
+   "home_id": "2737",
+   "half": "Gardner-Webb 42, Winthrop 44",
+   "posted": "2027-01-01T20:41+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 12.5 (86 pts vs 73.5)",
+    "Table \"Over by 12.5\": O 228 - U 184, +25.6u",
+    "2H O/U: Gardner-Webb 5-5, Winthrop 6-2"
+   ]
+  },
+  {
+   "id": "401920284",
+   "date": "2027-01-01T19:00Z",
+   "game": "Canisius @ Marist",
+   "away_id": "2099",
+   "home_id": "2368",
+   "half": "Canisius 28, Marist 33",
+   "posted": "2027-01-01T20:41+00:00",
+   "late": true,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 1 (61 pts vs 62)",
+    "2H O/U: Canisius 8-5, Marist 7-5"
+   ]
   }
  ],
- "updated": "2027-01-01T19:03+00:00",
+ "updated": "2027-01-01T20:41+00:00",
  "season": 2026
 }

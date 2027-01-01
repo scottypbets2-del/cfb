@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T19:06+00:00",
+"updated": "2027-01-01T20:41+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -39,32 +39,17 @@
 "rating": 9.74,
 "off": 1.99,
 "def": 8.13,
-"p_off": 1.3,
-"p_def": 9.27,
-"lineup_adj": -0.3,
-"gtd": {
-"players": [
-"Jayson Tatum",
-"Mitchell Robinson"
-],
-"in": {
-"p_off": 1.889,
-"p_def": 9.314,
-"lineup_adj": -1.37
-},
-"out": {
-"p_off": 0.574,
-"p_def": 9.205,
-"lineup_adj": 1.032
-}
-},
+"p_off": 0.57,
+"p_def": 9.21,
+"lineup_adj": 1.03,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
 "id": "4065648",
 "name": "Jayson Tatum",
 "min": 35.5,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4251",
@@ -100,7 +85,7 @@
 "id": "4351852",
 "name": "Mitchell Robinson",
 "min": 20.2,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4065804",
