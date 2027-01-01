@@ -701,7 +701,7 @@
    "away_id": "18",
    "home_id": "21",
    "posted": "2027-01-01T01:20+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -0.6,
    "model_total": 209.64,
@@ -712,10 +712,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 209.6 \u00b7 Market 215 \u00b7 Difference 5.4"
-   ]
+   ],
+   "result": -1.1,
+   "final": "102-121"
   }
  ],
- "updated": "2027-01-01T07:27+00:00",
+ "updated": "2027-01-01T08:54+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
