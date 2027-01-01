@@ -4,10 +4,10 @@ os.environ.setdefault("SPORT", "cfb")
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "system"))
 import h2plays as H
 K = os.environ["THEODDSAPI_KEY"].strip(); B = "https://api.the-odds-api.com/v4"
-want = [("Oklahoma St", "Clemson"), ("Minnesota", "UCF"), ("Marshall", "C Michigan"), ("Illinois", "North Carolina")]
+want = [("BYU", "Georgia")]
 get = lambda u: json.load(urllib.request.urlopen(u, timeout=60))
 for e in json.load(open(os.path.join(H.ROOT, "data", "history", "cfb_2026.json"))):
-    if e["date"] < "2026-12-23": continue
+    if e["date"] < "2027-01-01": continue
     c = {x["ha"]: x for x in e["comps"]}
     if "home" not in c or (c["away"]["short"], c["home"]["short"]) not in want: continue
     ko = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
