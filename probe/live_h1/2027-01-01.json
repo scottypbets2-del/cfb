@@ -3407,7 +3407,106 @@
   "away": "San Antonio Spurs",
   "home": "Washington Wizards",
   "kickoff": "2027-01-01T22:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-01T21:39:15+00:00",
+    "mins_to_ko": 30.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -115
+       ],
+       "Washington Wizards": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:38:58Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -115
+       ],
+       "Washington Wizards": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:38:15Z",
+      "total": {
+       "Over": [
+        110.5,
+        -115
+       ],
+       "Under": [
+        110.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -115
+       ],
+       "Washington Wizards": [
+        7.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-01T21:39:05Z",
+      "total": {
+       "Over": [
+        111.0,
+        -110
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "San Antonio Spurs": [
+        -7.0,
+        -110
+       ],
+       "Washington Wizards": [
+        7.0,
+        -102
+       ]
+      },
+      "updated": "2027-01-01T21:39:02Z",
+      "total": {
+       "Over": [
+        111.0,
+        -104
+       ],
+       "Under": [
+        111.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "fd7f1e2627194d4c3aac56e52b2313f2": {
   "sport": "basketball_nba",
