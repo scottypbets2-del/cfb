@@ -715,9 +715,32 @@
    ],
    "result": -1.1,
    "final": "102-121"
+  },
+  {
+   "stars_out": [],
+   "id": "401910235",
+   "date": "2027-01-01T22:00Z",
+   "game": "Spurs @ Wizards",
+   "away_id": "24",
+   "home_id": "27",
+   "posted": "2027-01-01T21:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 12.9,
+   "model_total": 214.65,
+   "market": "total",
+   "side": "under",
+   "line": 217.0,
+   "pick": "Under 217",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 214.7 \u00b7 Market 217 \u00b7 Difference 2.3",
+    "O/U this season: Spurs 14-21, Wizards 14-19",
+    "Game-time decision: Alex Sarr, Will Riley (play holds with or without)"
+   ]
   }
  ],
- "updated": "2027-01-01T20:58+00:00",
+ "updated": "2027-01-01T21:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

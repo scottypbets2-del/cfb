@@ -2665,6 +2665,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-01T21:00:49+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Drake Bulldogs": [
+        9.0,
+        -110
+       ],
+       "Murray St Racers": [
+        -9.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T20:59:10Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Drake Bulldogs": [
+        9.5,
+        -119
+       ],
+       "Murray St Racers": [
+        -9.5,
+        100
+       ]
+      },
+      "updated": "2027-01-01T21:00:06Z",
+      "total": {
+       "Over": [
+        74.0,
+        -102
+       ],
+       "Under": [
+        74.0,
+        -119
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Drake Bulldogs": [
+        9.0,
+        -110
+       ],
+       "Murray St Racers": [
+        -9.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T20:59:04Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Drake Bulldogs": [
+        9.0,
+        -110
+       ],
+       "Murray St Racers": [
+        -9.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T21:00:24Z",
+      "total": {
+       "Over": [
+        73.5,
+        -110
+       ],
+       "Under": [
+        73.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -2766,6 +2864,58 @@
        ]
       },
       "updated": "2027-01-01T20:58:10Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-01T21:00:49+00:00",
+    "mins_to_ko": -0.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Presbyterian Blue Hose": [
+        0.5,
+        -110
+       ],
+       "Radford Highlanders": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-01T20:59:48Z",
+      "total": {
+       "Over": [
+        65.0,
+        -110
+       ],
+       "Under": [
+        65.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Presbyterian Blue Hose": [
+        0.5,
+        -105
+       ],
+       "Radford Highlanders": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-01T21:00:26Z",
       "total": {
        "Over": [
         65.5,
