@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T23:02+00:00",
+"updated": "2027-01-01T23:17+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -29,7 +29,7 @@
 "t34": -0.614,
 "level_adj": -2.356
 },
-"injured_listed": 130,
+"injured_listed": 132,
 "teams": [
 {
 "id": "2",
@@ -654,13 +654,25 @@
 "rating": 3.2,
 "off": 2.66,
 "def": 0.29,
-"p_off": 4.25,
-"p_def": -0.7,
-"lineup_adj": -4.2,
-"gtd": null,
-"stars_out": [
+"p_off": 4.03,
+"p_def": 0.08,
+"lineup_adj": -2.22,
+"gtd": {
+"players": [
 "Walker Kessler"
 ],
+"in": {
+"p_off": 3.835,
+"p_def": 0.767,
+"lineup_adj": -0.45
+},
+"out": {
+"p_off": 4.249,
+"p_def": -0.696,
+"lineup_adj": -4.202
+}
+},
+"stars_out": [],
 "lineup": [
 {
 "id": "4066457",
@@ -678,7 +690,7 @@
 "id": "4433136",
 "name": "Walker Kessler",
 "min": 32.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4397014",
@@ -1820,10 +1832,24 @@
 "rating": -0.82,
 "off": 3.32,
 "def": -4.74,
-"p_off": 3.71,
-"p_def": -2.45,
-"lineup_adj": -2.71,
-"gtd": null,
+"p_off": 3.82,
+"p_def": -2.19,
+"lineup_adj": -3.11,
+"gtd": {
+"players": [
+"Pelle Larsson"
+],
+"in": {
+"p_off": 3.709,
+"p_def": -2.455,
+"lineup_adj": -2.708
+},
+"out": {
+"p_off": 3.939,
+"p_def": -1.899,
+"lineup_adj": -3.557
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1848,7 +1874,7 @@
 "id": "4601025",
 "name": "Pelle Larsson",
 "min": 25.9,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "6475",
@@ -2769,13 +2795,14 @@
 "rating": -6.42,
 "off": -1.91,
 "def": -4.77,
-"p_off": -3.42,
-"p_def": -1.35,
-"lineup_adj": -2.86,
+"p_off": -3.65,
+"p_def": -1.09,
+"lineup_adj": -3.93,
 "gtd": {
 "players": [
 "Zion Williamson",
 "Michael Porter Jr.",
+"Saddiq Bey",
 "Herbert Jones"
 ],
 "in": {
@@ -2784,9 +2811,9 @@
 "lineup_adj": 0.467
 },
 "out": {
-"p_off": -4.655,
-"p_def": -1.388,
-"lineup_adj": -7.563
+"p_off": -5.422,
+"p_def": -0.705,
+"lineup_adj": -11.049
 }
 },
 "stars_out": [],
@@ -2819,7 +2846,7 @@
 "id": "4397136",
 "name": "Saddiq Bey",
 "min": 27.3,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4869780",
@@ -2985,24 +3012,10 @@
 "rating": -9.15,
 "off": -2.52,
 "def": -6.34,
-"p_off": -2.76,
-"p_def": -4.91,
-"lineup_adj": 2.48,
-"gtd": {
-"players": [
-"Ryan Rollins"
-],
-"in": {
-"p_off": -2.849,
-"p_def": -4.719,
-"lineup_adj": 3.069
-},
-"out": {
-"p_off": -2.654,
-"p_def": -5.124,
-"lineup_adj": 1.809
-}
-},
+"p_off": -2.65,
+"p_def": -5.12,
+"lineup_adj": 1.81,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -3033,7 +3046,7 @@
 "id": "4591725",
 "name": "Ryan Rollins",
 "min": 27.6,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4397475",
