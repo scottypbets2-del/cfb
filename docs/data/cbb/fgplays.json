@@ -4241,9 +4241,30 @@
    "why": [
     "Model total 143.5 \u00b7 Market 137.5 \u00b7 Difference 6.0"
    ]
+  },
+  {
+   "id": "401922530",
+   "date": "2027-01-02T20:00Z",
+   "game": "S Illinois @ Valparaiso",
+   "away_id": "79",
+   "home_id": "2674",
+   "posted": "2027-01-02T15:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.0,
+   "model_total": 159.07,
+   "market": "total",
+   "side": "over",
+   "line": 158.0,
+   "pick": "Over 158",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 159.1 \u00b7 Market 158 \u00b7 Difference 1.1",
+    "O/U this season: S Illinois 9-3, Valparaiso 10-2"
+   ]
   }
  ],
- "updated": "2027-01-02T14:58+00:00",
+ "updated": "2027-01-02T15:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

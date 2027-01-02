@@ -1395,9 +1395,28 @@
     "1st-half O/U this season: Dayton 6-9, Davidson 4-11",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401911966",
+   "date": "2027-01-02T20:00Z",
+   "game": "Southern Miss @ GA Southern",
+   "away_id": "2572",
+   "home_id": "290",
+   "posted": "2027-01-02T15:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "290",
+   "pick": "GA Southern 1H",
+   "why": [
+    "1st-half ATS this season: Southern Miss 3-10, GA Southern 9-6",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T14:58+00:00",
+ "updated": "2027-01-02T15:00+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
