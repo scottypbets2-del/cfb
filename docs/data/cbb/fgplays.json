@@ -3481,7 +3481,7 @@
    "away_id": "2641",
    "home_id": "2132",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -3.2,
    "model_total": 142.46,
@@ -3493,7 +3493,9 @@
    "why": [
     "Model total 142.5 \u00b7 Market 138.5 \u00b7 Difference 4.0",
     "O/U this season: Texas Tech 2-11, Cincinnati 5-9"
-   ]
+   ],
+   "result": -1.1,
+   "final": "85-54"
   },
   {
    "id": "401921893",
@@ -5390,7 +5392,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T19:02+00:00",
+ "updated": "2027-01-02T19:04+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
