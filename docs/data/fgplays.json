@@ -727,9 +727,29 @@
    "why": [
     "Model: LSU -17.3 \u00b7 Market: LSU -3 \u00b7 Difference 14.3"
    ]
+  },
+  {
+   "id": "401923399",
+   "date": "2027-01-02T21:30Z",
+   "game": "Ohio vs N Dakota St",
+   "away_id": "195",
+   "home_id": "2449",
+   "posted": "2027-01-02T20:27+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.2,
+   "model_total": 48.12,
+   "market": "total",
+   "side": "over",
+   "line": 43.0,
+   "pick": "Over 43",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 48.1 \u00b7 Market 43 \u00b7 Difference 5.1"
+   ]
   }
  ],
- "updated": "2027-01-02T20:24+00:00",
+ "updated": "2027-01-02T20:27+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -21887,6 +21887,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T20:26:49+00:00",
+    "mins_to_ko": 3.2,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bethune-Cookman Wildcats": [
+        -8.5,
+        -120
+       ],
+       "Florida A&M Rattlers": [
+        8.5,
+        100
+       ]
+      },
+      "updated": "2027-01-02T20:26:21Z",
+      "total": {
+       "Over": [
+        68.5,
+        -105
+       ],
+       "Under": [
+        68.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -21994,6 +22023,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T20:26:49+00:00",
+    "mins_to_ko": 3.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.5,
+        -113
+       ],
+       "Sam Houston St Bearkats": [
+        -1.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T20:25:54Z",
+      "total": {
+       "Over": [
+        76.0,
+        -108
+       ],
+       "Under": [
+        76.0,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.5,
+        -115
+       ],
+       "Sam Houston St Bearkats": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T20:26:28Z",
+      "total": {
+       "Over": [
+        76.0,
+        -105
+       ],
+       "Under": [
+        76.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.5,
+        -115
+       ],
+       "Sam Houston St Bearkats": [
+        -1.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T20:25:52Z",
+      "total": {
+       "Over": [
+        76.0,
+        -110
+       ],
+       "Under": [
+        76.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Florida Int'l Golden Panthers": [
+        1.0,
+        100
+       ],
+       "Sam Houston St Bearkats": [
+        -1.0,
+        -119
+       ]
+      },
+      "updated": "2027-01-02T20:26:29Z",
+      "total": {
+       "Over": [
+        76.5,
+        -117
+       ],
+       "Under": [
+        76.5,
+        -104
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -22089,6 +22216,104 @@
        ]
       },
       "updated": "2027-01-02T19:59:58Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T20:26:49+00:00",
+    "mins_to_ko": 3.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "LSU Tigers": [
+        -6.5,
+        -110
+       ],
+       "South Carolina Gamecocks": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T20:26:30Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "LSU Tigers": [
+        -6.5,
+        -110
+       ],
+       "South Carolina Gamecocks": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T20:26:31Z",
+      "total": {
+       "Over": [
+        70.0,
+        -105
+       ],
+       "Under": [
+        70.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "LSU Tigers": [
+        -7.0,
+        -102
+       ],
+       "South Carolina Gamecocks": [
+        7.0,
+        -117
+       ]
+      },
+      "updated": "2027-01-02T20:26:24Z",
+      "total": {
+       "Over": [
+        70.0,
+        -121
+       ],
+       "Under": [
+        70.0,
+        100
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "LSU Tigers": [
+        -6.5,
+        -110
+       ],
+       "South Carolina Gamecocks": [
+        6.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T20:25:52Z",
       "total": {
        "Over": [
         70.5,
