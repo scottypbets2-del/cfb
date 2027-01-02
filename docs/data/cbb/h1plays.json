@@ -1065,9 +1065,27 @@
     "1st-half O/U this season: New Hampshire 5-7, UMass Lowell 4-6",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401927217",
+   "date": "2027-01-02T17:30Z",
+   "game": "Duquesne @ VCU",
+   "away_id": "2184",
+   "home_id": "2670",
+   "posted": "2027-01-02T12:30+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Duquesne 8-4, VCU 9-4",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T12:27+00:00",
+ "updated": "2027-01-02T12:30+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

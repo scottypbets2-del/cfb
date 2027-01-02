@@ -3600,9 +3600,29 @@
     "Model: Campbell -1.6 \u00b7 Market: Campbell -2.5 \u00b7 Difference 0.9",
     "ATS this season: Towson 5-7, Campbell 9-6"
    ]
+  },
+  {
+   "id": "401921898",
+   "date": "2027-01-02T17:00Z",
+   "game": "Rutgers @ Purdue",
+   "away_id": "164",
+   "home_id": "2509",
+   "posted": "2027-01-02T12:29+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.8,
+   "model_total": 154.7,
+   "market": "total",
+   "side": "over",
+   "line": 149.5,
+   "pick": "Over 149.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 154.7 \u00b7 Market 149.5 \u00b7 Difference 5.2"
+   ]
   }
  ],
- "updated": "2027-01-02T12:27+00:00",
+ "updated": "2027-01-02T12:29+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
