@@ -810,7 +810,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model: Rockets -5.7 \u00b7 Market: Rockets -13.5 \u00b7 Difference 7.8"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model: Rockets -5.7 \u00b7 Market: Rockets -13.5 \u00b7 Difference 7.8"
   },
   {
    "stars_out": [],
@@ -831,10 +833,12 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 226.4 \u00b7 Market 219.5 \u00b7 Difference 6.9"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 226.4 \u00b7 Market 219.5 \u00b7 Difference 6.9"
   }
  ],
- "updated": "2027-01-02T01:13+00:00",
+ "updated": "2027-01-02T01:15+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
