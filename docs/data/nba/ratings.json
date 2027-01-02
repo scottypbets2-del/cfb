@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T16:54+00:00",
+"updated": "2027-01-02T17:09+00:00",
 "date": "2027-01-02",
 "hca": 1.202,
 "b2b": 3.517,
@@ -29,7 +29,7 @@
 "t34": -0.729,
 "level_adj": -2.503
 },
-"injured_listed": 133,
+"injured_listed": 134,
 "teams": [
 {
 "id": "2",
@@ -2095,9 +2095,9 @@
 "rating": -0.9,
 "off": -4.76,
 "def": 4.24,
-"p_off": -4.96,
-"p_def": 6.37,
-"lineup_adj": -2.0,
+"p_off": -5.94,
+"p_def": 6.57,
+"lineup_adj": -2.24,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -2153,7 +2153,7 @@
 "id": "4576060",
 "name": "Ryan Kalkbrenner",
 "min": 19.4,
-"status": null
+"status": "Out"
 },
 {
 "id": "4602025",

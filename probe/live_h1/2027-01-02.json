@@ -593,6 +593,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T17:09:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Oklahoma Sooners": [
+        2.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:59:38Z",
+      "total": {
+       "Over": [
+        20.0,
+        -110
+       ],
+       "Under": [
+        20.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Oklahoma Sooners": [
+        2.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:08:26Z",
+      "total": {
+       "Over": [
+        20.0,
+        -115
+       ],
+       "Under": [
+        20.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oklahoma Sooners": [
+        0.5,
+        104
+       ],
+       "Wisconsin Badgers": [
+        -0.5,
+        -126
+       ]
+      },
+      "updated": "2027-01-02T17:08:52Z",
+      "total": {
+       "Over": [
+        20.0,
+        -114
+       ],
+       "Under": [
+        20.0,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oklahoma Sooners": [
+        3.5,
+        -115
+       ],
+       "Wisconsin Badgers": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:08:31Z",
+      "total": {
+       "Over": [
+        20.5,
+        -110
+       ],
+       "Under": [
+        20.5,
+        -120
+       ]
+      }
+     }
+    }
    }
   ]
  },
