@@ -3787,9 +3787,29 @@
    "why": [
     "Model total 141.8 \u00b7 Market 134 \u00b7 Difference 7.8"
    ]
+  },
+  {
+   "id": "401922776",
+   "date": "2027-01-02T18:30Z",
+   "game": "West Virginia @ Kansas",
+   "away_id": "277",
+   "home_id": "2305",
+   "posted": "2027-01-02T13:30+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -9.2,
+   "model_total": 153.58,
+   "market": "total",
+   "side": "over",
+   "line": 147.5,
+   "pick": "Over 147.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 153.6 \u00b7 Market 147.5 \u00b7 Difference 6.1"
+   ]
   }
  ],
- "updated": "2027-01-02T13:28+00:00",
+ "updated": "2027-01-02T13:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
