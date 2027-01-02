@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:25+00:00",
+"updated": "2027-01-02T18:40+00:00",
 "date": "2027-01-02",
 "hca": 1.202,
 "b2b": 3.517,
@@ -29,7 +29,7 @@
 "t34": -0.729,
 "level_adj": -2.503
 },
-"injured_listed": 131,
+"injured_listed": 130,
 "teams": [
 {
 "id": "2",
@@ -1972,24 +1972,10 @@
 "rating": -0.86,
 "off": 3.31,
 "def": -4.76,
-"p_off": 3.8,
-"p_def": -2.23,
-"lineup_adj": -3.11,
-"gtd": {
-"players": [
-"Pelle Larsson"
-],
-"in": {
-"p_off": 3.683,
-"p_def": -2.486,
-"lineup_adj": -2.705
-},
-"out": {
-"p_off": 3.928,
-"p_def": -1.939,
-"lineup_adj": -3.553
-}
-},
+"p_off": 3.52,
+"p_def": -2.68,
+"lineup_adj": -2.64,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2014,7 +2000,7 @@
 "id": "4601025",
 "name": "Pelle Larsson",
 "min": 25.9,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "6475",
@@ -2056,7 +2042,7 @@
 "id": "2528210",
 "name": "Tim Hardaway Jr.",
 "min": 13.6,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4066993",
@@ -2068,7 +2054,7 @@
 "id": "3899664",
 "name": "Simone Fontecchio",
 "min": 9.6,
-"status": null
+"status": "Day-To-Day"
 }
 ]
 },
