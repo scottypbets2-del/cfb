@@ -5074,6 +5074,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T17:28:59+00:00",
+    "mins_to_ko": 1.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Duquesne Dukes": [
+        8.5,
+        -105
+       ],
+       "VCU Rams": [
+        -8.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:27:42Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Duquesne Dukes": [
+        9.0,
+        -115
+       ],
+       "VCU Rams": [
+        -9.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:27:52Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Duquesne Dukes": [
+        8.5,
+        -105
+       ],
+       "VCU Rams": [
+        -8.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:28:25Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Duquesne Dukes": [
+        8.5,
+        -111
+       ],
+       "VCU Rams": [
+        -8.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T17:28:27Z",
+      "total": {
+       "Over": [
+        69.0,
+        -112
+       ],
+       "Under": [
+        69.0,
+        -108
+       ]
+      }
+     }
+    }
    }
   ]
  },
