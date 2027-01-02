@@ -4221,9 +4221,29 @@
    "why": [
     "Model total 161.8 \u00b7 Market 167 \u00b7 Difference 5.2"
    ]
+  },
+  {
+   "id": "401927216",
+   "date": "2027-01-02T19:30Z",
+   "game": "Dayton @ Davidson",
+   "away_id": "2168",
+   "home_id": "2166",
+   "posted": "2027-01-02T14:30+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.6,
+   "model_total": 143.54,
+   "market": "total",
+   "side": "over",
+   "line": 137.5,
+   "pick": "Over 137.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 143.5 \u00b7 Market 137.5 \u00b7 Difference 6.0"
+   ]
   }
  ],
- "updated": "2027-01-02T14:28+00:00",
+ "updated": "2027-01-02T14:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
