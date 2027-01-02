@@ -3352,5 +3352,31 @@
     "h1_spread": 3.5
    }
   }
+ },
+ "401920781": {
+  "status": "ok",
+  "book": "bovada",
+  "h1_total": 67.5,
+  "teams": {
+   "2142": {
+    "h1_spread": -2.5
+   },
+   "322": {
+    "h1_spread": 2.5
+   }
+  }
+ },
+ "401919835": {
+  "status": "ok",
+  "book": "bovada",
+  "h1_total": 60.5,
+  "teams": {
+   "2385": {
+    "h1_spread": -1.5
+   },
+   "2441": {
+    "h1_spread": 1.5
+   }
+  }
  }
 }

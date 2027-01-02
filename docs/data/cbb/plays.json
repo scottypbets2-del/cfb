@@ -2275,8 +2275,30 @@
     "Table \"Over by 11\": O 258 - U 208, +29.2u",
     "2H O/U: South Alabama 11-3, App State 5-8"
    ]
+  },
+  {
+   "id": "401920781",
+   "date": "2027-01-02T18:00Z",
+   "game": "Colgate @ Lafayette",
+   "away_id": "2142",
+   "home_id": "322",
+   "half": "Colgate 37, Lafayette 25",
+   "posted": "2027-01-02T18:46+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 5.5 (62 pts vs 67.5)",
+    "2H O/U: Colgate 1-8, Lafayette 4-6"
+   ]
   }
  ],
- "updated": "2027-01-02T18:44+00:00",
+ "updated": "2027-01-02T18:46+00:00",
  "season": 2026
 }

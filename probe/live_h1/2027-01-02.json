@@ -13201,6 +13201,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:46:48+00:00",
+    "mins_to_ko": 28.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -105
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:46:31Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -110
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:46:14Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -110
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -108
+       ]
+      },
+      "updated": "2027-01-02T18:46:12Z",
+      "total": {
+       "Over": [
+        69.5,
+        -108
+       ],
+       "Under": [
+        69.5,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -105
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:46:03Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
