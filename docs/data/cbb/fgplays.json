@@ -5010,9 +5010,29 @@
    "why": [
     "Model total 152.5 \u00b7 Market 146.5 \u00b7 Difference 6.0"
    ]
+  },
+  {
+   "id": "401913274",
+   "date": "2027-01-02T18:00Z",
+   "game": "NJIT @ UMBC",
+   "away_id": "2885",
+   "home_id": "2378",
+   "posted": "2027-01-02T17:44+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.5,
+   "model_total": 138.89,
+   "market": "total",
+   "side": "under",
+   "line": 144.0,
+   "pick": "Under 144",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 138.9 \u00b7 Market 144 \u00b7 Difference 5.1"
+   ]
   }
  ],
- "updated": "2027-01-02T17:41+00:00",
+ "updated": "2027-01-02T17:44+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
