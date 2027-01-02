@@ -4262,9 +4262,29 @@
     "Model total 159.1 \u00b7 Market 158 \u00b7 Difference 1.1",
     "O/U this season: S Illinois 9-3, Valparaiso 10-2"
    ]
+  },
+  {
+   "id": "401921249",
+   "date": "2027-01-02T19:00Z",
+   "game": "Bucknell @ Navy",
+   "away_id": "2083",
+   "home_id": "2426",
+   "posted": "2027-01-02T15:04+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -2.6,
+   "model_total": 135.73,
+   "market": "total",
+   "side": "over",
+   "line": 130.5,
+   "pick": "Over 130.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 135.7 \u00b7 Market 130.5 \u00b7 Difference 5.2"
+   ]
   }
  ],
- "updated": "2027-01-02T15:00+00:00",
+ "updated": "2027-01-02T15:04+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
