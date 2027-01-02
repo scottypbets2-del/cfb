@@ -4798,6 +4798,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T00:42:41+00:00",
+    "mins_to_ko": -0.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.0,
+        -102
+       ],
+       "Toronto Raptors": [
+        -5.0,
+        -118
+       ]
+      },
+      "updated": "2027-01-02T00:41:42Z",
+      "total": {
+       "Over": [
+        107.0,
+        -115
+       ],
+       "Under": [
+        107.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:41:44Z",
+      "total": {
+       "Over": [
+        107.5,
+        -115
+       ],
+       "Under": [
+        107.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:41:41Z",
+      "total": {
+       "Over": [
+        107.0,
+        -115
+       ],
+       "Under": [
+        107.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -106
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -106
+       ]
+      },
+      "updated": "2027-01-02T00:41:59Z",
+      "total": {
+       "Over": [
+        106.5,
+        -111
+       ],
+       "Under": [
+        106.5,
+        -103
+       ]
+      }
+     }
+    }
    }
   ]
  },
