@@ -3414,7 +3414,7 @@
    "away_id": "2127",
    "home_id": "2344",
    "posted": "2027-01-01T17:01+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -4.9,
    "model_total": 160.31,
@@ -3426,7 +3426,9 @@
    "why": [
     "Model total 160.3 \u00b7 Market 161.5 \u00b7 Difference 1.2",
     "O/U this season: Charleston So 8-5, Longwood 10-3"
-   ]
+   ],
+   "result": -1.1,
+   "final": "75-71"
   },
   {
    "id": "401922527",
@@ -3471,7 +3473,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T00:15+00:00",
+ "updated": "2027-01-02T00:17+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
