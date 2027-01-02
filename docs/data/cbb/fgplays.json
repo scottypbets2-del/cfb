@@ -3771,7 +3771,7 @@
    "away_id": "2433",
    "home_id": "324",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -8.3,
    "model_total": 147.34,
@@ -3784,7 +3784,9 @@
    "why": [
     "Model: Coastal -8.3 \u00b7 Market: Coastal -9.5 \u00b7 Difference 1.2",
     "ATS this season: UL Monroe 8-5, Coastal 5-8"
-   ]
+   ],
+   "result": 1.0,
+   "final": "73-82"
   },
   {
    "id": "401911964",
@@ -5598,7 +5600,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T20:05+00:00",
+ "updated": "2027-01-02T20:07+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
