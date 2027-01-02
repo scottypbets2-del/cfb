@@ -5600,6 +5600,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T01:40:46+00:00",
+    "mins_to_ko": 0.2,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Dallas Mavericks": [
+        8.5,
+        100
+       ],
+       "Houston Rockets": [
+        -8.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-02T01:38:27Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Dallas Mavericks": [
+        8.5,
+        -105
+       ],
+       "Houston Rockets": [
+        -8.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T01:40:05Z",
+      "total": {
+       "Over": [
+        113.5,
+        -106
+       ],
+       "Under": [
+        113.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Dallas Mavericks": [
+        8.5,
+        -110
+       ],
+       "Houston Rockets": [
+        -8.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T01:38:53Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Dallas Mavericks": [
+        8.5,
+        100
+       ],
+       "Houston Rockets": [
+        -8.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-02T01:39:36Z",
+      "total": {
+       "Over": [
+        113.5,
+        -110
+       ],
+       "Under": [
+        113.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
