@@ -1,44 +1,25 @@
-"""Probe soccer data, part 2: ESPN feeds (short date ranges) and which football-data.co.uk files carry xG."""
-import json, urllib.request
+"""Probe: structure of ESPN soccer shot events (commentary / keyEvents), for the downloader."""
+import json, urllib.request, collections
 UA = {"User-Agent": "Mozilla/5.0"}
-def get(u, raw=False, t=40):
-    try:
-        b = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t).read()
-        return b.decode("utf-8", "replace") if raw else json.loads(b)
-    except Exception as e:
-        return {"_err": str(e)[:120]} if not raw else "ERR " + str(e)[:120]
-L = {"eng.1": "Premier League", "fra.1": "Ligue 1", "ger.1": "Bundesliga", "ita.1": "Serie A", "ned.1": "Eredivisie", "esp.1": "La Liga",
-     "uefa.champions": "Champions League", "uefa.europa": "Europa League", "uefa.europa.conf": "Conference League"}
+def get(u):
+    return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40).read())
 B = "https://site.api.espn.com/apis/site/v2/sports/soccer"
-for slug, name in L.items():
-    out = []
-    for yr in ("2020", "2022", "2025", "2026"):
-        d = get(f"{B}/{slug}/scoreboard?dates={yr}&limit=1000")
-        ev = d.get("events") or []
-        out.append(f"{yr}: {len(ev)} ({(ev[0]['date'][:10] + '..' + ev[-1]['date'][:10]) if ev else d.get('_err', '')})")
-    print("E1", name, slug, " | ".join(out))
-for slug in ("eng.1", "ned.1", "uefa.champions"):
-    d = {"events": [e for day in (("20261209", "20261210") if slug.startswith("uefa") else ("20261229", "20261230", "20261220")) for e in (get(f"{B}/{slug}/scoreboard?dates={day}").get("events") or [])]}
-    ev = [e for e in d.get("events") or [] if e["status"]["type"]["completed"]]
-    if not ev: print("E2", slug, "no completed events", str(d)[:200]); continue
-    e = ev[-1]; c = e["competitions"][0]
-    print("E2", slug, e["id"], e["date"], e["name"], [(x["homeAway"], x["team"]["id"], x["team"]["displayName"], x.get("score")) for x in c["competitors"]],
-          "| status", e["status"]["type"]["name"], "| venue", (c.get("venue") or {}).get("fullName"), "| neutral", c.get("neutralSite"))
-    print("E2 scoreboard stats", [(s.get("name"), s.get("displayValue")) for s in c["competitors"][0].get("statistics") or []][:25])
-    s = get(f"{B}/{slug}/summary?event={e['id']}")
-    print("E3 summary keys", list(s))
-    for t in (s.get("boxscore") or {}).get("teams") or []:
-        print("E3 team stats", t["team"]["displayName"], [(x.get("name"), x.get("displayValue")) for x in t.get("statistics") or []])
-    ros = s.get("rosters") or []
-    if ros:
-        r0 = (ros[0].get("roster") or [{}])[0]
-        print("E3 roster", len(ros[0].get("roster") or []), "players; fields", list(r0.keys()), "| starter", r0.get("starter"), "| stats", [(x.get("name"), x.get("displayValue")) for x in r0.get("stats") or []][:14])
+for slug, eid in (("eng.1", "401879204"), ("ned.1", "401875505")):
+    s = get(f"{B}/{slug}/summary?event={eid}")
+    cm = s.get("commentary") or []; ke = s.get("keyEvents") or []
+    print("P1", slug, "commentary", len(cm), "keyEvents", len(ke))
+    print("P2 commentary item keys", list(cm[0].keys()), "| play keys", sorted({k for c in cm for k in (c.get("play") or {}).keys()}))
+    t = collections.Counter(((c.get("play") or {}).get("type") or {}).get("text") for c in cm)
+    print("P3 commentary play types", dict(t))
+    print("P3 keyEvent types", dict(collections.Counter((k.get("type") or {}).get("text") for k in ke)))
+    seen = set()
+    for c in cm:
+        p = c.get("play") or {}; ty = (p.get("type") or {}).get("text")
+        if ty and ("hot" in ty or "oal" in ty or "enalty" in ty or "Save" in ty or "Post" in ty or "Block" in ty) and ty not in seen:
+            seen.add(ty); print("P4", ty, "::", json.dumps(c)[:900])
     txt = json.dumps(s)
-    print("E3 mentions", {k: txt.count(k) for k in ("expectedGoals", "xG", "fieldPosition", "shotsOnTarget", "lineup", "formation")}, "| keyEvents", len(s.get("keyEvents") or []), "| commentary", len(s.get("commentary") or []))
-    ke = [k for k in s.get("keyEvents") or [] if "goal" in json.dumps(k.get("type", {})).lower()]
-    if ke: print("E3 goal event", json.dumps(ke[0])[:500])
-d = {"events": [e for day in ("20270103", "20270104") for e in (get(f"{B}/eng.1/scoreboard?dates={day}").get("events") or [])]}
-pre = [e for e in d.get("events") or [] if e["status"]["type"]["state"] == "pre"]
-if pre:
-    s = get(f"{B}/eng.1/summary?event={pre[0]['id']}")
-    print("E5 pre-match", pre[0]["name"], pre[0]["date"], "keys", list(s), "| rosters", [len(r.get("roster") or []) for r in s.get("rosters") or []], "| odds", json.dumps(s.get("odds") or s.get("pickcenter") or [])[:300])
+    i = txt.find("expectedGoals")
+    if i >= 0: print("P5 expectedGoals context:", txt[max(0, i - 300):i + 300])
+    print("P6 header comp", json.dumps(s["header"]["competitions"][0])[:700])
+    print("P7 gameInfo", json.dumps(s.get("gameInfo"))[:300])
+    r = s["rosters"][0]; print("P8 roster top", {k: (v if not isinstance(v, (list, dict)) else type(v).__name__) for k, v in r.items()}, "| player", json.dumps(r["roster"][0])[:500])
