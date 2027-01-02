@@ -2433,8 +2433,30 @@
     "Table \"Over by 3\": O 393 - U 441, +8.7u",
     "2H O/U: Louisiana Tech 7-7, Old Dominion 6-7"
    ]
+  },
+  {
+   "id": "401927638",
+   "date": "2027-01-02T19:00Z",
+   "game": "UTSA @ Temple",
+   "away_id": "2636",
+   "home_id": "218",
+   "half": "UTSA 24, Temple 38",
+   "posted": "2027-01-02T19:52+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "218",
+   "pick": "Temple 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Temple covered by 8.5 (UTSA 24, Temple 38, UTSA +5.5)",
+    "2H ATS: Temple 9-5, UTSA 3-8"
+   ]
   }
  ],
- "updated": "2027-01-02T19:49+00:00",
+ "updated": "2027-01-02T19:52+00:00",
  "season": 2026
 }
