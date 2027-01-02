@@ -2592,8 +2592,30 @@
     "Table \"Over by 10.5\": O 294 - U 244, +25.6u",
     "2H O/U: Elon 6-7, William & Mary 9-2"
    ]
+  },
+  {
+   "id": "401913272",
+   "date": "2027-01-02T19:00Z",
+   "game": "Vermont @ Binghamton",
+   "away_id": "261",
+   "home_id": "2066",
+   "half": "Vermont 32, Binghamton 37",
+   "posted": "2027-01-02T19:56+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2066",
+   "pick": "Binghamton 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Binghamton covered by 8.5 (Vermont 32, Binghamton 37, Vermont -3.5)",
+    "2H ATS: Binghamton 6-4, Vermont 5-7"
+   ]
   }
  ],
- "updated": "2027-01-02T19:54+00:00",
+ "updated": "2027-01-02T19:56+00:00",
  "season": 2026
 }
