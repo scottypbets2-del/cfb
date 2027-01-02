@@ -505,8 +505,31 @@
     "Table \"Cover by 16\": 71-57, +8.3u \u2192 ride",
     "2H ATS: Magic 15-16, Pacers 20-11"
    ]
+  },
+  {
+   "id": "401910236",
+   "date": "2027-01-02T00:30Z",
+   "game": "Magic @ Pistons",
+   "away_id": "19",
+   "home_id": "8",
+   "half": "Magic 54, Pistons 65",
+   "posted": "2027-01-02T01:45+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "19",
+   "pick": "Magic 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Pistons covered by 7.5 (Magic 54, Pistons 65, Magic +3.5)",
+    "Table \"Cover by 7.5\": 152-190, +22.8u \u2192 fade",
+    "2H ATS: Pistons 19-13, Magic 15-16"
+   ]
   }
  ],
- "updated": "2027-01-02T01:42+00:00",
+ "updated": "2027-01-02T01:45+00:00",
  "season": 2026
 }
