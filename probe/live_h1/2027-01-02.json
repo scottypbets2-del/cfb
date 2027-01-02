@@ -5,7 +5,106 @@
   "away": "Oklahoma Sooners",
   "home": "Wisconsin Badgers",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Oklahoma Sooners": [
+        1.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:34Z",
+      "total": {
+       "Over": [
+        19.5,
+        -105
+       ],
+       "Under": [
+        19.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Oklahoma Sooners": [
+        1.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:58Z",
+      "total": {
+       "Over": [
+        19.5,
+        100
+       ],
+       "Under": [
+        19.5,
+        -120
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oklahoma Sooners": [
+        0.5,
+        -104
+       ],
+       "Wisconsin Badgers": [
+        -0.5,
+        -117
+       ]
+      },
+      "updated": "2027-01-02T16:29:00Z",
+      "total": {
+       "Over": [
+        19.0,
+        -114
+       ],
+       "Under": [
+        19.0,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oklahoma Sooners": [
+        1.5,
+        -112
+       ],
+       "Wisconsin Badgers": [
+        -1.5,
+        -108
+       ]
+      },
+      "updated": "2027-01-02T16:27:12Z",
+      "total": {
+       "Over": [
+        19.0,
+        -120
+       ],
+       "Under": [
+        19.0,
+        100
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "500a7e732e1d2743b1e412c987f7a7be": {
   "sport": "americanfootball_ncaaf",
@@ -45,7 +144,106 @@
   "away": "Arizona Wildcats",
   "home": "Iowa State Cyclones",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -110
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:08Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -110
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:29:06Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -107
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -111
+       ]
+      },
+      "updated": "2027-01-02T16:28:25Z",
+      "total": {
+       "Over": [
+        70.0,
+        -111
+       ],
+       "Under": [
+        70.0,
+        -109
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -110
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:30Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "316c4961586b5dde357ac8f18e0b3703": {
   "sport": "basketball_ncaab",
@@ -53,7 +251,106 @@
   "away": "Kansas St Wildcats",
   "home": "Baylor Bears",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Baylor Bears": [
+        -8.0,
+        -110
+       ],
+       "Kansas St Wildcats": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:27:10Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Baylor Bears": [
+        -8.0,
+        -105
+       ],
+       "Kansas St Wildcats": [
+        8.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T16:28:36Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Baylor Bears": [
+        -8.0,
+        -104
+       ],
+       "Kansas St Wildcats": [
+        8.0,
+        -114
+       ]
+      },
+      "updated": "2027-01-02T16:28:20Z",
+      "total": {
+       "Over": [
+        72.5,
+        -104
+       ],
+       "Under": [
+        72.5,
+        -117
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Baylor Bears": [
+        -8.0,
+        -110
+       ],
+       "Kansas St Wildcats": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:30Z",
+      "total": {
+       "Over": [
+        72.0,
+        -110
+       ],
+       "Under": [
+        72.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "af1e6d5a721eed6166795064118e8faa": {
   "sport": "basketball_ncaab",
@@ -61,7 +358,106 @@
   "away": "Towson Tigers",
   "home": "Campbell Fighting Camels",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        -1.5,
+        -110
+       ],
+       "Towson Tigers": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:23Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        -1.5,
+        -110
+       ],
+       "Towson Tigers": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:25Z",
+      "total": {
+       "Over": [
+        66.5,
+        -115
+       ],
+       "Under": [
+        66.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        -1.5,
+        -110
+       ],
+       "Towson Tigers": [
+        1.5,
+        -108
+       ]
+      },
+      "updated": "2027-01-02T16:28:37Z",
+      "total": {
+       "Over": [
+        66.5,
+        -114
+       ],
+       "Under": [
+        66.5,
+        -106
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Campbell Fighting Camels": [
+        -1.5,
+        -110
+       ],
+       "Towson Tigers": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:30Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "18a16e48c24998ab3ca114cfaf4a1c2f": {
   "sport": "basketball_ncaab",
@@ -69,7 +465,106 @@
   "away": "Texas Tech Red Raiders",
   "home": "Cincinnati Bearcats",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        0.0,
+        -105
+       ],
+       "Texas Tech Red Raiders": [
+        0.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T16:28:55Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        -0.5,
+        -105
+       ],
+       "Texas Tech Red Raiders": [
+        0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T16:28:35Z",
+      "total": {
+       "Over": [
+        65.5,
+        -105
+       ],
+       "Under": [
+        65.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        -0.5,
+        -103
+       ],
+       "Texas Tech Red Raiders": [
+        0.5,
+        -116
+       ]
+      },
+      "updated": "2027-01-02T16:28:54Z",
+      "total": {
+       "Over": [
+        65.5,
+        -106
+       ],
+       "Under": [
+        65.5,
+        -114
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Cincinnati Bearcats": [
+        0.0,
+        -110
+       ],
+       "Texas Tech Red Raiders": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:29Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "374c5029567a4f56a3141cb34e564bb6": {
   "sport": "basketball_ncaab",
@@ -77,7 +572,106 @@
   "away": "Georgia Tech Yellow Jackets",
   "home": "Syracuse Orange",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgia Tech Yellow Jackets": [
+        9.5,
+        -110
+       ],
+       "Syracuse Orange": [
+        -9.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:29:10Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia Tech Yellow Jackets": [
+        9.5,
+        -115
+       ],
+       "Syracuse Orange": [
+        -9.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T16:28:55Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia Tech Yellow Jackets": [
+        9.5,
+        -113
+       ],
+       "Syracuse Orange": [
+        -9.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T16:29:13Z",
+      "total": {
+       "Over": [
+        69.0,
+        -109
+       ],
+       "Under": [
+        69.0,
+        -111
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgia Tech Yellow Jackets": [
+        9.5,
+        -110
+       ],
+       "Syracuse Orange": [
+        -9.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:29Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "85f375e17d4bfc1dfc027094c97ffb32": {
   "sport": "basketball_ncaab",
@@ -85,7 +679,106 @@
   "away": "Ohio State Buckeyes",
   "home": "Iowa Hawkeyes",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -1.0,
+        -115
+       ],
+       "Ohio State Buckeyes": [
+        1.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T16:28:21Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -1.5,
+        -110
+       ],
+       "Ohio State Buckeyes": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:29:03Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -1.5,
+        -110
+       ],
+       "Ohio State Buckeyes": [
+        1.5,
+        -108
+       ]
+      },
+      "updated": "2027-01-02T16:29:13Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Iowa Hawkeyes": [
+        -1.5,
+        -110
+       ],
+       "Ohio State Buckeyes": [
+        1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:29Z",
+      "total": {
+       "Over": [
+        66.0,
+        -110
+       ],
+       "Under": [
+        66.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "2e01830393ff475ab19aa74e1b2e11b2": {
   "sport": "basketball_ncaab",
@@ -93,7 +786,37 @@
   "away": "New Hampshire Wildcats",
   "home": "UMass Lowell River Hawks",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "bovada": {
+      "spread": {
+       "New Hampshire Wildcats": [
+        3.5,
+        -115
+       ],
+       "UMass Lowell River Hawks": [
+        -3.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T16:28:53Z",
+      "total": {
+       "Over": [
+        65.5,
+        100
+       ],
+       "Under": [
+        65.5,
+        -120
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "35789e9ee7a023ad37b0402edfd5369a": {
   "sport": "basketball_ncaab",
@@ -101,7 +824,106 @@
   "away": "Rutgers Scarlet Knights",
   "home": "Purdue Boilermakers",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Purdue Boilermakers": [
+        -5.0,
+        -110
+       ],
+       "Rutgers Scarlet Knights": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:59Z",
+      "total": {
+       "Over": [
+        70.5,
+        -105
+       ],
+       "Under": [
+        70.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Purdue Boilermakers": [
+        -5.0,
+        -105
+       ],
+       "Rutgers Scarlet Knights": [
+        5.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T16:28:19Z",
+      "total": {
+       "Over": [
+        70.5,
+        -105
+       ],
+       "Under": [
+        70.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Purdue Boilermakers": [
+        -5.0,
+        -103
+       ],
+       "Rutgers Scarlet Knights": [
+        5.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T16:28:17Z",
+      "total": {
+       "Over": [
+        70.0,
+        -107
+       ],
+       "Under": [
+        70.0,
+        -113
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Purdue Boilermakers": [
+        -5.0,
+        -110
+       ],
+       "Rutgers Scarlet Knights": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:30Z",
+      "total": {
+       "Over": [
+        70.5,
+        -105
+       ],
+       "Under": [
+        70.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "09ef376782057816e748d9eeb6a8bf58": {
   "sport": "basketball_ncaab",
@@ -109,7 +931,106 @@
   "away": "Seton Hall Pirates",
   "home": "Xavier Musketeers",
   "kickoff": "2027-01-02T17:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T16:29:13+00:00",
+    "mins_to_ko": 30.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Seton Hall Pirates": [
+        4.0,
+        -110
+       ],
+       "Xavier Musketeers": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:16Z",
+      "total": {
+       "Over": [
+        65.0,
+        -105
+       ],
+       "Under": [
+        65.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Seton Hall Pirates": [
+        4.0,
+        -110
+       ],
+       "Xavier Musketeers": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:29:12Z",
+      "total": {
+       "Over": [
+        65.0,
+        -115
+       ],
+       "Under": [
+        65.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Seton Hall Pirates": [
+        4.0,
+        -111
+       ],
+       "Xavier Musketeers": [
+        -4.0,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T16:28:20Z",
+      "total": {
+       "Over": [
+        65.5,
+        -113
+       ],
+       "Under": [
+        65.5,
+        -107
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Seton Hall Pirates": [
+        4.0,
+        -110
+       ],
+       "Xavier Musketeers": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:28:30Z",
+      "total": {
+       "Over": [
+        65.0,
+        -105
+       ],
+       "Under": [
+        65.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "d49279669b2b5b78b0cf974c3efb4647": {
   "sport": "basketball_ncaab",
