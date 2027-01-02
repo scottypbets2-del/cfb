@@ -2162,8 +2162,31 @@
     "Table \"Over by 20.5\": O 66 - U 50, +11.0u",
     "2H O/U: Rutgers 6-5, Purdue 6-7"
    ]
+  },
+  {
+   "id": "401920585",
+   "date": "2027-01-02T17:00Z",
+   "game": "Seton Hall @ Xavier",
+   "away_id": "2550",
+   "home_id": "2752",
+   "half": "Seton Hall 47, Xavier 47",
+   "posted": "2027-01-02T17:52+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2550",
+   "pick": "Seton Hall 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Seton Hall covered by 4 (Seton Hall 47, Xavier 47, Seton Hall +4)",
+    "Table \"Cover by 4\": 855-743, +37.7u \u2192 ride",
+    "2H ATS: Seton Hall 9-6, Xavier 9-6"
+   ]
   }
  ],
- "updated": "2027-01-02T17:50+00:00",
+ "updated": "2027-01-02T17:52+00:00",
  "season": 2026
 }
