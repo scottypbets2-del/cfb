@@ -1206,5 +1206,13 @@
   "home": "Portland Trail Blazers",
   "kickoff": "2027-01-03T03:10:00Z",
   "snaps": []
+ },
+ "bb5df4b93fa554d4824c7080ed499a24": {
+  "sport": "basketball_ncaab",
+  "game": "West Georgia Wolves @ Bellarmine Knights",
+  "away": "West Georgia Wolves",
+  "home": "Bellarmine Knights",
+  "kickoff": "2027-01-02T19:00:00Z",
+  "snaps": []
  }
 }
