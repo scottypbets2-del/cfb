@@ -1,8 +1,11 @@
 name: NBA lines from The Odds API
 
 on:
+  schedule:
+    - cron: "29 10 * * *"     # daily: fill any closing or 1st-half line the live capture missed (last 4 days)
   workflow_dispatch:
     inputs:
+      recent: {description: "Only the last N days (0 = whole season)", default: "0"}
       years: {description: "ESPN years, e.g. 2027 (= 2026-27)", default: "2023 2024 2025 2026 2027"}
 
 permissions:
@@ -20,9 +23,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: LEAGUE=nba timeout 340m python tools/cbb_api_fill.py ${{ inputs.years }}
+      - run: LEAGUE=nba timeout 340m python tools/cbb_api_fill.py ${{ inputs.years || '2027' }}
         env:
           THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
+          RECENT_DAYS: ${{ github.event_name == 'schedule' && '4' || inputs.recent }}
       - name: Save
         if: always()
         run: |

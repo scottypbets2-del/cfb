@@ -17,6 +17,7 @@ import build
 KEY = os.environ.get("THEODDSAPI_KEY", "").strip()
 BASE = "https://api.the-odds-api.com/v4"
 LG = os.environ.get("LEAGUE", "cbb")                      # LEAGUE=nba: the same backfill for the NBA
+RECENT = int(os.environ.get("RECENT_DAYS", "0") or 0)      # >0: only games from the last N days (the daily self-heal run)
 SPORT = {"nba": "basketball_nba", "nhl": "icehockey_nhl"}.get(LG, "basketball_ncaab")
 PER = "p1" if LG == "nhl" else "h1"          # NHL: the 1st period takes the 1st-half slot (h1_spread / h1_total)
 BOOKS = ["betonlineag", "betus", "bovada"]
@@ -94,6 +95,8 @@ def targets(year):
         if not e["completed"] or len(e["comps"]) != 2 or not all(c["id"] in teams for c in e["comps"]):
             continue
         if et_day(e["date"]) >= today:
+            continue
+        if RECENT and et_day(e["date"]) < today - dt.timedelta(days=RECENT):     # daily run: only the last few days
             continue
         fg, h1 = have.get(e["id"], (False, False))
         if not (fg and h1):
