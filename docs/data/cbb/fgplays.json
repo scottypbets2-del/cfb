@@ -4325,9 +4325,30 @@
     "Model total 160.4 \u00b7 Market 162 \u00b7 Difference 1.6",
     "O/U this season: FIU 5-7, Sam Houston 4-8"
    ]
+  },
+  {
+   "id": "401921896",
+   "date": "2027-01-02T20:45Z",
+   "game": "Michigan St @ Nebraska",
+   "away_id": "127",
+   "home_id": "158",
+   "posted": "2027-01-02T15:45+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -2.0,
+   "model_total": 151.36,
+   "market": "total",
+   "side": "over",
+   "line": 148.5,
+   "pick": "Over 148.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 151.4 \u00b7 Market 148.5 \u00b7 Difference 2.9",
+    "O/U this season: Michigan St 9-5, Nebraska 10-4"
+   ]
   }
  ],
- "updated": "2027-01-02T15:42+00:00",
+ "updated": "2027-01-02T15:45+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
