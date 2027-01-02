@@ -4201,6 +4201,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T00:38:25+00:00",
+    "mins_to_ko": 1.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -105
+       ],
+       "Orlando Magic": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T00:37:31Z",
+      "total": {
+       "Over": [
+        109.0,
+        -110
+       ],
+       "Under": [
+        109.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -110
+       ],
+       "Orlando Magic": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:37:19Z",
+      "total": {
+       "Over": [
+        108.5,
+        -110
+       ],
+       "Under": [
+        108.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -110
+       ],
+       "Orlando Magic": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:37:52Z",
+      "total": {
+       "Over": [
+        109.0,
+        -110
+       ],
+       "Under": [
+        109.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -105
+       ],
+       "Orlando Magic": [
+        3.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T00:37:21Z",
+      "total": {
+       "Over": [
+        109.0,
+        -103
+       ],
+       "Under": [
+        109.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4394,6 +4492,104 @@
        ]
       },
       "updated": "2027-01-02T00:35:44Z",
+      "total": {
+       "Over": [
+        106.5,
+        -111
+       ],
+       "Under": [
+        106.5,
+        -103
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T00:38:25+00:00",
+    "mins_to_ko": 1.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -115
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T00:38:04Z",
+      "total": {
+       "Over": [
+        107.0,
+        -115
+       ],
+       "Under": [
+        107.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:37:20Z",
+      "total": {
+       "Over": [
+        107.5,
+        -110
+       ],
+       "Under": [
+        107.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:37:52Z",
+      "total": {
+       "Over": [
+        106.5,
+        -115
+       ],
+       "Under": [
+        106.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -106
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -106
+       ]
+      },
+      "updated": "2027-01-02T00:37:48Z",
       "total": {
        "Over": [
         106.5,
