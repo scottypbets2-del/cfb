@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T15:19+00:00",
+"updated": "2027-01-02T15:34+00:00",
 "date": "2027-01-02",
 "hca": 1.202,
 "b2b": 3.517,
@@ -29,7 +29,7 @@
 "t34": -0.729,
 "level_adj": -2.503
 },
-"injured_listed": 132,
+"injured_listed": 133,
 "teams": [
 {
 "id": "2",
@@ -1676,12 +1676,13 @@
 "rating": -0.17,
 "off": 3.82,
 "def": -4.66,
-"p_off": 4.32,
-"p_def": -1.43,
-"lineup_adj": -2.41,
+"p_off": 3.95,
+"p_def": -1.54,
+"lineup_adj": -1.72,
 "gtd": {
 "players": [
-"Jarrett Allen"
+"Jarrett Allen",
+"Craig Porter Jr."
 ],
 "in": {
 "p_off": 4.536,
@@ -1689,9 +1690,9 @@
 "lineup_adj": -1.709
 },
 "out": {
-"p_off": 4.079,
-"p_def": -1.208,
-"lineup_adj": -3.186
+"p_off": 3.242,
+"p_def": -1.431,
+"lineup_adj": -1.734
 }
 },
 "stars_out": [],
@@ -1742,7 +1743,7 @@
 "id": "4701233",
 "name": "Craig Porter Jr.",
 "min": 17.0,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "5023693",
