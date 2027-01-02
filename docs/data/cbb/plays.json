@@ -2726,8 +2726,52 @@
     "1H: Under by 14.5 (44 pts vs 58.5)",
     "2H O/U: C Connecticut 4-6, Chicago St 3-8"
    ]
+  },
+  {
+   "id": "401917912",
+   "date": "2027-01-02T19:00Z",
+   "game": "West Georgia @ Bellarmine",
+   "away_id": "2698",
+   "home_id": "91",
+   "half": "West Georgia 26, Bellarmine 38",
+   "posted": "2027-01-02T20:03+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "91",
+   "pick": "Bellarmine 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Bellarmine covered by 10.5 (West Georgia 26, Bellarmine 38, West Georgia +1.5)",
+    "2H ATS: Bellarmine 7-3, West Georgia 3-8"
+   ]
+  },
+  {
+   "id": "401917912",
+   "date": "2027-01-02T19:00Z",
+   "game": "West Georgia @ Bellarmine",
+   "away_id": "2698",
+   "home_id": "91",
+   "half": "West Georgia 26, Bellarmine 38",
+   "posted": "2027-01-02T20:03+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 3.5 (64 pts vs 67.5)",
+    "2H O/U: West Georgia 6-4, Bellarmine 4-2"
+   ]
   }
  ],
- "updated": "2027-01-02T20:00+00:00",
+ "updated": "2027-01-02T20:03+00:00",
  "season": 2026
 }
