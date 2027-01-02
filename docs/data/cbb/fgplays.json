@@ -5305,9 +5305,92 @@
    "why": [
     "Model: Hofstra -0.4 \u00b7 Market: Stony Brook -5 \u00b7 Difference 5.4"
    ]
+  },
+  {
+   "id": "401917976",
+   "date": "2027-01-03T00:00Z",
+   "game": "Jacksonville @ Abilene Chrstn",
+   "away_id": "294",
+   "home_id": "2000",
+   "posted": "2027-01-02T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -2.1,
+   "model_total": 151.07,
+   "market": "total",
+   "side": "over",
+   "line": 144.0,
+   "pick": "Over 144",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 151.1 \u00b7 Market 144 \u00b7 Difference 7.1"
+   ]
+  },
+  {
+   "id": "401917599",
+   "date": "2027-01-03T00:00Z",
+   "game": "Denver @ San Francisco",
+   "away_id": "2172",
+   "home_id": "2539",
+   "posted": "2027-01-02T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.4,
+   "model_total": 142.18,
+   "market": "total",
+   "side": "under",
+   "line": 137.5,
+   "pick": "Under 137.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 142.2 \u00b7 Market 137.5 \u00b7 Difference 4.7",
+    "O/U this season: Denver 5-9, San Francisco 5-9"
+   ]
+  },
+  {
+   "id": "401917597",
+   "date": "2027-01-03T00:00Z",
+   "game": "Santa Clara @ Pacific",
+   "away_id": "2541",
+   "home_id": "279",
+   "posted": "2027-01-02T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 4.6,
+   "model_total": 152.49,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2541",
+   "line": -7.5,
+   "pick": "Santa Clara -7.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Santa Clara -4.6 \u00b7 Market: Santa Clara -7.5 \u00b7 Difference 2.9",
+    "ATS this season: Santa Clara 9-5, Pacific 5-8"
+   ]
+  },
+  {
+   "id": "401905216",
+   "date": "2027-01-03T00:00Z",
+   "game": "Northeastern @ UNC Wilmington",
+   "away_id": "111",
+   "home_id": "350",
+   "posted": "2027-01-02T19:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -12.4,
+   "model_total": 164.68,
+   "market": "total",
+   "side": "over",
+   "line": 156.5,
+   "pick": "Over 156.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 164.7 \u00b7 Market 156.5 \u00b7 Difference 8.2"
+   ]
   }
  ],
- "updated": "2027-01-02T18:57+00:00",
+ "updated": "2027-01-02T19:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

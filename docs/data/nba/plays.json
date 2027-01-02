@@ -562,8 +562,54 @@
    "h2_line": 11,
    "final": "114-104",
    "result": 1
+  },
+  {
+   "id": "401910241",
+   "date": "2027-01-02T18:00Z",
+   "game": "Cavaliers @ Hornets",
+   "away_id": "5",
+   "home_id": "30",
+   "half": "Cavaliers 57, Hornets 49",
+   "posted": "2027-01-02T19:00+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "30",
+   "pick": "Hornets 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Cavaliers covered by 7.5 (Cavaliers 57, Hornets 49, Cavaliers -0.5)",
+    "Table \"Cover by 7.5\": 153-191, +22.7u \u2192 fade",
+    "2H ATS: Cavaliers 17-15, Hornets 16-16"
+   ]
+  },
+  {
+   "id": "401910241",
+   "date": "2027-01-02T18:00Z",
+   "game": "Cavaliers @ Hornets",
+   "away_id": "5",
+   "home_id": "30",
+   "half": "Cavaliers 57, Hornets 49",
+   "posted": "2027-01-02T19:00+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 0.5 (106 pts vs 105.5)",
+    "Table \"Over by 0.5\": O 97 - U 115, +8.3u",
+    "2H O/U: Cavaliers 18-15, Hornets 14-16"
+   ]
   }
  ],
- "updated": "2027-01-02T18:57+00:00",
+ "updated": "2027-01-02T19:00+00:00",
  "season": 2026
 }
