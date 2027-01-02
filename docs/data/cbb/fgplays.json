@@ -3550,7 +3550,7 @@
    "away_id": "59",
    "home_id": "183",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -14.6,
    "model_total": 153.74,
@@ -3563,7 +3563,9 @@
    "why": [
     "Model: Syracuse -14.6 \u00b7 Market: Syracuse -16.5 \u00b7 Difference 1.9",
     "ATS this season: Georgia Tech 6-8, Syracuse 8-6"
-   ]
+   ],
+   "result": -1.1,
+   "final": "61-69"
   },
   {
    "id": "401918105",
@@ -3572,7 +3574,7 @@
    "away_id": "59",
    "home_id": "183",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -14.6,
    "model_total": 153.74,
@@ -3583,7 +3585,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 153.7 \u00b7 Market 147.5 \u00b7 Difference 6.2"
-   ]
+   ],
+   "result": -1.1,
+   "final": "61-69"
   },
   {
    "id": "401905219",
@@ -5400,7 +5404,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T19:19+00:00",
+ "updated": "2027-01-02T19:21+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
