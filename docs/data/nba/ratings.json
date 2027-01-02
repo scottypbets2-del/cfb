@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:26+00:00",
+"updated": "2027-01-02T19:41+00:00",
 "date": "2027-01-02",
 "hca": 1.202,
 "b2b": 3.517,
@@ -29,7 +29,7 @@
 "t34": -0.729,
 "level_adj": -2.503
 },
-"injured_listed": 130,
+"injured_listed": 131,
 "teams": [
 {
 "id": "2",
@@ -2274,9 +2274,9 @@
 "rating": -1.01,
 "off": 0.86,
 "def": -1.45,
-"p_off": 0.5,
-"p_def": -0.05,
-"lineup_adj": -1.99,
+"p_off": 1.0,
+"p_def": -0.62,
+"lineup_adj": -4.68,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -2290,7 +2290,7 @@
 "id": "3149673",
 "name": "Pascal Siakam",
 "min": 30.8,
-"status": null
+"status": "Out"
 },
 {
 "id": "4396909",
