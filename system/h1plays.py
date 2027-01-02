@@ -18,11 +18,13 @@ GAP, WINDOW_MIN, UNITS = 2, 300, 1
 NOW = dt.datetime.now(dt.timezone.utc)
 ORDER = ("betonlineag", "betus", "pinnacle")
 SPORTNAME = os.environ.get("SPORT", "cfb")
-CBB = SPORTNAME == "cbb"                               # SPORT=cbb: the same rule for college basketball
+CBB = SPORTNAME == "cbb"                               # SPORT=cbb: the same rule for college basketball, but 3+ games (from Jan 2 2027)
 NBA = SPORTNAME == "nba"                               # SPORT=nba: 3+ games over/under .500 (not 2), 60 minutes before tip
 BB = CBB or NBA
 if NBA:
     GAP, WINDOW_MIN = 3, 60
+if CBB:
+    GAP = 3                                            # Jan 2 2027 (the user's call): 3+ games over/under .500, same as the NBA; still 5 hours before tip
 D = os.path.join(ROOT, "docs", "data", SPORTNAME) if BB else os.path.join(ROOT, "docs", "data")
 OUT = os.path.join(D, "h1plays.json")
 TEAMS = os.path.join(D, "teams")
