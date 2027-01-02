@@ -762,9 +762,30 @@
     "Model total 219.7 \u00b7 Market 218.5 \u00b7 Difference 1.2",
     "O/U this season: Clippers 15-17, Raptors 15-17"
    ]
+  },
+  {
+   "stars_out": [],
+   "id": "401910238",
+   "date": "2027-01-02T01:00Z",
+   "game": "76ers @ Bucks",
+   "away_id": "20",
+   "home_id": "15",
+   "posted": "2027-01-02T00:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 8.6,
+   "model_total": 221.59,
+   "market": "total",
+   "side": "under",
+   "line": 230.0,
+   "pick": "Under 230",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 221.6 \u00b7 Market 230 \u00b7 Difference 8.4"
+   ]
   }
  ],
- "updated": "2027-01-01T23:58+00:00",
+ "updated": "2027-01-02T00:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
