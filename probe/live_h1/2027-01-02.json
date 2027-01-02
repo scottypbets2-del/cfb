@@ -13103,7 +13103,106 @@
   "away": "California Golden Bears",
   "home": "Duke Blue Devils",
   "kickoff": "2027-01-02T19:15:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T18:44:38+00:00",
+    "mins_to_ko": 30.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -105
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:44:05Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -110
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:44:00Z",
+      "total": {
+       "Over": [
+        69.5,
+        -110
+       ],
+       "Under": [
+        69.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -110
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -108
+       ]
+      },
+      "updated": "2027-01-02T18:44:01Z",
+      "total": {
+       "Over": [
+        69.5,
+        -108
+       ],
+       "Under": [
+        69.5,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "California Golden Bears": [
+        10.0,
+        -105
+       ],
+       "Duke Blue Devils": [
+        -10.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:43:59Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "43a86cff0e52568723c063b52ae4f333": {
   "sport": "basketball_ncaab",
