@@ -3590,7 +3590,7 @@
    "away_id": "119",
    "home_id": "2097",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -1.6,
    "model_total": 145.36,
@@ -3603,7 +3603,9 @@
    "why": [
     "Model: Campbell -1.6 \u00b7 Market: Campbell -2.5 \u00b7 Difference 0.9",
     "ATS this season: Towson 5-7, Campbell 9-6"
-   ]
+   ],
+   "result": 1.0,
+   "final": "69-73"
   },
   {
    "id": "401921898",
@@ -5394,7 +5396,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T19:15+00:00",
+ "updated": "2027-01-02T19:17+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
