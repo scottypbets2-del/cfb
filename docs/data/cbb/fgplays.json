@@ -4970,9 +4970,29 @@
    "why": [
     "Model total 151.4 \u00b7 Market 143.5 \u00b7 Difference 7.9"
    ]
+  },
+  {
+   "id": "401927219",
+   "date": "2027-01-02T21:30Z",
+   "game": "George Mason @ Rhode Island",
+   "away_id": "2244",
+   "home_id": "227",
+   "posted": "2027-01-02T17:12+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 1.0,
+   "model_total": 143.42,
+   "market": "total",
+   "side": "over",
+   "line": 137.5,
+   "pick": "Over 137.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 143.4 \u00b7 Market 137.5 \u00b7 Difference 5.9"
+   ]
   }
  ],
- "updated": "2027-01-02T17:09+00:00",
+ "updated": "2027-01-02T17:12+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

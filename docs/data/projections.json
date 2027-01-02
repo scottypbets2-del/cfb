@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T16:39+00:00",
+"updated": "2027-01-02T17:11+00:00",
 "season": 2026,
 "sources_file": "sources_2027-01-02.json",
 "sources_asof": {
@@ -30,39 +30,6 @@
 "od_sp_w": 0.7
 },
 "games": [
-{
-"id": "401874432",
-"date": "2027-01-02T17:00Z",
-"neutral": true,
-"note": "Ethos Citrus Bowl",
-"venue": "Camping World Stadium",
-"away": {
-"id": "201",
-"short": "Oklahoma",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png"
-},
-"home": {
-"id": "275",
-"short": "Wisconsin",
-"level": "FBS",
-"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png"
-},
-"matchup": "FBS vs FBS",
-"model": {
-"home_spread": 0.33,
-"total": 39.29,
-"home_score": 19.48,
-"away_score": 19.81
-},
-"flags": [],
-"market": {
-"home_spread": -3.0,
-"total": 39.0
-},
-"edge_spread": -3.33,
-"edge_total": 0.29
-},
 {
 "id": "401874321",
 "date": "2027-01-02T21:00Z",
