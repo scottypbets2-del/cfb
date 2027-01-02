@@ -14,6 +14,16 @@ sync() {
   git rebase --abort 2>/dev/null; git merge --abort 2>/dev/null
   if git ls-files -u | grep -q .; then git reset -q --hard HEAD; fi      # recover from an earlier failed merge
   for f in $LOOPFILES; do [ -e "$f" ] && git add "$f" 2>/dev/null; done
+  # never save a damaged file: anything staged that is not valid JSON goes back to the last good version
+  git diff --cached --name-only -- '*.json' | python -c "
+import json,sys,subprocess
+for f in sys.stdin.read().split('\n'):
+    if not f: continue
+    try: json.load(open(f))
+    except FileNotFoundError: pass
+    except Exception:
+        print('SYNC: bad JSON not saved:', f); subprocess.run(['git','reset','-q','HEAD','--',f]); subprocess.run(['git','checkout','-q','--',f],stderr=subprocess.DEVNULL)
+"
   git diff --cached --quiet || git commit -qm "Live update"
   git checkout -q -- . 2>/dev/null
   local out
