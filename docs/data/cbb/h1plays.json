@@ -993,9 +993,81 @@
    "line": 63.0,
    "result": 0,
    "final": "Half 32-31"
+  },
+  {
+   "id": "401922772",
+   "date": "2027-01-02T17:00Z",
+   "game": "Kansas St @ Baylor",
+   "away_id": "2306",
+   "home_id": "239",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Kansas St 5-8, Baylor 3-6",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401921893",
+   "date": "2027-01-02T17:00Z",
+   "game": "Ohio State @ Iowa",
+   "away_id": "194",
+   "home_id": "2294",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Ohio State 5-7, Iowa 5-8",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401920585",
+   "date": "2027-01-02T17:00Z",
+   "game": "Seton Hall @ Xavier",
+   "away_id": "2550",
+   "home_id": "2752",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Seton Hall 5-9, Xavier 4-10",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401913273",
+   "date": "2027-01-02T17:00Z",
+   "game": "New Hampshire @ UMass Lowell",
+   "away_id": "160",
+   "home_id": "2349",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: New Hampshire 5-7, UMass Lowell 4-6",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T11:58+00:00",
+ "updated": "2027-01-02T12:00+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

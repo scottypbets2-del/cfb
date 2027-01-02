@@ -643,9 +643,30 @@
    ],
    "result": 1.0,
    "final": "28-31"
+  },
+  {
+   "id": "401874432",
+   "date": "2027-01-02T17:00Z",
+   "game": "Oklahoma vs Wisconsin",
+   "away_id": "201",
+   "home_id": "275",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 0.3,
+   "model_total": 39.29,
+   "market": "total",
+   "side": "under",
+   "line": 38.5,
+   "pick": "Under 38.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 39.3 \u00b7 Market 38.5 \u00b7 Difference 0.8",
+    "O/U this season: Oklahoma 4-8, Wisconsin 4-7"
+   ]
   }
  ],
- "updated": "2027-01-02T11:58+00:00",
+ "updated": "2027-01-02T12:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

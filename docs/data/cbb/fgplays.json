@@ -3473,9 +3473,136 @@
    ],
    "result": 1.0,
    "final": "87-67"
+  },
+  {
+   "id": "401922774",
+   "date": "2027-01-02T17:00Z",
+   "game": "Texas Tech @ Cincinnati",
+   "away_id": "2641",
+   "home_id": "2132",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.2,
+   "model_total": 142.46,
+   "market": "total",
+   "side": "under",
+   "line": 138.5,
+   "pick": "Under 138.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 142.5 \u00b7 Market 138.5 \u00b7 Difference 4.0",
+    "O/U this season: Texas Tech 2-11, Cincinnati 5-9"
+   ]
+  },
+  {
+   "id": "401921893",
+   "date": "2027-01-02T17:00Z",
+   "game": "Ohio State @ Iowa",
+   "away_id": "194",
+   "home_id": "2294",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -1.4,
+   "model_total": 154.1,
+   "market": "total",
+   "side": "over",
+   "line": 142.0,
+   "pick": "Over 142",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 154.1 \u00b7 Market 142 \u00b7 Difference 12.1"
+   ]
+  },
+  {
+   "id": "401920585",
+   "date": "2027-01-02T17:00Z",
+   "game": "Seton Hall @ Xavier",
+   "away_id": "2550",
+   "home_id": "2752",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.2,
+   "model_total": 143.54,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2550",
+   "line": 7.5,
+   "pick": "Seton Hall +7.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Xavier -4.2 \u00b7 Market: Xavier -7.5 \u00b7 Difference 3.3",
+    "ATS this season: Seton Hall 11-4, Xavier 6-9"
+   ]
+  },
+  {
+   "id": "401918105",
+   "date": "2027-01-02T17:00Z",
+   "game": "Georgia Tech @ Syracuse",
+   "away_id": "59",
+   "home_id": "183",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.6,
+   "model_total": 153.74,
+   "market": "spread",
+   "side": "home",
+   "team_id": "183",
+   "line": -16.5,
+   "pick": "Syracuse -16.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Syracuse -14.6 \u00b7 Market: Syracuse -16.5 \u00b7 Difference 1.9",
+    "ATS this season: Georgia Tech 6-8, Syracuse 8-6"
+   ]
+  },
+  {
+   "id": "401918105",
+   "date": "2027-01-02T17:00Z",
+   "game": "Georgia Tech @ Syracuse",
+   "away_id": "59",
+   "home_id": "183",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.6,
+   "model_total": 153.74,
+   "market": "total",
+   "side": "over",
+   "line": 147.5,
+   "pick": "Over 147.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 153.7 \u00b7 Market 147.5 \u00b7 Difference 6.2"
+   ]
+  },
+  {
+   "id": "401905219",
+   "date": "2027-01-02T17:00Z",
+   "game": "Towson @ Campbell",
+   "away_id": "119",
+   "home_id": "2097",
+   "posted": "2027-01-02T12:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.6,
+   "model_total": 145.36,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2097",
+   "line": -2.5,
+   "pick": "Campbell -2.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Campbell -1.6 \u00b7 Market: Campbell -2.5 \u00b7 Difference 0.9",
+    "ATS this season: Towson 5-7, Campbell 9-6"
+   ]
   }
  ],
- "updated": "2027-01-02T11:58+00:00",
+ "updated": "2027-01-02T12:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
