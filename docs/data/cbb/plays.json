@@ -2343,8 +2343,31 @@
     "Table \"Over by 13\": O 213 - U 186, +8.4u",
     "2H O/U: Georgia 4-7, Ole Miss 8-5"
    ]
+  },
+  {
+   "id": "401922776",
+   "date": "2027-01-02T18:30Z",
+   "game": "West Virginia @ Kansas",
+   "away_id": "277",
+   "home_id": "2305",
+   "half": "West Virginia 31, Kansas 46",
+   "posted": "2027-01-02T19:34+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2305",
+   "pick": "Kansas 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Kansas covered by 10 (West Virginia 31, Kansas 46, West Virginia +5)",
+    "Table \"Cover by 10\": 504-446, +13.4u \u2192 ride",
+    "2H ATS: Kansas 9-5, West Virginia 9-5"
+   ]
   }
  ],
- "updated": "2027-01-02T19:32+00:00",
+ "updated": "2027-01-02T19:34+00:00",
  "season": 2026
 }
