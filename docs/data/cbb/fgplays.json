@@ -3707,7 +3707,7 @@
    "away_id": "2142",
    "home_id": "322",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 4.5,
    "model_total": 144.0,
@@ -3720,7 +3720,9 @@
    "why": [
     "Model: Colgate -4.5 \u00b7 Market: Colgate -4 \u00b7 Difference 0.5",
     "ATS this season: Colgate 8-5, Lafayette 5-8"
-   ]
+   ],
+   "result": 1.0,
+   "final": "69-63"
   },
   {
    "id": "401918104",
@@ -5404,9 +5406,29 @@
    "why": [
     "Model total 164.7 \u00b7 Market 156.5 \u00b7 Difference 8.2"
    ]
+  },
+  {
+   "id": "401902310",
+   "date": "2027-01-02T23:00Z",
+   "game": "Florida @ Texas",
+   "away_id": "57",
+   "home_id": "251",
+   "posted": "2027-01-02T19:54+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.3,
+   "model_total": 156.66,
+   "market": "total",
+   "side": "over",
+   "line": 151.5,
+   "pick": "Over 151.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 156.7 \u00b7 Market 151.5 \u00b7 Difference 5.2"
+   ]
   }
  ],
- "updated": "2027-01-02T19:52+00:00",
+ "updated": "2027-01-02T19:54+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

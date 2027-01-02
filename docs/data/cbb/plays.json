@@ -2455,8 +2455,145 @@
     "1H: Temple covered by 8.5 (UTSA 24, Temple 38, UTSA +5.5)",
     "2H ATS: Temple 9-5, UTSA 3-8"
    ]
+  },
+  {
+   "id": "401925904",
+   "date": "2027-01-02T19:00Z",
+   "game": "NC Central @ Norfolk St",
+   "away_id": "2428",
+   "home_id": "2450",
+   "half": "NC Central 37, Norfolk St 30",
+   "posted": "2027-01-02T19:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2428",
+   "pick": "NC Central 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: NC Central covered by 10.5 (NC Central 37, Norfolk St 30, NC Central +3.5)",
+    "2H ATS: NC Central 5-3, Norfolk St 4-10"
+   ]
+  },
+  {
+   "id": "401922238",
+   "date": "2027-01-02T19:00Z",
+   "game": "E Kentucky @ Queens",
+   "away_id": "2198",
+   "home_id": "2511",
+   "half": "E Kentucky 44, Queens 53",
+   "posted": "2027-01-02T19:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 16.5 (97 pts vs 80.5)",
+    "Table \"Over by 16.5\": O 114 - U 90, +15.0u",
+    "2H O/U: E Kentucky 3-6, Queens 7-8"
+   ]
+  },
+  {
+   "id": "401917961",
+   "date": "2027-01-02T19:00Z",
+   "game": "Austin Peay @ West Florida",
+   "away_id": "2046",
+   "home_id": "2697",
+   "half": "Austin Peay 48, West Florida 32",
+   "posted": "2027-01-02T19:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 12.5 (80 pts vs 67.5)",
+    "Table \"Over by 12.5\": O 228 - U 185, +24.5u",
+    "2H O/U: Austin Peay 5-5, West Florida 5-4"
+   ]
+  },
+  {
+   "id": "401911968",
+   "date": "2027-01-02T19:00Z",
+   "game": "Troy @ James Madison",
+   "away_id": "2653",
+   "home_id": "256",
+   "half": "Troy 30, James Madison 29",
+   "posted": "2027-01-02T19:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2653",
+   "pick": "Troy 2H",
+   "units": 2,
+   "rules": [
+    "Table",
+    "Team records"
+   ],
+   "why": [
+    "1H: Troy covered by 6.5 (Troy 30, James Madison 29, Troy +5.5)",
+    "Table \"Cover by 6.5\": 800-710, +19.0u \u2192 ride",
+    "2H ATS: Troy 7-5, James Madison 6-8"
+   ]
+  },
+  {
+   "id": "401905221",
+   "date": "2027-01-02T19:00Z",
+   "game": "Elon @ William & Mary",
+   "away_id": "2210",
+   "home_id": "2729",
+   "half": "Elon 41, William & Mary 46",
+   "posted": "2027-01-02T19:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2729",
+   "pick": "William & Mary 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: William & Mary covered by 0.5 (Elon 41, William & Mary 46, Elon +4.5)",
+    "2H ATS: William & Mary 7-3, Elon 5-8"
+   ]
+  },
+  {
+   "id": "401905221",
+   "date": "2027-01-02T19:00Z",
+   "game": "Elon @ William & Mary",
+   "away_id": "2210",
+   "home_id": "2729",
+   "half": "Elon 41, William & Mary 46",
+   "posted": "2027-01-02T19:54+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 10.5 (87 pts vs 76.5)",
+    "Table \"Over by 10.5\": O 294 - U 244, +25.6u",
+    "2H O/U: Elon 6-7, William & Mary 9-2"
+   ]
   }
  ],
- "updated": "2027-01-02T19:52+00:00",
+ "updated": "2027-01-02T19:54+00:00",
  "season": 2026
 }
