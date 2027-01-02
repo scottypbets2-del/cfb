@@ -3526,7 +3526,7 @@
    "away_id": "2550",
    "home_id": "2752",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -4.2,
    "model_total": 143.54,
@@ -3539,7 +3539,9 @@
    "why": [
     "Model: Xavier -4.2 \u00b7 Market: Xavier -7.5 \u00b7 Difference 3.3",
     "ATS this season: Seton Hall 11-4, Xavier 6-9"
-   ]
+   ],
+   "result": 1.0,
+   "final": "85-90"
   },
   {
    "id": "401918105",
@@ -4781,7 +4783,7 @@
    "away_id": "2550",
    "home_id": "2752",
    "posted": "2027-01-02T16:39+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -4.2,
    "model_total": 143.61,
@@ -4792,7 +4794,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 143.6 \u00b7 Market 138.5 \u00b7 Difference 5.1"
-   ]
+   ],
+   "result": 1.0,
+   "final": "85-90"
   },
   {
    "id": "401928364",
@@ -5396,7 +5400,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T19:17+00:00",
+ "updated": "2027-01-02T19:19+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
