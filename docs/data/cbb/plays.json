@@ -2117,8 +2117,30 @@
    "h2_line": 2.5,
    "final": "75-71",
    "result": 1
+  },
+  {
+   "id": "401913273",
+   "date": "2027-01-02T17:00Z",
+   "game": "New Hampshire @ UMass Lowell",
+   "away_id": "160",
+   "home_id": "2349",
+   "half": "New Hampshire 30, UMass Lowell 34",
+   "posted": "2027-01-02T17:46+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2349",
+   "pick": "UMass Lowell 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: UMass Lowell covered by 0.5 (New Hampshire 30, UMass Lowell 34, New Hampshire +3.5)",
+    "2H ATS: UMass Lowell 8-3, New Hampshire 6-8"
+   ]
   }
  ],
- "updated": "2027-01-02T17:43+00:00",
+ "updated": "2027-01-02T17:46+00:00",
  "season": 2026
 }
