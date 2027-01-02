@@ -802,7 +802,7 @@
    "away_id": "6",
    "home_id": "10",
    "posted": "2027-01-02T00:32+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -5.7,
    "model_total": 226.38,
@@ -816,7 +816,9 @@
     "Model: Rockets -5.7 \u00b7 Market: Rockets -13.5 \u00b7 Difference 7.8"
    ],
    "check": "confirmed",
-   "check_note": "Model: Rockets -5.7 \u00b7 Market: Rockets -13.5 \u00b7 Difference 7.8"
+   "check_note": "Model: Rockets -5.7 \u00b7 Market: Rockets -13.5 \u00b7 Difference 7.8",
+   "result": 1.0,
+   "final": "114-104"
   },
   {
    "stars_out": [],
@@ -826,7 +828,7 @@
    "away_id": "6",
    "home_id": "10",
    "posted": "2027-01-02T00:32+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -5.7,
    "model_total": 226.38,
@@ -839,7 +841,9 @@
     "Model total 226.4 \u00b7 Market 219.5 \u00b7 Difference 6.9"
    ],
    "check": "confirmed",
-   "check_note": "Model total 226.4 \u00b7 Market 219.5 \u00b7 Difference 6.9"
+   "check_note": "Model total 226.4 \u00b7 Market 219.5 \u00b7 Difference 6.9",
+   "result": -1.1,
+   "final": "114-104"
   },
   {
    "stars_out": [],
@@ -866,7 +870,7 @@
    "check_note": "Model total 224.6 \u00b7 Market 224.5 \u00b7 Difference 0.1"
   }
  ],
- "updated": "2027-01-02T03:53+00:00",
+ "updated": "2027-01-02T03:55+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
