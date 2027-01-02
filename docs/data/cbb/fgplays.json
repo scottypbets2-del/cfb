@@ -4180,9 +4180,30 @@
    "why": [
     "Model total 139.1 \u00b7 Market 129.5 \u00b7 Difference 9.6"
    ]
+  },
+  {
+   "id": "401918100",
+   "date": "2027-01-02T19:15Z",
+   "game": "California @ Duke",
+   "away_id": "25",
+   "home_id": "150",
+   "posted": "2027-01-02T14:15+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -18.1,
+   "model_total": 147.59,
+   "market": "total",
+   "side": "under",
+   "line": 147.0,
+   "pick": "Under 147",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 147.6 \u00b7 Market 147 \u00b7 Difference 0.6",
+    "O/U this season: California 6-8, Duke 5-9"
+   ]
   }
  ],
- "updated": "2027-01-02T14:13+00:00",
+ "updated": "2027-01-02T14:15+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
