@@ -5608,9 +5608,29 @@
    "why": [
     "Model total 151.3 \u00b7 Market 156.5 \u00b7 Difference 5.2"
    ]
+  },
+  {
+   "id": "401918106",
+   "date": "2027-01-03T01:30Z",
+   "game": "Virginia Tech @ Wake Forest",
+   "away_id": "259",
+   "home_id": "154",
+   "posted": "2027-01-02T20:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.2,
+   "model_total": 156.96,
+   "market": "total",
+   "side": "over",
+   "line": 150.0,
+   "pick": "Over 150",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 157.0 \u00b7 Market 150 \u00b7 Difference 7.0"
+   ]
   }
  ],
- "updated": "2027-01-02T20:29+00:00",
+ "updated": "2027-01-02T20:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
