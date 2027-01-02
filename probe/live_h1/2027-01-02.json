@@ -8235,6 +8235,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Akron Zips": [
+        -5.0,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:45Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Akron Zips": [
+        -5.0,
+        -108
+       ],
+       "Western Michigan Broncos": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:09Z",
+      "total": {
+       "Over": [
+        70.0,
+        -119
+       ],
+       "Under": [
+        70.0,
+        -102
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Akron Zips": [
+        -5.0,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:35Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Akron Zips": [
+        -5.0,
+        -110
+       ],
+       "Western Michigan Broncos": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8261,6 +8359,35 @@
        ]
       },
       "updated": "2027-01-02T18:28:30Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "American Eagles": [
+        -8.5,
+        -120
+       ],
+       "Holy Cross Crusaders": [
+        8.5,
+        100
+       ]
+      },
+      "updated": "2027-01-02T18:30:52Z",
       "total": {
        "Over": [
         68.5,
@@ -8307,6 +8434,35 @@
        "Under": [
         68.5,
         -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Austin Peay Governors": [
+        -0.5,
+        -110
+       ],
+       "West Florida Argonauts": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:11Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
        ]
       }
      }
@@ -8418,6 +8574,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Ball State Cardinals": [
+        4.5,
+        -110
+       ],
+       "Massachusetts Minutemen": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:26Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Ball State Cardinals": [
+        4.5,
+        -111
+       ],
+       "Massachusetts Minutemen": [
+        -4.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T18:31:36Z",
+      "total": {
+       "Over": [
+        67.5,
+        -111
+       ],
+       "Under": [
+        67.5,
+        -109
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Ball State Cardinals": [
+        4.5,
+        -110
+       ],
+       "Massachusetts Minutemen": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Ball State Cardinals": [
+        4.5,
+        -110
+       ],
+       "Massachusetts Minutemen": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:49Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8456,6 +8710,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Binghamton Bearcats": [
+        3.5,
+        -105
+       ],
+       "Vermont Catamounts": [
+        -3.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:34Z",
+      "total": {
+       "Over": [
+        64.5,
+        -115
+       ],
+       "Under": [
+        64.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8482,6 +8765,35 @@
        ]
       },
       "updated": "2027-01-02T18:29:27Z",
+      "total": {
+       "Over": [
+        68.5,
+        -115
+       ],
+       "Under": [
+        68.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Boston Univ. Terriers": [
+        -2.5,
+        -105
+       ],
+       "Lehigh Mountain Hawks": [
+        2.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:30:40Z",
       "total": {
        "Over": [
         68.5,
@@ -8601,6 +8913,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Bowling Green Falcons": [
+        0.0,
+        -110
+       ],
+       "Ohio Bobcats": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:58Z",
+      "total": {
+       "Over": [
+        75.5,
+        -108
+       ],
+       "Under": [
+        75.5,
+        -112
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Bowling Green Falcons": [
+        -0.5,
+        -103
+       ],
+       "Ohio Bobcats": [
+        0.5,
+        -116
+       ]
+      },
+      "updated": "2027-01-02T18:31:25Z",
+      "total": {
+       "Over": [
+        75.5,
+        -105
+       ],
+       "Under": [
+        75.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Bowling Green Falcons": [
+        -0.5,
+        -110
+       ],
+       "Ohio Bobcats": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:26Z",
+      "total": {
+       "Over": [
+        75.0,
+        -115
+       ],
+       "Under": [
+        75.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Bowling Green Falcons": [
+        0.0,
+        -110
+       ],
+       "Ohio Bobcats": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        75.5,
+        -110
+       ],
+       "Under": [
+        75.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8635,6 +9045,35 @@
        "Under": [
         62.5,
         -120
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bucknell Bison": [
+        1.5,
+        -120
+       ],
+       "Navy Midshipmen": [
+        -1.5,
+        100
+       ]
+      },
+      "updated": "2027-01-02T18:30:46Z",
+      "total": {
+       "Over": [
+        61.5,
+        -115
+       ],
+       "Under": [
+        61.5,
+        -105
        ]
       }
      }
@@ -8746,6 +9185,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Buffalo Bulls": [
+        4.0,
+        -115
+       ],
+       "Kent State Golden Flashes": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:55Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Buffalo Bulls": [
+        4.0,
+        -112
+       ],
+       "Kent State Golden Flashes": [
+        -4.0,
+        -106
+       ]
+      },
+      "updated": "2027-01-02T18:30:55Z",
+      "total": {
+       "Over": [
+        67.0,
+        -109
+       ],
+       "Under": [
+        67.0,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Buffalo Bulls": [
+        4.0,
+        -115
+       ],
+       "Kent State Golden Flashes": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:09Z",
+      "total": {
+       "Over": [
+        67.0,
+        -110
+       ],
+       "Under": [
+        67.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Buffalo Bulls": [
+        4.0,
+        -115
+       ],
+       "Kent State Golden Flashes": [
+        -4.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8772,6 +9309,35 @@
        ]
       },
       "updated": "2027-01-02T18:28:43Z",
+      "total": {
+       "Over": [
+        58.5,
+        -110
+       ],
+       "Under": [
+        58.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Central Connecticut St Blue Devils": [
+        -0.5,
+        100
+       ],
+       "Chicago St Cougars": [
+        0.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
       "total": {
        "Over": [
         58.5,
@@ -8891,6 +9457,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -0.5,
+        -110
+       ],
+       "Providence Friars": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:45Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -0.5,
+        -110
+       ],
+       "Providence Friars": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:02Z",
+      "total": {
+       "Over": [
+        66.0,
+        -105
+       ],
+       "Under": [
+        66.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -0.5,
+        -109
+       ],
+       "Providence Friars": [
+        0.5,
+        -109
+       ]
+      },
+      "updated": "2027-01-02T18:30:18Z",
+      "total": {
+       "Over": [
+        66.0,
+        -106
+       ],
+       "Under": [
+        66.0,
+        -114
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "DePaul Blue Demons": [
+        -0.5,
+        -110
+       ],
+       "Providence Friars": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        65.5,
+        -110
+       ],
+       "Under": [
+        65.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -8986,6 +9650,104 @@
        ]
       },
       "updated": "2027-01-02T18:29:06Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Drexel Dragons": [
+        0.0,
+        -110
+       ],
+       "Hampton Pirates": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:45Z",
+      "total": {
+       "Over": [
+        64.0,
+        -112
+       ],
+       "Under": [
+        64.0,
+        -108
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Drexel Dragons": [
+        0.5,
+        -118
+       ],
+       "Hampton Pirates": [
+        -0.5,
+        -101
+       ]
+      },
+      "updated": "2027-01-02T18:31:32Z",
+      "total": {
+       "Over": [
+        64.0,
+        -111
+       ],
+       "Under": [
+        64.0,
+        -109
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Drexel Dragons": [
+        0.5,
+        -120
+       ],
+       "Hampton Pirates": [
+        -0.5,
+        100
+       ]
+      },
+      "updated": "2027-01-02T18:31:19Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Drexel Dragons": [
+        0.0,
+        -110
+       ],
+       "Hampton Pirates": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
       "total": {
        "Over": [
         64.0,
@@ -9105,6 +9867,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "East Carolina Pirates": [
+        4.0,
+        -110
+       ],
+       "UAB Blazers": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:29:45Z",
+      "total": {
+       "Over": [
+        69.5,
+        -105
+       ],
+       "Under": [
+        69.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "East Carolina Pirates": [
+        3.0,
+        -104
+       ],
+       "UAB Blazers": [
+        -3.0,
+        -114
+       ]
+      },
+      "updated": "2027-01-02T18:30:47Z",
+      "total": {
+       "Over": [
+        69.0,
+        -108
+       ],
+       "Under": [
+        69.0,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "East Carolina Pirates": [
+        3.0,
+        -105
+       ],
+       "UAB Blazers": [
+        -3.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:27Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "East Carolina Pirates": [
+        4.0,
+        -110
+       ],
+       "UAB Blazers": [
+        -4.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        69.0,
+        -110
+       ],
+       "Under": [
+        69.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9131,6 +9991,35 @@
        ]
       },
       "updated": "2027-01-02T18:28:43Z",
+      "total": {
+       "Over": [
+        80.5,
+        -105
+       ],
+       "Under": [
+        80.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Eastern Kentucky Colonels": [
+        6.5,
+        -105
+       ],
+       "Queens University Royals": [
+        -6.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:30:58Z",
       "total": {
        "Over": [
         80.5,
@@ -9250,6 +10139,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Eastern Michigan Eagles": [
+        4.5,
+        -110
+       ],
+       "Miami (OH) RedHawks": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:13Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Eastern Michigan Eagles": [
+        4.5,
+        -114
+       ],
+       "Miami (OH) RedHawks": [
+        -4.5,
+        -104
+       ]
+      },
+      "updated": "2027-01-02T18:31:36Z",
+      "total": {
+       "Over": [
+        68.5,
+        -104
+       ],
+       "Under": [
+        68.5,
+        -117
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Eastern Michigan Eagles": [
+        4.5,
+        -115
+       ],
+       "Miami (OH) RedHawks": [
+        -4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:10Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Eastern Michigan Eagles": [
+        4.5,
+        -110
+       ],
+       "Miami (OH) RedHawks": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9345,6 +10332,104 @@
        ]
       },
       "updated": "2027-01-02T18:29:06Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Elon Phoenix": [
+        4.5,
+        -115
+       ],
+       "William & Mary Tribe": [
+        -4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:59Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Elon Phoenix": [
+        4.5,
+        -111
+       ],
+       "William & Mary Tribe": [
+        -4.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T18:30:12Z",
+      "total": {
+       "Over": [
+        76.5,
+        -112
+       ],
+       "Under": [
+        76.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Elon Phoenix": [
+        4.5,
+        -110
+       ],
+       "William & Mary Tribe": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:33Z",
+      "total": {
+       "Over": [
+        76.5,
+        -110
+       ],
+       "Under": [
+        76.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Elon Phoenix": [
+        4.5,
+        -115
+       ],
+       "William & Mary Tribe": [
+        -4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
       "total": {
        "Over": [
         76.5,
@@ -9464,6 +10549,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Evansville Purple Aces": [
+        2.5,
+        -105
+       ],
+       "Northern Iowa Panthers": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:30:42Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Evansville Purple Aces": [
+        3.0,
+        -114
+       ],
+       "Northern Iowa Panthers": [
+        -3.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:57Z",
+      "total": {
+       "Over": [
+        70.5,
+        -112
+       ],
+       "Under": [
+        70.5,
+        -108
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Evansville Purple Aces": [
+        3.0,
+        -115
+       ],
+       "Northern Iowa Panthers": [
+        -3.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:59Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Evansville Purple Aces": [
+        2.5,
+        -105
+       ],
+       "Northern Iowa Panthers": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9559,6 +10742,104 @@
        ]
       },
       "updated": "2027-01-02T18:29:06Z",
+      "total": {
+       "Over": [
+        60.5,
+        -110
+       ],
+       "Under": [
+        60.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Hofstra Pride": [
+        2.5,
+        -105
+       ],
+       "Stony Brook Seawolves": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:23Z",
+      "total": {
+       "Over": [
+        60.5,
+        -110
+       ],
+       "Under": [
+        60.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Hofstra Pride": [
+        2.5,
+        -117
+       ],
+       "Stony Brook Seawolves": [
+        -2.5,
+        -101
+       ]
+      },
+      "updated": "2027-01-02T18:31:34Z",
+      "total": {
+       "Over": [
+        59.5,
+        -116
+       ],
+       "Under": [
+        59.5,
+        -104
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Hofstra Pride": [
+        2.0,
+        -105
+       ],
+       "Stony Brook Seawolves": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:31Z",
+      "total": {
+       "Over": [
+        60.0,
+        -105
+       ],
+       "Under": [
+        60.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Hofstra Pride": [
+        2.5,
+        -105
+       ],
+       "Stony Brook Seawolves": [
+        -2.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
       "total": {
        "Over": [
         60.5,
@@ -9678,6 +10959,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -115
+       ],
+       "USC Trojans": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:50Z",
+      "total": {
+       "Over": [
+        73.0,
+        -110
+       ],
+       "Under": [
+        73.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -110
+       ],
+       "USC Trojans": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:29Z",
+      "total": {
+       "Over": [
+        72.5,
+        -115
+       ],
+       "Under": [
+        72.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -111
+       ],
+       "USC Trojans": [
+        3.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T18:31:42Z",
+      "total": {
+       "Over": [
+        73.0,
+        -105
+       ],
+       "Under": [
+        73.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -115
+       ],
+       "USC Trojans": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        73.0,
+        -110
+       ],
+       "Under": [
+        73.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9773,6 +11152,104 @@
        ]
       },
       "updated": "2027-01-02T18:29:06Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "James Madison Dukes": [
+        -5.5,
+        -105
+       ],
+       "Troy Trojans": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:30:47Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "James Madison Dukes": [
+        -5.5,
+        -105
+       ],
+       "Troy Trojans": [
+        5.5,
+        -113
+       ]
+      },
+      "updated": "2027-01-02T18:31:33Z",
+      "total": {
+       "Over": [
+        68.0,
+        -107
+       ],
+       "Under": [
+        68.0,
+        -113
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "James Madison Dukes": [
+        -5.5,
+        -105
+       ],
+       "Troy Trojans": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:29:31Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "James Madison Dukes": [
+        -5.5,
+        -105
+       ],
+       "Troy Trojans": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
       "total": {
        "Over": [
         68.0,
@@ -9892,6 +11369,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kennesaw St Owls": [
+        -3.0,
+        -110
+       ],
+       "Middle Tennessee Blue Raiders": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:23Z",
+      "total": {
+       "Over": [
+        68.5,
+        -105
+       ],
+       "Under": [
+        68.5,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Kennesaw St Owls": [
+        -3.0,
+        -115
+       ],
+       "Middle Tennessee Blue Raiders": [
+        3.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:18Z",
+      "total": {
+       "Over": [
+        68.0,
+        -115
+       ],
+       "Under": [
+        68.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kennesaw St Owls": [
+        -3.0,
+        -110
+       ],
+       "Middle Tennessee Blue Raiders": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        68.5,
+        -105
+       ],
+       "Under": [
+        68.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kennesaw St Owls": [
+        -3.0,
+        -112
+       ],
+       "Middle Tennessee Blue Raiders": [
+        3.0,
+        -106
+       ]
+      },
+      "updated": "2027-01-02T18:31:43Z",
+      "total": {
+       "Over": [
+        68.5,
+        -105
+       ],
+       "Under": [
+        68.5,
+        -116
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -9987,6 +11562,104 @@
        ]
       },
       "updated": "2027-01-02T18:29:06Z",
+      "total": {
+       "Over": [
+        61.5,
+        -110
+       ],
+       "Under": [
+        61.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        1.5,
+        -110
+       ],
+       "Old Dominion Monarchs": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:04Z",
+      "total": {
+       "Over": [
+        61.5,
+        -110
+       ],
+       "Under": [
+        61.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        1.5,
+        -108
+       ],
+       "Old Dominion Monarchs": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:09Z",
+      "total": {
+       "Over": [
+        62.0,
+        -105
+       ],
+       "Under": [
+        62.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        2.0,
+        -115
+       ],
+       "Old Dominion Monarchs": [
+        -2.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:25Z",
+      "total": {
+       "Over": [
+        61.5,
+        -110
+       ],
+       "Under": [
+        61.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        1.5,
+        -110
+       ],
+       "Old Dominion Monarchs": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
       "total": {
        "Over": [
         61.5,
@@ -10106,6 +11779,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Miami Hurricanes": [
+        -3.0,
+        -105
+       ],
+       "Pittsburgh Panthers": [
+        3.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:30:47Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Miami Hurricanes": [
+        -2.5,
+        -115
+       ],
+       "Pittsburgh Panthers": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:58Z",
+      "total": {
+       "Over": [
+        70.5,
+        -115
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Miami Hurricanes": [
+        -2.5,
+        -112
+       ],
+       "Pittsburgh Panthers": [
+        2.5,
+        -106
+       ]
+      },
+      "updated": "2027-01-02T18:31:24Z",
+      "total": {
+       "Over": [
+        70.5,
+        -114
+       ],
+       "Under": [
+        70.5,
+        -106
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Miami Hurricanes": [
+        -3.0,
+        -105
+       ],
+       "Pittsburgh Panthers": [
+        3.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10213,6 +11984,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Michigan Wolverines": [
+        -8.0,
+        -110
+       ],
+       "Washington Huskies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:43Z",
+      "total": {
+       "Over": [
+        74.5,
+        -110
+       ],
+       "Under": [
+        74.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Michigan Wolverines": [
+        -7.5,
+        -115
+       ],
+       "Washington Huskies": [
+        7.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:42Z",
+      "total": {
+       "Over": [
+        75.0,
+        -105
+       ],
+       "Under": [
+        75.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan Wolverines": [
+        -7.5,
+        -113
+       ],
+       "Washington Huskies": [
+        7.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:02Z",
+      "total": {
+       "Over": [
+        75.0,
+        -107
+       ],
+       "Under": [
+        75.0,
+        -113
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan Wolverines": [
+        -8.0,
+        -110
+       ],
+       "Washington Huskies": [
+        8.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        74.5,
+        -110
+       ],
+       "Under": [
+        74.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10239,6 +12108,35 @@
        ]
       },
       "updated": "2027-01-02T18:28:37Z",
+      "total": {
+       "Over": [
+        67.5,
+        -105
+       ],
+       "Under": [
+        67.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Norfolk St Spartans": [
+        -3.5,
+        -115
+       ],
+       "North Carolina Central Eagles": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:30:53Z",
       "total": {
        "Over": [
         67.5,
@@ -10358,6 +12256,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Oregon Ducks": [
+        -1.0,
+        -110
+       ],
+       "Penn State Nittany Lions": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:38Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oregon Ducks": [
+        -1.0,
+        -110
+       ],
+       "Penn State Nittany Lions": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:53Z",
+      "total": {
+       "Over": [
+        72.0,
+        -115
+       ],
+       "Under": [
+        72.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oregon Ducks": [
+        -1.0,
+        -108
+       ],
+       "Penn State Nittany Lions": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:01Z",
+      "total": {
+       "Over": [
+        72.5,
+        -108
+       ],
+       "Under": [
+        72.5,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Oregon Ducks": [
+        -1.0,
+        -110
+       ],
+       "Penn State Nittany Lions": [
+        1.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10396,6 +12392,35 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Stetson Hatters": [
+        -0.5,
+        -115
+       ],
+       "UT-Arlington Mavericks": [
+        0.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:31:16Z",
+      "total": {
+       "Over": [
+        73.5,
+        -105
+       ],
+       "Under": [
+        73.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10422,6 +12447,35 @@
        ]
       },
       "updated": "2027-01-02T18:28:33Z",
+      "total": {
+       "Over": [
+        59.5,
+        -110
+       ],
+       "Under": [
+        59.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Stonehill Skyhawks": [
+        -0.5,
+        -120
+       ],
+       "Wagner Seahawks": [
+        0.5,
+        100
+       ]
+      },
+      "updated": "2027-01-02T18:30:48Z",
       "total": {
        "Over": [
         59.5,
@@ -10541,6 +12595,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Temple Owls": [
+        -6.0,
+        -105
+       ],
+       "UTSA Roadrunners": [
+        6.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:31:39Z",
+      "total": {
+       "Over": [
+        71.5,
+        -105
+       ],
+       "Under": [
+        71.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Temple Owls": [
+        -5.5,
+        -116
+       ],
+       "UTSA Roadrunners": [
+        5.5,
+        -103
+       ]
+      },
+      "updated": "2027-01-02T18:31:25Z",
+      "total": {
+       "Over": [
+        71.0,
+        -109
+       ],
+       "Under": [
+        71.0,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Temple Owls": [
+        -5.5,
+        -110
+       ],
+       "UTSA Roadrunners": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:01Z",
+      "total": {
+       "Over": [
+        71.0,
+        -105
+       ],
+       "Under": [
+        71.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Temple Owls": [
+        -5.5,
+        -110
+       ],
+       "UTSA Roadrunners": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
+      "total": {
+       "Over": [
+        71.5,
+        -105
+       ],
+       "Under": [
+        71.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -10636,6 +12788,104 @@
        ]
       },
       "updated": "2027-01-02T18:29:06Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "UNC Greensboro Spartans": [
+        0.0,
+        -110
+       ],
+       "Wofford Terriers": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:02Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "UNC Greensboro Spartans": [
+        -0.5,
+        -109
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -109
+       ]
+      },
+      "updated": "2027-01-02T18:31:04Z",
+      "total": {
+       "Over": [
+        70.5,
+        -114
+       ],
+       "Under": [
+        70.5,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "UNC Greensboro Spartans": [
+        -0.5,
+        -110
+       ],
+       "Wofford Terriers": [
+        0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:30:51Z",
+      "total": {
+       "Over": [
+        70.5,
+        -115
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "UNC Greensboro Spartans": [
+        0.0,
+        -110
+       ],
+       "Wofford Terriers": [
+        0.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:00Z",
       "total": {
        "Over": [
         71.0,
@@ -11917,6 +14167,35 @@
        ]
       },
       "updated": "2027-01-02T18:28:35Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T18:31:42+00:00",
+    "mins_to_ko": 28.3,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Bellarmine Knights": [
+        -0.5,
+        -120
+       ],
+       "West Georgia Wolves": [
+        0.5,
+        100
+       ]
+      },
+      "updated": "2027-01-02T18:30:49Z",
       "total": {
        "Over": [
         67.5,
