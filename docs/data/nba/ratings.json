@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T02:42+00:00",
+"updated": "2027-01-02T02:57+00:00",
 "date": "2027-01-01",
 "hca": 1.184,
 "b2b": 3.133,
@@ -29,7 +29,7 @@
 "t34": -0.609,
 "level_adj": -2.389
 },
-"injured_listed": 133,
+"injured_listed": 132,
 "teams": [
 {
 "id": "2",
@@ -145,17 +145,32 @@
 "rating": 9.63,
 "off": 1.6,
 "def": 7.92,
-"p_off": 1.27,
-"p_def": 11.72,
-"lineup_adj": -0.52,
-"gtd": null,
+"p_off": 0.92,
+"p_def": 11.24,
+"lineup_adj": -0.66,
+"gtd": {
+"players": [
+"Stephon Castle",
+"Julian Champagnie"
+],
+"in": {
+"p_off": 0.641,
+"p_def": 10.864,
+"lineup_adj": -0.77
+},
+"out": {
+"p_off": 1.274,
+"p_def": 11.719,
+"lineup_adj": -0.522
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "4845367",
 "name": "Stephon Castle",
 "min": 32.5,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5104157",
@@ -179,7 +194,7 @@
 "id": "4592479",
 "name": "Julian Champagnie",
 "min": 30.2,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "6440",
@@ -2242,24 +2257,10 @@
 "rating": -1.1,
 "off": -1.87,
 "def": 1.16,
-"p_off": -2.49,
-"p_def": 1.01,
-"lineup_adj": -0.4,
-"gtd": {
-"players": [
-"Collin Murray-Boyles"
-],
-"in": {
 "p_off": -2.52,
-"p_def": 1.186,
-"lineup_adj": -0.16
-},
-"out": {
-"p_off": -2.462,
-"p_def": 0.824,
-"lineup_adj": -0.669
-}
-},
+"p_def": 1.19,
+"lineup_adj": -0.16,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -2290,7 +2291,7 @@
 "id": "5093267",
 "name": "Collin Murray-Boyles",
 "min": 27.0,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4432241",
@@ -2688,10 +2689,24 @@
 "rating": -5.99,
 "off": -2.12,
 "def": -3.54,
-"p_off": -1.61,
+"p_off": -1.56,
+"p_def": -1.87,
+"lineup_adj": -2.33,
+"gtd": {
+"players": [
+"Will Riley"
+],
+"in": {
+"p_off": -1.518,
+"p_def": -2.116,
+"lineup_adj": -1.797
+},
+"out": {
+"p_off": -1.612,
 "p_def": -1.6,
-"lineup_adj": -2.91,
-"gtd": null,
+"lineup_adj": -2.909
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2734,7 +2749,7 @@
 "id": "5144126",
 "name": "Will Riley",
 "min": 20.1,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5238230",
