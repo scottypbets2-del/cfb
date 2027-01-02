@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T02:12+00:00",
+"updated": "2027-01-02T02:27+00:00",
 "date": "2027-01-01",
 "hca": 1.184,
 "b2b": 3.133,
@@ -29,7 +29,7 @@
 "t34": -0.609,
 "level_adj": -2.389
 },
-"injured_listed": 130,
+"injured_listed": 131,
 "teams": [
 {
 "id": "2",
@@ -339,10 +339,24 @@
 "rating": 4.1,
 "off": -0.82,
 "def": 4.49,
-"p_off": -0.57,
-"p_def": 6.78,
-"lineup_adj": 1.95,
-"gtd": null,
+"p_off": -0.76,
+"p_def": 6.63,
+"lineup_adj": 1.38,
+"gtd": {
+"players": [
+"Paul Reed"
+],
+"in": {
+"p_off": -0.571,
+"p_def": 6.782,
+"lineup_adj": 1.948
+},
+"out": {
+"p_off": -0.958,
+"p_def": 6.469,
+"lineup_adj": 0.763
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -385,7 +399,7 @@
 "id": "4278562",
 "name": "Paul Reed",
 "min": 22.5,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "4683771",
