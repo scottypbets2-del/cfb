@@ -777,7 +777,7 @@
    "away_id": "20",
    "home_id": "15",
    "posted": "2027-01-02T00:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": 8.6,
    "model_total": 221.59,
@@ -790,7 +790,9 @@
     "Model total 221.6 \u00b7 Market 230 \u00b7 Difference 8.4"
    ],
    "check": "confirmed",
-   "check_note": "Model total 221.6 \u00b7 Market 230 \u00b7 Difference 8.4"
+   "check_note": "Model total 221.6 \u00b7 Market 230 \u00b7 Difference 8.4",
+   "result": 1.0,
+   "final": "113-101"
   },
   {
    "stars_out": [],
@@ -864,7 +866,7 @@
    "check_note": "Model total 224.6 \u00b7 Market 224.5 \u00b7 Difference 0.1"
   }
  ],
- "updated": "2027-01-02T03:25+00:00",
+ "updated": "2027-01-02T03:27+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
