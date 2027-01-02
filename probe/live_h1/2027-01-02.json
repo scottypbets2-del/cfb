@@ -15194,6 +15194,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T19:02:15+00:00",
+    "mins_to_ko": 2.7,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -115
+       ],
+       "USC Trojans": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:59:13Z",
+      "total": {
+       "Over": [
+        72.5,
+        -108
+       ],
+       "Under": [
+        72.5,
+        -112
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -110
+       ],
+       "USC Trojans": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T19:01:38Z",
+      "total": {
+       "Over": [
+        72.5,
+        -115
+       ],
+       "Under": [
+        72.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -111
+       ],
+       "USC Trojans": [
+        3.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T19:01:13Z",
+      "total": {
+       "Over": [
+        73.0,
+        -105
+       ],
+       "Under": [
+        73.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Indiana Hoosiers": [
+        -3.5,
+        -115
+       ],
+       "USC Trojans": [
+        3.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:59:41Z",
+      "total": {
+       "Over": [
+        72.5,
+        -110
+       ],
+       "Under": [
+        72.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
