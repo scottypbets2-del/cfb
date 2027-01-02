@@ -70,17 +70,20 @@
    "away_id": "356",
    "home_id": "153",
    "posted": "2026-12-26T16:39+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "153",
-   "pick": "North Carolina 1H",
+   "pick": "North Carolina 1H -6",
    "why": [
     "1st-half ATS this season: Illinois 4-8, North Carolina 8-4",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -6.0,
+   "result": -1.1,
+   "final": "Half 14-7"
   },
   {
    "id": "401874424",
@@ -148,7 +151,7 @@
    "final": "Half 7-8"
   }
  ],
- "updated": "2027-01-02T15:04+00:00",
+ "updated": "2027-01-02T15:06+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
