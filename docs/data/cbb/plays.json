@@ -2185,8 +2185,31 @@
     "Table \"Cover by 4\": 855-743, +37.7u \u2192 ride",
     "2H ATS: Seton Hall 9-6, Xavier 9-6"
    ]
+  },
+  {
+   "id": "401905219",
+   "date": "2027-01-02T17:00Z",
+   "game": "Towson @ Campbell",
+   "away_id": "119",
+   "home_id": "2097",
+   "half": "Towson 38, Campbell 43",
+   "posted": "2027-01-02T18:01+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 14.5 (81 pts vs 66.5)",
+    "Table \"Over by 14.5\": O 162 - U 190, +11.8u",
+    "2H O/U: Towson 4-6, Campbell 8-6"
+   ]
   }
  ],
- "updated": "2027-01-02T17:59+00:00",
+ "updated": "2027-01-02T18:01+00:00",
  "season": 2026
 }

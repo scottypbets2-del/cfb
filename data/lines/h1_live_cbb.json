@@ -3261,5 +3261,31 @@
     "h1_spread": -1.0
    }
   }
+ },
+ "401918105": {
+  "status": "ok",
+  "book": "betonlineag",
+  "h1_total": 69.0,
+  "teams": {
+   "59": {
+    "h1_spread": 9.5
+   },
+   "183": {
+    "h1_spread": -9.5
+   }
+  }
+ },
+ "401905219": {
+  "status": "ok",
+  "book": "betonlineag",
+  "h1_total": 66.5,
+  "teams": {
+   "119": {
+    "h1_spread": 0.5
+   },
+   "2097": {
+    "h1_spread": -0.5
+   }
+  }
  }
 }

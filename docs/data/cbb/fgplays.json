@@ -5030,9 +5030,241 @@
    "why": [
     "Model total 138.9 \u00b7 Market 144 \u00b7 Difference 5.1"
    ]
+  },
+  {
+   "id": "401918102",
+   "date": "2027-01-02T23:00Z",
+   "game": "SMU @ Virginia",
+   "away_id": "2567",
+   "home_id": "258",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.4,
+   "model_total": 152.49,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2567",
+   "line": 13.5,
+   "pick": "SMU +13.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Virginia -11.4 \u00b7 Market: Virginia -13.5 \u00b7 Difference 2.1",
+    "ATS this season: SMU 8-6, Virginia 4-8"
+   ]
+  },
+  {
+   "id": "401918102",
+   "date": "2027-01-02T23:00Z",
+   "game": "SMU @ Virginia",
+   "away_id": "2567",
+   "home_id": "258",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.4,
+   "model_total": 152.49,
+   "market": "total",
+   "side": "over",
+   "line": 146.0,
+   "pick": "Over 146",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 152.5 \u00b7 Market 146 \u00b7 Difference 6.5"
+   ]
+  },
+  {
+   "id": "401921894",
+   "date": "2027-01-02T23:00Z",
+   "game": "UCLA @ Maryland",
+   "away_id": "26",
+   "home_id": "120",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 7.0,
+   "model_total": 153.39,
+   "market": "spread",
+   "side": "away",
+   "team_id": "26",
+   "line": -5.0,
+   "pick": "UCLA -5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: UCLA -7.0 \u00b7 Market: UCLA -5 \u00b7 Difference 2.0",
+    "ATS this season: UCLA 11-3, Maryland 4-10"
+   ]
+  },
+  {
+   "id": "401921894",
+   "date": "2027-01-02T23:00Z",
+   "game": "UCLA @ Maryland",
+   "away_id": "26",
+   "home_id": "120",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 7.0,
+   "model_total": 153.39,
+   "market": "total",
+   "side": "over",
+   "line": 147.0,
+   "pick": "Over 147",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 153.4 \u00b7 Market 147 \u00b7 Difference 6.4"
+   ]
+  },
+  {
+   "id": "401920988",
+   "date": "2027-01-02T23:00Z",
+   "game": "Nicholls @ East Texas A&M",
+   "away_id": "2447",
+   "home_id": "2837",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.5,
+   "model_total": 149.57,
+   "market": "total",
+   "side": "over",
+   "line": 150.0,
+   "pick": "Over 150",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 149.6 \u00b7 Market 150 \u00b7 Difference 0.4",
+    "O/U this season: Nicholls 7-4, East Texas A&M 8-5"
+   ]
+  },
+  {
+   "id": "401918101",
+   "date": "2027-01-02T23:00Z",
+   "game": "Stanford @ Louisville",
+   "away_id": "24",
+   "home_id": "97",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.6,
+   "model_total": 141.74,
+   "market": "total",
+   "side": "under",
+   "line": 142.5,
+   "pick": "Under 142.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 141.7 \u00b7 Market 142.5 \u00b7 Difference 0.8",
+    "O/U this season: Stanford 2-11, Louisville 6-8"
+   ]
+  },
+  {
+   "id": "401913433",
+   "date": "2027-01-02T23:00Z",
+   "game": "N Arizona @ Idaho St",
+   "away_id": "2464",
+   "home_id": "304",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.3,
+   "model_total": 153.43,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2464",
+   "line": -1.5,
+   "pick": "N Arizona -1.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: N Arizona -3.3 \u00b7 Market: N Arizona -1.5 \u00b7 Difference 1.8",
+    "ATS this season: N Arizona 9-2, Idaho St 4-7"
+   ]
+  },
+  {
+   "id": "401913433",
+   "date": "2027-01-02T23:00Z",
+   "game": "N Arizona @ Idaho St",
+   "away_id": "2464",
+   "home_id": "304",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 3.3,
+   "model_total": 153.43,
+   "market": "total",
+   "side": "over",
+   "line": 144.5,
+   "pick": "Over 144.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 153.4 \u00b7 Market 144.5 \u00b7 Difference 8.9",
+    "O/U this season: N Arizona 7-4, Idaho St 8-3"
+   ]
+  },
+  {
+   "id": "401905607",
+   "date": "2027-01-02T23:00Z",
+   "game": "Delaware @ Liberty",
+   "away_id": "48",
+   "home_id": "2335",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.1,
+   "model_total": 153.05,
+   "market": "total",
+   "side": "over",
+   "line": 143.5,
+   "pick": "Over 143.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 153.1 \u00b7 Market 143.5 \u00b7 Difference 9.6"
+   ]
+  },
+  {
+   "id": "401902305",
+   "date": "2027-01-02T23:00Z",
+   "game": "Alabama @ Mississippi St",
+   "away_id": "333",
+   "home_id": "344",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 1.8,
+   "model_total": 163.7,
+   "market": "spread",
+   "side": "home",
+   "team_id": "344",
+   "line": 1.5,
+   "pick": "Mississippi St +1.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Alabama -1.8 \u00b7 Market: Alabama -1.5 \u00b7 Difference 0.3",
+    "ATS this season: Alabama 4-10, Mississippi St 8-5"
+   ]
+  },
+  {
+   "id": "401902305",
+   "date": "2027-01-02T23:00Z",
+   "game": "Alabama @ Mississippi St",
+   "away_id": "333",
+   "home_id": "344",
+   "posted": "2027-01-02T18:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 1.8,
+   "model_total": 163.7,
+   "market": "total",
+   "side": "over",
+   "line": 168.0,
+   "pick": "Over 168",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 163.7 \u00b7 Market 168 \u00b7 Difference 4.3",
+    "O/U this season: Alabama 8-6, Mississippi St 8-6"
+   ]
   }
  ],
- "updated": "2027-01-02T17:59+00:00",
+ "updated": "2027-01-02T18:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
