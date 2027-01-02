@@ -4346,9 +4346,260 @@
     "Model total 151.4 \u00b7 Market 148.5 \u00b7 Difference 2.9",
     "O/U this season: Michigan St 9-5, Nebraska 10-4"
    ]
+  },
+  {
+   "id": "401902306",
+   "date": "2027-01-02T21:00Z",
+   "game": "Kentucky @ Oklahoma",
+   "away_id": "96",
+   "home_id": "201",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 2.0,
+   "model_total": 147.62,
+   "market": "total",
+   "side": "under",
+   "line": 146.0,
+   "pick": "Under 146",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 147.6 \u00b7 Market 146 \u00b7 Difference 1.6",
+    "O/U this season: Kentucky 4-10, Oklahoma 4-10"
+   ]
+  },
+  {
+   "id": "401927222",
+   "date": "2027-01-02T21:00Z",
+   "game": "St Bonaventure @ Saint Louis",
+   "away_id": "179",
+   "home_id": "139",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.4,
+   "model_total": 155.57,
+   "market": "total",
+   "side": "over",
+   "line": 150.5,
+   "pick": "Over 150.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 155.6 \u00b7 Market 150.5 \u00b7 Difference 5.1"
+   ]
+  },
+  {
+   "id": "401927218",
+   "date": "2027-01-02T21:00Z",
+   "game": "Fordham @ La Salle",
+   "away_id": "2230",
+   "home_id": "2325",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": 5.2,
+   "model_total": 155.44,
+   "market": "total",
+   "side": "over",
+   "line": 144.5,
+   "pick": "Over 144.5",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 155.4 \u00b7 Market 144.5 \u00b7 Difference 10.9"
+   ]
+  },
+  {
+   "id": "401925668",
+   "date": "2027-01-02T21:00Z",
+   "game": "Miss Valley St @ Alabama St",
+   "away_id": "2400",
+   "home_id": "2011",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.8,
+   "model_total": 144.06,
+   "market": "total",
+   "side": "over",
+   "line": 134.5,
+   "pick": "Over 134.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 144.1 \u00b7 Market 134.5 \u00b7 Difference 9.6"
+   ]
+  },
+  {
+   "id": "401922775",
+   "date": "2027-01-02T21:00Z",
+   "game": "Utah @ UCF",
+   "away_id": "254",
+   "home_id": "2116",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.5,
+   "model_total": 153.49,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2116",
+   "line": -10.0,
+   "pick": "UCF -10",
+   "system": "System Plays 1",
+   "why": [
+    "Model: UCF -14.5 \u00b7 Market: UCF -10 \u00b7 Difference 4.5",
+    "ATS this season: Utah 3-11, UCF 8-6"
+   ]
+  },
+  {
+   "id": "401918107",
+   "date": "2027-01-02T21:00Z",
+   "game": "North Carolina @ Boston College",
+   "away_id": "153",
+   "home_id": "103",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 2.5,
+   "model_total": 147.63,
+   "market": "total",
+   "side": "under",
+   "line": 144.0,
+   "pick": "Under 144",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 147.6 \u00b7 Market 144 \u00b7 Difference 3.6",
+    "O/U this season: North Carolina 6-8, Boston College 5-9"
+   ]
+  },
+  {
+   "id": "401917397",
+   "date": "2027-01-02T21:00Z",
+   "game": "CSU Northridge @ Utah Valley",
+   "away_id": "2463",
+   "home_id": "3084",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.1,
+   "model_total": 154.1,
+   "market": "total",
+   "side": "under",
+   "line": 159.5,
+   "pick": "Under 159.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 154.1 \u00b7 Market 159.5 \u00b7 Difference 5.4"
+   ]
+  },
+  {
+   "id": "401917395",
+   "date": "2027-01-02T21:00Z",
+   "game": "Santa Barbara @ UC Riverside",
+   "away_id": "2540",
+   "home_id": "27",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 9.8,
+   "model_total": 143.32,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2540",
+   "line": -8.0,
+   "pick": "Santa Barbara -8",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Santa Barbara -9.8 \u00b7 Market: Santa Barbara -8 \u00b7 Difference 1.8",
+    "ATS this season: Santa Barbara 8-3, UC Riverside 3-8"
+   ]
+  },
+  {
+   "id": "401911969",
+   "date": "2027-01-02T21:00Z",
+   "game": "Arkansas St @ Marshall",
+   "away_id": "2032",
+   "home_id": "276",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.8,
+   "model_total": 163.03,
+   "market": "total",
+   "side": "under",
+   "line": 170.0,
+   "pick": "Under 170",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 163.0 \u00b7 Market 170 \u00b7 Difference 7.0"
+   ]
+  },
+  {
+   "id": "401905611",
+   "date": "2027-01-02T21:00Z",
+   "game": "Missouri St @ New Mexico St",
+   "away_id": "2623",
+   "home_id": "166",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.9,
+   "model_total": 135.7,
+   "market": "spread",
+   "side": "home",
+   "team_id": "166",
+   "line": -10.5,
+   "pick": "New Mexico St -10.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: New Mexico St -8.9 \u00b7 Market: New Mexico St -10.5 \u00b7 Difference 1.6",
+    "ATS this season: Missouri St 4-6, New Mexico St 6-4"
+   ]
+  },
+  {
+   "id": "401905611",
+   "date": "2027-01-02T21:00Z",
+   "game": "Missouri St @ New Mexico St",
+   "away_id": "2623",
+   "home_id": "166",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.9,
+   "model_total": 135.7,
+   "market": "total",
+   "side": "under",
+   "line": 137.0,
+   "pick": "Under 137",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 135.7 \u00b7 Market 137 \u00b7 Difference 1.3",
+    "O/U this season: Missouri St 2-8, New Mexico St 4-7"
+   ]
+  },
+  {
+   "id": "401905220",
+   "date": "2027-01-02T21:00Z",
+   "game": "NC A&T @ Charleston",
+   "away_id": "2448",
+   "home_id": "232",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -10.4,
+   "model_total": 158.14,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2448",
+   "line": 12.0,
+   "pick": "NC A&T +12",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Charleston -10.4 \u00b7 Market: Charleston -12 \u00b7 Difference 1.6",
+    "ATS this season: NC A&T 6-4, Charleston 5-7"
+   ]
   }
  ],
- "updated": "2027-01-02T15:59+00:00",
+ "updated": "2027-01-02T16:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -1451,9 +1451,64 @@
     "1st-half ATS this season: FIU 4-7, Sam Houston 7-5",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401921042",
+   "date": "2027-01-02T21:00Z",
+   "game": "Jackson St @ Alcorn St",
+   "away_id": "2296",
+   "home_id": "2016",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Jackson St 3-8, Alcorn St 4-7",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401917395",
+   "date": "2027-01-02T21:00Z",
+   "game": "Santa Barbara @ UC Riverside",
+   "away_id": "2540",
+   "home_id": "27",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Santa Barbara 3-7, UC Riverside 3-8",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401913271",
+   "date": "2027-01-02T21:00Z",
+   "game": "Maine @ Bryant",
+   "away_id": "311",
+   "home_id": "2803",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "311",
+   "pick": "Maine 1H",
+   "why": [
+    "1st-half ATS this season: Maine 9-4, Bryant 5-8",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T15:59+00:00",
+ "updated": "2027-01-02T16:01+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 300,

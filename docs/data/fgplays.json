@@ -664,9 +664,51 @@
     "Model total 39.3 \u00b7 Market 38.5 \u00b7 Difference 0.8",
     "O/U this season: Oklahoma 4-8, Wisconsin 4-7"
    ]
+  },
+  {
+   "id": "401874433",
+   "date": "2027-01-02T21:00Z",
+   "game": "Memphis vs Louisiana Tech",
+   "away_id": "235",
+   "home_id": "2348",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": 2.5,
+   "model_total": 60.9,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2348",
+   "line": 14.0,
+   "pick": "Louisiana Tech +14",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model: Memphis -2.5 \u00b7 Market: Memphis -14 \u00b7 Difference 11.5"
+   ]
+  },
+  {
+   "id": "401874433",
+   "date": "2027-01-02T21:00Z",
+   "game": "Memphis vs Louisiana Tech",
+   "away_id": "235",
+   "home_id": "2348",
+   "posted": "2027-01-02T16:01+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 2.5,
+   "model_total": 60.9,
+   "market": "total",
+   "side": "over",
+   "line": 54.5,
+   "pick": "Over 54.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 60.9 \u00b7 Market 54.5 \u00b7 Difference 6.4",
+    "O/U this season: Memphis 8-4, Louisiana Tech 8-5"
+   ]
   }
  ],
- "updated": "2027-01-02T15:59+00:00",
+ "updated": "2027-01-02T16:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
