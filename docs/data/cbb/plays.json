@@ -1973,7 +1973,7 @@
    "half": "Merrimack 37, Manhattan 28",
    "posted": "2027-01-01T20:41+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2771",
    "pick": "Merrimack 2H",
@@ -1985,7 +1985,10 @@
     "1H: Merrimack covered by 7 (Merrimack 37, Manhattan 28, Merrimack -2)",
     "Table \"Cover by 7\": 676-580, +38.0u \u2192 ride",
     "2H ATS: Merrimack 7-5, Manhattan 7-6"
-   ]
+   ],
+   "h2_line": 0.0,
+   "final": "72-68",
+   "result": -1.1
   },
   {
    "id": "401924032",
@@ -1996,7 +1999,7 @@
    "half": "Gardner-Webb 42, Winthrop 44",
    "posted": "2027-01-01T20:41+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -2008,7 +2011,10 @@
     "1H: Over by 12.5 (86 pts vs 73.5)",
     "Table \"Over by 12.5\": O 228 - U 184, +25.6u",
     "2H O/U: Gardner-Webb 5-5, Winthrop 6-2"
-   ]
+   ],
+   "h2_line": 84.5,
+   "final": "72-90",
+   "result": -1.1
   },
   {
    "id": "401920284",
@@ -2019,7 +2025,7 @@
    "half": "Canisius 28, Marist 33",
    "posted": "2027-01-01T20:41+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -2030,7 +2036,10 @@
    "why": [
     "1H: Under by 1 (61 pts vs 62)",
     "2H O/U: Canisius 8-5, Marist 7-5"
-   ]
+   ],
+   "h2_line": 71,
+   "final": "54-82",
+   "result": 1
   },
   {
    "id": "401921197",
@@ -2041,7 +2050,7 @@
    "half": "Iona 34, Siena 48",
    "posted": "2027-01-01T20:45+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2561",
    "pick": "Siena 2H",
@@ -2053,7 +2062,10 @@
     "1H: Siena covered by 10 (Iona 34, Siena 48, Iona +4)",
     "Table \"Cover by 10\": 503-445, +13.5u \u2192 ride",
     "2H ATS: Siena 9-4, Iona 8-5"
-   ]
+   ],
+   "h2_line": -1,
+   "final": "71-84",
+   "result": -1.1
   },
   {
    "id": "401924033",
@@ -2064,7 +2076,7 @@
    "half": "Presbyterian 29, Radford 36",
    "posted": "2027-01-01T21:45+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2515",
    "pick": "Radford 2H",
@@ -2076,7 +2088,10 @@
     "1H: Radford covered by 6.5 (Presbyterian 29, Radford 36, Presbyterian +0.5)",
     "Table \"Cover by 6.5\": 798-710, +17.0u \u2192 ride",
     "2H ATS: Radford 5-5, Presbyterian 7-4"
-   ]
+   ],
+   "h2_line": 1.5,
+   "final": "69-77",
+   "result": 1
   },
   {
    "id": "401924031",
@@ -2087,7 +2102,7 @@
    "half": "Charleston So 35, Longwood 37",
    "posted": "2027-01-01T22:49+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2127",
    "pick": "Charleston So 2H",
@@ -2098,9 +2113,12 @@
    "why": [
     "1H: Charleston So covered by 0.5 (Charleston So 35, Longwood 37, Charleston So +2.5)",
     "2H ATS: Charleston So 8-5, Longwood 5-7"
-   ]
+   ],
+   "h2_line": 2.5,
+   "final": "75-71",
+   "result": 1
   }
  ],
- "updated": "2027-01-02T14:42+00:00",
+ "updated": "2027-01-02T14:45+00:00",
  "season": 2026
 }

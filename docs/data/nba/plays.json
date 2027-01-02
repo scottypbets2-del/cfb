@@ -521,7 +521,7 @@
    "half": "Magic 54, Pistons 65",
    "posted": "2027-01-02T01:45+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "19",
    "pick": "Magic 2H",
@@ -533,7 +533,10 @@
     "1H: Pistons covered by 7.5 (Magic 54, Pistons 65, Magic +3.5)",
     "Table \"Cover by 7.5\": 152-190, +22.8u \u2192 fade",
     "2H ATS: Pistons 19-13, Magic 15-16"
-   ]
+   ],
+   "h2_line": 0.5,
+   "final": "104-119",
+   "result": -1.1
   },
   {
    "id": "401910239",
@@ -544,7 +547,7 @@
    "half": "Mavericks 64, Rockets 47",
    "posted": "2027-01-02T02:40+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "6",
    "pick": "Mavericks 2H",
@@ -555,9 +558,12 @@
    "why": [
     "1H: Mavericks covered by 25.5 (Mavericks 64, Rockets 47, Mavericks +8.5)",
     "2H ATS: Mavericks 19-11, Rockets 12-19"
-   ]
+   ],
+   "h2_line": 11,
+   "final": "114-104",
+   "result": 1
   }
  ],
- "updated": "2027-01-02T14:42+00:00",
+ "updated": "2027-01-02T14:45+00:00",
  "season": 2026
 }

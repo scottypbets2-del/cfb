@@ -276,7 +276,7 @@
    "half": "Iowa 14, Notre Dame 21",
    "posted": "2027-01-01T18:48+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2294",
    "pick": "Iowa 2H",
@@ -288,7 +288,10 @@
     "1H: Notre Dame covered by 1 (Iowa 14, Notre Dame 21, Iowa +6)",
     "Table \"Cover by 1\": 166-200, +17.4u \u2192 fade",
     "2H ATS: Notre Dame 2-9, Iowa 5-7"
-   ]
+   ],
+   "h2_line": 6.5,
+   "final": "21-34",
+   "result": 1
   },
   {
    "id": "401874320",
@@ -299,7 +302,7 @@
    "half": "Iowa 14, Notre Dame 21",
    "posted": "2027-01-01T18:48+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -310,9 +313,12 @@
    "why": [
     "1H: Over by 12 (35 pts vs 23)",
     "2H O/U: Iowa 5-7, Notre Dame 4-7"
-   ]
+   ],
+   "h2_line": 23.5,
+   "final": "21-34",
+   "result": 1
   }
  ],
- "updated": "2027-01-02T14:42+00:00",
+ "updated": "2027-01-02T14:45+00:00",
  "season": 2026
 }
