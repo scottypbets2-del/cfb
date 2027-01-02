@@ -16,7 +16,21 @@ sync() {
   for f in $LOOPFILES; do [ -e "$f" ] && git add "$f" 2>/dev/null; done
   git diff --cached --quiet || git commit -qm "Live update"
   git checkout -q -- . 2>/dev/null
-  if ! git pull --rebase -X theirs -q 2>/dev/null; then git rebase --abort 2>/dev/null; git fetch -q && git rebase -X theirs -q origin/main 2>/dev/null || { git rebase --abort 2>/dev/null; echo "SYNC FAILED"; }; fi
+  local out
+  out=$(git pull --rebase -X theirs -q 2>&1) && return 0
+  git rebase --abort 2>/dev/null
+  git clean -qfd                                       # a file another job also added (untracked here) blocks the rebase
+  out=$(git pull --rebase -X theirs -q 2>&1) && { echo "SYNC: cleared untracked files"; return 0; }
+  git rebase --abort 2>/dev/null
+  echo "SYNC: rebase failed, rebuilding on origin: $(echo "$out" | head -3 | tr '\n' ' ')"
+  # last resort, cannot stay stuck: take origin as it is and lay the loop's own files on top
+  local tmp; tmp=$(mktemp -d)
+  for f in $LOOPFILES; do [ -e "$f" ] && cp -r --parents "$f" "$tmp"/; done
+  git fetch -q origin main && git reset -q --hard origin/main && git clean -qfd || { echo "SYNC FAILED"; rm -rf "$tmp"; return 1; }
+  cp -r "$tmp"/. . ; rm -rf "$tmp"
+  for f in $LOOPFILES; do [ -e "$f" ] && git add "$f" 2>/dev/null; done
+  git diff --cached --quiet || git commit -qm "Live update"
+  return 0
 }
 sig() { python -c "
 import json,glob
