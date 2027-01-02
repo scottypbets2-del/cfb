@@ -136,6 +136,7 @@ def main():
             json.dump({"slug": slug, "year": y, "matches": store}, open(f, "w"), separators=(",", ":"))
             n = sum(1 for v in store.values() if v.get("s")); print(f"  saved: {sum(1 for v in store.values() if 's' in v)} with detail, {n} with shots")
     print("unmapped shot-like play types:", UNMAPPED)
+    if os.environ.get("SKIP_LINES") == "1": return
     # free closing odds (six leagues)
     this = dt.date.today(); s1 = this.year if this.month >= 7 else this.year - 1
     want = [f"{str(y)[2:]}{str(y + 1)[2:]}" for y in range(2019, s1 + 1)]

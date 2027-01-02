@@ -1,0 +1,42 @@
+name: Soccer feed and system plays
+
+# Every hour: refresh results, shots on target and fixtures for the six leagues and the UEFA club competitions (ESPN),
+# then post / grade the Soccer System plays (spreads from The Odds API, only when a play or a closing line is due).
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: soccer-feed, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Results, shots and fixtures
+        run: |
+          Y=$(date -u +%Y); M=$(date -u +%m)
+          if [ "$M" = "01" ]; then YEARS="$((Y-1)) $Y"; else YEARS="$Y"; fi
+          python tools/soccer_fetch.py $YEARS
+        env:
+          MAXMIN: "12"
+          SKIP_LINES: "1"
+      - name: System plays
+        run: python system/soccerplays.py
+        env:
+          THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
+          NTFY_TOPIC_SOCCER: ${{ secrets.NTFY_TOPIC_SOCCER }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "soccer-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/history/soccer docs/data/soccer || true
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -qm "Soccer feed and plays"
+            for i in 1 2 3 4; do git pull --rebase -X theirs -q && git push -q && break; sleep 6; done
+          fi
