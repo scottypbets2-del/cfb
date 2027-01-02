@@ -1173,9 +1173,213 @@
     "1st-half O/U this season: VMI 4-6, W Carolina 4-6",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401918103",
+   "date": "2027-01-02T19:00Z",
+   "game": "Miami @ Pitt",
+   "away_id": "2390",
+   "home_id": "221",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Miami 11-2, Pitt 9-4",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401927638",
+   "date": "2027-01-02T19:00Z",
+   "game": "UTSA @ Temple",
+   "away_id": "2636",
+   "home_id": "218",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "218",
+   "pick": "Temple 1H",
+   "why": [
+    "1st-half ATS this season: UTSA 4-8, Temple 8-6",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401922246",
+   "date": "2027-01-02T19:00Z",
+   "game": "UT Arlington @ Stetson",
+   "away_id": "250",
+   "home_id": "56",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "56",
+   "pick": "Stetson 1H",
+   "why": [
+    "1st-half ATS this season: UT Arlington 4-6, Stetson 6-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401922238",
+   "date": "2027-01-02T19:00Z",
+   "game": "E Kentucky @ Queens",
+   "away_id": "2198",
+   "home_id": "2511",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: E Kentucky 7-2, Queens 10-7",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401921895",
+   "date": "2027-01-02T19:00Z",
+   "game": "Washington @ Michigan",
+   "away_id": "264",
+   "home_id": "130",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "264",
+   "pick": "Washington 1H",
+   "why": [
+    "1st-half ATS this season: Washington 6-4, Michigan 4-9",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401921292",
+   "date": "2027-01-02T19:00Z",
+   "game": "Holy Cross @ American",
+   "away_id": "107",
+   "home_id": "44",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "44",
+   "pick": "American 1H",
+   "why": [
+    "1st-half ATS this season: Holy Cross 3-6, American 8-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401919856",
+   "date": "2027-01-02T19:00Z",
+   "game": "Wagner @ Stonehill",
+   "away_id": "2681",
+   "home_id": "284",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "284",
+   "pick": "Stonehill 1H",
+   "why": [
+    "1st-half ATS this season: Wagner 2-4, Stonehill 7-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401911842",
+   "date": "2027-01-02T19:00Z",
+   "game": "Wofford @ UNC Greensboro",
+   "away_id": "2747",
+   "home_id": "2430",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Wofford 5-8, UNC Greensboro 5-7",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401911070",
+   "date": "2027-01-02T19:00Z",
+   "game": "Buffalo @ Kent State",
+   "away_id": "2084",
+   "home_id": "2309",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "under",
+   "pick": "1H Under",
+   "why": [
+    "1st-half O/U this season: Buffalo 4-7, Kent State 4-7",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401911069",
+   "date": "2027-01-02T19:00Z",
+   "game": "Ball State @ UMass",
+   "away_id": "2050",
+   "home_id": "113",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "113",
+   "pick": "UMass 1H",
+   "why": [
+    "1st-half ATS this season: Ball State 3-7, UMass 7-3",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401905221",
+   "date": "2027-01-02T19:00Z",
+   "game": "Elon @ William & Mary",
+   "away_id": "2210",
+   "home_id": "2729",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Elon 7-5, William & Mary 8-4",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T13:58+00:00",
+ "updated": "2027-01-02T14:00+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

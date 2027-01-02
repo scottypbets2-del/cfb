@@ -3807,9 +3807,382 @@
    "why": [
     "Model total 153.6 \u00b7 Market 147.5 \u00b7 Difference 6.1"
    ]
+  },
+  {
+   "id": "401927638",
+   "date": "2027-01-02T19:00Z",
+   "game": "UTSA @ Temple",
+   "away_id": "2636",
+   "home_id": "218",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -12.4,
+   "model_total": 159.42,
+   "market": "total",
+   "side": "over",
+   "line": 152.0,
+   "pick": "Over 152",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 159.4 \u00b7 Market 152 \u00b7 Difference 7.4"
+   ]
+  },
+  {
+   "id": "401927637",
+   "date": "2027-01-02T19:00Z",
+   "game": "East Carolina @ UAB",
+   "away_id": "151",
+   "home_id": "5",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -6.4,
+   "model_total": 154.18,
+   "market": "total",
+   "side": "over",
+   "line": 148.0,
+   "pick": "Over 148",
+   "system": "Master Play",
+   "why": [
+    "Model total 154.2 \u00b7 Market 148 \u00b7 Difference 6.2",
+    "O/U this season: East Carolina 10-3, UAB 9-5"
+   ]
+  },
+  {
+   "id": "401925904",
+   "date": "2027-01-02T19:00Z",
+   "game": "NC Central @ Norfolk St",
+   "away_id": "2428",
+   "home_id": "2450",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.6,
+   "model_total": 145.98,
+   "market": "total",
+   "side": "over",
+   "line": 142.0,
+   "pick": "Over 142",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 146.0 \u00b7 Market 142 \u00b7 Difference 4.0",
+    "O/U this season: NC Central 7-5, Norfolk St 8-6"
+   ]
+  },
+  {
+   "id": "401923405",
+   "date": "2027-01-02T19:00Z",
+   "game": "Boston U @ Lehigh",
+   "away_id": "104",
+   "home_id": "2329",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 3.0,
+   "model_total": 150.26,
+   "market": "total",
+   "side": "over",
+   "line": 144.5,
+   "pick": "Over 144.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 150.3 \u00b7 Market 144.5 \u00b7 Difference 5.8"
+   ]
+  },
+  {
+   "id": "401922246",
+   "date": "2027-01-02T19:00Z",
+   "game": "UT Arlington @ Stetson",
+   "away_id": "250",
+   "home_id": "56",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -1.8,
+   "model_total": 161.7,
+   "market": "total",
+   "side": "over",
+   "line": 155.0,
+   "pick": "Over 155",
+   "system": "Master Play",
+   "why": [
+    "Model total 161.7 \u00b7 Market 155 \u00b7 Difference 6.7",
+    "O/U this season: UT Arlington 8-3, Stetson 9-4"
+   ]
+  },
+  {
+   "id": "401920584",
+   "date": "2027-01-02T19:00Z",
+   "game": "Providence @ DePaul",
+   "away_id": "2507",
+   "home_id": "305",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.9,
+   "model_total": 136.2,
+   "market": "spread",
+   "side": "home",
+   "team_id": "305",
+   "line": -1.0,
+   "pick": "DePaul -1",
+   "system": "System Plays 1",
+   "why": [
+    "Model: DePaul -1.9 \u00b7 Market: DePaul -1 \u00b7 Difference 0.9",
+    "ATS this season: Providence 5-10, DePaul 9-5"
+   ]
+  },
+  {
+   "id": "401920584",
+   "date": "2027-01-02T19:00Z",
+   "game": "Providence @ DePaul",
+   "away_id": "2507",
+   "home_id": "305",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.9,
+   "model_total": 136.2,
+   "market": "total",
+   "side": "under",
+   "line": 140.5,
+   "pick": "Under 140.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 136.2 \u00b7 Market 140.5 \u00b7 Difference 4.3",
+    "O/U this season: Providence 4-10, DePaul 4-10"
+   ]
+  },
+  {
+   "id": "401919856",
+   "date": "2027-01-02T19:00Z",
+   "game": "Wagner @ Stonehill",
+   "away_id": "2681",
+   "home_id": "284",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.6,
+   "model_total": 131.19,
+   "market": "total",
+   "side": "under",
+   "line": 127.5,
+   "pick": "Under 127.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 131.2 \u00b7 Market 127.5 \u00b7 Difference 3.7",
+    "O/U this season: Wagner 3-8, Stonehill 4-8"
+   ]
+  },
+  {
+   "id": "401919596",
+   "date": "2027-01-02T19:00Z",
+   "game": "C Connecticut @ Chicago St",
+   "away_id": "2115",
+   "home_id": "2130",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -3.0,
+   "model_total": 133.96,
+   "market": "total",
+   "side": "over",
+   "line": 125.5,
+   "pick": "Over 125.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 134.0 \u00b7 Market 125.5 \u00b7 Difference 8.5"
+   ]
+  },
+  {
+   "id": "401917912",
+   "date": "2027-01-02T19:00Z",
+   "game": "West Georgia @ Bellarmine",
+   "away_id": "2698",
+   "home_id": "91",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.1,
+   "model_total": 151.92,
+   "market": "total",
+   "side": "over",
+   "line": 144.5,
+   "pick": "Over 144.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 151.9 \u00b7 Market 144.5 \u00b7 Difference 7.4"
+   ]
+  },
+  {
+   "id": "401913272",
+   "date": "2027-01-02T19:00Z",
+   "game": "Vermont @ Binghamton",
+   "away_id": "261",
+   "home_id": "2066",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": 3.3,
+   "model_total": 151.71,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2066",
+   "line": 8.5,
+   "pick": "Binghamton +8.5",
+   "system": "Master Play",
+   "why": [
+    "Model: Vermont -3.3 \u00b7 Market: Vermont -8.5 \u00b7 Difference 5.2",
+    "ATS this season: Vermont 5-8, Binghamton 7-5"
+   ]
+  },
+  {
+   "id": "401913272",
+   "date": "2027-01-02T19:00Z",
+   "game": "Vermont @ Binghamton",
+   "away_id": "261",
+   "home_id": "2066",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": 3.3,
+   "model_total": 151.71,
+   "market": "total",
+   "side": "over",
+   "line": 137.0,
+   "pick": "Over 137",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 151.7 \u00b7 Market 137 \u00b7 Difference 14.7"
+   ]
+  },
+  {
+   "id": "401911968",
+   "date": "2027-01-02T19:00Z",
+   "game": "Troy @ James Madison",
+   "away_id": "2653",
+   "home_id": "256",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.2,
+   "model_total": 151.86,
+   "market": "total",
+   "side": "over",
+   "line": 145.5,
+   "pick": "Over 145.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 151.9 \u00b7 Market 145.5 \u00b7 Difference 6.4"
+   ]
+  },
+  {
+   "id": "401911842",
+   "date": "2027-01-02T19:00Z",
+   "game": "Wofford @ UNC Greensboro",
+   "away_id": "2747",
+   "home_id": "2430",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -2.1,
+   "model_total": 158.93,
+   "market": "total",
+   "side": "over",
+   "line": 150.0,
+   "pick": "Over 150",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.9 \u00b7 Market 150 \u00b7 Difference 8.9"
+   ]
+  },
+  {
+   "id": "401911073",
+   "date": "2027-01-02T19:00Z",
+   "game": "Ohio @ Bowling Green",
+   "away_id": "195",
+   "home_id": "189",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -1.2,
+   "model_total": 168.3,
+   "market": "total",
+   "side": "over",
+   "line": 160.5,
+   "pick": "Over 160.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 168.3 \u00b7 Market 160.5 \u00b7 Difference 7.8",
+    "O/U this season: Ohio 7-4, Bowling Green 8-3"
+   ]
+  },
+  {
+   "id": "401911072",
+   "date": "2027-01-02T19:00Z",
+   "game": "W Michigan @ Akron",
+   "away_id": "2711",
+   "home_id": "2006",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -7.9,
+   "model_total": 148.4,
+   "market": "total",
+   "side": "under",
+   "line": 149.0,
+   "pick": "Under 149",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 148.4 \u00b7 Market 149 \u00b7 Difference 0.6",
+    "O/U this season: W Michigan 3-7, Akron 4-6"
+   ]
+  },
+  {
+   "id": "401905221",
+   "date": "2027-01-02T19:00Z",
+   "game": "Elon @ William & Mary",
+   "away_id": "2210",
+   "home_id": "2729",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.3,
+   "model_total": 160.58,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2729",
+   "line": -8.5,
+   "pick": "William & Mary -8.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: William & Mary -6.3 \u00b7 Market: William & Mary -8.5 \u00b7 Difference 2.2",
+    "ATS this season: Elon 4-8, William & Mary 6-3"
+   ]
+  },
+  {
+   "id": "401905217",
+   "date": "2027-01-02T19:00Z",
+   "game": "Stony Brook @ Hofstra",
+   "away_id": "2619",
+   "home_id": "2275",
+   "posted": "2027-01-02T14:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.5,
+   "model_total": 139.09,
+   "market": "total",
+   "side": "over",
+   "line": 129.5,
+   "pick": "Over 129.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 139.1 \u00b7 Market 129.5 \u00b7 Difference 9.6"
+   ]
   }
  ],
- "updated": "2027-01-02T13:58+00:00",
+ "updated": "2027-01-02T14:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
