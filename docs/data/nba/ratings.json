@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T23:47+00:00",
+"updated": "2027-01-02T00:02+00:00",
 "date": "2027-01-01",
 "hca": 1.201,
 "b2b": 3.236,
@@ -29,7 +29,7 @@
 "t34": -0.614,
 "level_adj": -2.356
 },
-"injured_listed": 132,
+"injured_listed": 130,
 "teams": [
 {
 "id": "2",
@@ -233,12 +233,11 @@
 "rating": 6.08,
 "off": 3.46,
 "def": 2.63,
-"p_off": 2.57,
-"p_def": 4.03,
-"lineup_adj": -1.2,
+"p_off": 2.89,
+"p_def": 4.15,
+"lineup_adj": -1.8,
 "gtd": {
 "players": [
-"Tari Eason",
 "Marcus Smart"
 ],
 "in": {
@@ -247,9 +246,9 @@
 "lineup_adj": -1.802
 },
 "out": {
-"p_off": 2.189,
-"p_def": 3.555,
-"lineup_adj": -0.481
+"p_off": 2.877,
+"p_def": 3.832,
+"lineup_adj": -1.791
 }
 },
 "stars_out": [],
@@ -288,7 +287,7 @@
 "id": "4433192",
 "name": "Tari Eason",
 "min": 24.7,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "2990992",
@@ -876,45 +875,29 @@
 "rating": 2.6,
 "off": 2.14,
 "def": 0.9,
-"p_off": 2.38,
-"p_def": 1.41,
-"lineup_adj": -2.84,
-"gtd": {
-"players": [
-"Cooper Flagg",
-"Daniel Gafford",
-"Caleb Martin"
-],
-"in": {
-"p_off": 2.171,
-"p_def": 1.992,
-"lineup_adj": -1.04
-},
-"out": {
-"p_off": 2.711,
-"p_def": 0.466,
-"lineup_adj": -5.77
-}
-},
+"p_off": 2.71,
+"p_def": 0.47,
+"lineup_adj": -5.77,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
 "id": "5041939",
 "name": "Cooper Flagg",
 "min": 36.6,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4278049",
 "name": "Daniel Gafford",
 "min": 27.8,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "3138160",
 "name": "Caleb Martin",
 "min": 25.8,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5211175",
@@ -980,9 +963,9 @@
 "rating": 2.35,
 "off": 4.05,
 "def": -1.32,
-"p_off": 3.68,
-"p_def": 1.0,
-"lineup_adj": -2.6,
+"p_off": 2.85,
+"p_def": 0.7,
+"lineup_adj": -5.51,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -1044,7 +1027,7 @@
 "id": "4698719",
 "name": "Trevon Brazile",
 "min": 18.4,
-"status": "Out"
+"status": null
 },
 {
 "id": "4592427",
@@ -1186,23 +1169,23 @@
 "rating": 1.69,
 "off": -4.16,
 "def": 5.21,
-"p_off": -3.84,
-"p_def": 7.11,
-"lineup_adj": -2.7,
+"p_off": -4.22,
+"p_def": 7.3,
+"lineup_adj": -2.62,
 "gtd": {
 "players": [
 "OG Anunoby",
 "Landry Shamet"
 ],
 "in": {
-"p_off": -3.403,
-"p_def": 7.385,
-"lineup_adj": -0.699
+"p_off": -3.736,
+"p_def": 7.561,
+"lineup_adj": -0.587
 },
 "out": {
-"p_off": -4.395,
-"p_def": 6.764,
-"lineup_adj": -5.272
+"p_off": -4.853,
+"p_def": 6.974,
+"lineup_adj": -5.252
 }
 },
 "stars_out": [],
@@ -1259,7 +1242,7 @@
 "id": "2528426",
 "name": "Jordan Clarkson",
 "min": 11.5,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5211983",
