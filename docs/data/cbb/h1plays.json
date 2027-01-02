@@ -199,7 +199,7 @@
    "away_id": "171",
    "home_id": "399",
    "posted": "2026-12-29T18:31+00:00",
-   "status": "pending",
+   "status": "NA",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
@@ -208,7 +208,9 @@
    "why": [
     "1st-half O/U this season: Columbia 3-6, UAlbany 5-9",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "result": 0,
+   "note": "No action: no 1st-half line was offered"
   },
   {
    "id": "401924767",
@@ -261,7 +263,7 @@
    "away_id": "2837",
    "home_id": "251",
    "posted": "2026-12-29T20:48+00:00",
-   "status": "pending",
+   "status": "NA",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
@@ -271,7 +273,9 @@
    "why": [
     "1st-half ATS this season: East Texas A&M 2-8, Texas 7-4",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "result": 0,
+   "note": "No action: no 1st-half line was offered"
   },
   {
    "id": "401925111",
@@ -800,7 +804,7 @@
    "away_id": "2198",
    "home_id": "2697",
    "posted": "2026-12-31T16:01+00:00",
-   "status": "pending",
+   "status": "NA",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
@@ -809,7 +813,9 @@
    "why": [
     "1st-half O/U this season: E Kentucky 7-2, West Florida 6-3",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "result": 0,
+   "note": "No action: no 1st-half line was offered"
   },
   {
    "id": "401917975",
