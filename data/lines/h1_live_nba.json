@@ -664,8 +664,8 @@
  },
  "401910239": {
   "status": "ok",
-  "h1_book": "betonlineag",
-  "h1_total": 113.0,
+  "book": "betonlineag",
+  "h1_total": 113.5,
   "teams": {
    "6": {
     "h1_spread": 8.5
