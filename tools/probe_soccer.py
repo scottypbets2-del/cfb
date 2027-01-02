@@ -10,14 +10,17 @@ def get(u, raw=False, t=40):
 L = {"eng.1": "Premier League", "fra.1": "Ligue 1", "ger.1": "Bundesliga", "ita.1": "Serie A", "ned.1": "Eredivisie", "esp.1": "La Liga",
      "uefa.champions": "Champions League", "uefa.europa": "Europa League", "uefa.europa.conf": "Conference League"}
 B = "https://site.api.espn.com/apis/site/v2/sports/soccer"
+for q in ("dates=20261230", "dates=20261230&limit=100", "dates=20261201-20261231", "dates=20261201-20261231&limit=100", "dates=20261201-20261231&limit=400", "dates=2026", "dates=20261226-20270102&limit=300"):
+    d = get(f"{B}/eng.1/scoreboard?{q}")
+    print("E0", q, len(d.get("events") or []), d.get("_err", ""))
 for slug, name in L.items():
     out = []
     for rng in ("20201001-20201031", "20221001-20221031", "20251001-20251031", "20261201-20261231", "20270102-20270131"):
-        d = get(f"{B}/{slug}/scoreboard?dates={rng}&limit=400")
+        d = get(f"{B}/{slug}/scoreboard?dates={rng}&limit=300")
         out.append(f"{rng[:6]}: {len(d.get('events') or [])}" + (" " + d["_err"] if "_err" in d else ""))
     print("E1", name, slug, " | ".join(out))
 for slug in ("eng.1", "ned.1", "uefa.champions"):
-    d = get(f"{B}/{slug}/scoreboard?dates=20261201-20261231&limit=400")
+    d = get(f"{B}/{slug}/scoreboard?dates=20261201-20261231&limit=300")
     ev = [e for e in d.get("events") or [] if e["status"]["type"]["completed"]]
     if not ev: print("E2", slug, "no completed events", str(d)[:200]); continue
     e = ev[-1]; c = e["competitions"][0]
@@ -41,11 +44,3 @@ pre = [e for e in d.get("events") or [] if e["status"]["type"]["state"] == "pre"
 if pre:
     s = get(f"{B}/eng.1/summary?event={pre[0]['id']}")
     print("E5 pre-match", pre[0]["name"], pre[0]["date"], "keys", list(s), "| rosters", [len(r.get("roster") or []) for r in s.get("rosters") or []], "| odds", json.dumps(s.get("odds") or s.get("pickcenter") or [])[:300])
-print("=== football-data.co.uk columns by season")
-for code in ("E0", "F1", "D1", "I1", "N1", "SP1"):
-    out = []
-    for season in ("1920", "2223", "2526", "2627"):
-        t = get(f"https://www.football-data.co.uk/mmz4281/{season}/{code}.csv", raw=True)
-        lines = t.strip().split("\n"); h = lines[0].lstrip("\ufeff").split(",")
-        out.append(f"{season}: {len(lines) - 1} rows xG={'HxG' in h} shots={'HS' in h} PinnClose={'PSCH' in h} AvgClose={'AvgCH' in h} OUclose={'AvgC>2.5' in h} AHclose={'AHCh' in h}")
-    print("F2", code, " | ".join(out))
