@@ -299,6 +299,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T17:03:07+00:00",
+    "mins_to_ko": 1.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Oklahoma Sooners": [
+        2.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:59:38Z",
+      "total": {
+       "Over": [
+        20.0,
+        -110
+       ],
+       "Under": [
+        20.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Oklahoma Sooners": [
+        2.5,
+        -110
+       ],
+       "Wisconsin Badgers": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:02:52Z",
+      "total": {
+       "Over": [
+        20.0,
+        -115
+       ],
+       "Under": [
+        20.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Oklahoma Sooners": [
+        0.5,
+        104
+       ],
+       "Wisconsin Badgers": [
+        -0.5,
+        -126
+       ]
+      },
+      "updated": "2027-01-02T17:02:42Z",
+      "total": {
+       "Over": [
+        20.0,
+        -114
+       ],
+       "Under": [
+        20.0,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Oklahoma Sooners": [
+        2.5,
+        -103
+       ],
+       "Wisconsin Badgers": [
+        -2.5,
+        -117
+       ]
+      },
+      "updated": "2027-01-02T17:02:03Z",
+      "total": {
+       "Over": [
+        20.0,
+        -115
+       ],
+       "Under": [
+        20.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -720,6 +818,104 @@
        ]
       },
       "updated": "2027-01-02T16:59:20Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T17:03:07+00:00",
+    "mins_to_ko": 1.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -110
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T16:59:47Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -110
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:01:29Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -102
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -116
+       ]
+      },
+      "updated": "2027-01-02T17:02:09Z",
+      "total": {
+       "Over": [
+        70.0,
+        -111
+       ],
+       "Under": [
+        70.0,
+        -109
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Arizona Wildcats": [
+        1.5,
+        -105
+       ],
+       "Iowa State Cyclones": [
+        -1.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:01:20Z",
       "total": {
        "Over": [
         70.0,
