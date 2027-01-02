@@ -2208,8 +2208,30 @@
     "Table \"Over by 14.5\": O 162 - U 190, +11.8u",
     "2H O/U: Towson 4-6, Campbell 8-6"
    ]
+  },
+  {
+   "id": "401927217",
+   "date": "2027-01-02T17:30Z",
+   "game": "Duquesne @ VCU",
+   "away_id": "2184",
+   "home_id": "2670",
+   "half": "Duquesne 23, VCU 39",
+   "posted": "2027-01-02T18:25+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 8 (62 pts vs 70)",
+    "2H O/U: Duquesne 4-7, VCU 4-8"
+   ]
   }
  ],
- "updated": "2027-01-02T18:23+00:00",
+ "updated": "2027-01-02T18:25+00:00",
  "season": 2026
 }
