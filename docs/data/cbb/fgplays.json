@@ -3620,9 +3620,29 @@
    "why": [
     "Model total 154.7 \u00b7 Market 149.5 \u00b7 Difference 5.2"
    ]
+  },
+  {
+   "id": "401927217",
+   "date": "2027-01-02T17:30Z",
+   "game": "Duquesne @ VCU",
+   "away_id": "2184",
+   "home_id": "2670",
+   "posted": "2027-01-02T12:32+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.7,
+   "model_total": 152.2,
+   "market": "total",
+   "side": "over",
+   "line": 144.5,
+   "pick": "Over 144.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 152.2 \u00b7 Market 144.5 \u00b7 Difference 7.7"
+   ]
   }
  ],
- "updated": "2027-01-02T12:29+00:00",
+ "updated": "2027-01-02T12:32+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
