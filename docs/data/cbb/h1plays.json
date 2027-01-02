@@ -1019,16 +1019,19 @@
    "away_id": "2306",
    "home_id": "239",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 72",
    "why": [
     "1st-half O/U this season: Kansas St 5-8, Baylor 3-6",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 72.0,
+   "result": 1,
+   "final": "Half 34-34"
   },
   {
    "id": "401921893",
@@ -1037,16 +1040,19 @@
    "away_id": "194",
    "home_id": "2294",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 66",
    "why": [
     "1st-half O/U this season: Ohio State 5-7, Iowa 5-8",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 66.0,
+   "result": 1,
+   "final": "Half 28-31"
   },
   {
    "id": "401920585",
@@ -1055,16 +1061,19 @@
    "away_id": "2550",
    "home_id": "2752",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 65",
    "why": [
     "1st-half O/U this season: Seton Hall 5-9, Xavier 4-10",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 65.0,
+   "result": -1.1,
+   "final": "Half 47-47"
   },
   {
    "id": "401913273",
@@ -1073,16 +1082,19 @@
    "away_id": "160",
    "home_id": "2349",
    "posted": "2027-01-02T12:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 65.5",
    "why": [
     "1st-half O/U this season: New Hampshire 5-7, UMass Lowell 4-6",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 65.5,
+   "result": 1,
+   "final": "Half 30-34"
   },
   {
    "id": "401920781",
@@ -1091,16 +1103,19 @@
    "away_id": "2142",
    "home_id": "322",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "over",
-   "pick": "1H Over",
+   "pick": "1H Over 67.5",
    "why": [
     "1st-half O/U this season: Colgate 6-3, Lafayette 7-3",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 67.5,
+   "result": -1.1,
+   "final": "Half 37-25"
   },
   {
    "id": "401919835",
@@ -1109,16 +1124,19 @@
    "away_id": "2385",
    "home_id": "2441",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 60.5",
    "why": [
     "1st-half O/U this season: Mercyhurst 5-7, New Haven 3-7",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 60.5,
+   "result": 1,
+   "final": "Half 29-20"
   },
   {
    "id": "401919793",
@@ -1145,16 +1163,19 @@
    "away_id": "228",
    "home_id": "152",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 66",
    "why": [
     "1st-half O/U this season: Clemson 6-8, NC State 5-10",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 66.0,
+   "result": 1,
+   "final": "Half 22-36"
   },
   {
    "id": "401911843",
@@ -1163,16 +1184,19 @@
    "away_id": "2678",
    "home_id": "2717",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "total",
    "side": "under",
-   "pick": "1H Under",
+   "pick": "1H Under 71.5",
    "why": [
     "1st-half O/U this season: VMI 4-6, W Carolina 4-6",
     "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 71.5,
+   "result": -1.1,
+   "final": "Half 44-30"
   },
   {
    "id": "401927638",
@@ -1509,7 +1533,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T19:24+00:00",
+ "updated": "2027-01-02T19:26+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 300,

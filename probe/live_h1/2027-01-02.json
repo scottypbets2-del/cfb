@@ -20352,6 +20352,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T19:26:06+00:00",
+    "mins_to_ko": 3.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Davidson Wildcats": [
+        -3.0,
+        -105
+       ],
+       "Dayton Flyers": [
+        3.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T19:25:13Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Davidson Wildcats": [
+        -2.0,
+        -115
+       ],
+       "Dayton Flyers": [
+        2.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T19:26:00Z",
+      "total": {
+       "Over": [
+        64.0,
+        -105
+       ],
+       "Under": [
+        64.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Davidson Wildcats": [
+        -2.0,
+        -115
+       ],
+       "Dayton Flyers": [
+        2.0,
+        -104
+       ]
+      },
+      "updated": "2027-01-02T19:25:38Z",
+      "total": {
+       "Over": [
+        63.5,
+        -116
+       ],
+       "Under": [
+        63.5,
+        -104
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Davidson Wildcats": [
+        -3.0,
+        -105
+       ],
+       "Dayton Flyers": [
+        3.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T19:25:37Z",
+      "total": {
+       "Over": [
+        64.0,
+        -110
+       ],
+       "Under": [
+        64.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
