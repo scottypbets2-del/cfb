@@ -1531,9 +1531,83 @@
     "1st-half ATS this season: Hawai'i 3-6, San Jos\u00e9 St 8-5",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401925020",
+   "date": "2027-01-03T01:00Z",
+   "game": "Lamar @ McNeese",
+   "away_id": "2320",
+   "home_id": "2377",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Lamar 6-3, McNeese 8-3",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401922771",
+   "date": "2027-01-03T01:00Z",
+   "game": "Colorado @ Oklahoma St",
+   "away_id": "38",
+   "home_id": "197",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "197",
+   "pick": "Oklahoma St 1H",
+   "why": [
+    "1st-half ATS this season: Colorado 4-9, Oklahoma St 9-4",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401917598",
+   "date": "2027-01-03T01:00Z",
+   "game": "Pepperdine @ Portland",
+   "away_id": "2492",
+   "home_id": "2501",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Pepperdine 9-4, Portland 8-5",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
+  },
+  {
+   "id": "401913435",
+   "date": "2027-01-03T01:00Z",
+   "game": "N Colorado @ Montana St",
+   "away_id": "2458",
+   "home_id": "147",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "147",
+   "pick": "Montana St 1H",
+   "why": [
+    "1st-half ATS this season: N Colorado 2-9, Montana St 7-3",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T19:58+00:00",
+ "updated": "2027-01-02T20:00+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 300,

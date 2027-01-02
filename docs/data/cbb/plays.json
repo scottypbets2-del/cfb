@@ -2659,8 +2659,75 @@
     "Table \"Cover by 9\": 566-484, +33.6u \u2192 ride",
     "2H ATS: Buffalo 5-5, Kent State 6-5"
    ]
+  },
+  {
+   "id": "401921897",
+   "date": "2027-01-02T19:00Z",
+   "game": "Oregon @ Penn State",
+   "away_id": "2483",
+   "home_id": "213",
+   "half": "Oregon 39, Penn State 44",
+   "posted": "2027-01-02T20:00+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 11 (83 pts vs 72)",
+    "Table \"Over by 11\": O 258 - U 208, +29.2u",
+    "2H O/U: Oregon 8-5, Penn State 5-9"
+   ]
+  },
+  {
+   "id": "401920584",
+   "date": "2027-01-02T19:00Z",
+   "game": "Providence @ DePaul",
+   "away_id": "2507",
+   "home_id": "305",
+   "half": "Providence 37, DePaul 27",
+   "posted": "2027-01-02T20:00+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 1.5 (64 pts vs 65.5)",
+    "2H O/U: Providence 5-8, DePaul 5-8"
+   ]
+  },
+  {
+   "id": "401919596",
+   "date": "2027-01-02T19:00Z",
+   "game": "C Connecticut @ Chicago St",
+   "away_id": "2115",
+   "home_id": "2130",
+   "half": "C Connecticut 23, Chicago St 21",
+   "posted": "2027-01-02T20:00+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 14.5 (44 pts vs 58.5)",
+    "2H O/U: C Connecticut 4-6, Chicago St 3-8"
+   ]
   }
  ],
- "updated": "2027-01-02T19:58+00:00",
+ "updated": "2027-01-02T20:00+00:00",
  "season": 2026
 }

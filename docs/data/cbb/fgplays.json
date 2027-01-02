@@ -5428,9 +5428,177 @@
    "why": [
     "Model total 156.7 \u00b7 Market 151.5 \u00b7 Difference 5.2"
    ]
+  },
+  {
+   "id": "401921836",
+   "date": "2027-01-03T01:00Z",
+   "game": "Illinois @ Wisconsin",
+   "away_id": "356",
+   "home_id": "275",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 16.6,
+   "model_total": 161.05,
+   "market": "spread",
+   "side": "away",
+   "team_id": "356",
+   "line": -13.0,
+   "pick": "Illinois -13",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Illinois -16.6 \u00b7 Market: Illinois -13 \u00b7 Difference 3.6",
+    "ATS this season: Illinois 9-4, Wisconsin 5-9"
+   ]
+  },
+  {
+   "id": "401921836",
+   "date": "2027-01-03T01:00Z",
+   "game": "Illinois @ Wisconsin",
+   "away_id": "356",
+   "home_id": "275",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 16.6,
+   "model_total": 161.05,
+   "market": "total",
+   "side": "under",
+   "line": 166.5,
+   "pick": "Under 166.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 161.1 \u00b7 Market 166.5 \u00b7 Difference 5.4"
+   ]
+  },
+  {
+   "id": "401922773",
+   "date": "2027-01-03T01:00Z",
+   "game": "TCU @ Houston",
+   "away_id": "2628",
+   "home_id": "248",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -11.4,
+   "model_total": 150.3,
+   "market": "total",
+   "side": "over",
+   "line": 142.5,
+   "pick": "Over 142.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 150.3 \u00b7 Market 142.5 \u00b7 Difference 7.8",
+    "O/U this season: TCU 9-5, Houston 9-4"
+   ]
+  },
+  {
+   "id": "401924917",
+   "date": "2027-01-03T01:00Z",
+   "game": "North Dakota @ UNLV",
+   "away_id": "155",
+   "home_id": "2439",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -14.7,
+   "model_total": 158.72,
+   "market": "spread",
+   "side": "away",
+   "team_id": "155",
+   "line": 15.5,
+   "pick": "North Dakota +15.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: UNLV -14.7 \u00b7 Market: UNLV -15.5 \u00b7 Difference 0.8",
+    "ATS this season: North Dakota 8-5, UNLV 5-8"
+   ]
+  },
+  {
+   "id": "401922771",
+   "date": "2027-01-03T01:00Z",
+   "game": "Colorado @ Oklahoma St",
+   "away_id": "38",
+   "home_id": "197",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.8,
+   "model_total": 155.75,
+   "market": "total",
+   "side": "under",
+   "line": 154.0,
+   "pick": "Under 154",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 155.8 \u00b7 Market 154 \u00b7 Difference 1.8",
+    "O/U this season: Colorado 5-8, Oklahoma St 6-8"
+   ]
+  },
+  {
+   "id": "401922217",
+   "date": "2027-01-03T01:00Z",
+   "game": "FGCU @ Little Rock",
+   "away_id": "526",
+   "home_id": "2031",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 1.2,
+   "model_total": 160.11,
+   "market": "spread",
+   "side": "away",
+   "team_id": "526",
+   "line": 2.5,
+   "pick": "FGCU +2.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: FGCU -1.2 \u00b7 Market: Little Rock -2.5 \u00b7 Difference 3.7",
+    "ATS this season: FGCU 8-5, Little Rock 4-9"
+   ]
+  },
+  {
+   "id": "401922217",
+   "date": "2027-01-03T01:00Z",
+   "game": "FGCU @ Little Rock",
+   "away_id": "526",
+   "home_id": "2031",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 1.2,
+   "model_total": 160.11,
+   "market": "total",
+   "side": "over",
+   "line": 154.0,
+   "pick": "Over 154",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 160.1 \u00b7 Market 154 \u00b7 Difference 6.1"
+   ]
+  },
+  {
+   "id": "401911403",
+   "date": "2027-01-03T01:00Z",
+   "game": "Grand Canyon @ UC Davis",
+   "away_id": "2253",
+   "home_id": "302",
+   "posted": "2027-01-02T20:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 12.4,
+   "model_total": 151.28,
+   "market": "total",
+   "side": "under",
+   "line": 156.5,
+   "pick": "Under 156.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 151.3 \u00b7 Market 156.5 \u00b7 Difference 5.2"
+   ]
   }
  ],
- "updated": "2027-01-02T19:58+00:00",
+ "updated": "2027-01-02T20:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
