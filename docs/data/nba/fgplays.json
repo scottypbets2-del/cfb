@@ -857,10 +857,12 @@
    "why": [
     "Model total 224.6 \u00b7 Market 223.5 \u00b7 Difference 1.1",
     "O/U this season: Celtics 15-17, Jazz 15-18"
-   ]
+   ],
+   "check": "confirmed",
+   "check_note": "Model total 224.6 \u00b7 Market 224.5 \u00b7 Difference 0.1"
   }
  ],
- "updated": "2027-01-02T02:12+00:00",
+ "updated": "2027-01-02T02:15+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
