@@ -251,7 +251,7 @@
    "half": "SMU 0, UCLA 17",
    "posted": "2026-12-31T20:42+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "26",
    "pick": "UCLA 2H",
@@ -262,7 +262,10 @@
    "why": [
     "1H: UCLA covered by 10.5 (SMU 0, UCLA 17, SMU +6.5)",
     "2H ATS: UCLA 8-3, SMU 4-7"
-   ]
+   ],
+   "h2_line": -6.5,
+   "final": "0-30",
+   "result": 1
   },
   {
    "id": "401874320",
@@ -310,6 +313,6 @@
    ]
   }
  ],
- "updated": "2027-01-02T04:07+00:00",
+ "updated": "2027-01-02T04:10+00:00",
  "season": 2026
 }

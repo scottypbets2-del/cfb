@@ -1567,7 +1567,7 @@
    "half": "Southern Miss 28, Georgia St 51",
    "posted": "2026-12-31T18:45+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1579,7 +1579,10 @@
     "1H: Over by 10 (79 pts vs 69)",
     "Table \"Over by 10\": O 285 - U 228, +34.2u",
     "2H O/U: Southern Miss 6-5, Georgia St 5-8"
-   ]
+   ],
+   "h2_line": 77,
+   "final": "64-82",
+   "result": -1.1
   },
   {
    "id": "401905212",
@@ -1590,7 +1593,7 @@
    "half": "Monmouth 24, Stony Brook 30",
    "posted": "2026-12-31T18:47+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2619",
    "pick": "Stony Brook 2H",
@@ -1601,7 +1604,10 @@
    "why": [
     "1H: Stony Brook covered by 2 (Monmouth 24, Stony Brook 30, Monmouth +4)",
     "2H ATS: Stony Brook 8-3, Monmouth 6-8"
-   ]
+   ],
+   "h2_line": -2.5,
+   "final": "54-56",
+   "result": -1.1
   },
   {
    "id": "401905212",
@@ -1612,7 +1618,7 @@
    "half": "Monmouth 24, Stony Brook 30",
    "posted": "2026-12-31T18:47+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -1623,7 +1629,10 @@
    "why": [
     "1H: Under by 9 (54 pts vs 63)",
     "2H O/U: Monmouth 6-8, Stony Brook 4-7"
-   ]
+   ],
+   "h2_line": 70.5,
+   "final": "54-56",
+   "result": 1
   },
   {
    "id": "401911957",
@@ -1634,7 +1643,7 @@
    "half": "Troy 46, App State 38",
    "posted": "2026-12-31T18:56+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1646,7 +1655,10 @@
     "1H: Over by 20.5 (84 pts vs 63.5)",
     "Table \"Over by 20.5\": O 64 - U 50, +9.0u",
     "2H O/U: Troy 9-2, App State 4-8"
-   ]
+   ],
+   "h2_line": 74,
+   "final": "85-75",
+   "result": 1
   },
   {
    "id": "401921113",
@@ -1657,7 +1669,7 @@
    "half": "North Alabama 36, Bellarmine 35",
    "posted": "2026-12-31T20:42+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1668,7 +1680,10 @@
    "why": [
     "1H: Over by 3.5 (71 pts vs 67.5)",
     "2H O/U: North Alabama 7-3, Bellarmine 4-1"
-   ]
+   ],
+   "h2_line": 76.5,
+   "final": "73-63",
+   "result": -1.1
   },
   {
    "id": "401917960",
@@ -1679,7 +1694,7 @@
    "half": "Austin Peay 44, Queens 48",
    "posted": "2026-12-31T20:42+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1691,7 +1706,10 @@
     "1H: Over by 13.5 (92 pts vs 78.5)",
     "Table \"Over by 13.5\": O 215 - U 188, +8.2u",
     "2H O/U: Austin Peay 5-4, Queens 7-7"
-   ]
+   ],
+   "h2_line": 87.5,
+   "final": "70-86",
+   "result": -1.1
   },
   {
    "id": "401905215",
@@ -1702,7 +1720,7 @@
    "half": "Campbell 43, UNC Wilmington 40",
    "posted": "2026-12-31T20:42+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2097",
    "pick": "Campbell 2H",
@@ -1714,7 +1732,10 @@
     "1H: Campbell covered by 7 (Campbell 43, UNC Wilmington 40, Campbell +4)",
     "Table \"Cover by 7\": 676-580, +38.0u \u2192 ride",
     "2H ATS: Campbell 5-9, UNC Wilmington 5-6"
-   ]
+   ],
+   "h2_line": 5,
+   "final": "78-85",
+   "result": -1.1
   },
   {
    "id": "401905215",
@@ -1725,7 +1746,7 @@
    "half": "Campbell 43, UNC Wilmington 40",
    "posted": "2026-12-31T20:42+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1736,7 +1757,10 @@
    "why": [
     "1H: Over by 11.5 (83 pts vs 71.5)",
     "2H O/U: Campbell 8-5, UNC Wilmington 8-2"
-   ]
+   ],
+   "h2_line": 83,
+   "final": "78-85",
+   "result": -1.1
   },
   {
    "id": "401920885",
@@ -1747,7 +1771,7 @@
    "half": "Jacksonville 33, UT Arlington 27",
    "posted": "2026-12-31T20:46+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1758,7 +1782,10 @@
    "why": [
     "1H: Under by 11.5 (60 pts vs 71.5)",
     "2H O/U: Jacksonville 6-2, UT Arlington 8-1"
-   ]
+   ],
+   "h2_line": 78.5,
+   "final": "76-65",
+   "result": 1
   },
   {
    "id": "401911958",
@@ -1769,7 +1796,7 @@
    "half": "Louisiana Tech 43, Coastal 23",
    "posted": "2026-12-31T20:51+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -1781,7 +1808,10 @@
     "1H: Over by 3 (66 pts vs 63)",
     "Table \"Over by 3\": O 392 - U 440, +8.8u",
     "2H O/U: Louisiana Tech 6-7, Coastal 6-6"
-   ]
+   ],
+   "h2_line": 74,
+   "final": "86-68",
+   "result": -1.1
   },
   {
    "id": "401905606",
@@ -1792,7 +1822,7 @@
    "half": "Missouri St 34, Sam Houston 35",
    "posted": "2026-12-31T21:14+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2623",
    "pick": "Missouri St 2H",
@@ -1804,7 +1834,10 @@
     "1H: Missouri St covered by 7 (Missouri St 34, Sam Houston 35, Missouri St +8)",
     "Table \"Cover by 7\": 676-580, +38.0u \u2192 ride",
     "2H ATS: Missouri St 4-5, Sam Houston 8-3"
-   ]
+   ],
+   "h2_line": 8,
+   "final": "76-70",
+   "result": 1
   },
   {
    "id": "401917975",
@@ -1815,7 +1848,7 @@
    "half": "North Florida 36, Abilene Chrstn 30",
    "posted": "2026-12-31T21:47+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1826,7 +1859,10 @@
    "why": [
     "1H: Under by 11.5 (66 pts vs 77.5)",
     "2H O/U: North Florida 6-4, Abilene Chrstn 6-2"
-   ]
+   ],
+   "h2_line": 83.5,
+   "final": "76-69",
+   "result": -1.1
   },
   {
    "id": "401913430",
@@ -1837,7 +1873,7 @@
    "half": "N Arizona 37, Weber St 33",
    "posted": "2026-12-31T21:49+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "2464",
    "pick": "N Arizona 2H",
@@ -1848,7 +1884,10 @@
    "why": [
     "1H: N Arizona covered by 1.5 (N Arizona 37, Weber St 33, N Arizona -2.5)",
     "2H ATS: N Arizona 7-3, Weber St 3-9"
-   ]
+   ],
+   "h2_line": -2,
+   "final": "81-67",
+   "result": 1
   },
   {
    "id": "401911962",
@@ -1859,7 +1898,7 @@
    "half": "South Alabama 27, Marshall 35",
    "posted": "2026-12-31T21:49+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1870,7 +1909,10 @@
    "why": [
     "1H: Under by 7.5 (62 pts vs 69.5)",
     "2H O/U: South Alabama 10-3, Marshall 8-4"
-   ]
+   ],
+   "h2_line": 76,
+   "final": "73-70",
+   "result": 1
   },
   {
    "id": "401927752",
@@ -1881,7 +1923,7 @@
    "half": "Charlotte 38, FAU 29",
    "posted": "2027-01-01T01:05+00:00",
    "late": true,
-   "status": "pending",
+   "status": "L",
    "market": "2H spread",
    "team_id": "2429",
    "pick": "Charlotte 2H",
@@ -1892,7 +1934,10 @@
    "why": [
     "1H: Charlotte covered by 8 (Charlotte 38, FAU 29, Charlotte -1)",
     "2H ATS: Charlotte 8-5, FAU 4-6"
-   ]
+   ],
+   "h2_line": 1,
+   "final": "77-82",
+   "result": -1.1
   },
   {
    "id": "401927752",
@@ -1903,7 +1948,7 @@
    "half": "Charlotte 38, FAU 29",
    "posted": "2027-01-01T01:05+00:00",
    "late": true,
-   "status": "pending",
+   "status": "W",
    "market": "2H total",
    "pick": "2H Over",
    "side": "over",
@@ -1914,7 +1959,10 @@
    "why": [
     "1H: Under by 4 (67 pts vs 71)",
     "2H O/U: Charlotte 8-5, FAU 6-4"
-   ]
+   ],
+   "h2_line": 79,
+   "final": "77-82",
+   "result": 1
   },
   {
    "id": "401924783",
@@ -2053,6 +2101,6 @@
    ]
   }
  ],
- "updated": "2027-01-02T04:07+00:00",
+ "updated": "2027-01-02T04:10+00:00",
  "season": 2026
 }

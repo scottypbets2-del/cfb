@@ -469,7 +469,7 @@
    "half": "Bucks 46, Hawks 56",
    "posted": "2026-12-31T21:06+00:00",
    "late": false,
-   "status": "pending",
+   "status": "L",
    "market": "2H total",
    "pick": "2H Under",
    "side": "under",
@@ -481,7 +481,10 @@
     "1H: Under by 9 (102 pts vs 111)",
     "Table \"Under by 9\": O 66 - U 93, +20.4u",
     "2H O/U: Bucks 21-9, Hawks 11-19"
-   ]
+   ],
+   "h2_line": 118.5,
+   "final": "111-128",
+   "result": -1.1
   },
   {
    "id": "401910229",
@@ -492,7 +495,7 @@
    "half": "Magic 61, Pacers 46",
    "posted": "2026-12-31T21:06+00:00",
    "late": false,
-   "status": "pending",
+   "status": "W",
    "market": "2H spread",
    "team_id": "19",
    "pick": "Magic 2H",
@@ -504,7 +507,10 @@
     "1H: Magic covered by 16 (Magic 61, Pacers 46, Magic +1)",
     "Table \"Cover by 16\": 71-57, +8.3u \u2192 ride",
     "2H ATS: Magic 15-16, Pacers 20-11"
-   ]
+   ],
+   "h2_line": 4.5,
+   "final": "135-110",
+   "result": 1
   },
   {
    "id": "401910236",
@@ -552,6 +558,6 @@
    ]
   }
  ],
- "updated": "2027-01-02T04:07+00:00",
+ "updated": "2027-01-02T04:10+00:00",
  "season": 2026
 }
