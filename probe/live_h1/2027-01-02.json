@@ -1198,5 +1198,13 @@
   "home": "Phoenix Suns",
   "kickoff": "2027-01-03T02:10:00Z",
   "snaps": []
+ },
+ "ed918300f9d1e14479a4abc1524783f5": {
+  "sport": "basketball_nba",
+  "game": "Boston Celtics @ Portland Trail Blazers",
+  "away": "Boston Celtics",
+  "home": "Portland Trail Blazers",
+  "kickoff": "2027-01-03T03:10:00Z",
+  "snaps": []
  }
 }
