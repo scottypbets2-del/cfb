@@ -8226,6 +8226,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:38:10+00:00",
+    "mins_to_ko": 1.8,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Kansas Jayhawks": [
+        -5.0,
+        -110
+       ],
+       "West Virginia Mountaineers": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:34:54Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Kansas Jayhawks": [
+        -5.0,
+        -110
+       ],
+       "West Virginia Mountaineers": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:33:00Z",
+      "total": {
+       "Over": [
+        69.0,
+        -115
+       ],
+       "Under": [
+        69.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Kansas Jayhawks": [
+        -5.0,
+        -109
+       ],
+       "West Virginia Mountaineers": [
+        5.0,
+        -109
+       ]
+      },
+      "updated": "2027-01-02T18:36:22Z",
+      "total": {
+       "Over": [
+        69.0,
+        -114
+       ],
+       "Under": [
+        69.0,
+        -106
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Kansas Jayhawks": [
+        -5.0,
+        -110
+       ],
+       "West Virginia Mountaineers": [
+        5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:31:58Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
