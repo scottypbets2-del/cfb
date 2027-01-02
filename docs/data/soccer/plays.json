@@ -1,0 +1,208 @@
+{
+ "plays": [
+  {
+   "id": "401882749",
+   "slug": "esp.1",
+   "league": "La Liga",
+   "date": "2027-01-03T15:15:00Z",
+   "game": "Real Madrid v Getafe",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "home_id": "86",
+   "away_id": "2922",
+   "posted": "2027-01-02T19:50+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Results vs Shots",
+   "market": "spread",
+   "side": "away",
+   "team": "Getafe",
+   "line": 2.5,
+   "price": 2.02,
+   "us": "+102",
+   "books": 7,
+   "gap": 1.47,
+   "pick": "Getafe +2.5 (+102)",
+   "why": [
+    "Getafe: results 0.66 goals a match worse than their shots over the last 8",
+    "Real Madrid: results 0.81 goals a match better than their shots over the last 8",
+    "Gap 1.47 goals a match (a play needs 1.17)"
+   ]
+  },
+  {
+   "id": "401874830",
+   "slug": "ita.1",
+   "league": "Serie A",
+   "date": "2027-01-03T14:00:00Z",
+   "game": "Como v Lecce",
+   "home": "Como",
+   "away": "Lecce",
+   "home_id": "2572",
+   "away_id": "113",
+   "posted": "2027-01-02T19:50+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Results vs Shots",
+   "market": "spread",
+   "side": "away",
+   "team": "Lecce",
+   "line": 1.75,
+   "price": 1.96,
+   "us": "-104",
+   "books": 3,
+   "gap": 1.82,
+   "pick": "Lecce +1.75 (-104)",
+   "why": [
+    "Lecce: results 1.66 goals a match worse than their shots over the last 8",
+    "Como: results 0.16 goals a match better than their shots over the last 8",
+    "Gap 1.82 goals a match (a play needs 1.17)"
+   ]
+  },
+  {
+   "id": "401876364",
+   "slug": "fra.1",
+   "league": "Ligue 1",
+   "date": "2027-01-02T20:00:00Z",
+   "game": "Lorient v AJ Auxerre",
+   "home": "Lorient",
+   "away": "AJ Auxerre",
+   "home_id": "273",
+   "away_id": "172",
+   "posted": "2027-01-02T19:50+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Results vs Shots",
+   "market": "spread",
+   "side": "away",
+   "team": "AJ Auxerre",
+   "line": 1.0,
+   "price": 1.785,
+   "us": "-127",
+   "books": 6,
+   "gap": 1.2,
+   "pick": "AJ Auxerre +1 (-127)",
+   "why": [
+    "AJ Auxerre: results 0.27 goals a match worse than their shots over the last 8",
+    "Lorient: results 0.93 goals a match better than their shots over the last 8",
+    "Gap 1.20 goals a match (a play needs 1.17)"
+   ]
+  },
+  {
+   "id": "401876365",
+   "slug": "fra.1",
+   "league": "Ligue 1",
+   "date": "2027-01-03T16:15:00Z",
+   "game": "Lille v Strasbourg",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "home_id": "166",
+   "away_id": "180",
+   "posted": "2027-01-02T19:50+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Results vs Shots",
+   "market": "spread",
+   "side": "away",
+   "team": "Strasbourg",
+   "line": 0.5,
+   "price": 1.945,
+   "us": "-106",
+   "books": 6,
+   "gap": 1.4,
+   "pick": "Strasbourg +0.5 (-106)",
+   "why": [
+    "Strasbourg: results 1.45 goals a match worse than their shots over the last 8",
+    "Lille: results 0.05 goals a match worse than their shots over the last 8",
+    "Gap 1.40 goals a match (a play needs 1.17)"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "id": "401879177",
+   "slug": "eng.1",
+   "league": "Premier League",
+   "date": "2027-01-05T19:30:00Z",
+   "game": "Arsenal v Brentford",
+   "team": "Arsenal",
+   "gap": 1.37,
+   "firm": true
+  },
+  {
+   "id": "401879176",
+   "slug": "eng.1",
+   "league": "Premier League",
+   "date": "2027-01-05T19:30:00Z",
+   "game": "Brighton & Hove Albion v AFC Bournemouth",
+   "team": "AFC Bournemouth",
+   "gap": 1.35,
+   "firm": true
+  },
+  {
+   "id": "401875034",
+   "slug": "ita.1",
+   "league": "Serie A",
+   "date": "2027-01-05T19:45:00Z",
+   "game": "AC Milan v Fiorentina",
+   "team": "Fiorentina",
+   "gap": 1.5,
+   "firm": false
+  },
+  {
+   "id": "401875033",
+   "slug": "ita.1",
+   "league": "Serie A",
+   "date": "2027-01-06T14:00:00Z",
+   "game": "Lecce v Parma",
+   "team": "Lecce",
+   "gap": 1.99,
+   "firm": false
+  },
+  {
+   "id": "401879170",
+   "slug": "eng.1",
+   "league": "Premier League",
+   "date": "2027-01-07T20:00:00Z",
+   "game": "Manchester United v Newcastle United",
+   "team": "Manchester United",
+   "gap": 1.52,
+   "firm": false
+  },
+  {
+   "id": "401875499",
+   "slug": "ned.1",
+   "league": "Eredivisie",
+   "date": "2027-01-09T19:00:00Z",
+   "game": "Willem II v Ajax Amsterdam",
+   "team": "Willem II",
+   "gap": 1.61,
+   "firm": true
+  },
+  {
+   "id": "401875495",
+   "slug": "ned.1",
+   "league": "Eredivisie",
+   "date": "2027-01-10T13:30:00Z",
+   "game": "Feyenoord Rotterdam v PSV Eindhoven",
+   "team": "Feyenoord Rotterdam",
+   "gap": 3.14,
+   "firm": true
+  },
+  {
+   "id": "401882737",
+   "slug": "esp.1",
+   "league": "La Liga",
+   "date": "2027-01-10T15:15:00Z",
+   "game": "Valencia v M\u00e1laga",
+   "team": "M\u00e1laga",
+   "gap": 1.48,
+   "firm": false
+  }
+ ],
+ "updated": "2027-01-02T19:50+00:00",
+ "rules": {
+  "last": 8,
+  "gap": 1.17,
+  "window_hours": 26
+ }
+}
