@@ -700,7 +700,106 @@
   "away": "Memphis Tigers",
   "home": "Louisiana Tech Bulldogs",
   "kickoff": "2027-01-02T21:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T20:35:42+00:00",
+    "mins_to_ko": 29.3,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        10.0,
+        -110
+       ],
+       "Memphis Tigers": [
+        -10.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T20:34:37Z",
+      "total": {
+       "Over": [
+        27.5,
+        -105
+       ],
+       "Under": [
+        27.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        10.0,
+        -110
+       ],
+       "Memphis Tigers": [
+        -10.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T20:35:42Z",
+      "total": {
+       "Over": [
+        27.5,
+        -105
+       ],
+       "Under": [
+        27.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        7.5,
+        108
+       ],
+       "Memphis Tigers": [
+        -7.5,
+        -132
+       ]
+      },
+      "updated": "2027-01-02T20:34:48Z",
+      "total": {
+       "Over": [
+        28.5,
+        114
+       ],
+       "Under": [
+        28.5,
+        -139
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Louisiana Tech Bulldogs": [
+        9.5,
+        -105
+       ],
+       "Memphis Tigers": [
+        -9.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T20:34:10Z",
+      "total": {
+       "Over": [
+        28.5,
+        117
+       ],
+       "Under": [
+        28.5,
+        -137
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "5baeead62b33b3045724e68cfa228992": {
   "sport": "americanfootball_ncaaf",
