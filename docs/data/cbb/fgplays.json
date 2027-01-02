@@ -3640,9 +3640,156 @@
    "why": [
     "Model total 152.2 \u00b7 Market 144.5 \u00b7 Difference 7.7"
    ]
+  },
+  {
+   "id": "401902308",
+   "date": "2027-01-02T18:00Z",
+   "game": "Georgia @ Ole Miss",
+   "away_id": "61",
+   "home_id": "145",
+   "posted": "2027-01-02T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -9.7,
+   "model_total": 148.74,
+   "market": "spread",
+   "side": "home",
+   "team_id": "145",
+   "line": -9.5,
+   "pick": "Ole Miss -9.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Ole Miss -9.7 \u00b7 Market: Ole Miss -9.5 \u00b7 Difference 0.2",
+    "ATS this season: Georgia 6-8, Ole Miss 11-2"
+   ]
+  },
+  {
+   "id": "401902308",
+   "date": "2027-01-02T18:00Z",
+   "game": "Georgia @ Ole Miss",
+   "away_id": "61",
+   "home_id": "145",
+   "posted": "2027-01-02T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -9.7,
+   "model_total": 148.74,
+   "market": "total",
+   "side": "under",
+   "line": 150.5,
+   "pick": "Under 150.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 148.7 \u00b7 Market 150.5 \u00b7 Difference 1.8",
+    "O/U this season: Georgia 5-9, Ole Miss 6-8"
+   ]
+  },
+  {
+   "id": "401920781",
+   "date": "2027-01-02T18:00Z",
+   "game": "Colgate @ Lafayette",
+   "away_id": "2142",
+   "home_id": "322",
+   "posted": "2027-01-02T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 4.5,
+   "model_total": 144.0,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2142",
+   "line": -4.0,
+   "pick": "Colgate -4",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Colgate -4.5 \u00b7 Market: Colgate -4 \u00b7 Difference 0.5",
+    "ATS this season: Colgate 8-5, Lafayette 5-8"
+   ]
+  },
+  {
+   "id": "401918104",
+   "date": "2027-01-02T18:00Z",
+   "game": "Clemson @ NC State",
+   "away_id": "228",
+   "home_id": "152",
+   "posted": "2027-01-02T13:00+00:00",
+   "status": "pending",
+   "units": 1.5,
+   "model_spread_home": -9.4,
+   "model_total": 151.53,
+   "market": "total",
+   "side": "over",
+   "line": 139.5,
+   "pick": "Over 139.5",
+   "system": "Prediction Model System 2",
+   "why": [
+    "Model total 151.5 \u00b7 Market 139.5 \u00b7 Difference 12.0"
+   ]
+  },
+  {
+   "id": "401911967",
+   "date": "2027-01-02T18:00Z",
+   "game": "Louisiana @ Georgia St",
+   "away_id": "309",
+   "home_id": "2247",
+   "posted": "2027-01-02T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -6.3,
+   "model_total": 141.21,
+   "market": "total",
+   "side": "over",
+   "line": 132.0,
+   "pick": "Over 132",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 141.2 \u00b7 Market 132 \u00b7 Difference 9.2"
+   ]
+  },
+  {
+   "id": "401911965",
+   "date": "2027-01-02T18:00Z",
+   "game": "UL Monroe @ Coastal",
+   "away_id": "2433",
+   "home_id": "324",
+   "posted": "2027-01-02T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.3,
+   "model_total": 147.34,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2433",
+   "line": 9.5,
+   "pick": "UL Monroe +9.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Coastal -8.3 \u00b7 Market: Coastal -9.5 \u00b7 Difference 1.2",
+    "ATS this season: UL Monroe 8-5, Coastal 5-8"
+   ]
+  },
+  {
+   "id": "401911964",
+   "date": "2027-01-02T18:00Z",
+   "game": "South Alabama @ App State",
+   "away_id": "6",
+   "home_id": "2026",
+   "posted": "2027-01-02T13:00+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -8.8,
+   "model_total": 141.8,
+   "market": "total",
+   "side": "over",
+   "line": 134.0,
+   "pick": "Over 134",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 141.8 \u00b7 Market 134 \u00b7 Difference 7.8"
+   ]
   }
  ],
- "updated": "2027-01-02T12:58+00:00",
+ "updated": "2027-01-02T13:00+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
