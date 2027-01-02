@@ -73,17 +73,20 @@
    "away_id": "20",
    "home_id": "21",
    "posted": "2026-12-31T01:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "21",
-   "pick": "Suns 1H",
+   "pick": "Suns 1H -2",
    "why": [
     "1st-half ATS this season: 76ers 12-19, Suns 18-13",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": -2.0,
+   "result": -1.1,
+   "final": "Half 58-55"
   },
   {
    "id": "401910234",
@@ -92,17 +95,20 @@
    "away_id": "18",
    "home_id": "21",
    "posted": "2027-01-01T01:05+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "1st Half System",
    "market": "spread",
    "side": "home",
    "team_id": "21",
-   "pick": "Suns 1H",
+   "pick": "Suns 1H +0.5",
    "why": [
     "1st-half ATS this season: Knicks 11-18, Suns 18-13",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
-   ]
+   ],
+   "line": 0.5,
+   "result": 1,
+   "final": "Half 52-71"
   },
   {
    "id": "401910236",
@@ -170,7 +176,7 @@
    "final": "Half 74-64"
   }
  ],
- "updated": "2027-01-02T15:08+00:00",
+ "updated": "2027-01-02T15:10+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,
