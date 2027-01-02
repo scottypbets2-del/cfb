@@ -174,9 +174,27 @@
    "line": -4.5,
    "result": 1,
    "final": "Half 74-64"
+  },
+  {
+   "id": "401910241",
+   "date": "2027-01-02T18:00Z",
+   "game": "Cavaliers @ Hornets",
+   "away_id": "5",
+   "home_id": "30",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "total",
+   "side": "over",
+   "pick": "1H Over",
+   "why": [
+    "1st-half O/U this season: Cavaliers 19-15, Hornets 19-13",
+    "Bet the 1st-half total; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T16:58+00:00",
+ "updated": "2027-01-02T17:01+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,

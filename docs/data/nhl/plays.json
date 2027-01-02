@@ -124,9 +124,31 @@
    ],
    "result": 0.42,
    "final": "5-2"
+  },
+  {
+   "id": "401893048",
+   "date": "2027-01-02T18:00Z",
+   "game": "Canadiens @ Panthers",
+   "away": "Canadiens",
+   "home": "Panthers",
+   "away_id": "10",
+   "home_id": "26",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "Rest Edge",
+   "market": "moneyline",
+   "side": "away",
+   "team_id": "10",
+   "price": 128,
+   "pick": "Canadiens ML +128",
+   "check": "n/a",
+   "why": [
+    "Panthers on the 2nd night of a back-to-back; Canadiens did not play yesterday"
+   ]
   }
  ],
- "updated": "2027-01-02T16:58+00:00",
+ "updated": "2027-01-02T17:01+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,

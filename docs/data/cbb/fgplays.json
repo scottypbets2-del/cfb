@@ -4785,9 +4785,194 @@
    "why": [
     "Model total 143.6 \u00b7 Market 138.5 \u00b7 Difference 5.1"
    ]
+  },
+  {
+   "id": "401928364",
+   "date": "2027-01-02T22:00Z",
+   "game": "Southern @ Texas Southern",
+   "away_id": "2582",
+   "home_id": "2640",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.4,
+   "model_total": 156.77,
+   "market": "total",
+   "side": "over",
+   "line": 156.0,
+   "pick": "Over 156",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 156.8 \u00b7 Market 156 \u00b7 Difference 0.8",
+    "O/U this season: Southern 8-3, Texas Southern 7-5"
+   ]
+  },
+  {
+   "id": "401922529",
+   "date": "2027-01-02T22:00Z",
+   "game": "Indiana St @ Illinois St",
+   "away_id": "282",
+   "home_id": "2287",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -13.7,
+   "model_total": 148.83,
+   "market": "total",
+   "side": "over",
+   "line": 143.0,
+   "pick": "Over 143",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 148.8 \u00b7 Market 143 \u00b7 Difference 5.8"
+   ]
+  },
+  {
+   "id": "401922229",
+   "date": "2027-01-02T22:00Z",
+   "game": "North Florida @ Tarleton St",
+   "away_id": "2454",
+   "home_id": "2627",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.1,
+   "model_total": 156.46,
+   "market": "total",
+   "side": "under",
+   "line": 162.0,
+   "pick": "Under 162",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 156.5 \u00b7 Market 162 \u00b7 Difference 5.5"
+   ]
+  },
+  {
+   "id": "401921272",
+   "date": "2027-01-02T22:00Z",
+   "game": "Army @ Loyola MD",
+   "away_id": "349",
+   "home_id": "2352",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 0.2,
+   "model_total": 137.82,
+   "market": "total",
+   "side": "under",
+   "line": 139.5,
+   "pick": "Under 139.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 137.8 \u00b7 Market 139.5 \u00b7 Difference 1.7",
+    "O/U this season: Army 5-8, Loyola MD 4-8"
+   ]
+  },
+  {
+   "id": "401920715",
+   "date": "2027-01-02T22:00Z",
+   "game": "North Alabama @ Lipscomb",
+   "away_id": "2453",
+   "home_id": "288",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.3,
+   "model_total": 163.36,
+   "market": "total",
+   "side": "over",
+   "line": 161.5,
+   "pick": "Over 161.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 163.4 \u00b7 Market 161.5 \u00b7 Difference 1.9",
+    "O/U this season: North Alabama 7-4, Lipscomb 11-4"
+   ]
+  },
+  {
+   "id": "401913432",
+   "date": "2027-01-02T22:00Z",
+   "game": "Southern Utah @ Idaho",
+   "away_id": "253",
+   "home_id": "70",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -10.3,
+   "model_total": 154.59,
+   "market": "spread",
+   "side": "home",
+   "team_id": "70",
+   "line": -8.5,
+   "pick": "Idaho -8.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Idaho -10.3 \u00b7 Market: Idaho -8.5 \u00b7 Difference 1.8",
+    "ATS this season: Southern Utah 4-8, Idaho 7-3"
+   ]
+  },
+  {
+   "id": "401913431",
+   "date": "2027-01-02T22:00Z",
+   "game": "Utah Tech @ E Washington",
+   "away_id": "3101",
+   "home_id": "331",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.9,
+   "model_total": 158.5,
+   "market": "total",
+   "side": "under",
+   "line": 165.0,
+   "pick": "Under 165",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 158.5 \u00b7 Market 165 \u00b7 Difference 6.5"
+   ]
+  },
+  {
+   "id": "401911840",
+   "date": "2027-01-02T22:00Z",
+   "game": "ETSU @ Samford",
+   "away_id": "2193",
+   "home_id": "2535",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -1.3,
+   "model_total": 152.96,
+   "market": "total",
+   "side": "over",
+   "line": 147.5,
+   "pick": "Over 147.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 153.0 \u00b7 Market 147.5 \u00b7 Difference 5.5"
+   ]
+  },
+  {
+   "id": "401905609",
+   "date": "2027-01-02T22:00Z",
+   "game": "Western KY @ Jax State",
+   "away_id": "98",
+   "home_id": "55",
+   "posted": "2027-01-02T17:01+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 5.5,
+   "model_total": 151.42,
+   "market": "total",
+   "side": "over",
+   "line": 143.5,
+   "pick": "Over 143.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 151.4 \u00b7 Market 143.5 \u00b7 Difference 7.9"
+   ]
   }
  ],
- "updated": "2027-01-02T16:58+00:00",
+ "updated": "2027-01-02T17:01+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
