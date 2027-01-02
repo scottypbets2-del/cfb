@@ -1175,24 +1175,6 @@
    ]
   },
   {
-   "id": "401918103",
-   "date": "2027-01-02T19:00Z",
-   "game": "Miami @ Pitt",
-   "away_id": "2390",
-   "home_id": "221",
-   "posted": "2027-01-02T14:00+00:00",
-   "status": "pending",
-   "units": 1,
-   "system": "1st Half System",
-   "market": "total",
-   "side": "over",
-   "pick": "1H Over",
-   "why": [
-    "1st-half O/U this season: Miami 11-2, Pitt 9-4",
-    "Bet the 1st-half total; graded at the 1st-half closing line"
-   ]
-  },
-  {
    "id": "401927638",
    "date": "2027-01-02T19:00Z",
    "game": "UTSA @ Temple",
@@ -1527,7 +1509,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T18:46+00:00",
+ "updated": "2027-01-02T18:49+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 300,

@@ -5262,9 +5262,50 @@
     "Model total 163.7 \u00b7 Market 168 \u00b7 Difference 4.3",
     "O/U this season: Alabama 8-6, Mississippi St 8-6"
    ]
+  },
+  {
+   "id": "401918103",
+   "date": "2027-01-02T19:00Z",
+   "game": "Miami @ Pitt",
+   "away_id": "2390",
+   "home_id": "221",
+   "posted": "2027-01-02T18:49+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 5.3,
+   "model_total": 152.89,
+   "market": "total",
+   "side": "over",
+   "line": 147.0,
+   "pick": "Over 147",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 152.9 \u00b7 Market 147 \u00b7 Difference 5.9"
+   ]
+  },
+  {
+   "id": "401905217",
+   "date": "2027-01-02T19:00Z",
+   "game": "Stony Brook @ Hofstra",
+   "away_id": "2619",
+   "home_id": "2275",
+   "posted": "2027-01-02T18:49+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -0.4,
+   "model_total": 138.6,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2275",
+   "line": 5.0,
+   "pick": "Hofstra +5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model: Hofstra -0.4 \u00b7 Market: Stony Brook -5 \u00b7 Difference 5.4"
+   ]
   }
  ],
- "updated": "2027-01-02T18:46+00:00",
+ "updated": "2027-01-02T18:49+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
