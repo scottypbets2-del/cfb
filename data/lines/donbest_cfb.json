@@ -19081,5 +19081,77 @@
 },
 "h2_total": 28,
 "total": 61.5
+},
+"401874429": {
+"status": "ok",
+"teams": {
+"57": {
+"h2_spread": -0.5,
+"spread": 1
+},
+"158": {
+"h2_spread": 0.5,
+"spread": -1
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 23,
+"total": 49
+},
+"401874396": {
+"status": "ok",
+"teams": {
+"2567": {
+"h2_spread": 6.5,
+"spread": 9.5
+},
+"26": {
+"h2_spread": -6.5,
+"spread": -9.5
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 20.5,
+"total": 49.5
+},
+"401874430": {
+"status": "ok",
+"teams": {
+"30": {
+"h2_spread": 3,
+"spread": 7
+},
+"145": {
+"h2_spread": -3,
+"spread": -7
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 35,
+"total": 72
+},
+"401874431": {
+"status": "ok",
+"teams": {
+"239": {
+"h2_spread": -0.5,
+"spread": 3
+},
+"142": {
+"h2_spread": 0.5,
+"spread": -3
+}
+},
+"book": {
+"2H": "BetOnline"
+},
+"h2_total": 22.5,
+"total": 46
 }
 }
