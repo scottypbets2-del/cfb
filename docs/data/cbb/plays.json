@@ -2139,8 +2139,31 @@
     "1H: UMass Lowell covered by 0.5 (New Hampshire 30, UMass Lowell 34, New Hampshire +3.5)",
     "2H ATS: UMass Lowell 8-3, New Hampshire 6-8"
    ]
+  },
+  {
+   "id": "401921898",
+   "date": "2027-01-02T17:00Z",
+   "game": "Rutgers @ Purdue",
+   "away_id": "164",
+   "home_id": "2509",
+   "half": "Rutgers 37, Purdue 54",
+   "posted": "2027-01-02T17:48+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 20.5 (91 pts vs 70.5)",
+    "Table \"Over by 20.5\": O 66 - U 50, +11.0u",
+    "2H O/U: Rutgers 6-5, Purdue 6-7"
+   ]
   }
  ],
- "updated": "2027-01-02T17:46+00:00",
+ "updated": "2027-01-02T17:48+00:00",
  "season": 2026
 }
