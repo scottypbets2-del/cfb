@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:09+00:00",
+"updated": "2027-01-02T17:24+00:00",
 "date": "2027-01-02",
 "hca": 1.202,
 "b2b": 3.517,
@@ -29,7 +29,7 @@
 "t34": -0.729,
 "level_adj": -2.503
 },
-"injured_listed": 134,
+"injured_listed": 130,
 "teams": [
 {
 "id": "2",
@@ -2864,40 +2864,23 @@
 "rating": -6.38,
 "off": -1.92,
 "def": -4.73,
-"p_off": -3.62,
-"p_def": -1.04,
-"lineup_adj": -3.93,
-"gtd": {
-"players": [
-"Zion Williamson",
-"Michael Porter Jr.",
-"Saddiq Bey",
-"Herbert Jones"
-],
-"in": {
-"p_off": -2.534,
-"p_def": -1.293,
-"lineup_adj": 0.467
-},
-"out": {
-"p_off": -5.37,
-"p_def": -0.638,
-"lineup_adj": -11.038
-}
-},
+"p_off": -2.53,
+"p_def": -1.29,
+"lineup_adj": 0.47,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
 "id": "4395628",
 "name": "Zion Williamson",
 "min": 34.2,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4278104",
 "name": "Michael Porter Jr.",
 "min": 32.2,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "5144091",
@@ -2915,7 +2898,7 @@
 "id": "4397136",
 "name": "Saddiq Bey",
 "min": 27.3,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4869780",
@@ -2927,7 +2910,7 @@
 "id": "4277813",
 "name": "Herbert Jones",
 "min": 21.4,
-"status": "Day-To-Day"
+"status": null
 },
 {
 "id": "4576086",
