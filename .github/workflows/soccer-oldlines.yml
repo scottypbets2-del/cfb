@@ -1,0 +1,26 @@
+name: Soccer older odds files (out-of-sample checks)
+on:
+  workflow_dispatch:
+    inputs:
+      seasons: {description: "Seasons like 1718 1819 (blank = 2009-10 to 2018-19)", default: ""}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python tools/soccer_oldlines.py ${{ inputs.seasons }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "soccer-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/lines/soccer_old
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -qm "Soccer older odds files"
+            for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+          fi
