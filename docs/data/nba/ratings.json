@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:27+00:00",
+"updated": "2027-01-02T01:42+00:00",
 "date": "2027-01-01",
 "hca": 1.184,
 "b2b": 3.133,
@@ -29,7 +29,7 @@
 "t34": -0.609,
 "level_adj": -2.389
 },
-"injured_listed": 129,
+"injured_listed": 130,
 "teams": [
 {
 "id": "2",
@@ -1276,10 +1276,24 @@
 "rating": 1.46,
 "off": 0.09,
 "def": 1.27,
-"p_off": 0.88,
-"p_def": 2.15,
-"lineup_adj": 1.06,
-"gtd": null,
+"p_off": 1.09,
+"p_def": 2.95,
+"lineup_adj": -0.11,
+"gtd": {
+"players": [
+"Ja Morant"
+],
+"in": {
+"p_off": 0.878,
+"p_def": 2.154,
+"lineup_adj": 1.059
+},
+"out": {
+"p_off": 1.329,
+"p_def": 3.836,
+"lineup_adj": -1.416
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1298,7 +1312,7 @@
 "id": "4279888",
 "name": "Ja Morant",
 "min": 32.4,
-"status": null
+"status": "Day-To-Day"
 },
 {
 "id": "3995",

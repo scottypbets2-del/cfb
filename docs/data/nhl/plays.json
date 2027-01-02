@@ -110,7 +110,7 @@
    "away_id": "30",
    "home_id": "16",
    "posted": "2027-01-01T22:49+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1,
    "system": "Rest Edge",
    "market": "moneyline",
@@ -121,10 +121,12 @@
    "check": "n/a",
    "why": [
     "Penguins on the 2nd night of a back-to-back; Wild did not play yesterday"
-   ]
+   ],
+   "result": 0.42,
+   "final": "5-2"
   }
  ],
- "updated": "2027-01-02T01:40+00:00",
+ "updated": "2027-01-02T01:43+00:00",
  "season": 2027,
  "rules": {
   "window_min": 60,
