@@ -1453,9 +1453,9 @@
    ]
   }
  ],
- "updated": "2027-01-02T15:45+00:00",
+ "updated": "2027-01-02T15:50+00:00",
  "rules": {
-  "record_gap": 2,
+  "record_gap": 3,
   "window_min": 300,
   "units": 1
  }
