@@ -5279,6 +5279,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -3.0,
+        -110
+       ],
+       "South Alabama Jaguars": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:51Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -2.5,
+        -115
+       ],
+       "South Alabama Jaguars": [
+        2.5,
+        -103
+       ]
+      },
+      "updated": "2027-01-02T17:55:15Z",
+      "total": {
+       "Over": [
+        62.5,
+        -114
+       ],
+       "Under": [
+        62.5,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -3.0,
+        -105
+       ],
+       "South Alabama Jaguars": [
+        3.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:56:30Z",
+      "total": {
+       "Over": [
+        62.5,
+        -115
+       ],
+       "Under": [
+        62.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -3.0,
+        -110
+       ],
+       "South Alabama Jaguars": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:03Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5381,6 +5479,104 @@
        ],
        "Under": [
         68.5,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:46Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:36Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -108
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:31Z",
+      "total": {
+       "Over": [
+        67.0,
+        -118
+       ],
+       "Under": [
+        67.0,
+        -103
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:03Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
         -110
        ]
       }
@@ -5493,6 +5689,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:51Z",
+      "total": {
+       "Over": [
+        66.0,
+        -115
+       ],
+       "Under": [
+        66.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:05Z",
+      "total": {
+       "Over": [
+        67.0,
+        -105
+       ],
+       "Under": [
+        67.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -108
+       ]
+      },
+      "updated": "2027-01-02T17:56:06Z",
+      "total": {
+       "Over": [
+        66.5,
+        -116
+       ],
+       "Under": [
+        66.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:03Z",
+      "total": {
+       "Over": [
+        66.0,
+        -115
+       ],
+       "Under": [
+        66.0,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5600,6 +5894,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -5.5,
+        -105
+       ],
+       "UL Monroe Warhawks": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:55:43Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -5.5,
+        -109
+       ],
+       "UL Monroe Warhawks": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:19Z",
+      "total": {
+       "Over": [
+        68.0,
+        -104
+       ],
+       "Under": [
+        68.0,
+        -117
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -5.5,
+        -110
+       ],
+       "UL Monroe Warhawks": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:03Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -6.0,
+        -105
+       ],
+       "UL Monroe Warhawks": [
+        6.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:56:54Z",
+      "total": {
+       "Over": [
+        68.0,
+        -110
+       ],
+       "Under": [
+        68.0,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5614,6 +6006,35 @@
     "at": "2027-01-02T17:31:07+00:00",
     "mins_to_ko": 28.9,
     "books": {}
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Colgate Raiders": [
+        -2.5,
+        100
+       ],
+       "Lafayette Leopards": [
+        2.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-02T17:56:23Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5709,6 +6130,104 @@
        ]
       },
       "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgia Bulldogs": [
+        5.0,
+        -110
+       ],
+       "Ole Miss Rebels": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:19Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia Bulldogs": [
+        4.5,
+        -110
+       ],
+       "Ole Miss Rebels": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:55:59Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia Bulldogs": [
+        4.5,
+        -107
+       ],
+       "Ole Miss Rebels": [
+        -4.5,
+        -111
+       ]
+      },
+      "updated": "2027-01-02T17:57:03Z",
+      "total": {
+       "Over": [
+        70.5,
+        -108
+       ],
+       "Under": [
+        70.5,
+        -112
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgia Bulldogs": [
+        5.0,
+        -110
+       ],
+       "Ole Miss Rebels": [
+        -5.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:03Z",
       "total": {
        "Over": [
         71.0,
@@ -5828,6 +6347,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.0,
+        -110
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:08Z",
+      "total": {
+       "Over": [
+        61.5,
+        -105
+       ],
+       "Under": [
+        61.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        101
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-02T17:56:58Z",
+      "total": {
+       "Over": [
+        61.5,
+        -103
+       ],
+       "Under": [
+        61.5,
+        -118
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.0,
+        -110
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:47Z",
+      "total": {
+       "Over": [
+        62.0,
+        -105
+       ],
+       "Under": [
+        62.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.0,
+        -110
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:03Z",
+      "total": {
+       "Over": [
+        61.5,
+        -105
+       ],
+       "Under": [
+        61.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5842,6 +6459,35 @@
     "at": "2027-01-02T17:31:07+00:00",
     "mins_to_ko": 28.9,
     "books": {}
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Le Moyne Dolphins": [
+        0.5,
+        -105
+       ],
+       "LIU Sharks": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:57:03Z",
+      "total": {
+       "Over": [
+        66.5,
+        -105
+       ],
+       "Under": [
+        66.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -5868,6 +6514,35 @@
        ]
       },
       "updated": "2027-01-02T17:30:34Z",
+      "total": {
+       "Over": [
+        60.5,
+        -105
+       ],
+       "Under": [
+        60.5,
+        -115
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Mercyhurst Lakers": [
+        -1.5,
+        -115
+       ],
+       "New Haven Chargers": [
+        1.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:57:01Z",
       "total": {
        "Over": [
         60.5,
@@ -5914,6 +6589,35 @@
        "Under": [
         67.5,
         -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "NJIT Highlanders": [
+        1.5,
+        -105
+       ],
+       "UMBC Retrievers": [
+        -1.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:56:48Z",
+      "total": {
+       "Over": [
+        68.5,
+        100
+       ],
+       "Under": [
+        68.5,
+        -120
        ]
       }
      }
@@ -6021,6 +6725,104 @@
        "Under": [
         70.0,
         -105
+       ]
+      }
+     }
+    }
+   },
+   {
+    "at": "2027-01-02T17:57:03+00:00",
+    "mins_to_ko": 2.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "VMI Keydets": [
+        4.5,
+        -110
+       ],
+       "Western Carolina Catamounts": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:11Z",
+      "total": {
+       "Over": [
+        71.5,
+        -107
+       ],
+       "Under": [
+        71.5,
+        -113
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "VMI Keydets": [
+        4.5,
+        -116
+       ],
+       "Western Carolina Catamounts": [
+        -4.5,
+        -103
+       ]
+      },
+      "updated": "2027-01-02T17:56:19Z",
+      "total": {
+       "Over": [
+        71.0,
+        -102
+       ],
+       "Under": [
+        71.0,
+        -118
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "VMI Keydets": [
+        4.0,
+        -105
+       ],
+       "Western Carolina Catamounts": [
+        -4.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:56:29Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "VMI Keydets": [
+        4.5,
+        -110
+       ],
+       "Western Carolina Catamounts": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:56:03Z",
+      "total": {
+       "Over": [
+        71.5,
+        -105
+       ],
+       "Under": [
+        71.5,
+        -115
        ]
       }
      }
