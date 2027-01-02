@@ -3664,7 +3664,7 @@
    "away_id": "61",
    "home_id": "145",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.0,
    "model_spread_home": -9.7,
    "model_total": 148.74,
@@ -3677,7 +3677,9 @@
    "why": [
     "Model: Ole Miss -9.7 \u00b7 Market: Ole Miss -9.5 \u00b7 Difference 0.2",
     "ATS this season: Georgia 6-8, Ole Miss 11-2"
-   ]
+   ],
+   "result": 1.0,
+   "final": "85-101"
   },
   {
    "id": "401902308",
@@ -3686,7 +3688,7 @@
    "away_id": "61",
    "home_id": "145",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -9.7,
    "model_total": 148.74,
@@ -3698,7 +3700,9 @@
    "why": [
     "Model total 148.7 \u00b7 Market 150.5 \u00b7 Difference 1.8",
     "O/U this season: Georgia 5-9, Ole Miss 6-8"
-   ]
+   ],
+   "result": -1.1,
+   "final": "85-101"
   },
   {
    "id": "401920781",
@@ -3753,7 +3757,7 @@
    "away_id": "309",
    "home_id": "2247",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "L",
    "units": 1.0,
    "model_spread_home": -6.3,
    "model_total": 141.21,
@@ -3764,7 +3768,9 @@
    "system": "Prediction Model System 1",
    "why": [
     "Model total 141.2 \u00b7 Market 132 \u00b7 Difference 9.2"
-   ]
+   ],
+   "result": -1.1,
+   "final": "60-65"
   },
   {
    "id": "401911965",
@@ -5602,7 +5608,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T20:13+00:00",
+ "updated": "2027-01-02T20:16+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

@@ -22118,7 +22118,106 @@
   "away": "Michigan St Spartans",
   "home": "Nebraska Cornhuskers",
   "kickoff": "2027-01-02T20:45:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T20:16:01+00:00",
+    "mins_to_ko": 29.0,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Michigan St Spartans": [
+        2.5,
+        -110
+       ],
+       "Nebraska Cornhuskers": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T20:15:34Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Michigan St Spartans": [
+        2.0,
+        -105
+       ],
+       "Nebraska Cornhuskers": [
+        -2.0,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T20:15:58Z",
+      "total": {
+       "Over": [
+        70.5,
+        -110
+       ],
+       "Under": [
+        70.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Michigan St Spartans": [
+        2.5,
+        -116
+       ],
+       "Nebraska Cornhuskers": [
+        -2.5,
+        -102
+       ]
+      },
+      "updated": "2027-01-02T20:15:56Z",
+      "total": {
+       "Over": [
+        70.5,
+        -109
+       ],
+       "Under": [
+        70.5,
+        -111
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Michigan St Spartans": [
+        2.5,
+        -110
+       ],
+       "Nebraska Cornhuskers": [
+        -2.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T20:15:26Z",
+      "total": {
+       "Over": [
+        70.0,
+        -110
+       ],
+       "Under": [
+        70.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "1f5d47ef99a7a38fe673e780d19362ec": {
   "sport": "basketball_ncaab",
