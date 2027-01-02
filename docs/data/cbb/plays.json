@@ -2770,8 +2770,53 @@
     "1H: Under by 3.5 (64 pts vs 67.5)",
     "2H O/U: West Georgia 6-4, Bellarmine 4-2"
    ]
+  },
+  {
+   "id": "401905218",
+   "date": "2027-01-02T19:00Z",
+   "game": "Drexel @ Hampton",
+   "away_id": "2182",
+   "home_id": "2261",
+   "half": "Drexel 53, Hampton 35",
+   "posted": "2027-01-02T20:05+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2261",
+   "pick": "Hampton 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Drexel covered by 18 (Drexel 53, Hampton 35, Drexel +0)",
+    "Table \"Cover by 18\": 107-131, +13.3u \u2192 fade",
+    "2H ATS: Drexel 5-6, Hampton 6-4"
+   ]
+  },
+  {
+   "id": "401905218",
+   "date": "2027-01-02T19:00Z",
+   "game": "Drexel @ Hampton",
+   "away_id": "2182",
+   "home_id": "2261",
+   "half": "Drexel 53, Hampton 35",
+   "posted": "2027-01-02T20:05+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 24 (88 pts vs 64)",
+    "2H O/U: Drexel 5-7, Hampton 2-8"
+   ]
   }
  ],
- "updated": "2027-01-02T20:03+00:00",
+ "updated": "2027-01-02T20:05+00:00",
  "season": 2026
 }
