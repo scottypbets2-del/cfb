@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:24+00:00",
+"updated": "2027-01-02T17:39+00:00",
 "date": "2027-01-02",
 "hca": 1.202,
 "b2b": 3.517,
@@ -29,7 +29,7 @@
 "t34": -0.729,
 "level_adj": -2.503
 },
-"injured_listed": 130,
+"injured_listed": 131,
 "teams": [
 {
 "id": "2",
@@ -1259,9 +1259,9 @@
 "rating": 1.65,
 "off": 1.61,
 "def": 0.23,
-"p_off": 1.37,
-"p_def": 0.12,
-"lineup_adj": 2.4,
+"p_off": 1.4,
+"p_def": -0.86,
+"lineup_adj": 3.07,
 "gtd": null,
 "stars_out": [],
 "lineup": [
@@ -1305,7 +1305,7 @@
 "id": "4280151",
 "name": "Corey Kispert",
 "min": 20.5,
-"status": null
+"status": "Out"
 },
 {
 "id": "5106262",
@@ -1676,25 +1676,10 @@
 "rating": -0.17,
 "off": 3.82,
 "def": -4.66,
-"p_off": 3.95,
-"p_def": -1.54,
-"lineup_adj": -1.72,
-"gtd": {
-"players": [
-"Jarrett Allen",
-"Craig Porter Jr."
-],
-"in": {
-"p_off": 4.536,
-"p_def": -1.635,
-"lineup_adj": -1.709
-},
-"out": {
-"p_off": 3.242,
-"p_def": -1.431,
-"lineup_adj": -1.734
-}
-},
+"p_off": 3.24,
+"p_def": -1.43,
+"lineup_adj": -1.73,
+"gtd": null,
 "stars_out": [],
 "lineup": [
 {
@@ -1719,7 +1704,7 @@
 "id": "4066328",
 "name": "Jarrett Allen",
 "min": 28.7,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "4066757",
@@ -1743,7 +1728,7 @@
 "id": "4701233",
 "name": "Craig Porter Jr.",
 "min": 17.0,
-"status": "Day-To-Day"
+"status": "Out"
 },
 {
 "id": "5023693",
@@ -2409,22 +2394,22 @@
 "rating": -1.65,
 "off": 3.02,
 "def": -4.21,
-"p_off": -0.08,
-"p_def": -1.94,
-"lineup_adj": 2.74,
+"p_off": 0.15,
+"p_def": -2.11,
+"lineup_adj": 3.03,
 "gtd": {
 "players": [
 "Josh Giddey"
 ],
 "in": {
-"p_off": 0.901,
-"p_def": -2.585,
-"lineup_adj": 2.625
+"p_off": 1.145,
+"p_def": -2.762,
+"lineup_adj": 2.891
 },
 "out": {
-"p_off": -1.151,
-"p_def": -1.24,
-"lineup_adj": 2.873
+"p_off": -0.957,
+"p_def": -1.386,
+"lineup_adj": 3.176
 }
 },
 "stars_out": [],
@@ -2523,7 +2508,7 @@
 "id": "4848625",
 "name": "Dailyn Swain",
 "min": 10.1,
-"status": null
+"status": "Out"
 },
 {
 "id": "5105555",

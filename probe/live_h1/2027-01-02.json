@@ -6954,7 +6954,106 @@
   "away": "Cleveland Cavaliers",
   "home": "Charlotte Hornets",
   "kickoff": "2027-01-02T18:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:39:38+00:00",
+    "mins_to_ko": 30.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -115
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:38:44Z",
+      "total": {
+       "Over": [
+        105.5,
+        -115
+       ],
+       "Under": [
+        105.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -115
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:38:57Z",
+      "total": {
+       "Over": [
+        105.5,
+        -115
+       ],
+       "Under": [
+        105.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -106
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -106
+       ]
+      },
+      "updated": "2027-01-02T17:38:42Z",
+      "total": {
+       "Over": [
+        105.5,
+        -111
+       ],
+       "Under": [
+        105.5,
+        -103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -110
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:38:05Z",
+      "total": {
+       "Over": [
+        106.0,
+        -105
+       ],
+       "Under": [
+        106.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8d6588822c9860e0e6caa1e7dc4f0d7f": {
   "sport": "basketball_nba",
