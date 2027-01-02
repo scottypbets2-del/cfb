@@ -836,9 +836,31 @@
    ],
    "check": "confirmed",
    "check_note": "Model total 226.4 \u00b7 Market 219.5 \u00b7 Difference 6.9"
+  },
+  {
+   "stars_out": [],
+   "id": "401910240",
+   "date": "2027-01-02T02:30Z",
+   "game": "Celtics @ Jazz",
+   "away_id": "2",
+   "home_id": "26",
+   "posted": "2027-01-02T01:30+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 11.8,
+   "model_total": 224.63,
+   "market": "total",
+   "side": "under",
+   "line": 223.5,
+   "pick": "Under 223.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 224.6 \u00b7 Market 223.5 \u00b7 Difference 1.1",
+    "O/U this season: Celtics 15-17, Jazz 15-18"
+   ]
   }
  ],
- "updated": "2027-01-02T01:27+00:00",
+ "updated": "2027-01-02T01:30+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

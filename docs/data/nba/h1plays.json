@@ -140,9 +140,28 @@
     "1st-half O/U this season: Magic 13-16, Pistons 13-20",
     "Bet the 1st-half total; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401910240",
+   "date": "2027-01-02T02:30Z",
+   "game": "Celtics @ Jazz",
+   "away_id": "2",
+   "home_id": "26",
+   "posted": "2027-01-02T01:30+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "away",
+   "team_id": "2",
+   "pick": "Celtics 1H",
+   "why": [
+    "1st-half ATS this season: Celtics 20-12, Jazz 14-18",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T01:27+00:00",
+ "updated": "2027-01-02T01:30+00:00",
  "rules": {
   "record_gap": 3,
   "window_min": 60,
