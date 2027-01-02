@@ -3731,7 +3731,7 @@
    "away_id": "228",
    "home_id": "152",
    "posted": "2027-01-02T13:00+00:00",
-   "status": "pending",
+   "status": "W",
    "units": 1.5,
    "model_spread_home": -9.4,
    "model_total": 151.53,
@@ -3742,7 +3742,9 @@
    "system": "Prediction Model System 2",
    "why": [
     "Model total 151.5 \u00b7 Market 139.5 \u00b7 Difference 12.0"
-   ]
+   ],
+   "result": 1.5,
+   "final": "69-77"
   },
   {
    "id": "401911967",
@@ -5600,7 +5602,7 @@
    ]
   }
  ],
- "updated": "2027-01-02T20:09+00:00",
+ "updated": "2027-01-02T20:11+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
