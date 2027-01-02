@@ -3459,7 +3459,7 @@
  },
  "401921292": {
   "status": "ok",
-  "h1_book": "bovada",
+  "book": "bovada",
   "h1_total": 68.5,
   "teams": {
    "107": {
@@ -3706,7 +3706,7 @@
  },
  "401905610": {
   "status": "ok",
-  "h1_book": "betonlineag",
+  "book": "betonlineag",
   "h1_total": 68.0,
   "teams": {
    "2393": {
@@ -3784,7 +3784,7 @@
  },
  "401922246": {
   "status": "ok",
-  "h1_book": "bovada",
+  "book": "bovada",
   "h1_total": 73.5,
   "teams": {
    "250": {
@@ -3797,7 +3797,7 @@
  },
  "401919856": {
   "status": "ok",
-  "h1_book": "bovada",
+  "book": "bovada",
   "h1_total": 59.5,
   "teams": {
    "2681": {

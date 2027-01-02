@@ -2388,8 +2388,53 @@
     "1H: Stony Brook covered by 12.5 (Stony Brook 39, Hofstra 24, Stony Brook -2.5)",
     "2H ATS: Stony Brook 8-4, Hofstra 5-7"
    ]
+  },
+  {
+   "id": "401919856",
+   "date": "2027-01-02T19:00Z",
+   "game": "Wagner @ Stonehill",
+   "away_id": "2681",
+   "home_id": "284",
+   "half": "Wagner 26, Stonehill 30",
+   "posted": "2027-01-02T19:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Under by 3.5 (56 pts vs 59.5)",
+    "2H O/U: Wagner 2-4, Stonehill 4-6"
+   ]
+  },
+  {
+   "id": "401911970",
+   "date": "2027-01-02T19:00Z",
+   "game": "Louisiana Tech @ Old Dominion",
+   "away_id": "2348",
+   "home_id": "295",
+   "half": "Louisiana Tech 29, Old Dominion 35",
+   "posted": "2027-01-02T19:49+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 3 (64 pts vs 61)",
+    "Table \"Over by 3\": O 393 - U 441, +8.7u",
+    "2H O/U: Louisiana Tech 7-7, Old Dominion 6-7"
+   ]
   }
  ],
- "updated": "2027-01-02T19:47+00:00",
+ "updated": "2027-01-02T19:49+00:00",
  "season": 2026
 }
