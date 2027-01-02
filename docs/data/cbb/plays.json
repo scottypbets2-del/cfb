@@ -2614,8 +2614,53 @@
     "1H: Binghamton covered by 8.5 (Vermont 32, Binghamton 37, Vermont -3.5)",
     "2H ATS: Binghamton 6-4, Vermont 5-7"
    ]
+  },
+  {
+   "id": "401918103",
+   "date": "2027-01-02T19:00Z",
+   "game": "Miami @ Pitt",
+   "away_id": "2390",
+   "home_id": "221",
+   "half": "Miami 41, Pitt 31",
+   "posted": "2027-01-02T19:58+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 2.5 (72 pts vs 69.5)",
+    "2H O/U: Miami 5-8, Pitt 6-8"
+   ]
+  },
+  {
+   "id": "401911070",
+   "date": "2027-01-02T19:00Z",
+   "game": "Buffalo @ Kent State",
+   "away_id": "2084",
+   "home_id": "2309",
+   "half": "Buffalo 35, Kent State 30",
+   "posted": "2027-01-02T19:58+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2084",
+   "pick": "Buffalo 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Buffalo covered by 9 (Buffalo 35, Kent State 30, Buffalo +4)",
+    "Table \"Cover by 9\": 566-484, +33.6u \u2192 ride",
+    "2H ATS: Buffalo 5-5, Kent State 6-5"
+   ]
   }
  ],
- "updated": "2027-01-02T19:56+00:00",
+ "updated": "2027-01-02T19:58+00:00",
  "season": 2026
 }
