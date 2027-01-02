@@ -3300,5 +3300,44 @@
     "h1_spread": -8.5
    }
   }
+ },
+ "401913274": {
+  "status": "ok",
+  "book": "bovada",
+  "h1_total": 68.5,
+  "teams": {
+   "2885": {
+    "h1_spread": 1.5
+   },
+   "2378": {
+    "h1_spread": -1.5
+   }
+  }
+ },
+ "401911965": {
+  "status": "ok",
+  "book": "betonlineag",
+  "h1_total": 67.5,
+  "teams": {
+   "2433": {
+    "h1_spread": 5.5
+   },
+   "324": {
+    "h1_spread": -5.5
+   }
+  }
+ },
+ "401911964": {
+  "status": "ok",
+  "book": "betonlineag",
+  "h1_total": 63.0,
+  "teams": {
+   "6": {
+    "h1_spread": 3.0
+   },
+   "2026": {
+    "h1_spread": -3.0
+   }
+  }
  }
 }

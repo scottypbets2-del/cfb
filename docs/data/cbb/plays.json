@@ -2230,8 +2230,53 @@
     "1H: Under by 8 (62 pts vs 70)",
     "2H O/U: Duquesne 4-7, VCU 4-8"
    ]
+  },
+  {
+   "id": "401913274",
+   "date": "2027-01-02T18:00Z",
+   "game": "NJIT @ UMBC",
+   "away_id": "2885",
+   "home_id": "2378",
+   "half": "NJIT 34, UMBC 37",
+   "posted": "2027-01-02T18:42+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 2.5 (71 pts vs 68.5)",
+    "2H O/U: NJIT 5-7, UMBC 4-6"
+   ]
+  },
+  {
+   "id": "401911964",
+   "date": "2027-01-02T18:00Z",
+   "game": "South Alabama @ App State",
+   "away_id": "6",
+   "home_id": "2026",
+   "half": "South Alabama 38, App State 36",
+   "posted": "2027-01-02T18:42+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 11 (74 pts vs 63)",
+    "Table \"Over by 11\": O 258 - U 208, +29.2u",
+    "2H O/U: South Alabama 11-3, App State 5-8"
+   ]
   }
  ],
- "updated": "2027-01-02T18:40+00:00",
+ "updated": "2027-01-02T18:42+00:00",
  "season": 2026
 }
