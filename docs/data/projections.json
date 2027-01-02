@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:16+00:00",
+"updated": "2027-01-02T18:43+00:00",
 "season": 2026,
 "sources_file": "sources_2027-01-02.json",
 "sources_asof": {
@@ -156,10 +156,10 @@
 },
 "flags": [],
 "market": {
-"home_spread": -3.0,
+"home_spread": -3.5,
 "total": 52.0
 },
-"edge_spread": 14.29,
+"edge_spread": 13.79,
 "edge_total": 2.6
 },
 {
