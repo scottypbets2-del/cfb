@@ -58,6 +58,7 @@ def load(slug, years):
         if not os.path.exists(p): continue
         for k, v in json.load(open(p))["matches"].items():
             sot = lambda s: ((v.get("ts") or {}).get(s) or {}).get("sot")
+            if sot("h") == 0 and sot("a") == 0: sot = lambda s: None          # ESPN sometimes shows 0-0 shots when the stats are missing
             M.append(dict(id=k, t=ts(v["d"]), st=(v.get("st") or "").replace("STATUS_", ""), done=bool(v.get("done")) and v["h"].get("g") is not None and v["a"].get("g") is not None,
                           h=v["h"]["id"], a=v["a"]["id"], hn=v["h"]["name"], an=v["a"]["name"], hg=v["h"].get("g"), ag=v["a"].get("g"), hs=sot("h"), as_=sot("a")))
     seen, out = set(), []
@@ -79,8 +80,8 @@ def luck_table(M, upto=None):
 
 def luck(k, L):
     """Goals per match above (+) or below (-) what the shots on target would give, over the last N league matches."""
-    L = L[-N:]
-    if k is None or len(L) < N or any(x[2] is None or x[3] is None for x in L): return None
+    L = [x for x in L[-(N + 2):] if x[2] is not None and x[3] is not None][-N:]      # up to 2 matches with missing stats are skipped
+    if k is None or len(L) < N: return None
     return (sum(x[0] - x[1] for x in L) - k * sum(x[2] - x[3] for x in L)) / N
 
 
