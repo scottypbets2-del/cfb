@@ -4299,6 +4299,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T00:40:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -105
+       ],
+       "Orlando Magic": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T00:39:49Z",
+      "total": {
+       "Over": [
+        109.0,
+        -110
+       ],
+       "Under": [
+        109.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -110
+       ],
+       "Orlando Magic": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:39:28Z",
+      "total": {
+       "Over": [
+        108.5,
+        -110
+       ],
+       "Under": [
+        108.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -110
+       ],
+       "Orlando Magic": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:39:47Z",
+      "total": {
+       "Over": [
+        109.0,
+        -105
+       ],
+       "Under": [
+        109.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Detroit Pistons": [
+        -3.5,
+        -105
+       ],
+       "Orlando Magic": [
+        3.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T00:40:26Z",
+      "total": {
+       "Over": [
+        109.0,
+        -103
+       ],
+       "Under": [
+        109.0,
+        -112
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4602,6 +4700,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T00:40:33+00:00",
+    "mins_to_ko": 0.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -115
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T00:40:30Z",
+      "total": {
+       "Over": [
+        107.0,
+        -115
+       ],
+       "Under": [
+        107.0,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:39:29Z",
+      "total": {
+       "Over": [
+        107.5,
+        -110
+       ],
+       "Under": [
+        107.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -110
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:39:47Z",
+      "total": {
+       "Over": [
+        107.0,
+        -115
+       ],
+       "Under": [
+        107.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Los Angeles Clippers": [
+        5.5,
+        -106
+       ],
+       "Toronto Raptors": [
+        -5.5,
+        -106
+       ]
+      },
+      "updated": "2027-01-02T00:39:56Z",
+      "total": {
+       "Over": [
+        106.5,
+        -111
+       ],
+       "Under": [
+        106.5,
+        -103
+       ]
+      }
+     }
+    }
    }
   ]
  },
@@ -4611,7 +4807,106 @@
   "away": "Philadelphia 76ers",
   "home": "Milwaukee Bucks",
   "kickoff": "2027-01-02T01:10:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T00:40:33+00:00",
+    "mins_to_ko": 29.4,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.0,
+        -110
+       ],
+       "Philadelphia 76ers": [
+        -7.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:39:30Z",
+      "total": {
+       "Over": [
+        118.0,
+        -105
+       ],
+       "Under": [
+        118.0,
+        -115
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.0,
+        -110
+       ],
+       "Philadelphia 76ers": [
+        -7.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:38:49Z",
+      "total": {
+       "Over": [
+        118.0,
+        -115
+       ],
+       "Under": [
+        118.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.0,
+        -110
+       ],
+       "Philadelphia 76ers": [
+        -7.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T00:39:47Z",
+      "total": {
+       "Over": [
+        118.0,
+        -105
+       ],
+       "Under": [
+        118.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Milwaukee Bucks": [
+        7.0,
+        -107
+       ],
+       "Philadelphia 76ers": [
+        -7.0,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T00:39:59Z",
+      "total": {
+       "Over": [
+        118.5,
+        -102
+       ],
+       "Under": [
+        118.5,
+        -113
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "73848306120bddb1683f27c1ce84357a": {
   "sport": "basketball_nba",
