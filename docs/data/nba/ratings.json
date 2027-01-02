@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T05:34+00:00",
+"updated": "2027-01-02T05:49+00:00",
 "date": "2027-01-02",
 "hca": 1.205,
 "b2b": 3.516,
@@ -2646,10 +2646,25 @@
 "rating": -3.84,
 "off": 0.89,
 "def": -4.99,
-"p_off": 2.68,
-"p_def": -5.24,
-"lineup_adj": -1.38,
-"gtd": null,
+"p_off": 2.19,
+"p_def": -4.99,
+"lineup_adj": -0.27,
+"gtd": {
+"players": [
+"Ace Bailey",
+"Jaxson Hayes"
+],
+"in": {
+"p_off": 1.806,
+"p_def": -4.79,
+"lineup_adj": 0.601
+},
+"out": {
+"p_off": 2.676,
+"p_def": -5.236,
+"lineup_adj": -1.383
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -2668,13 +2683,13 @@
 "id": "4873138",
 "name": "Ace Bailey",
 "min": 31.2,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4397077",
 "name": "Jaxson Hayes",
 "min": 23.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "3133602",
