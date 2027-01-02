@@ -4990,9 +4990,29 @@
    "why": [
     "Model total 143.4 \u00b7 Market 137.5 \u00b7 Difference 5.9"
    ]
+  },
+  {
+   "id": "401920824",
+   "date": "2027-01-02T22:30Z",
+   "game": "SE Louisiana @ SF Austin",
+   "away_id": "2545",
+   "home_id": "2617",
+   "posted": "2027-01-02T17:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -10.6,
+   "model_total": 152.53,
+   "market": "total",
+   "side": "over",
+   "line": 146.5,
+   "pick": "Over 146.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 152.5 \u00b7 Market 146.5 \u00b7 Difference 6.0"
+   ]
   }
  ],
- "updated": "2027-01-02T17:29+00:00",
+ "updated": "2027-01-02T17:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

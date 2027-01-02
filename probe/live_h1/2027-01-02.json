@@ -5181,7 +5181,106 @@
   "away": "South Alabama Jaguars",
   "home": "Appalachian St Mountaineers",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -3.0,
+        -110
+       ],
+       "South Alabama Jaguars": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:11Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -2.5,
+        -115
+       ],
+       "South Alabama Jaguars": [
+        2.5,
+        -104
+       ]
+      },
+      "updated": "2027-01-02T17:30:11Z",
+      "total": {
+       "Over": [
+        62.0,
+        -114
+       ],
+       "Under": [
+        62.0,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -2.5,
+        -115
+       ],
+       "South Alabama Jaguars": [
+        2.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:30:09Z",
+      "total": {
+       "Over": [
+        62.0,
+        -115
+       ],
+       "Under": [
+        62.0,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Appalachian St Mountaineers": [
+        -3.0,
+        -110
+       ],
+       "South Alabama Jaguars": [
+        3.0,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        63.0,
+        -110
+       ],
+       "Under": [
+        63.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "ef86d7c11444fd9f5964423ccc9c941d": {
   "sport": "basketball_ncaab",
@@ -5189,7 +5288,106 @@
   "away": "Chattanooga Mocs",
   "home": "The Citadel Bulldogs",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:18Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -107
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -111
+       ]
+      },
+      "updated": "2027-01-02T17:30:08Z",
+      "total": {
+       "Over": [
+        68.0,
+        -107
+       ],
+       "Under": [
+        68.0,
+        -113
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Chattanooga Mocs": [
+        -3.5,
+        -110
+       ],
+       "The Citadel Bulldogs": [
+        3.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        68.5,
+        -110
+       ],
+       "Under": [
+        68.5,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "b90d3916e51cb36fb3c4bb793e03ed5e": {
   "sport": "basketball_ncaab",
@@ -5197,7 +5395,106 @@
   "away": "Clemson Tigers",
   "home": "NC State Wolfpack",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:04Z",
+      "total": {
+       "Over": [
+        66.0,
+        100
+       ],
+       "Under": [
+        66.0,
+        -120
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:50Z",
+      "total": {
+       "Over": [
+        66.0,
+        -105
+       ],
+       "Under": [
+        66.0,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -111
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -107
+       ]
+      },
+      "updated": "2027-01-02T17:29:50Z",
+      "total": {
+       "Over": [
+        66.0,
+        -105
+       ],
+       "Under": [
+        66.0,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Clemson Tigers": [
+        4.5,
+        -110
+       ],
+       "NC State Wolfpack": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        66.0,
+        100
+       ],
+       "Under": [
+        66.0,
+        -120
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "97a1698e91f15b685657466d098fb963": {
   "sport": "basketball_ncaab",
@@ -5205,7 +5502,106 @@
   "away": "UL Monroe Warhawks",
   "home": "Coastal Carolina Chanticleers",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -5.5,
+        -105
+       ],
+       "UL Monroe Warhawks": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:29Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -5.5,
+        -108
+       ],
+       "UL Monroe Warhawks": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:53Z",
+      "total": {
+       "Over": [
+        68.0,
+        -107
+       ],
+       "Under": [
+        68.0,
+        -113
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -5.5,
+        -105
+       ],
+       "UL Monroe Warhawks": [
+        5.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        67.5,
+        -110
+       ],
+       "Under": [
+        67.5,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Coastal Carolina Chanticleers": [
+        -5.5,
+        -110
+       ],
+       "UL Monroe Warhawks": [
+        5.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:14Z",
+      "total": {
+       "Over": [
+        68.0,
+        -105
+       ],
+       "Under": [
+        68.0,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "4865c1c9855c83ccc16458a890426168": {
   "sport": "basketball_ncaab",
@@ -5213,7 +5609,13 @@
   "away": "Colgate Raiders",
   "home": "Lafayette Leopards",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {}
+   }
+  ]
  },
  "036407d4d14118ccc3abb7b63231dd6e": {
   "sport": "basketball_ncaab",
@@ -5221,7 +5623,106 @@
   "away": "Georgia Bulldogs",
   "home": "Ole Miss Rebels",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgia Bulldogs": [
+        4.5,
+        -105
+       ],
+       "Ole Miss Rebels": [
+        -4.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:03Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia Bulldogs": [
+        4.5,
+        -105
+       ],
+       "Ole Miss Rebels": [
+        -4.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:54Z",
+      "total": {
+       "Over": [
+        71.5,
+        -110
+       ],
+       "Under": [
+        71.5,
+        -110
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia Bulldogs": [
+        4.5,
+        -106
+       ],
+       "Ole Miss Rebels": [
+        -4.5,
+        -112
+       ]
+      },
+      "updated": "2027-01-02T17:30:28Z",
+      "total": {
+       "Over": [
+        71.0,
+        -117
+       ],
+       "Under": [
+        71.0,
+        -103
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgia Bulldogs": [
+        4.5,
+        -105
+       ],
+       "Ole Miss Rebels": [
+        -4.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "8554dc4cf599ef421e009e7db2f1ff72": {
   "sport": "basketball_ncaab",
@@ -5229,7 +5730,106 @@
   "away": "Louisiana Ragin' Cajuns",
   "home": "Georgia St Panthers",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -105
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:51Z",
+      "total": {
+       "Over": [
+        61.5,
+        -105
+       ],
+       "Under": [
+        61.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -104
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.5,
+        -114
+       ]
+      },
+      "updated": "2027-01-02T17:30:24Z",
+      "total": {
+       "Over": [
+        61.5,
+        -114
+       ],
+       "Under": [
+        61.5,
+        -106
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -105
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:11Z",
+      "total": {
+       "Over": [
+        61.5,
+        -110
+       ],
+       "Under": [
+        61.5,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Georgia St Panthers": [
+        -3.5,
+        -105
+       ],
+       "Louisiana Ragin' Cajuns": [
+        3.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        61.5,
+        -105
+       ],
+       "Under": [
+        61.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "236d61146232c369133422fffc9d9683": {
   "sport": "basketball_ncaab",
@@ -5237,7 +5837,13 @@
   "away": "Le Moyne Dolphins",
   "home": "LIU Sharks",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {}
+   }
+  ]
  },
  "6b954b50e41f1ed547de2341150d34c3": {
   "sport": "basketball_ncaab",
@@ -5245,7 +5851,37 @@
   "away": "Mercyhurst Lakers",
   "home": "New Haven Chargers",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "Mercyhurst Lakers": [
+        -1.5,
+        -115
+       ],
+       "New Haven Chargers": [
+        1.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:30:34Z",
+      "total": {
+       "Over": [
+        60.5,
+        -105
+       ],
+       "Under": [
+        60.5,
+        -115
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "721192c899f4975db5f7f1b977a8caeb": {
   "sport": "basketball_ncaab",
@@ -5253,7 +5889,37 @@
   "away": "NJIT Highlanders",
   "home": "UMBC Retrievers",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "bovada": {
+      "spread": {
+       "NJIT Highlanders": [
+        1.5,
+        100
+       ],
+       "UMBC Retrievers": [
+        -1.5,
+        -120
+       ]
+      },
+      "updated": "2027-01-02T17:30:18Z",
+      "total": {
+       "Over": [
+        67.5,
+        -115
+       ],
+       "Under": [
+        67.5,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "028454d213edee2b6b27d57d00d4b057": {
   "sport": "basketball_ncaab",
@@ -5261,7 +5927,106 @@
   "away": "VMI Keydets",
   "home": "Western Carolina Catamounts",
   "kickoff": "2027-01-02T18:00:00Z",
-  "snaps": []
+  "snaps": [
+   {
+    "at": "2027-01-02T17:31:07+00:00",
+    "mins_to_ko": 28.9,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "VMI Keydets": [
+        4.5,
+        -110
+       ],
+       "Western Carolina Catamounts": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:30Z",
+      "total": {
+       "Over": [
+        70.0,
+        -115
+       ],
+       "Under": [
+        70.0,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "VMI Keydets": [
+        4.5,
+        -113
+       ],
+       "Western Carolina Catamounts": [
+        -4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:30:54Z",
+      "total": {
+       "Over": [
+        70.5,
+        -116
+       ],
+       "Under": [
+        70.5,
+        -105
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "VMI Keydets": [
+        4.5,
+        -115
+       ],
+       "Western Carolina Catamounts": [
+        -4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T17:30:58Z",
+      "total": {
+       "Over": [
+        71.0,
+        -110
+       ],
+       "Under": [
+        71.0,
+        -110
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "VMI Keydets": [
+        4.5,
+        -110
+       ],
+       "Western Carolina Catamounts": [
+        -4.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T17:30:22Z",
+      "total": {
+       "Over": [
+        70.0,
+        -115
+       ],
+       "Under": [
+        70.0,
+        -105
+       ]
+      }
+     }
+    }
+   }
+  ]
  },
  "76fde23562ea5850000d0b6569713241": {
   "sport": "basketball_ncaab",
