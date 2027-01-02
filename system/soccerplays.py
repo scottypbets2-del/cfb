@@ -6,7 +6,7 @@ difference per match is the team's "luck". When one team's luck is at least 1.17
 bet the OTHER team on the spread: results that run ahead of the shots tend to come back, and the market prices the
 results.
   Backtest on the six leagues, identical rule: 2010-11 to 2018-19: 2,126 bets, +3.9% at the average market price
-  (+6.7% at the best price); 2020-21 to Dec 2026: 1,788 bets, +3.2% at the closing price (+3.9% the day before).
+  (+6.7% at the best price); 2020-21 to Dec 2026: 1,675 bets, +2.2% at the closing price (+3.0% the day before).
 
 When: posted once the match is within 26 hours of kickoff and it is the next league match for both teams (so the
 last 8 are final). The spread is the most balanced line on the board and the price is the median of the books
