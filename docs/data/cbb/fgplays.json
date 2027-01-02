@@ -4201,9 +4201,29 @@
     "Model total 147.6 \u00b7 Market 147 \u00b7 Difference 0.6",
     "O/U this season: California 6-8, Duke 5-9"
    ]
+  },
+  {
+   "id": "401922238",
+   "date": "2027-01-02T19:00Z",
+   "game": "E Kentucky @ Queens",
+   "away_id": "2198",
+   "home_id": "2511",
+   "posted": "2027-01-02T14:23+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -10.2,
+   "model_total": 161.85,
+   "market": "total",
+   "side": "under",
+   "line": 167.0,
+   "pick": "Under 167",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 161.8 \u00b7 Market 167 \u00b7 Difference 5.2"
+   ]
   }
  ],
- "updated": "2027-01-02T14:21+00:00",
+ "updated": "2027-01-02T14:23+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
