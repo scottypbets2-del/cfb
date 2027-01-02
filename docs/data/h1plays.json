@@ -149,9 +149,28 @@
    "line": 0.5,
    "result": 1,
    "final": "Half 7-8"
+  },
+  {
+   "id": "401923399",
+   "date": "2027-01-02T21:30Z",
+   "game": "Ohio vs N Dakota St",
+   "away_id": "195",
+   "home_id": "2449",
+   "posted": "2027-01-02T16:31+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "2449",
+   "pick": "N Dakota St 1H",
+   "why": [
+    "1st-half ATS this season: Ohio 5-7, N Dakota St 8-5",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T16:29+00:00",
+ "updated": "2027-01-02T16:31+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,

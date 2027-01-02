@@ -4638,9 +4638,136 @@
    "why": [
     "Model total 136.5 \u00b7 Market 129.5 \u00b7 Difference 7.0"
    ]
+  },
+  {
+   "id": "401925929",
+   "date": "2027-01-02T21:30Z",
+   "game": "SC State @ Howard",
+   "away_id": "2569",
+   "home_id": "47",
+   "posted": "2027-01-02T16:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -11.6,
+   "model_total": 140.29,
+   "market": "total",
+   "side": "under",
+   "line": 147.5,
+   "pick": "Under 147.5",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 140.3 \u00b7 Market 147.5 \u00b7 Difference 7.2"
+   ]
+  },
+  {
+   "id": "401925054",
+   "date": "2027-01-02T21:30Z",
+   "game": "LSU N Orleans @ N'Western St",
+   "away_id": "2443",
+   "home_id": "2466",
+   "posted": "2027-01-02T16:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -10.4,
+   "model_total": 148.72,
+   "market": "spread",
+   "side": "home",
+   "team_id": "2466",
+   "line": -10.0,
+   "pick": "N'Western St -10",
+   "system": "System Plays 1",
+   "why": [
+    "Model: N'Western St -10.4 \u00b7 Market: N'Western St -10 \u00b7 Difference 0.4",
+    "ATS this season: LSU N Orleans 4-8, N'Western St 10-2"
+   ]
+  },
+  {
+   "id": "401925054",
+   "date": "2027-01-02T21:30Z",
+   "game": "LSU N Orleans @ N'Western St",
+   "away_id": "2443",
+   "home_id": "2466",
+   "posted": "2027-01-02T16:31+00:00",
+   "status": "pending",
+   "units": 2.0,
+   "model_spread_home": -10.4,
+   "model_total": 148.72,
+   "market": "total",
+   "side": "over",
+   "line": 137.5,
+   "pick": "Over 137.5",
+   "system": "Master Play",
+   "why": [
+    "Model total 148.7 \u00b7 Market 137.5 \u00b7 Difference 11.2",
+    "O/U this season: LSU N Orleans 7-5, N'Western St 7-5"
+   ]
+  },
+  {
+   "id": "401924959",
+   "date": "2027-01-02T21:30Z",
+   "game": "Incarnate Word @ Hou Christian",
+   "away_id": "2916",
+   "home_id": "2277",
+   "posted": "2027-01-02T16:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -10.8,
+   "model_total": 148.87,
+   "market": "total",
+   "side": "over",
+   "line": 143.0,
+   "pick": "Over 143",
+   "system": "Prediction Model System 1",
+   "why": [
+    "Model total 148.9 \u00b7 Market 143 \u00b7 Difference 5.9"
+   ]
+  },
+  {
+   "id": "401911699",
+   "date": "2027-01-02T21:30Z",
+   "game": "S Indiana @ SE Missouri",
+   "away_id": "88",
+   "home_id": "2546",
+   "posted": "2027-01-02T16:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -5.5,
+   "model_total": 148.19,
+   "market": "spread",
+   "side": "away",
+   "team_id": "88",
+   "line": 7.5,
+   "pick": "S Indiana +7.5",
+   "system": "System Plays 1",
+   "why": [
+    "Model: SE Missouri -5.5 \u00b7 Market: SE Missouri -7.5 \u00b7 Difference 2.0",
+    "ATS this season: S Indiana 8-3, SE Missouri 4-8"
+   ]
+  },
+  {
+   "id": "401911548",
+   "date": "2027-01-02T21:30Z",
+   "game": "Tennessee St @ E Illinois",
+   "away_id": "2634",
+   "home_id": "2197",
+   "posted": "2027-01-02T16:31+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 12.2,
+   "model_total": 147.95,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2634",
+   "line": -13.0,
+   "pick": "Tennessee St -13",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Tennessee St -12.2 \u00b7 Market: Tennessee St -13 \u00b7 Difference 0.8",
+    "ATS this season: Tennessee St 6-2, E Illinois 5-7"
+   ]
   }
  ],
- "updated": "2027-01-02T16:29+00:00",
+ "updated": "2027-01-02T16:31+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,
