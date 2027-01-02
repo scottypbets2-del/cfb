@@ -4282,9 +4282,52 @@
    "why": [
     "Model total 135.7 \u00b7 Market 130.5 \u00b7 Difference 5.2"
    ]
+  },
+  {
+   "id": "401925719",
+   "date": "2027-01-02T20:30Z",
+   "game": "Bethune @ Florida A&M",
+   "away_id": "2065",
+   "home_id": "50",
+   "posted": "2027-01-02T15:32+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": 15.2,
+   "model_total": 145.53,
+   "market": "spread",
+   "side": "away",
+   "team_id": "2065",
+   "line": -15.0,
+   "pick": "Bethune -15",
+   "system": "System Plays 1",
+   "why": [
+    "Model: Bethune -15.2 \u00b7 Market: Bethune -15 \u00b7 Difference 0.2",
+    "ATS this season: Bethune 10-3, Florida A&M 2-10"
+   ]
+  },
+  {
+   "id": "401905608",
+   "date": "2027-01-02T20:30Z",
+   "game": "FIU @ Sam Houston",
+   "away_id": "2229",
+   "home_id": "2534",
+   "posted": "2027-01-02T15:32+00:00",
+   "status": "pending",
+   "units": 1.0,
+   "model_spread_home": -4.5,
+   "model_total": 160.39,
+   "market": "total",
+   "side": "under",
+   "line": 162.0,
+   "pick": "Under 162",
+   "system": "System Plays 1",
+   "why": [
+    "Model total 160.4 \u00b7 Market 162 \u00b7 Difference 1.6",
+    "O/U this season: FIU 5-7, Sam Houston 4-8"
+   ]
   }
  ],
- "updated": "2027-01-02T15:29+00:00",
+ "updated": "2027-01-02T15:32+00:00",
  "rules": {
   "pm1": 5.0,
   "pm2": 10.0,

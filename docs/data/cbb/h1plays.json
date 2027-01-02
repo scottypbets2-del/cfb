@@ -1432,9 +1432,28 @@
     "1st-half ATS this season: Southern Miss 3-10, GA Southern 9-6",
     "Bet the 1st-half spread; graded at the 1st-half closing line"
    ]
+  },
+  {
+   "id": "401905608",
+   "date": "2027-01-02T20:30Z",
+   "game": "FIU @ Sam Houston",
+   "away_id": "2229",
+   "home_id": "2534",
+   "posted": "2027-01-02T15:32+00:00",
+   "status": "pending",
+   "units": 1,
+   "system": "1st Half System",
+   "market": "spread",
+   "side": "home",
+   "team_id": "2534",
+   "pick": "Sam Houston 1H",
+   "why": [
+    "1st-half ATS this season: FIU 4-7, Sam Houston 7-5",
+    "Bet the 1st-half spread; graded at the 1st-half closing line"
+   ]
   }
  ],
- "updated": "2027-01-02T15:29+00:00",
+ "updated": "2027-01-02T15:32+00:00",
  "rules": {
   "record_gap": 2,
   "window_min": 300,
