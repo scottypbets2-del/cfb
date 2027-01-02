@@ -2815,8 +2815,30 @@
     "1H: Over by 24 (88 pts vs 64)",
     "2H O/U: Drexel 5-7, Hampton 2-8"
    ]
+  },
+  {
+   "id": "401918100",
+   "date": "2027-01-02T19:15Z",
+   "game": "California @ Duke",
+   "away_id": "25",
+   "home_id": "150",
+   "half": "California 26, Duke 47",
+   "posted": "2027-01-02T20:22+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Under",
+   "side": "under",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Over by 3.5 (73 pts vs 69.5)",
+    "2H O/U: California 5-8, Duke 5-9"
+   ]
   }
  ],
- "updated": "2027-01-02T20:20+00:00",
+ "updated": "2027-01-02T20:22+00:00",
  "season": 2026
 }
