@@ -10,17 +10,15 @@ def get(u, raw=False, t=40):
 L = {"eng.1": "Premier League", "fra.1": "Ligue 1", "ger.1": "Bundesliga", "ita.1": "Serie A", "ned.1": "Eredivisie", "esp.1": "La Liga",
      "uefa.champions": "Champions League", "uefa.europa": "Europa League", "uefa.europa.conf": "Conference League"}
 B = "https://site.api.espn.com/apis/site/v2/sports/soccer"
-for q in ("dates=20261230", "dates=20261230&limit=100", "dates=20261201-20261231", "dates=20261201-20261231&limit=100", "dates=20261201-20261231&limit=400", "dates=2026", "dates=20261226-20270102&limit=300"):
-    d = get(f"{B}/eng.1/scoreboard?{q}")
-    print("E0", q, len(d.get("events") or []), d.get("_err", ""))
 for slug, name in L.items():
     out = []
-    for rng in ("20201001-20201031", "20221001-20221031", "20251001-20251031", "20261201-20261231", "20270102-20270131"):
-        d = get(f"{B}/{slug}/scoreboard?dates={rng}&limit=300")
-        out.append(f"{rng[:6]}: {len(d.get('events') or [])}" + (" " + d["_err"] if "_err" in d else ""))
+    for yr in ("2020", "2022", "2025", "2026"):
+        d = get(f"{B}/{slug}/scoreboard?dates={yr}&limit=1000")
+        ev = d.get("events") or []
+        out.append(f"{yr}: {len(ev)} ({(ev[0]['date'][:10] + '..' + ev[-1]['date'][:10]) if ev else d.get('_err', '')})")
     print("E1", name, slug, " | ".join(out))
 for slug in ("eng.1", "ned.1", "uefa.champions"):
-    d = get(f"{B}/{slug}/scoreboard?dates=20261201-20261231&limit=300")
+    d = {"events": [e for day in (("20261209", "20261210") if slug.startswith("uefa") else ("20261229", "20261230", "20261220")) for e in (get(f"{B}/{slug}/scoreboard?dates={day}").get("events") or [])]}
     ev = [e for e in d.get("events") or [] if e["status"]["type"]["completed"]]
     if not ev: print("E2", slug, "no completed events", str(d)[:200]); continue
     e = ev[-1]; c = e["competitions"][0]
@@ -39,7 +37,7 @@ for slug in ("eng.1", "ned.1", "uefa.champions"):
     print("E3 mentions", {k: txt.count(k) for k in ("expectedGoals", "xG", "fieldPosition", "shotsOnTarget", "lineup", "formation")}, "| keyEvents", len(s.get("keyEvents") or []), "| commentary", len(s.get("commentary") or []))
     ke = [k for k in s.get("keyEvents") or [] if "goal" in json.dumps(k.get("type", {})).lower()]
     if ke: print("E3 goal event", json.dumps(ke[0])[:500])
-d = get(f"{B}/eng.1/scoreboard?dates=20270102-20270105&limit=50")
+d = {"events": [e for day in ("20270103", "20270104") for e in (get(f"{B}/eng.1/scoreboard?dates={day}").get("events") or [])]}
 pre = [e for e in d.get("events") or [] if e["status"]["type"]["state"] == "pre"]
 if pre:
     s = get(f"{B}/eng.1/summary?event={pre[0]['id']}")
