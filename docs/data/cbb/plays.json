@@ -2366,8 +2366,30 @@
     "Table \"Cover by 10\": 504-446, +13.4u \u2192 ride",
     "2H ATS: Kansas 9-5, West Virginia 9-5"
    ]
+  },
+  {
+   "id": "401905217",
+   "date": "2027-01-02T19:00Z",
+   "game": "Stony Brook @ Hofstra",
+   "away_id": "2619",
+   "home_id": "2275",
+   "half": "Stony Brook 39, Hofstra 24",
+   "posted": "2027-01-02T19:45+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "2619",
+   "pick": "Stony Brook 2H",
+   "units": 1,
+   "rules": [
+    "Team records"
+   ],
+   "why": [
+    "1H: Stony Brook covered by 12.5 (Stony Brook 39, Hofstra 24, Stony Brook -2.5)",
+    "2H ATS: Stony Brook 8-4, Hofstra 5-7"
+   ]
   }
  ],
- "updated": "2027-01-02T19:43+00:00",
+ "updated": "2027-01-02T19:45+00:00",
  "season": 2026
 }
