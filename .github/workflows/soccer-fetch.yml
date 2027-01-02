@@ -1,0 +1,31 @@
+name: Soccer matches (ESPN) and closing odds
+on:
+  workflow_dispatch:
+    inputs:
+      years: {description: "Calendar years (blank = 2020 to now)", default: ""}
+      slugs: {description: "ESPN league slugs (blank = all nine)", default: ""}
+permissions:
+  contents: write
+concurrency: {group: soccer-fetch, cancel-in-progress: false}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python tools/soccer_fetch.py ${{ inputs.years }}
+        env:
+          SLUGS: ${{ inputs.slugs }}
+          MAXMIN: "320"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "soccer-updater"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/history/soccer data/lines/soccer
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -qm "Soccer matches and closing odds"
+            for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+          fi
