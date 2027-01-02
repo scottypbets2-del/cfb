@@ -2297,8 +2297,54 @@
     "1H: Under by 5.5 (62 pts vs 67.5)",
     "2H O/U: Colgate 1-8, Lafayette 4-6"
    ]
+  },
+  {
+   "id": "401902308",
+   "date": "2027-01-02T18:00Z",
+   "game": "Georgia @ Ole Miss",
+   "away_id": "61",
+   "home_id": "145",
+   "half": "Georgia 36, Ole Miss 48",
+   "posted": "2027-01-02T18:55+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H spread",
+   "team_id": "145",
+   "pick": "Ole Miss 2H",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Ole Miss covered by 7 (Georgia 36, Ole Miss 48, Georgia +5)",
+    "Table \"Cover by 7\": 677-582, +36.8u \u2192 ride",
+    "2H ATS: Ole Miss 7-6, Georgia 6-6"
+   ]
+  },
+  {
+   "id": "401902308",
+   "date": "2027-01-02T18:00Z",
+   "game": "Georgia @ Ole Miss",
+   "away_id": "61",
+   "home_id": "145",
+   "half": "Georgia 36, Ole Miss 48",
+   "posted": "2027-01-02T18:55+00:00",
+   "late": false,
+   "status": "pending",
+   "market": "2H total",
+   "pick": "2H Over",
+   "side": "over",
+   "units": 1,
+   "rules": [
+    "Table"
+   ],
+   "why": [
+    "1H: Over by 13 (84 pts vs 71)",
+    "Table \"Over by 13\": O 213 - U 186, +8.4u",
+    "2H O/U: Georgia 4-7, Ole Miss 8-5"
+   ]
   }
  ],
- "updated": "2027-01-02T18:53+00:00",
+ "updated": "2027-01-02T18:55+00:00",
  "season": 2026
 }
