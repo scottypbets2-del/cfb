@@ -5805,6 +5805,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T02:36:21+00:00",
+    "mins_to_ko": 3.6,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Boston Celtics": [
+        -4.5,
+        -115
+       ],
+       "Utah Jazz": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T02:34:15Z",
+      "total": {
+       "Over": [
+        115.5,
+        -105
+       ],
+       "Under": [
+        115.5,
+        -115
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Boston Celtics": [
+        -4.5,
+        -108
+       ],
+       "Utah Jazz": [
+        4.5,
+        -104
+       ]
+      },
+      "updated": "2027-01-02T02:36:20Z",
+      "total": {
+       "Over": [
+        115.5,
+        -103
+       ],
+       "Under": [
+        115.5,
+        -111
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Boston Celtics": [
+        -4.5,
+        -115
+       ],
+       "Utah Jazz": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T02:35:12Z",
+      "total": {
+       "Over": [
+        115.5,
+        -105
+       ],
+       "Under": [
+        115.5,
+        -115
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Boston Celtics": [
+        -4.5,
+        -115
+       ],
+       "Utah Jazz": [
+        4.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T02:35:55Z",
+      "total": {
+       "Over": [
+        115.5,
+        -105
+       ],
+       "Under": [
+        115.5,
+        -115
+       ]
+      }
+     }
+    }
    }
   ]
  }
