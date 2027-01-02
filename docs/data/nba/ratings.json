@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T05:19+00:00",
+"updated": "2027-01-02T05:34+00:00",
 "date": "2027-01-02",
 "hca": 1.205,
 "b2b": 3.516,
@@ -39,17 +39,19 @@
 "rating": 9.7,
 "off": 2.03,
 "def": 8.16,
-"p_off": 0.1,
-"p_def": 9.64,
-"lineup_adj": -1.74,
+"p_off": 0.93,
+"p_def": 9.67,
+"lineup_adj": -2.83,
 "gtd": {
 "players": [
-"Paul George"
+"Jayson Tatum",
+"Paul George",
+"Mitchell Robinson"
 ],
 "in": {
-"p_off": 0.592,
-"p_def": 9.168,
-"lineup_adj": 1.033
+"p_off": 1.9,
+"p_def": 9.311,
+"lineup_adj": -1.368
 },
 "out": {
 "p_off": -0.464,
@@ -63,7 +65,7 @@
 "id": "4065648",
 "name": "Jayson Tatum",
 "min": 35.5,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4251",
@@ -99,7 +101,7 @@
 "id": "4351852",
 "name": "Mitchell Robinson",
 "min": 20.2,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4065804",
@@ -268,10 +270,24 @@
 "rating": 5.98,
 "off": 3.04,
 "def": 2.51,
-"p_off": 2.39,
-"p_def": 3.77,
-"lineup_adj": -2.08,
-"gtd": null,
+"p_off": 2.5,
+"p_def": 4.09,
+"lineup_adj": -2.07,
+"gtd": {
+"players": [
+"Marcus Smart"
+],
+"in": {
+"p_off": 2.593,
+"p_def": 4.389,
+"lineup_adj": -2.054
+},
+"out": {
+"p_off": 2.393,
+"p_def": 3.773,
+"lineup_adj": -2.081
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -314,7 +330,7 @@
 "id": "2990992",
 "name": "Marcus Smart",
 "min": 22.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4711272",
@@ -682,23 +698,39 @@
 "rating": 3.25,
 "off": 2.24,
 "def": 1.35,
-"p_off": 2.92,
-"p_def": 2.72,
-"lineup_adj": -4.46,
-"gtd": null,
+"p_off": 2.46,
+"p_def": 2.59,
+"lineup_adj": -2.05,
+"gtd": {
+"players": [
+"Cooper Flagg",
+"Daniel Gafford",
+"Caleb Martin"
+],
+"in": {
+"p_off": 2.172,
+"p_def": 2.508,
+"lineup_adj": -0.517
+},
+"out": {
+"p_off": 2.916,
+"p_def": 2.716,
+"lineup_adj": -4.455
+}
+},
 "stars_out": [],
 "lineup": [
 {
 "id": "5041939",
 "name": "Cooper Flagg",
 "min": 36.6,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4278049",
 "name": "Daniel Gafford",
 "min": 27.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5211175",
@@ -710,7 +742,7 @@
 "id": "3138160",
 "name": "Caleb Martin",
 "min": 25.8,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4873153",
@@ -1523,10 +1555,25 @@
 "rating": 0.52,
 "off": -0.57,
 "def": 0.43,
-"p_off": -3.14,
-"p_def": 4.36,
-"lineup_adj": -3.36,
-"gtd": null,
+"p_off": -2.06,
+"p_def": 3.24,
+"lineup_adj": -2.39,
+"gtd": {
+"players": [
+"VJ Edgecombe",
+"Kentavious Caldwell-Pope"
+],
+"in": {
+"p_off": -1.177,
+"p_def": 2.324,
+"lineup_adj": -1.591
+},
+"out": {
+"p_off": -3.139,
+"p_def": 4.359,
+"lineup_adj": -3.359
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1539,7 +1586,7 @@
 "id": "5124612",
 "name": "VJ Edgecombe",
 "min": 33.5,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "1966",
@@ -1569,7 +1616,7 @@
 "id": "2581018",
 "name": "Kentavious Caldwell-Pope",
 "min": 21.9,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "4351851",
@@ -1629,10 +1676,24 @@
 "rating": -0.23,
 "off": -1.33,
 "def": 1.56,
-"p_off": -1.67,
-"p_def": 1.96,
-"lineup_adj": -0.29,
-"gtd": null,
+"p_off": -1.94,
+"p_def": 2.59,
+"lineup_adj": -0.96,
+"gtd": {
+"players": [
+"Jakob Poeltl"
+],
+"in": {
+"p_off": -2.184,
+"p_def": 3.155,
+"lineup_adj": -1.567
+},
+"out": {
+"p_off": -1.668,
+"p_def": 1.958,
+"lineup_adj": -0.286
+}
+},
 "stars_out": [],
 "lineup": [
 {
@@ -1657,7 +1718,7 @@
 "id": "3134908",
 "name": "Jakob Poeltl",
 "min": 27.2,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5093267",
@@ -2904,17 +2965,18 @@
 "rating": -6.81,
 "off": -3.13,
 "def": -4.23,
-"p_off": -4.32,
-"p_def": -3.6,
-"lineup_adj": 2.82,
+"p_off": -4.34,
+"p_def": -3.63,
+"lineup_adj": 1.92,
 "gtd": {
 "players": [
+"Baba Miller",
 "Jalen Pickett"
 ],
 "in": {
-"p_off": -4.508,
-"p_def": -3.42,
-"lineup_adj": 3.304
+"p_off": -4.539,
+"p_def": -3.494,
+"lineup_adj": 1.579
 },
 "out": {
 "p_off": -4.116,
@@ -2970,7 +3032,7 @@
 "id": "5075626",
 "name": "Baba Miller",
 "min": 18.0,
-"status": "Out"
+"status": "Day-To-Day"
 },
 {
 "id": "5106258",
