@@ -23,6 +23,7 @@ SLUGS = {"eng.1": "E0", "fra.1": "F1", "ger.1": "D1", "ita.1": "I1", "ned.1": "N
 B = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 MAXMIN = float(os.environ.get("MAXMIN", "320")); T0 = time.time()
 UA = {"User-Agent": "Mozilla/5.0"}
+UNMAPPED = {}
 TYPES = {"goal": "G", "goal---header": "G", "goal---free-kick": "G", "goal---volley": "G", "penalty---scored": "P", "penalty---saved": "Q",
          "penalty---missed": "Q", "shot-on-target": "S", "shot-off-target": "M", "shot-blocked": "B", "shot-hit-woodwork": "W", "own-goal": "O"}
 
@@ -81,11 +82,13 @@ def summary(slug, eid, hname, aname):
         p = c.get("play") or {}
         ty = (p.get("type") or {}).get("type")
         code = TYPES.get(ty)
-        if not code: continue
+        if not code:
+            if ty and any(w in ty for w in ("goal", "shot", "penalty")): UNMAPPED[ty] = UNMAPPED.get(ty, 0) + 1
+            continue
         tn = (p.get("team") or {}).get("displayName")
         side = 0 if tn == hname else 1 if tn == aname else None
         if side is None: continue
-        rnd = lambda v: None if v is None else round(float(v), 1)
+        rnd = lambda v: None if v is None else round(float(v), 3)
         shots.append([(p.get("period") or {}).get("number"), int((p.get("clock") or {}).get("value") or 0), side, code,
                       rnd(p.get("fieldPositionX")), rnd(p.get("fieldPositionY")), rnd(p.get("goalPositionY")), flags(p.get("text"), ty)])
     out["s"] = shots
@@ -122,7 +125,7 @@ def main():
                 old = store.get(k) or {}
                 store[k] = {**{kk: old[kk] for kk in ("ts", "fm", "xi", "s", "pbp") if kk in old}, **v}
             recent = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat()
-            todo = [k for k, v in store.items() if v.get("done") and ("s" not in v or v["d"] >= recent)]
+            todo = [k for k, v in store.items() if v.get("done") and ("s" not in v or v["d"] >= recent or os.environ.get("FORCE") == "1")]
             print(f"{slug} {y}: {len(store)} matches, {len(todo)} to fetch")
             with ThreadPoolExecutor(8) as ex:
                 for i in range(0, len(todo), 80):
@@ -132,6 +135,7 @@ def main():
                         if r: store[k].update(r)
             json.dump({"slug": slug, "year": y, "matches": store}, open(f, "w"), separators=(",", ":"))
             n = sum(1 for v in store.values() if v.get("s")); print(f"  saved: {sum(1 for v in store.values() if 's' in v)} with detail, {n} with shots")
+    print("unmapped shot-like play types:", UNMAPPED)
     # free closing odds (six leagues)
     this = dt.date.today(); s1 = this.year if this.month >= 7 else this.year - 1
     want = [f"{str(y)[2:]}{str(y + 1)[2:]}" for y in range(2019, s1 + 1)]

@@ -4,6 +4,7 @@ on:
     inputs:
       years: {description: "Calendar years (blank = 2020 to now)", default: ""}
       slugs: {description: "ESPN league slugs (blank = all nine)", default: ""}
+      force: {description: "1 = download match detail again", default: ""}
 permissions:
   contents: write
 concurrency: {group: soccer-fetch, cancel-in-progress: false}
@@ -19,6 +20,7 @@ jobs:
         env:
           SLUGS: ${{ inputs.slugs }}
           MAXMIN: "320"
+          FORCE: ${{ inputs.force }}
       - name: Save
         if: always()
         run: |
