@@ -9049,6 +9049,104 @@
       }
      }
     }
+   },
+   {
+    "at": "2027-01-02T18:07:52+00:00",
+    "mins_to_ko": 3.1,
+    "books": {
+     "betonlineag": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -105
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T17:59:01Z",
+      "total": {
+       "Over": [
+        105.5,
+        -115
+       ],
+       "Under": [
+        105.5,
+        -105
+       ]
+      }
+     },
+     "betus": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -105
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -115
+       ]
+      },
+      "updated": "2027-01-02T18:07:25Z",
+      "total": {
+       "Over": [
+        105.5,
+        -115
+       ],
+       "Under": [
+        105.5,
+        -105
+       ]
+      }
+     },
+     "pinnacle": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -107
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -105
+       ]
+      },
+      "updated": "2027-01-02T18:07:25Z",
+      "total": {
+       "Over": [
+        105.5,
+        -111
+       ],
+       "Under": [
+        105.5,
+        -103
+       ]
+      }
+     },
+     "bovada": {
+      "spread": {
+       "Charlotte Hornets": [
+        0.5,
+        -110
+       ],
+       "Cleveland Cavaliers": [
+        -0.5,
+        -110
+       ]
+      },
+      "updated": "2027-01-02T18:06:33Z",
+      "total": {
+       "Over": [
+        105.5,
+        -110
+       ],
+       "Under": [
+        105.5,
+        -110
+       ]
+      }
+     }
+    }
    }
   ]
  },
